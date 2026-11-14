@@ -54,7 +54,7 @@ demo-texts/                  15 exam texts (5 per grade group: 4, 7, 10+12), CoN
 
 Both lexicons use the same format: `lemma`, `upos`, `reflexive` (се/си/-), `level`, `english`.
 
-The abstract nouns are taken from BulTreeBank WordNet (BTB-WN, Simov & Osenova 2010, CC BY 3.0, via Open Multilingual Wordnet 1.4). A sense is abstract if it is under *abstraction.n.06* and not under *physical_entity.n.01* in Princeton WordNet 3.0. A noun is in the list if at least half of its senses are abstract. The list can be replaced with BulNet data in the same format.
+The abstract nouns are taken from Bulgarian WordNet. A sense is abstract if it is under *abstraction.n.06* and not under *physical_entity.n.01* in Princeton WordNet 3.0. A noun is in the list if at least half of its senses are abstract. The list can be replaced with BulNet data in the same format.
 
 ### Command-line tool
 
@@ -153,7 +153,7 @@ demo-texts/                  15 изпитни текста (по 5 за 4., 7. 
 
 Двата лексикални списъка са в еднакъв формат: `lemma`, `upos`, `reflexive` (се/си/-), `level`, `english`.
 
-Абстрактните съществителни са извлечени от BulTreeBank WordNet (BTB-WN, Simov & Osenova 2010, CC BY 3.0, чрез Open Multilingual Wordnet 1.4). Едно значение е абстрактно, ако в Princeton WordNet 3.0 е под *abstraction.n.06* и не е под *physical_entity.n.01*. Съществителното е в списъка, ако поне половината от значенията му са абстрактни. Списъкът може да се замени с данни от BulNet в същия формат.
+Абстрактните съществителни са извлечени от Българския уърднет. Едно значение е абстрактно, ако в Princeton WordNet 3.0 е под *abstraction.n.06* и не е под *physical_entity.n.01*. Съществителното е в списъка, ако поне половината от значенията му са абстрактни. Списъкът може да се замени с данни от BulNet в същия формат.
 
 ### Програма за командния ред
 
