@@ -1,0 +1,195 @@
+идентификатор,набор,set,клас,ниво,година,вид,type,източник,функция_подвид,function_subtype,думи,изречения,в_анализа,in_analysis,причина,reason,авторско_право,copyright,публикуван_текст,text_released
+4klas_001,изпит,exam,4,4,2009,художествен,literary,09_05_11_bel_test_4kl.pdf,диктовка,dictation,71,7,не,no,художествен текст (само описание),literary text (described only),не,no,да,yes
+4klas_002,изпит,exam,4,4,2011,художествен,literary,2011_bel_4kl.pdf,текст за четене,reading text,79,6,не,no,художествен текст (само описание),literary text (described only),не,no,да,yes
+4klas_003,изпит,exam,4,4,2012,художествен,literary,2012_bel_vo_4kl.pdf,диктовка,dictation,60,4,не,no,художествен текст (само описание),literary text (described only),не,no,да,yes
+4klas_004,изпит,exam,4,4,2013,художествен,literary,2013_05_09_vo4kl_bel.pdf,текст за четене,reading text,120,15,не,no,художествен текст (само описание),literary text (described only),не,no,да,yes
+4klas_005,изпит,exam,4,4,2014,художествен,literary,2013_14_bel_4klas.pdf,текст за четене,reading text,223,20,не,no,художествен текст (само описание),literary text (described only),не,no,да,yes
+4klas_006,изпит,exam,4,4,2008,художествен,literary,4kl_bel_test_2008.pdf,диктовка,dictation,56,6,не,no,художествен текст (само описание),literary text (described only),не,no,да,yes
+4klas_007,изпит,exam,4,4,2026,задача за редактиране,editing task,4nvo26_bel_03062026.pdf,задача за редактиране,editing task,52,10,не,no,задача за редактиране,editing task,не,no,да,yes
+4klas_008,изпит,exam,4,4,2026,художествен,literary,4nvo26_bel_03062026.pdf,текст за четене,reading text,233,25,не,no,художествен текст (само описание),literary text (described only),не,no,да,yes
+4klas_009,изпит,exam,4,4,2017,художествен,literary,bel4_10052017.pdf,диктовка,dictation,87,14,не,no,художествен текст (само описание),literary text (described only),не,no,да,yes
+4klas_010,изпит,exam,4,4,2010,художествен,literary,bel_4_kl_10_maj_2010_test_klyuchove.pdf,диктовка,dictation,73,7,не,no,художествен текст (само описание),literary text (described only),не,no,да,yes
+4klas_011,изпит,exam,4,4,2015,художествен,literary,bel_vo_4kl_07.05.2015.pdf,текст за четене,reading text,280,35,не,no,художествен текст (само описание),literary text (described only),не,no,да,yes
+4klas_012,изпит,exam,4,4,2025,задача за редактиране,editing task,model-nvo_4kl_bel-2025-24092024.pdf,задача за редактиране,editing task,313,36,не,no,задача за редактиране,editing task,не,no,да,yes
+4klas_013,изпит,exam,4,4,2019,художествен,literary,nvo-bel4kl_090519.pdf,диктовка,dictation,65,10,не,no,художествен текст (само описание),literary text (described only),не,no,да,yes
+4klas_014,изпит,exam,4,4,2025,художествен,literary,nvo4_bel_03062025.pdf,текст за четене,reading text,330,42,не,no,художествен текст (само описание),literary text (described only),не,no,да,yes
+4klas_015,изпит,exam,4,4,2025,задача за редактиране,editing task,nvo4_bel_03062025.pdf,задача за редактиране,editing task,47,9,не,no,задача за редактиране,editing task,не,no,да,yes
+4klas_016,изпит,exam,4,4,2018,художествен,literary,nvo4kl_bel_100518.pdf,текст за четене,reading text,161,17,не,no,художествен текст (само описание),literary text (described only),не,no,да,yes
+4klas_017,изпит,exam,4,4,2018,художествен,literary,nvo4kl_bel_100518.pdf,диктовка,dictation,96,11,не,no,художествен текст (само описание),literary text (described only),не,no,да,yes
+4klas_018,изпит,exam,4,4,2024,информативен,informational,nvo_4kl_bel_27052024.pdf,текст за четене,reading text,266,28,да,yes,,,не,no,да,yes
+4klas_019,изпит,exam,4,4,2024,художествен,literary,nvo_4kl_bel_27052024.pdf,диктовка,dictation,51,10,не,no,художествен текст (само описание),literary text (described only),не,no,да,yes
+4klas_020,изпит,exam,4,4,2024,художествен,literary,nvo_4kl_bel_model-2024_15092023.pdf,диктовка,dictation,47,8,не,no,повтарящ се текст,repeated text,не,no,да,yes
+4klas_021,изпит,exam,4,4,2024,художествен,literary,nvo_4kl_bel_model-2024_15092023.pdf,текст за четене,reading text,420,30,не,no,повтарящ се текст,repeated text,не,no,да,yes
+4klas_022,изпит,exam,4,4,2022,информативен,informational,nvo_4klas_bel_26052022.pdf,текст за четене,reading text,165,12,да,yes,,,не,no,да,yes
+4klas_023,изпит,exam,4,4,2022,художествен,literary,nvo_4klas_bel_26052022.pdf,диктовка,dictation,53,7,не,no,художествен текст (само описание),literary text (described only),не,no,да,yes
+4klas_024,изпит,exam,4,4,2023,художествен,literary,nvo_4klas_bel_29052023.pdf,текст за четене,reading text,459,33,не,no,художествен текст (само описание),literary text (described only),не,no,да,yes
+4klas_025,изпит,exam,4,4,2023,художествен,literary,nvo_4klas_bel_29052023.pdf,диктовка,dictation,47,8,не,no,художествен текст (само описание),literary text (described only),не,no,да,yes
+4klas_026,изпит,exam,4,4,2021,информативен,informational,nvo_4kls-bel_270521.pdf,текст за четене,reading text,194,21,да,yes,,,не,no,да,yes
+4klas_027,изпит,exam,4,4,2007,художествен,literary,test_answers_bel_4kl_2007.pdf,диктовка,dictation,70,13,не,no,художествен текст (само описание),literary text (described only),не,no,да,yes
+4klas_028,изпит,exam,4,4,2016,художествен,literary,vo_4kl_bel_12may2016.pdf,текст за четене,reading text,161,14,не,no,художествен текст (само описание),literary text (described only),не,no,да,yes
+4klas_029,изпит,exam,4,4,2016,художествен,literary,vo_4kl_bel_12may2016.pdf,диктовка,dictation,93,12,не,no,художествен текст (само описание),literary text (described only),не,no,да,yes
+7klas_001,изпит,exam,7,7,2012,информативен,informational,2012_bel_21_mai_7kl.txt,текст за четене,reading text,151,9,да,yes,,,не,no,да,yes
+7klas_002,изпит,exam,7,7,2012,художествен,literary,2012_bel_21_mai_7kl.txt,текст за четене,reading text,517,65,не,no,художествен текст (само описание),literary text (described only),не,no,да,yes
+7klas_003,изпит,exam,7,7,2018,информативен,informational,7kl-bel_210518.txt,текст за четене,reading text,206,11,да,yes,,,не,no,да,yes
+7klas_004,изпит,exam,7,7,2018,художествен,literary,7kl-bel_210518.txt,текст за четене,reading text,706,69,не,no,художествен текст (само описание),literary text (described only),не,no,да,yes
+7klas_005,изпит,exam,7,7,2017,информативен,informational,7kl_bel_19052017.txt,текст за четене,reading text,240,11,да,yes,,,не,no,да,yes
+7klas_006,изпит,exam,7,7,2017,художествен,literary,7kl_bel_19052017.txt,текст за четене,reading text,521,59,не,no,художествен текст (само описание),literary text (described only),не,no,да,yes
+7klas_007,изпит,exam,7,7,2010,информативен,informational,7kl_bel_27may2010_key.txt,текст за четене,reading text,127,10,да,yes,,,не,no,да,yes
+7klas_008,изпит,exam,7,7,2010,художествен,literary,7kl_bel_27may2010_key.txt,текст за четене,reading text,667,53,не,no,художествен текст (само описание),literary text (described only),не,no,да,yes
+7klas_009,изпит,exam,7,7,2022,информативен,informational,7kl_nvo_bel_14062022.txt,текст за четене,reading text,270,20,да,yes,,,не,no,да,yes
+7klas_010,изпит,exam,7,7,2022,художествен,literary,7kl_nvo_bel_14062022.txt,текст за четене,reading text,599,58,не,no,художествен текст (само описание),literary text (described only),не,no,да,yes
+7klas_011,изпит,exam,7,7,2019,информативен,informational,7klas-bel_17062019.txt,текст за четене,reading text,371,24,да,yes,,,не,no,да,yes
+7klas_012,изпит,exam,7,7,2019,художествен,literary,7klas-bel_17062019.txt,текст за четене,reading text,684,48,не,no,художествен текст (само описание),literary text (described only),не,no,да,yes
+7klas_013,изпит,exam,7,7,2015,информативен,informational,bel_7kl_20.05.2015.txt,текст за четене,reading text,171,9,да,yes,,,не,no,да,yes
+7klas_014,изпит,exam,7,7,2015,художествен,literary,bel_7kl_20.05.2015.txt,текст за четене,reading text,480,50,не,no,художествен текст (само описание),literary text (described only),не,no,да,yes
+7klas_015,изпит,exam,7,7,2013,информативен,informational,bel_7klas_21_05_2013.txt,текст за четене,reading text,230,13,да,yes,,,не,no,да,yes
+7klas_016,изпит,exam,7,7,2013,художествен,literary,bel_7klas_21_05_2013.txt,текст за четене,reading text,396,35,не,no,художествен текст (само описание),literary text (described only),не,no,да,yes
+7klas_017,изпит,exam,7,7,2021,информативен,informational,nvo-bel_7kl_1606201.txt,текст за четене,reading text,376,37,да,yes,,,не,no,да,yes
+7klas_018,изпит,exam,7,7,2021,художествен,literary,nvo-bel_7kl_1606201.txt,текст за четене,reading text,683,55,не,no,художествен текст (само описание),literary text (described only),не,no,да,yes
+7klas_019,изпит,exam,7,7,2020,информативен,informational,nvo-viikl-bel_15062020.txt,текст за четене,reading text,257,13,да,yes,,,не,no,да,yes
+7klas_020,изпит,exam,7,7,2020,художествен,literary,nvo-viikl-bel_15062020.txt,текст за четене,reading text,531,59,не,no,художествен текст (само описание),literary text (described only),не,no,да,yes
+7klas_021,изпит,exam,7,7,2026,информативен,informational,nvo26_bel_7klas-otgovori_17062026.txt,текст за четене,reading text,314,19,да,yes,,,не,no,да,yes
+7klas_022,изпит,exam,7,7,2026,художествен,literary,nvo26_bel_7klas-otgovori_17062026.txt,текст за четене,reading text,716,93,не,no,художествен текст (само описание),literary text (described only),не,no,да,yes
+7klas_023,изпит,exam,7,7,2025,информативен,informational,nvo7-bel_18062025.txt,текст за четене,reading text,400,23,да,yes,,,не,no,да,yes
+7klas_024,изпит,exam,7,7,2025,художествен,literary,nvo7-bel_18062025.txt,текст за четене,reading text,574,62,не,no,художествен текст (само описание),literary text (described only),не,no,да,yes
+7klas_025,изпит,exam,7,7,2014,информативен,informational,nvo_7klas_bel_21_05_2014.txt,текст за четене,reading text,249,19,да,yes,,,не,no,да,yes
+7klas_026,изпит,exam,7,7,2014,художествен,literary,nvo_7klas_bel_21_05_2014.txt,текст за четене,reading text,705,58,не,no,художествен текст (само описание),literary text (described only),не,no,да,yes
+7klas_027,изпит,exam,7,7,2024,информативен,informational,nvo_bel-7klotgovori_19062024.txt,текст за четене,reading text,279,15,да,yes,,,не,no,да,yes
+7klas_028,изпит,exam,7,7,2024,художествен,literary,nvo_bel-7klotgovori_19062024.txt,текст за четене,reading text,607,67,не,no,художествен текст (само описание),literary text (described only),не,no,да,yes
+7klas_029,изпит,exam,7,7,2023,информативен,informational,nvo_bel_7klas_13062023.txt,текст за четене,reading text,305,22,да,yes,,,не,no,да,yes
+7klas_030,изпит,exam,7,7,2023,художествен,literary,nvo_bel_7klas_13062023.txt,текст за четене,reading text,670,80,не,no,художествен текст (само описание),literary text (described only),не,no,да,yes
+7klas_031,изпит,exam,7,7,2011,информативен,informational,test_bel_7kl_26may2011.txt,текст за четене,reading text,178,12,да,yes,,,не,no,да,yes
+7klas_032,изпит,exam,7,7,2011,художествен,literary,test_bel_7kl_26may2011.txt,текст за четене,reading text,616,44,не,no,художествен текст (само описание),literary text (described only),не,no,да,yes
+7klas_033,изпит,exam,7,7,2016,информативен,informational,vo_7kl_bel_18052016.txt,текст за четене,reading text,245,18,да,yes,,,не,no,да,yes
+7klas_034,изпит,exam,7,7,2016,художествен,literary,vo_7kl_bel_18052016.txt,текст за четене,reading text,570,62,не,no,художествен текст (само описание),literary text (described only),не,no,да,yes
+10klas_001,изпит,exam,10,10,2022,информативен,informational,10kl_nvo_bel_14062022.pdf,текст за четене,reading text,336,15,да,yes,,,не,no,да,yes
+10klas_002,изпит,exam,10,10,2022,информативен,informational,10kl_nvo_bel_14062022.pdf,текст за четене,reading text,342,26,да,yes,,,не,no,да,yes
+10klas_003,изпит,exam,10,10,2022,художествен,literary,10kl_nvo_bel_14062022.pdf,текст за четене,reading text,409,41,не,no,художествен текст (само описание),literary text (described only),не,no,да,yes
+10klas_004,изпит,exam,10,10,2021,информативен,informational,nvo-bel_10kl_1606201.pdf,текст за четене,reading text,239,13,да,yes,,,не,no,да,yes
+10klas_005,изпит,exam,10,10,2021,информативен,informational,nvo-bel_10kl_1606201.pdf,текст за четене,reading text,266,18,да,yes,,,не,no,да,yes
+10klas_006,изпит,exam,10,10,2021,стихотворение,poem,nvo-bel_10kl_1606201.pdf,текст за четене,reading text,211,12,не,no,стихотворение,poem,не,no,да,yes
+10klas_007,изпит,exam,10,10,2025,информативен,informational,nvo10-bel_13062025.pdf,текст за четене,reading text,316,19,да,yes,,,не,no,да,yes
+10klas_008,изпит,exam,10,10,2025,информативен,informational,nvo10-bel_13062025.pdf,текст за четене,reading text,335,19,да,yes,,,не,no,да,yes
+10klas_009,изпит,exam,10,10,2025,стихотворение,poem,nvo10-bel_13062025.pdf,текст за четене,reading text,220,16,не,no,стихотворение,poem,не,no,да,yes
+10klas_010,изпит,exam,10,10,2026,информативен,informational,nvo26_bel_10klasotgovori_17062026.pdf,текст за четене,reading text,256,16,да,yes,,,не,no,да,yes
+10klas_011,изпит,exam,10,10,2026,информативен,informational,nvo26_bel_10klasotgovori_17062026.pdf,текст за четене,reading text,255,12,да,yes,,,не,no,да,yes
+10klas_012,изпит,exam,10,10,2026,стихотворение,poem,nvo26_bel_10klasotgovori_17062026.pdf,текст за четене,reading text,285,11,не,no,стихотворение,poem,не,no,да,yes
+10klas_013,изпит,exam,10,10,2024,информативен,informational,nvo_10kl_bel_10062024.pdf,текст за четене,reading text,244,13,да,yes,,,не,no,да,yes
+10klas_014,изпит,exam,10,10,2024,информативен,informational,nvo_10kl_bel_10062024.pdf,текст за четене,reading text,301,15,да,yes,,,не,no,да,yes
+10klas_015,изпит,exam,10,10,2024,стихотворение,poem,nvo_10kl_bel_10062024.pdf,текст за четене,reading text,222,15,не,no,стихотворение,poem,не,no,да,yes
+10klas_016,изпит,exam,10,10,2023,информативен,informational,nvo_bel_10klas_13062023.pdf,текст за четене,reading text,399,31,да,yes,,,не,no,да,yes
+10klas_017,изпит,exam,10,10,2023,информативен,informational,nvo_bel_10klas_13062023.pdf,текст за четене,reading text,335,23,да,yes,,,не,no,да,yes
+10klas_018,изпит,exam,10,10,2023,художествен,literary,nvo_bel_10klas_13062023.pdf,текст за четене,reading text,495,37,не,no,художествен текст (само описание),literary text (described only),не,no,да,yes
+12klas_001,изпит,exam,12,10,2022,информативен,informational,dzi_bel_18_05_2022.pdf,текст за четене,reading text,393,23,да,yes,,,не,no,да,yes
+12klas_002,изпит,exam,12,10,2022,стихотворение,poem,dzi_bel_18_05_2022.pdf,текст за четене,reading text,147,7,не,no,стихотворение,poem,не,no,да,yes
+12klas_003,изпит,exam,12,10,2022,информативен,informational,dzibel-25082022.pdf,текст за четене,reading text,237,14,да,yes,,,не,no,да,yes
+12klas_004,изпит,exam,12,10,2022,информативен,informational,dzibel-25082022.pdf,текст за четене,reading text,319,27,да,yes,,,не,no,да,yes
+12klas_005,изпит,exam,12,10,2022,стихотворение,poem,dzibel-25082022.pdf,текст за четене,reading text,537,18,не,no,стихотворение,poem,не,no,да,yes
+12klas_006,изпит,exam,12,10,2023,информативен,informational,dzi-bel-19052023.pdf,текст за четене,reading text,315,20,да,yes,,,не,no,да,yes
+12klas_007,изпит,exam,12,10,2023,стихотворение,poem,dzi-bel-19052023.pdf,текст за четене,reading text,140,6,не,no,стихотворение,poem,не,no,да,yes
+12klas_008,изпит,exam,12,10,2023,информативен,informational,dzi-bel_240082023_keys.pdf,текст за четене,reading text,235,10,да,yes,,,не,no,да,yes
+12klas_009,изпит,exam,12,10,2023,информативен,informational,dzi-bel_240082023_keys.pdf,текст за четене,reading text,249,23,да,yes,,,не,no,да,yes
+12klas_010,изпит,exam,12,10,2023,стихотворение,poem,dzi-bel_240082023_keys.pdf,текст за четене,reading text,196,15,не,no,стихотворение,poem,не,no,да,yes
+12klas_011,изпит,exam,12,10,2024,информативен,informational,dzi-bel_17052024-otgovori.pdf,текст за четене,reading text,291,19,да,yes,,,не,no,да,yes
+12klas_012,изпит,exam,12,10,2024,художествен,literary,dzi-bel_17052024-otgovori.pdf,текст за четене,reading text,813,94,не,no,художествен текст (само описание),literary text (described only),не,no,да,yes
+12klas_013,изпит,exam,12,10,2025,информативен,informational,dzi-bel_21052025.pdf,текст за четене,reading text,329,20,да,yes,,,не,no,да,yes
+12klas_014,изпит,exam,12,10,2025,художествен,literary,dzi-bel_21052025.pdf,текст за четене,reading text,773,63,не,no,художествен текст (само описание),literary text (described only),не,no,да,yes
+12klas_015,изпит,exam,12,10,2025,информативен,informational,dzi-bel-22_08_2025-otgovori.pdf,текст за четене,reading text,343,19,да,yes,,,не,no,да,yes
+12klas_016,изпит,exam,12,10,2025,стихотворение,poem,dzi-bel-22_08_2025-otgovori.pdf,текст за четене,reading text,79,7,не,no,стихотворение,poem,не,no,да,yes
+12klas_017,изпит,exam,12,10,2026,информативен,informational,dzi_bel_otgovori_20_05_2026.pdf,текст за четене,reading text,326,16,да,yes,,,не,no,да,yes
+12klas_018,изпит,exam,12,10,2026,художествен,literary,dzi_bel_otgovori_20_05_2026.pdf,текст за четене,reading text,696,32,не,no,художествен текст (само описание),literary text (described only),не,no,да,yes
+4klas_a01,допълнителен,supplementary,4,4,2019,информативен,informational,"Клет България, Човекът и обществото за 4. клас (Пенин, Якимов), урок 3 „България на картата на Европа и Балканския полуостров“",информативен текст,informational text,253,24,да,yes,,,да,yes,не,no
+4klas_k01,допълнителен,supplementary,4,4,,художествен,literary,"Клет, „Тестове – подготовка за НВО по БЕЛ за 4. клас“ (2023), Ангел Каралийчев",откъс от художествена творба,literary excerpt,65,5,не,no,художествен текст (само описание),literary text (described only),да,yes,не,no
+4klas_k02,допълнителен,supplementary,4,4,,художествен,literary,"Клет, „Тестове – подготовка за НВО по БЕЛ за 4. клас“ (2023), Зорница Христова „Блок № 4“",откъс от художествена творба,literary excerpt,149,8,не,no,художествен текст (само описание),literary text (described only),да,yes,не,no
+4klas_k03,допълнителен,supplementary,4,4,,художествен,literary,"Клет, „Тестове – подготовка за НВО по БЕЛ за 4. клас“ (2023), Николай Райнов „Най-добрият син“",откъс от художествена творба,literary excerpt,181,27,не,no,художествен текст (само описание),literary text (described only),да,yes,не,no
+4klas_k04,допълнителен,supplementary,4,4,,художествен,literary,"Клет, „Тестови задачи за 4. клас“ (2021), по Ран Босилек",откъс от художествена творба,literary excerpt,153,22,не,no,художествен текст (само описание),literary text (described only),да,yes,не,no
+4klas_k05,допълнителен,supplementary,4,4,,информативен,informational,"Клет, „Тестове за НВО в 4. клас“ (2025), „Домашните котки“",информативен текст,informational text,218,20,да,yes,,,да,yes,не,no
+4klas_k06,допълнителен,supplementary,4,4,,художествен,literary,"Клет, „Тестове за НВО в 4. клас“ (2025), народна приказка „Примък – измък“",откъс от художествена творба,literary excerpt,176,23,не,no,художествен текст (само описание),literary text (described only),да,yes,не,no
+4klas_k07,допълнителен,supplementary,4,4,,художествен,literary,"Клет, „Тестове за НВО в 4. клас“ (2025), Константин Константинов „Пътешественик“",откъс от художествена творба,literary excerpt,201,22,не,no,художествен текст (само описание),literary text (described only),да,yes,не,no
+4klas_n01,допълнителен,supplementary,4,4,2019,информативен,informational,"Клет България, Човекът и природата за 4. клас (Максимов, Миленкова), урок 5 „Свойства на веществата“",информативен текст,informational text,250,26,да,yes,,,да,yes,не,no
+4klas_n02,допълнителен,supplementary,4,4,2019,информативен,informational,"Клет България, Човекът и природата за 4. клас (Максимов, Миленкова), урок 1 „Тела и вещества (Начален преговор)“",информативен текст,informational text,171,19,да,yes,,,да,yes,не,no
+4klas_n03,допълнителен,supplementary,4,4,2019,информативен,informational,"Клет България, Човекът и природата за 4. клас (Максимов, Миленкова), уроци 2–3 (Начален преговор): среда на живот; скелет и мускули; здравословен начин на живот",информативен текст,informational text,213,18,да,yes,,,да,yes,не,no
+4klas_o01,допълнителен,supplementary,4,4,2021,информативен,informational,"Клет България, Човекът и обществото за 4. клас (Матанов, Патарчанова, Чурукова), „България в Европа“: Географска карта и глобус",информативен текст,informational text,148,14,да,yes,,,да,yes,не,no
+4klas_o02,допълнителен,supplementary,4,4,2021,информативен,informational,"Клет България, Човекът и обществото за 4. клас (Матанов, Патарчанова, Чурукова), „България в Европа“: Местоположение на България",информативен текст,informational text,165,13,да,yes,,,да,yes,не,no
+4klas_o03,допълнителен,supplementary,4,4,2021,информативен,informational,"Клет България, Човекът и обществото за 4. клас (Матанов, Патарчанова, Чурукова), „България на Балканския полуостров“",информативен текст,informational text,208,17,да,yes,,,да,yes,не,no
+4klas_o04,допълнителен,supplementary,4,4,2021,информативен,informational,"Клет България, Човекът и обществото за 4. клас (Матанов, Патарчанова, Чурукова), урок 4 „Природните области в България и човекът“, 1. част",информативен текст,informational text,314,25,да,yes,,,да,yes,не,no
+4klas_o05,допълнителен,supplementary,4,4,2021,информативен,informational,"Клет България, Човекът и обществото за 4. клас (Матанов, Патарчанова, Чурукова), урок 5 „Природните области в България и човекът“, 2. част: Преходна и Рило-Родопска област",информативен текст,informational text,280,26,да,yes,,,да,yes,не,no
+4klas_o06,допълнителен,supplementary,4,4,2021,информативен,informational,"Клет България, Човекът и обществото за 4. клас (Матанов, Патарчанова, Чурукова), урок 5, 2. част: Черноморско крайбрежие; Стопански дейности в природните области",информативен текст,informational text,231,17,да,yes,,,да,yes,не,no
+4klas_s01,допълнителен,supplementary,4,4,,информативен,informational,PIRLS 2016 (ЦОПУО 2017),информативен текст,informational text,841,70,да,yes,,,не,no,да,yes
+4klas_s02,допълнителен,supplementary,4,4,,информативен,informational,PIRLS 2011 (ЦКОКУО 2013),информативен текст,informational text,763,70,да,yes,,,не,no,да,yes
+4klas_s03,допълнителен,supplementary,4,4,,информативен,informational,МОН/ЦКОКУО примерен тест НВО 4 клас 2012/2013,информативен текст,informational text,395,35,да,yes,,,не,no,да,yes
+4klas_u01,допълнителен,supplementary,4,4,2021,информативен,informational,"Клет България, Човекът и природата за 4. клас (Мирчева, Богоев), урок 1 „Веществата – свойства и употреба“",информативен текст,informational text,292,26,да,yes,,,да,yes,не,no
+4klas_u02,допълнителен,supplementary,4,4,2021,информативен,informational,"Клет България, Човекът и природата за 4. клас (Мирчева, Богоев), урок 2 „Почва“",информативен текст,informational text,314,26,да,yes,,,да,yes,не,no
+4klas_u03,допълнителен,supplementary,4,4,2021,информативен,informational,"Клет България, Човекът и природата за 4. клас (Мирчева, Богоев), урок 5 „Измерване на температурата“",информативен текст,informational text,184,18,да,yes,,,да,yes,не,no
+4klas_u04,допълнителен,supplementary,4,4,2021,информативен,informational,"Клет България, Човекът и природата за 4. клас (Мирчева, Богоев), урок 6 „Състояния на водата“",информативен текст,informational text,233,26,да,yes,,,да,yes,не,no
+4klas_x01,допълнителен,supplementary,4,4,2019,информативен,informational,"Клет България, Искам да науча повече по човекът и обществото в 4. клас (Кючукова, 2019), „Рило-Родопска област“",информативен текст,informational text,106,11,да,yes,,,да,yes,не,no
+7klas_k01,допълнителен,supplementary,7,7,,информативен,informational,"Клет, пробен тест НВО по БЕЛ 7. клас (11–12.02.2023), текст 1",информативен текст,informational text,204,12,да,yes,,,да,yes,не,no
+7klas_k02,допълнителен,supplementary,7,7,,информативен,informational,"Клет, пробен тест НВО по БЕЛ 7. клас (11–12.02.2023), текст 2",информативен текст,informational text,173,11,да,yes,,,да,yes,не,no
+7klas_k03,допълнителен,supplementary,7,7,,информативен,informational,"Клет, пробен изпит по БЕЛ 7. клас (13.05)",информативен текст,informational text,187,11,да,yes,,,да,yes,не,no
+7klas_k04,допълнителен,supplementary,7,7,,художествен,literary,"Клет/Анубис, „НВО 7. клас БЕЛ“, Алеко Константинов „До Чикаго и назад“",откъс от художествена творба,literary excerpt,181,4,не,no,художествен текст (само описание),literary text (described only),да,yes,не,no
+7klas_k05,допълнителен,supplementary,7,7,,информативен,informational,"Клет/Анубис, „НВО 7. клас БЕЛ“, Йосемити",информативен текст,informational text,143,13,да,yes,,,да,yes,не,no
+7klas_k06,допълнителен,supplementary,7,7,,информативен,informational,"Клет/Анубис, „НВО 7. клас БЕЛ“, стил",информативен текст,informational text,149,10,да,yes,,,да,yes,не,no
+7klas_k07,допълнителен,supplementary,7,7,,информативен,informational,"Клет/Анубис, „НВО 7. клас БЕЛ“, Нигерия (текстове 1–2)",информативен текст,informational text,254,14,да,yes,,,да,yes,не,no
+7klas_k08,допълнителен,supplementary,7,7,,информативен,informational,"Клет, „Успех на НВО в 7. клас“ (2025), „Българският влак стрела“",информативен текст,informational text,603,37,да,yes,,,да,yes,не,no
+7klas_k09,допълнителен,supplementary,7,7,,информативен,informational,"Клет, „Успех на НВО в 7. клас“ (2025), „Женският мост в Кюстендил“",информативен текст,informational text,568,37,да,yes,,,да,yes,не,no
+7klas_k10,допълнителен,supplementary,7,7,,информативен,informational,"Клет, „Успех на НВО в 7. клас“ (2025), Денят на бозата",информативен текст,informational text,460,27,да,yes,,,да,yes,не,no
+7klas_k11,допълнителен,supplementary,7,7,,информативен,informational,"Клет, „Успех на НВО в 7. клас“ (2025), „Дяволското гърло“",информативен текст,informational text,499,39,да,yes,,,да,yes,не,no
+7klas_k12,допълнителен,supplementary,7,7,,художествен,literary,"Клет, „Провери знанията си! Тестови задачи по БЕ за 7. клас“, Константин Константинов",откъс от художествена творба,literary excerpt,169,15,не,no,художествен текст (само описание),literary text (described only),да,yes,не,no
+7klas_k13,допълнителен,supplementary,7,7,,информативен,informational,"Клет, „Комплект работни листове по БЕ за 7. клас“, София – столица",информативен текст,informational text,148,10,да,yes,,,да,yes,не,no
+7klas_k14,допълнителен,supplementary,7,7,,информативен,informational,"Клет, „Комплект работни листове по БЕ за 7. клас“, младежко събитие",информативен текст,informational text,157,13,да,yes,,,да,yes,не,no
+7klas_k15,допълнителен,supplementary,7,7,,информативен,informational,"Клет, „Комплект работни листове по БЕ за 7. клас“, клуб „Перото“",информативен текст,informational text,123,8,да,yes,,,да,yes,не,no
+7klas_s01,допълнителен,supplementary,7,7,2016,информативен,informational,"МОН, примерни задачи за НВО по БЕЛ в 7. клас (2016)",информативен текст,informational text,212,14,да,yes,,,не,no,да,yes
+7klas_s02,допълнителен,supplementary,7,7,2009,информативен,informational,"МОН, примерен тест по БЕЛ за 7. клас (2009)",информативен текст,informational text,205,10,да,yes,,,не,no,да,yes
+7klas_s03,допълнителен,supplementary,7,7,2010,информативен,informational,"МОН, примерен тест по БЕЛ, VII клас, външно оценяване 2009–2010",информативен текст,informational text,236,12,да,yes,,,не,no,да,yes
+7klas_s04,допълнителен,supplementary,7,7,2010,информативен,informational,"РИО – Русе, пробен тест по БЕЛ за 7. клас (2010)",информативен текст,informational text,110,8,да,yes,,,не,no,да,yes
+7klas_s05,допълнителен,supplementary,7,7,2010,информативен,informational,"МОН, национално състезание по БЕЛ, 7. клас, областен кръг (14.03.2010)",информативен текст,informational text,215,13,да,yes,,,не,no,да,yes
+12klas_d01,допълнителен,supplementary,12,10,2026,художествен,literary,"ДЗИ по БЕЛ, май 2026 г. Български език и литература",откъс от художествена творба,literary excerpt,141,11,не,no,художествен текст (само описание),literary text (described only),не,no,да,yes
+12klas_d02,допълнителен,supplementary,12,10,2021,информативен,informational,"ДЗИ по БЕЛ, август 2021 г. Бъл",правен текст,legal text,189,5,да,yes,,,не,no,да,yes
+12klas_d03,допълнителен,supplementary,12,10,2021,информативен,informational,"ДЗИ по БЕЛ, август 2021 г. Бъл",информативен текст,informational text,252,16,да,yes,,,не,no,да,yes
+12klas_d04,допълнителен,supplementary,12,10,2021,информативен,informational,"ДЗИ по БЕЛ, май 2021 г. Българ",информативен текст,informational text,290,18,да,yes,,,не,no,да,yes
+12klas_d05,допълнителен,supplementary,12,10,2021,информативен,informational,"ДЗИ по БЕЛ, май 2021 г. Българ",информативен текст,informational text,267,14,да,yes,,,не,no,да,yes
+12klas_d06,допълнителен,supplementary,12,10,2020,информативен,informational,"ДЗИ по БЕЛ, август 2020 г. Бъл",информативен текст,informational text,289,17,да,yes,,,не,no,да,yes
+12klas_d07,допълнителен,supplementary,12,10,2020,информативен,informational,"ДЗИ по БЕЛ, август 2020 г. Бъл",информативен текст,informational text,255,13,да,yes,,,не,no,да,yes
+12klas_d08,допълнителен,supplementary,12,10,2020,информативен,informational,"ДЗИ по БЕЛ, юни 2020 г. Българ",информативен текст,informational text,347,26,да,yes,,,не,no,да,yes
+12klas_d09,допълнителен,supplementary,12,10,2020,информативен,informational,"ДЗИ по БЕЛ, юни 2020 г. Българ",информативен текст,informational text,286,14,да,yes,,,не,no,да,yes
+12klas_d10,допълнителен,supplementary,12,10,2019,информативен,informational,"ДЗИ по БЕЛ, август 2019 г. Бъл",информативен текст,informational text,275,16,да,yes,,,не,no,да,yes
+12klas_d11,допълнителен,supplementary,12,10,2019,информативен,informational,"ДЗИ по БЕЛ, август 2019 г. Бъл",правен текст,legal text,136,9,да,yes,,,не,no,да,yes
+12klas_d12,допълнителен,supplementary,12,10,2019,информативен,informational,"ДЗИ по БЕЛ, май-юни 2019 г. Бъ",информативен текст,informational text,285,17,да,yes,,,не,no,да,yes
+12klas_d13,допълнителен,supplementary,12,10,2019,информативен,informational,"ДЗИ по БЕЛ, май-юни 2019 г. Бъ",информативен текст,informational text,367,20,да,yes,,,не,no,да,yes
+12klas_d14,допълнителен,supplementary,12,10,2018,информативен,informational,"ДЗИ по БЕЛ, август 2018 г. Български език и литература (OCR)",информативен текст,informational text,220,13,да,yes,,,не,no,да,yes
+12klas_d15,допълнителен,supplementary,12,10,2018,информативен,informational,"ДЗИ по БЕЛ, август 2018 г. Български език и литература (OCR)",правен текст,legal text,160,9,да,yes,,,не,no,да,yes
+12klas_d16,допълнителен,supplementary,12,10,2018,информативен,informational,"ДЗИ по БЕЛ, май-юни 2018 г. Бъ",информативен текст,informational text,270,17,да,yes,,,не,no,да,yes
+12klas_d17,допълнителен,supplementary,12,10,2018,информативен,informational,"ДЗИ по БЕЛ, май-юни 2018 г. Бъ",информативен текст,informational text,227,11,да,yes,,,не,no,да,yes
+12klas_d18,допълнителен,supplementary,12,10,2017,информативен,informational,"ДЗИ по БЕЛ, август 2017 г. Бъл",информативен текст,informational text,303,17,да,yes,,,не,no,да,yes
+12klas_d19,допълнителен,supplementary,12,10,2017,информативен,informational,"ДЗИ по БЕЛ, август 2017 г. Бъл",правен текст,legal text,167,5,да,yes,,,не,no,да,yes
+12klas_d20,допълнителен,supplementary,12,10,2017,информативен,informational,"ДЗИ по БЕЛ, май-юни 2017 г. Бъ",информативен текст,informational text,292,19,да,yes,,,не,no,да,yes
+12klas_d21,допълнителен,supplementary,12,10,2017,информативен,informational,"ДЗИ по БЕЛ, май-юни 2017 г. Бъ",информативен текст,informational text,341,29,да,yes,,,не,no,да,yes
+12klas_d22,допълнителен,supplementary,12,10,2016,информативен,informational,"ДЗИ по БЕЛ, август 2016 г. Бъл",информативен текст,informational text,278,15,да,yes,,,не,no,да,yes
+12klas_d23,допълнителен,supplementary,12,10,2016,информативен,informational,"ДЗИ по БЕЛ, август 2016 г. Бъл",информативен текст,informational text,373,19,да,yes,,,не,no,да,yes
+12klas_d24,допълнителен,supplementary,12,10,2016,информативен,informational,"ДЗИ по БЕЛ, май-юни 2016 г. Бъ",информативен текст,informational text,265,20,да,yes,,,не,no,да,yes
+12klas_d25,допълнителен,supplementary,12,10,2016,информативен,informational,"ДЗИ по БЕЛ, май-юни 2016 г. Бъ",информативен текст,informational text,161,11,да,yes,,,не,no,да,yes
+12klas_d26,допълнителен,supplementary,12,10,2015,информативен,informational,"ДЗИ по БЕЛ, август 2015 г. Бъл",информативен текст,informational text,311,19,да,yes,,,не,no,да,yes
+12klas_d27,допълнителен,supplementary,12,10,2015,информативен,informational,"ДЗИ по БЕЛ, август 2015 г. Бъл",информативен текст,informational text,191,10,да,yes,,,не,no,да,yes
+12klas_d28,допълнителен,supplementary,12,10,2015,художествен,literary,"ДЗИ по БЕЛ, август 2015 г. Български език и литература",откъс от художествена творба,literary excerpt,200,21,не,no,художествен текст (само описание),literary text (described only),не,no,да,yes
+12klas_d29,допълнителен,supplementary,12,10,2015,информативен,informational,"ДЗИ по БЕЛ, май-юни 2015 г. Бъ",информативен текст,informational text,262,13,да,yes,,,не,no,да,yes
+12klas_d30,допълнителен,supplementary,12,10,2015,информативен,informational,"ДЗИ по БЕЛ, май-юни 2015 г. Бъ",информативен текст,informational text,317,28,да,yes,,,не,no,да,yes
+12klas_d31,допълнителен,supplementary,12,10,2014,информативен,informational,"ДЗИ по БЕЛ, май-юни 2014 г. Бъ",информативен текст,informational text,292,16,да,yes,,,не,no,да,yes
+12klas_d32,допълнителен,supplementary,12,10,2014,информативен,informational,"ДЗИ по БЕЛ, май-юни 2014 г. Бъ",правен текст,legal text,150,7,да,yes,,,не,no,да,yes
+12klas_d33,допълнителен,supplementary,12,10,2013,информативен,informational,"ДЗИ по БЕЛ, май-юни 2013 г. Бъ",информативен текст,informational text,292,19,да,yes,,,не,no,да,yes
+12klas_d34,допълнителен,supplementary,12,10,2013,информативен,informational,"ДЗИ по БЕЛ, май-юни 2013 г. Бъ",информативен текст,informational text,213,14,да,yes,,,не,no,да,yes
+12klas_d35,допълнителен,supplementary,12,10,2012,информативен,informational,"ДЗИ по БЕЛ, август 2012 г. Бъл",информативен текст,informational text,321,18,да,yes,,,не,no,да,yes
+12klas_d36,допълнителен,supplementary,12,10,2012,информативен,informational,"ДЗИ по БЕЛ, август 2012 г. Бъл",информативен текст,informational text,210,11,да,yes,,,не,no,да,yes
+12klas_d37,допълнителен,supplementary,12,10,2012,художествен,literary,"ДЗИ по БЕЛ, август 2012 г. Български език и литература",откъс от художествена творба,literary excerpt,387,46,не,no,художествен текст (само описание),literary text (described only),не,no,да,yes
+12klas_d38,допълнителен,supplementary,12,10,2012,художествен,literary,"ДЗИ по БЕЛ, май-юни 2012 г. Български език и литература",откъс от художествена творба,literary excerpt,283,20,не,no,художествен текст (само описание),literary text (described only),не,no,да,yes
+12klas_d39,допълнителен,supplementary,12,10,2012,информативен,informational,"ДЗИ по БЕЛ, май-юни 2012 г. Пр",правен текст,legal text,230,8,да,yes,,,не,no,да,yes
+12klas_d40,допълнителен,supplementary,12,10,2012,информативен,informational,"ДЗИ по БЕЛ, май-юни 2012 г. Пр",информативен текст,informational text,237,9,да,yes,,,не,no,да,yes
+12klas_d41,допълнителен,supplementary,12,10,2012,информативен,informational,"ДЗИ по БЕЛ, май-юни 2012 г. Пр",информативен текст,informational text,479,26,да,yes,,,не,no,да,yes
+12klas_d42,допълнителен,supplementary,12,10,2012,информативен,informational,"ДЗИ по БЕЛ, май-юни 2012 г. Пр",информативен текст,informational text,294,15,да,yes,,,не,no,да,yes
+12klas_d43,допълнителен,supplementary,12,10,2012,информативен,informational,"ДЗИ по БЕЛ, май-юни 2012 г. Пр",правен текст,legal text,145,8,да,yes,,,не,no,да,yes
+12klas_d44,допълнителен,supplementary,12,10,2012,информативен,informational,"ДЗИ по БЕЛ, примерни изпитни м",информативен текст,informational text,219,11,да,yes,,,не,no,да,yes
+12klas_d45,допълнителен,supplementary,12,10,2011,информативен,informational,"ДЗИ по БЕЛ, август 2011 г. Бъл",информативен текст,informational text,263,16,да,yes,,,не,no,да,yes
+12klas_d46,допълнителен,supplementary,12,10,2011,информативен,informational,"ДЗИ по БЕЛ, май-юни 2011 г. Бъ",информативен текст,informational text,295,19,да,yes,,,не,no,да,yes
+12klas_d47,допълнителен,supplementary,12,10,2011,художествен,literary,"ДЗИ по БЕЛ, примерен изпитен материал 2011/2012",откъс от художествена творба,literary excerpt,588,53,не,no,художествен текст (само описание),literary text (described only),не,no,да,yes
+12klas_d48,допълнителен,supplementary,12,10,2010,информативен,informational,"ДЗИ по БЕЛ, август 2010 г. Бъл",информативен текст,informational text,240,16,да,yes,,,не,no,да,yes
+12klas_d49,допълнителен,supplementary,12,10,2010,информативен,informational,"ДЗИ по БЕЛ, май-юни 2010 г. Бъ",информативен текст,informational text,228,14,да,yes,,,не,no,да,yes
+12klas_d50,допълнителен,supplementary,12,10,2009,информативен,informational,"ДЗИ по БЕЛ, август 2009 г. Бъл",информативен текст,informational text,243,16,да,yes,,,не,no,да,yes
