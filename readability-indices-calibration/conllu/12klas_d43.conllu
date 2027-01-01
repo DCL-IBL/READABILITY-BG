@@ -1,0 +1,219 @@
+# newdoc id = 12klas_d43
+# grade = 12
+# level = 10
+# type = informational
+# source_set = supplementary
+# generator = UDPipe 2, https://lindat.mff.cuni.cz/services/udpipe
+# udpipe_model = bulgarian-btb-ud-2.17-251125
+# udpipe_model_licence = CC BY-NC-SA
+# newdoc
+# newpar
+# sent_id = 1
+# text = Чл. 1.
+1	Чл.	чл.	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	0	root	_	_
+2	1	първи	ADJ	Mofsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing|NumType=Ord	1	amod	_	SpaceAfter=No
+3	.	.	PUNCT	punct	_	1	punct	_	_
+
+# sent_id = 2
+# text = С тази наредба се регламентира контролът върху качеството на банкнотите и монетите в наличното парично обращение и се определят условията и редът за: 1. възпроизвеждане на български банкноти и монети; 2. замяна на повредени български банкноти и монети; 3. задържане, проверка и експертна оценка на банкноти и монети, които пораждат съмнения, че са неистински или преправени; 4. използване на машини за сортиране на банкноти или монети за последваща употреба, наричани по-нататък „машини за сортиране―, и машини за самообслужване с банкноти и монети, наричани по-нататък „машини за самообслужване―.
+1	С	с	ADP	R	_	3	case	_	_
+2	тази	този	DET	Pde-os-f	Case=Nom|Gender=Fem|Number=Sing|PronType=Dem	3	det	_	_
+3	наредба	наредба	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	5	obl	_	_
+4	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	5	expl	_	_
+5	регламентира	регламентирам	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+6	контролът	контрол	NOUN	Ncmsf	Definite=Def|Gender=Masc|Number=Sing	5	nsubj:pass	_	_
+7	върху	върху	ADP	R	_	8	case	_	_
+8	качеството	качество	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	6	nmod	_	_
+9	на	на	ADP	R	_	10	case	_	_
+10	банкнотите	банкнота	NOUN	Ncfpd	Definite=Def|Gender=Fem|Number=Plur	8	nmod	_	_
+11	и	и	CCONJ	Cp	_	12	cc	_	_
+12	монетите	монет	NOUN	Ncmpd	Definite=Def|Gender=Masc|Number=Plur	10	conj	_	_
+13	в	в	ADP	R	_	16	case	_	_
+14	наличното	наличен	ADJ	Ansd	Definite=Def|Degree=Pos|Gender=Neut|Number=Sing	16	amod	_	_
+15	парично	паричен	ADJ	Ansi	Definite=Ind|Degree=Pos|Gender=Neut|Number=Sing	16	amod	_	_
+16	обращение	обращение	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	8	nmod	_	_
+17	и	и	CCONJ	Cp	_	19	cc	_	_
+18	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	19	expl	_	_
+19	определят	определям-(се)	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	5	conj	_	_
+20	условията	условие	NOUN	Ncnpd	Definite=Def|Gender=Neut|Number=Plur	19	nsubj:pass	_	_
+21	и	и	CCONJ	Cp	_	22	cc	_	_
+22	редът	ред	NOUN	Ncmsf	Definite=Def|Gender=Masc|Number=Sing	20	conj	_	_
+23	за	за	ADP	R	_	27	case	_	SpaceAfter=No
+24	:	:	PUNCT	punct	_	25	punct	_	_
+25	1	първи	ADJ	Monsi	Definite=Ind|Degree=Pos|Gender=Neut|Number=Sing|NumType=Ord	27	amod	_	SpaceAfter=No
+26	.	.	PUNCT	punct	_	25	punct	_	_
+27	възпроизвеждане	възпроизвеждане	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	20	nmod	_	_
+28	на	на	ADP	R	_	30	case	_	_
+29	български	български	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	30	amod	_	_
+30	банкноти	банкнота	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	27	nmod	_	_
+31	и	и	CCONJ	Cp	_	32	cc	_	_
+32	монети	монет	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	30	conj	_	SpaceAfter=No
+33	;	;	PUNCT	punct	_	34	punct	_	_
+34	2	два	ADJ	Monsi	Definite=Ind|Degree=Pos|Gender=Neut|Number=Sing|NumType=Ord	36	amod	_	SpaceAfter=No
+35	.	.	PUNCT	punct	_	36	punct	_	_
+36	замяна	замяна	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	27	conj	_	_
+37	на	на	ADP	R	_	40	case	_	_
+38	повредени	повредя-(се)	ADJ	Vpptcv--p-i	Aspect=Perf|Definite=Ind|Degree=Pos|Number=Plur|VerbForm=Part|Voice=Pass	40	amod	_	_
+39	български	български	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	40	amod	_	_
+40	банкноти	банкнота	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	36	nmod	_	_
+41	и	и	CCONJ	Cp	_	42	cc	_	_
+42	монети	монет	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	40	conj	_	SpaceAfter=No
+43	;	;	PUNCT	punct	_	68	punct	_	_
+44	3	трети	ADJ	Monsi	Definite=Ind|Degree=Pos|Gender=Neut|Number=Sing|NumType=Ord	68	amod	_	SpaceAfter=No
+45	.	.	PUNCT	punct	_	46	punct	_	_
+46	задържане	задържане	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	68	conj	_	SpaceAfter=No
+47	,	,	PUNCT	punct	_	48	punct	_	_
+48	проверка	проверка	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	46	conj	_	_
+49	и	и	CCONJ	Cp	_	51	cc	_	_
+50	експертна	експертен	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	51	amod	_	_
+51	оценка	оценка	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	53	conj	_	_
+52	на	на	ADP	R	_	53	case	_	_
+53	банкноти	банкнота	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	36	nmod	_	_
+54	и	и	CCONJ	Cp	_	55	cc	_	_
+55	монети	монет	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	53	conj	_	SpaceAfter=No
+56	,	,	PUNCT	punct	_	58	punct	_	_
+57	които	който	PRON	Pre-op	Case=Nom|Number=Plur|PronType=Rel	58	nsubj	_	_
+58	пораждат	пораждам-(се)	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	53	acl:relcl	_	_
+59	съмнения	съмнение	NOUN	Ncnpi	Definite=Ind|Gender=Neut|Number=Plur	58	obj	_	SpaceAfter=No
+60	,	,	PUNCT	punct	_	63	punct	_	_
+61	че	че	SCONJ	Cs	_	63	mark	_	_
+62	са	съм	AUX	Vxitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	63	cop	_	_
+63	неистински	неистински	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	59	acl	_	_
+64	или	или	CCONJ	Cp	_	65	cc	_	_
+65	преправени	преправя-(се)	ADJ	Vpptcv--p-i	Aspect=Perf|Definite=Ind|Degree=Pos|Number=Plur|VerbForm=Part|Voice=Pass	63	conj	_	SpaceAfter=No
+66	;	;	PUNCT	punct	_	68	punct	_	_
+67	4.	четири	ADJ	Mc-pi	Definite=Ind|Degree=Pos|Gender=Neut|Number=Sing|NumType=Ord	68	amod	_	_
+68	използване	използване	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	5	nsubj:pass	_	_
+69	на	на	ADP	R	_	70	case	_	_
+70	машини	машина	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	68	nmod	_	_
+71	за	за	ADP	R	_	72	case	_	_
+72	сортиране	сортиране	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	70	nmod	_	_
+73	на	на	ADP	R	_	74	case	_	_
+74	банкноти	банкнота	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	72	nmod	_	_
+75	или	или	CCONJ	Cp	_	76	cc	_	_
+76	монети	монет	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	74	conj	_	_
+77	за	за	ADP	R	_	79	case	_	_
+78	последваща	последвам	ADJ	Vpiicar-sfi	Aspect=Imp|Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing|Tense=Pres|VerbForm=Part|Voice=Act	79	amod	_	_
+79	употреба	употреба	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	84	nmod	_	SpaceAfter=No
+80	,	,	PUNCT	punct	_	81	punct	_	_
+81	наричани	наричанин	ADJ	Vpptcv--p-i	Aspect=Perf|Definite=Ind|Degree=Pos|Number=Plur|VerbForm=Part|Voice=Pass	68	amod	_	_
+82	по-нататък	там	ADV	Pdl	Degree=Cmp	81	advmod	_	_
+83	„	„	PUNCT	punct	_	84	punct	_	SpaceAfter=No
+84	машини	машина	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	81	obl	_	_
+85	за	за	ADP	R	_	86	case	_	_
+86	сортиране―	сортиране―	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	84	nmod	_	SpaceAfter=No
+87	,	,	PUNCT	punct	_	81	punct	_	_
+88	и	и	CCONJ	Cp	_	89	cc	_	_
+89	машини	машина	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	70	conj	_	_
+90	за	за	ADP	R	_	91	case	_	_
+91	самообслужване	самообслужване	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	89	nmod	_	_
+92	с	с	ADP	R	_	93	case	_	_
+93	банкноти	банкнота	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	91	nmod	_	_
+94	и	и	CCONJ	Cp	_	95	cc	_	_
+95	монети	монет	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	93	conj	_	SpaceAfter=No
+96	,	,	PUNCT	punct	_	97	punct	_	_
+97	наричани	наричанин	ADJ	Vpptcv--p-i	Aspect=Perf|Definite=Ind|Degree=Pos|Number=Plur|VerbForm=Part|Voice=Pass	89	amod	_	_
+98	по-нататък	там	ADV	Pdl	Degree=Cmp	97	advmod	_	_
+99	„	„	PUNCT	punct	_	100	punct	_	SpaceAfter=No
+100	машини	машина	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	89	nmod	_	_
+101	за	за	ADP	R	_	102	case	_	_
+102	самообслужване	самообслужване	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	100	nmod	_	SpaceAfter=No
+103	―	―	PROPN	Npnsi	_	102	nmod	_	SpaceAfter=No
+104	.	.	PUNCT	punct	_	5	punct	_	SpacesAfter=\n
+
+# sent_id = 3
+# text = Чл. 3.
+1	Чл.	чл.	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	0	root	_	_
+2	3	три	NUM	Mc-pi	Definite=Ind|Number=Plur|NumType=Card	1	nummod	_	SpaceAfter=No
+3	.	.	PUNCT	punct	_	1	punct	_	_
+
+# sent_id = 4
+# text = Възпроизвеждане на българска банкнота или монета се извършва след писмено съгласие от БНБ.
+1	Възпроизвеждане	възпроизвеждане	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	8	nsubj:pass	_	_
+2	на	на	ADP	R	_	4	case	_	_
+3	българска	български	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	4	amod	_	_
+4	банкнота	банкнота	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	1	nmod	_	_
+5	или	или	CCONJ	Cp	_	6	cc	_	_
+6	монета	монета	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	4	conj	_	_
+7	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	8	expl	_	_
+8	извършва	извършвам	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+9	след	след	ADP	R	_	11	case	_	_
+10	писмено	писмен	ADJ	Ansi	Definite=Ind|Degree=Pos|Gender=Neut|Number=Sing	11	amod	_	_
+11	съгласие	съгласие	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	8	obl	_	_
+12	от	от	ADP	R	_	13	case	_	_
+13	БНБ	бнб	PROPN	Npfsi	Definite=Ind|Gender=Fem|Number=Sing	11	nmod	_	SpaceAfter=No
+14	.	.	PUNCT	punct	_	8	punct	_	SpacesAfter=\n
+
+# sent_id = 5
+# text = Чл. 4. (1)
+1	Чл.	чл.	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	0	root	_	_
+2	4.	4.	ADJ	Mofsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing|NumType=Ord	1	amod	_	_
+3	(	(	PUNCT	punct	_	4	punct	_	SpaceAfter=No
+4	1	първи	ADJ	Mofsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing|NumType=Ord	1	amod	_	SpaceAfter=No
+5	)	)	PUNCT	punct	_	4	punct	_	_
+
+# sent_id = 6
+# text = БНБ заменя повредени български банкноти и монети, които са законно платежно средство или са извадени от обращение с неизтекъл срок на обмяна. (2)
+1	БНБ	бнб	PROPN	Npfsi	Definite=Ind|Gender=Fem|Number=Sing	2	nsubj	_	_
+2	заменя	заменям	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+3	повредени	повредя-(се)	ADJ	Vpptcv--p-i	Aspect=Perf|Definite=Ind|Degree=Pos|Number=Plur|VerbForm=Part|Voice=Pass	5	amod	_	_
+4	български	български	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	5	amod	_	_
+5	банкноти	банкнота	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	2	obj	_	_
+6	и	и	CCONJ	Cp	_	7	cc	_	_
+7	монети	монет	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	5	conj	_	SpaceAfter=No
+8	,	,	PUNCT	punct	_	13	punct	_	_
+9	които	който	PRON	Pre-op	Case=Nom|Number=Plur|PronType=Rel	13	nsubj	_	_
+10	са	съм	AUX	Vxitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	13	cop	_	_
+11	законно	законен	ADJ	Ansi	Definite=Ind|Degree=Pos|Gender=Neut|Number=Sing	13	amod	_	_
+12	платежно	платежен	ADJ	Ansi	Definite=Ind|Degree=Pos|Gender=Neut|Number=Sing	13	amod	_	_
+13	средство	средство	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	5	acl:relcl	_	_
+14	или	или	CCONJ	Cp	_	16	cc	_	_
+15	са	съм	AUX	Vxitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	16	aux:pass	_	_
+16	извадени	извадя	VERB	Vpptcv--p-i	Aspect=Perf|Definite=Ind|Number=Plur|VerbForm=Part|Voice=Pass	13	conj	_	_
+17	от	от	ADP	R	_	18	case	_	_
+18	обращение	обращение	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	16	iobj	_	_
+19	с	с	ADP	R	_	21	case	_	_
+20	неизтекъл	неизтекъл	ADJ	Vppicao-smi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	21	amod	_	_
+21	срок	срок	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	16	obl	_	_
+22	на	на	ADP	R	_	23	case	_	_
+23	обмяна.	обмяна.	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	21	nmod	_	SpacesAfter=\n
+24	(	(	PUNCT	punct	_	25	punct	_	SpaceAfter=No
+25	2	два	NUM	Mc-pi	Definite=Ind|Number=Plur|NumType=Card	21	discourse	_	SpaceAfter=No
+26	)	)	PUNCT	punct	_	25	punct	_	_
+
+# sent_id = 7
+# text = Банките заменят повредени български банкноти и монети, които са законно платежно средство. (3)
+1	Банките	банка	NOUN	Ncfpd	Definite=Def|Gender=Fem|Number=Plur	2	nsubj	_	_
+2	заменят	заменя	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+3	повредени	повредя-(се)	ADJ	Vpptcv--p-i	Aspect=Perf|Definite=Ind|Degree=Pos|Number=Plur|VerbForm=Part|Voice=Pass	5	amod	_	_
+4	български	български	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	5	amod	_	_
+5	банкноти	банкнота	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	2	obj	_	_
+6	и	и	CCONJ	Cp	_	7	cc	_	_
+7	монети	монет	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	5	conj	_	SpaceAfter=No
+8	,	,	PUNCT	punct	_	13	punct	_	_
+9	които	който	PRON	Pre-op	Case=Nom|Number=Plur|PronType=Rel	13	nsubj	_	_
+10	са	съм	AUX	Vxitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	13	cop	_	_
+11	законно	законен	ADJ	Ansi	Definite=Ind|Degree=Pos|Gender=Neut|Number=Sing	13	amod	_	_
+12	платежно	платежен	ADJ	Ansi	Definite=Ind|Degree=Pos|Gender=Neut|Number=Sing	13	amod	_	_
+13	средство.	средство.	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	5	acl:relcl	_	SpacesAfter=\n
+14	(	(	PUNCT	punct	_	15	punct	_	SpaceAfter=No
+15	3	три	NUM	Mc-pi	Definite=Ind|Number=Plur|NumType=Card	13	nummod	_	SpaceAfter=No
+16	)	)	PUNCT	punct	_	15	punct	_	_
+
+# sent_id = 8
+# text = Заменените по ал. 2 повредени български банкноти и монети се предявяват пред БНБ.
+1	Заменените	заменя-(се)	ADJ	Vpptcv--p-d	Aspect=Perf|Definite=Def|Degree=Pos|Number=Plur|VerbForm=Part|Voice=Pass	7	amod	_	_
+2	по	по	ADP	R	_	3	case	_	_
+3	ал.	ал.	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	1	obl	_	_
+4	2	два	NUM	Mc-pi	Definite=Ind|Number=Plur|NumType=Card	7	nummod	_	_
+5	повредени	повредя-(се)	ADJ	Vpptcv--p-i	Aspect=Perf|Definite=Ind|Degree=Pos|Number=Plur|VerbForm=Part|Voice=Pass	7	amod	_	_
+6	български	български	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	7	amod	_	_
+7	банкноти	банкнота	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	11	nsubj:pass	_	_
+8	и	и	CCONJ	Cp	_	9	cc	_	_
+9	монети	монет	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	7	conj	_	_
+10	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	11	expl	_	_
+11	предявяват	предявявам-(се)	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+12	пред	пред	ADP	R	_	13	case	_	_
+13	БНБ	бнб	PROPN	Npfsi	Definite=Ind|Gender=Fem|Number=Sing	11	obl	_	SpaceAfter=No
+14	.	.	PUNCT	punct	_	11	punct	_	SpaceAfter=No
+

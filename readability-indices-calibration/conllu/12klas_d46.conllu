@@ -1,0 +1,416 @@
+# newdoc id = 12klas_d46
+# grade = 12
+# level = 10
+# type = informational
+# source_set = supplementary
+# generator = UDPipe 2, https://lindat.mff.cuni.cz/services/udpipe
+# udpipe_model = bulgarian-btb-ud-2.17-251125
+# udpipe_model_licence = CC BY-NC-SA
+# newdoc
+# newpar
+# sent_id = 1
+# text = Сред зеленината в северната част на Морската градина във Варна е разположен Делфинариумът – уникално атракционно съоръжение.
+1	Сред	сред	ADP	R	_	2	case	_	_
+2	зеленината	зеленина	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	12	obl	_	_
+3	в	в	ADP	R	_	5	case	_	_
+4	северната	северен	ADJ	Afsd	Definite=Def|Degree=Pos|Gender=Fem|Number=Sing	5	amod	_	_
+5	част	част	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	2	nmod	_	_
+6	на	на	ADP	R	_	8	case	_	_
+7	Морската	морски	ADJ	Afsd	Definite=Def|Degree=Pos|Gender=Fem|Number=Sing	8	amod	_	_
+8	градина	градина	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	5	nmod	_	_
+9	във	във	ADP	R	_	10	case	_	_
+10	Варна	варна	PROPN	Npfsi	Definite=Ind|Gender=Fem|Number=Sing	8	nmod	_	_
+11	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	12	aux:pass	_	_
+12	разположен	разположа-(се)	VERB	Vpptcv--smi	Aspect=Perf|Definite=Ind|Gender=Masc|Number=Sing|VerbForm=Part|Voice=Pass	0	root	_	SpacesAfter=\n
+13	Делфинариумът	делфинариум	NOUN	Ncmsf	Definite=Def|Gender=Masc|Number=Sing	12	nsubj:pass	_	_
+14	–	–	PRON	R	_	17	det	_	_
+15	уникално	уникален	ADJ	Ansi	Definite=Ind|Degree=Pos|Gender=Neut|Number=Sing	17	amod	_	_
+16	атракционно	атракционен	ADJ	Ansi	Definite=Ind|Degree=Pos|Gender=Neut|Number=Sing	17	amod	_	_
+17	съоръжение	съоръжение	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	13	nmod	_	SpaceAfter=No
+18	.	.	PUNCT	punct	_	12	punct	_	_
+
+# sent_id = 2
+# text = Той е открит на 11.08.1984 г. и е един от символите не само на Варна, но и на българския туризъм.
+1	Той	аз	PRON	Ppe-os3m	Case=Nom|Gender=Masc|Number=Sing|Person=3|PronType=Prs	3	nsubj:pass	_	_
+2	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	3	aux:pass	_	_
+3	открит	открия-(се)	VERB	Vpptcv--smi	Aspect=Perf|Definite=Ind|Gender=Masc|Number=Sing|VerbForm=Part|Voice=Pass	0	root	_	_
+4	на	на	ADP	R	_	6	case	_	_
+5	11.08.1984	11.08.1984	ADJ	Mofsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing|NumType=Ord	6	amod	_	_
+6	г.	година	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	3	obl	_	_
+7	и	и	CCONJ	Cp	_	9	cc	_	_
+8	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	9	cop	_	_
+9	един	един	NUM	Mcmsi	Definite=Ind|Gender=Masc|Number=Sing|NumType=Card	3	conj	_	_
+10	от	от	ADP	R	_	11	case	_	_
+11	символите	символ	NOUN	Ncmpd	Definite=Def|Gender=Masc|Number=Plur	9	nmod	_	_
+12	не	не	PART	Tn	Polarity=Neg	13	advmod	_	_
+13	само	само	ADV	Dd	Degree=Pos	15	advmod	_	_
+14	на	на	ADP	R	_	15	case	_	_
+15	Варна	варна	PROPN	Npfsi	Definite=Ind|Gender=Fem|Number=Sing	11	nmod	_	SpaceAfter=No
+16	,	,	PUNCT	punct	_	17	punct	_	_
+17	но	но	CCONJ	Cc	_	21	cc	_	_
+18	и	и	CCONJ	Cp	_	21	cc	_	_
+19	на	на	ADP	R	_	21	case	_	_
+20	българския	български	ADJ	Amsh	Definite=Def|Degree=Pos|Gender=Masc|Number=Sing	21	amod	_	_
+21	туризъм	туризъм	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	15	conj	_	SpaceAfter=No
+22	.	.	PUNCT	punct	_	3	punct	_	_
+
+# sent_id = 3
+# text = Делфинариумът е неотменна точка в програмите на всички туристи, посещаващи Черноморието.
+1	Делфинариумът	делфинариум	NOUN	Ncmsf	Definite=Def|Gender=Masc|Number=Sing	4	nsubj	_	_
+2	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	4	cop	_	_
+3	неотменна	неотменен	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	4	amod	_	_
+4	точка	точка	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	0	root	_	_
+5	в	в	ADP	R	_	6	case	_	_
+6	програмите	програма	NOUN	Ncfpd	Definite=Def|Gender=Fem|Number=Plur	4	nmod	_	_
+7	на	на	ADP	R	_	9	case	_	_
+8	всички	всеки	DET	Pce-op	Case=Nom|Number=Plur|PronType=Tot	9	det	_	_
+9	туристи	турист	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	6	nmod	_	SpaceAfter=No
+10	,	,	PUNCT	punct	_	11	punct	_	_
+11	посещаващи	посещавам	ADJ	Vpitcar-p-i	Aspect=Imp|Definite=Ind|Degree=Pos|Number=Plur|Tense=Pres|VerbForm=Part|Voice=Act	9	amod	_	_
+12	Черноморието	черноморие	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	9	nmod	_	SpaceAfter=No
+13	.	.	PUNCT	punct	_	4	punct	_	SpacesAfter=\n
+
+# sent_id = 4
+# text = Сградата впечатлява с футуристичната си конструкция и с фасадата си от алуминий и стъкло.
+1	Сградата	сграда	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	2	nsubj	_	_
+2	впечатлява	впечатлявам-(се)	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+3	с	с	ADP	R	_	6	case	_	_
+4	футуристичната	футуристичен	ADJ	Afsd	Definite=Def|Degree=Pos|Gender=Fem|Number=Sing	6	amod	_	_
+5	си	свой	PRON	Psxto	Case=Nom|Poss=Yes|PronType=Prs|Reflex=Yes	4	det	_	_
+6	конструкция	конструкция	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	2	iobj	_	_
+7	и	и	CCONJ	Cp	_	9	cc	_	_
+8	с	с	ADP	R	_	9	case	_	_
+9	фасадата	фасада	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	6	conj	_	_
+10	си	свой	PRON	Psxto	Case=Nom|Poss=Yes|PronType=Prs|Reflex=Yes	9	det	_	_
+11	от	от	ADP	R	_	12	case	_	_
+12	алуминий	алуминий	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	9	nmod	_	_
+13	и	и	CCONJ	Cp	_	14	cc	_	_
+14	стъкло	стъкло	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	12	conj	_	SpaceAfter=No
+15	.	.	PUNCT	punct	_	2	punct	_	_
+
+# sent_id = 5
+# text = Самата постройка е във формата на стъклен куб с площ 90 квадратни метра и височина 14 метра.
+1	Самата	сам	ADJ	Afsd	Definite=Def|Degree=Pos|Gender=Fem|Number=Sing	2	amod	_	_
+2	постройка	постройка	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	5	nsubj	_	_
+3	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	5	cop	_	_
+4	във	във	ADP	R	_	5	case	_	_
+5	формата	форма	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	0	root	_	_
+6	на	на	ADP	R	_	8	case	_	_
+7	стъклен	стъклен	ADJ	Amsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	8	amod	_	_
+8	куб	куб	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	5	nmod	_	_
+9	с	с	ADP	R	_	10	case	_	_
+10	площ	площ	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	8	nmod	_	_
+11	90	деветдесет	NUM	Mc-pi	Definite=Ind|Number=Plur|NumType=Card	13	nummod	_	_
+12	квадратни	квадратен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	13	amod	_	_
+13	метра	метър	NOUN	Ncmt	Gender=Masc|Number=Count	10	nmod	_	_
+14	и	и	CCONJ	Cp	_	15	cc	_	_
+15	височина	височина	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	10	conj	_	_
+16	14	14	NUM	Mc-pi	Definite=Ind|Number=Plur|NumType=Card	17	nummod	_	_
+17	метра	метър	NOUN	Ncmt	Gender=Masc|Number=Count	15	nmod	_	SpaceAfter=No
+18	.	.	PUNCT	punct	_	5	punct	_	_
+
+# sent_id = 6
+# text = Има три амфитеатрално разположени трибуни.
+1	Има	имам	VERB	Vnitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+2	три	три	NUM	Mc-pi	Definite=Ind|Number=Plur|NumType=Card	5	nummod	_	_
+3	амфитеатрално	амфитеатрално	ADV	Dm	Degree=Pos	4	advmod	_	_
+4	разположени	разположа-(се)	ADJ	Vpptcv--p-i	Aspect=Perf|Definite=Ind|Degree=Pos|Number=Plur|VerbForm=Part|Voice=Pass	5	amod	_	_
+5	трибуни	трибуна	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	1	obj	_	SpaceAfter=No
+6	.	.	PUNCT	punct	_	1	punct	_	SpacesAfter=\n
+
+# sent_id = 7
+# text = В момента в Делфинариума във Варна се отглеждат 6 делфина – 2 мъжки и 4 женски.
+1	В	в	ADP	R	_	2	case	_	_
+2	момента	момент	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	8	obl	_	_
+3	в	в	ADP	R	_	4	case	_	_
+4	Делфинариума	делфинариум	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	8	iobj	_	_
+5	във	във	ADP	R	_	6	case	_	_
+6	Варна	варна	PROPN	Npfsi	Definite=Ind|Gender=Fem|Number=Sing	4	nmod	_	_
+7	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	8	expl	_	_
+8	отглеждат	отглеждам	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+9	6	шест	NUM	Mc-pi	Definite=Ind|Number=Plur|NumType=Card	10	nummod	_	_
+10	делфина	делфин	NOUN	Ncmt	Gender=Masc|Number=Count	8	nsubj:pass	_	_
+11	–	–	ADP	R	_	13	case	_	_
+12	2	два	NUM	Mcmpi	Definite=Ind|Gender=Fem|Number=Plur|NumType=Card	13	nummod	_	_
+13	мъжки	мъжка	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	10	nmod	_	_
+14	и	и	CCONJ	Cp	_	16	cc	_	_
+15	4	четири	NUM	Mc-pi	Definite=Ind|Number=Plur|NumType=Card	16	nummod	_	_
+16	женски	женски	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	13	conj	_	SpaceAfter=No
+17	.	.	PUNCT	punct	_	8	punct	_	_
+
+# sent_id = 8
+# text = „Работната“ им седмица е 6-дневна.
+1	„	„	PUNCT	punct	_	6	punct	_	SpaceAfter=No
+2	Работната“	работнен	ADJ	Afsd	Definite=Def|Degree=Pos|Gender=Fem|Number=Sing	4	amod	_	_
+3	им	техен	PRON	Pszt--3	Person=3|Poss=Yes|PronType=Prs	2	det	_	_
+4	седмица	седмица	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	6	nsubj	_	_
+5	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	6	cop	_	_
+6	6-дневна	двудневна	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	0	root	_	SpaceAfter=No
+7	.	.	PUNCT	punct	_	6	punct	_	_
+
+# sent_id = 9
+# text = Понеделник е денят им за почивка и разтоварване.
+1	Понеделник	понеделник	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	0	root	_	_
+2	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	1	cop	_	_
+3	денят	ден	NOUN	Ncmsf	Definite=Def|Gender=Masc|Number=Sing	1	nsubj	_	_
+4	им	техен	PRON	Pszt--3	Person=3|Poss=Yes|PronType=Prs	3	det	_	_
+5	за	за	ADP	R	_	6	case	_	_
+6	почивка	почивка	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	3	nmod	_	_
+7	и	и	CCONJ	Cp	_	8	cc	_	_
+8	разтоварване	разтоварване	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	6	conj	_	SpaceAfter=No
+9	.	.	PUNCT	punct	_	1	punct	_	_
+
+# sent_id = 10
+# text = Този режим не е бил променян дори и при най-високопоставени гости.
+1	Този	този	DET	Pde-os-m	Gender=Masc|Number=Sing|PronType=Dem	2	det	_	_
+2	режим	режим	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	6	nsubj:pass	_	_
+3	не	не	PART	Tn	Polarity=Neg	6	advmod	_	_
+4	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	6	aux:pass	_	_
+5	бил	съм	AUX	Vxitcat-smi	Aspect=Imp|Definite=Ind|Gender=Masc|Mood=Ind|Number=Sing|VerbForm=Part|Voice=Act	6	aux:pass	_	_
+6	променян	променям-(се)	VERB	Vpitcv--smi	Aspect=Imp|Definite=Ind|Gender=Masc|Number=Sing|VerbForm=Part|Voice=Pass	0	root	_	_
+7	дори	дори	PART	Te	_	11	discourse	_	_
+8	и	и	CCONJ	Cp	_	11	cc	_	_
+9	при	при	ADP	R	_	11	case	_	_
+10	най-високопоставени	най-високопоставя	ADJ	A-pi	Definite=Ind|Degree=Sup|Number=Plur	11	amod	_	_
+11	гости	гост	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	6	obl	_	SpaceAfter=No
+12	.	.	PUNCT	punct	_	6	punct	_	SpacesAfter=\n
+
+# sent_id = 11
+# text = Тренировките включват елементи от представлението, които трябва да се доработят, затвърждаването на вече познати, както и заучаването на нови упражнения.
+1	Тренировките	тренировка	NOUN	Ncfpd	Definite=Def|Gender=Fem|Number=Plur	2	nsubj	_	_
+2	включват	включвам-(се)	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+3	елементи	елемент	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	2	obj	_	_
+4	от	от	ADP	R	_	5	case	_	_
+5	представлението	представление	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	3	nmod	_	SpaceAfter=No
+6	,	,	PUNCT	punct	_	8	punct	_	_
+7	които	който	PRON	Pre-op	Case=Nom|Number=Plur|PronType=Rel	11	nsubj:pass	_	_
+8	трябва	трябва	VERB	Vniif-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	3	acl:relcl	_	_
+9	да	да	AUX	Tx	_	11	aux	_	_
+10	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	11	expl	_	_
+11	доработят	доработя	VERB	Vpptf-r3p	Aspect=Perf|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	8	ccomp	_	SpaceAfter=No
+12	,	,	PUNCT	punct	_	13	punct	_	_
+13	затвърждаването	затвърждаване	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	11	nsubj:pass	_	_
+14	на	на	ADP	R	_	16	case	_	_
+15	вече	вече	ADV	Dt	Degree=Pos	16	advmod	_	_
+16	познати	познат	ADJ	Vpptcv--p-i	Definite=Ind|Degree=Pos|Number=Plur	13	nmod	_	SpaceAfter=No
+17	,	,	PUNCT	punct	_	18	punct	_	_
+18	както	както	ADV	Prm	ExtPos=SCONJ|PronType=Rel	20	cc	_	_
+19	и	и	CCONJ	Cp	_	18	fixed	_	_
+20	заучаването	заучаване	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	3	conj	_	_
+21	на	на	ADP	R	_	23	case	_	_
+22	нови	нов	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	23	amod	_	_
+23	упражнения	упражнение	NOUN	Ncnpi	Definite=Ind|Gender=Neut|Number=Plur	20	nmod	_	SpaceAfter=No
+24	.	.	PUNCT	punct	_	2	punct	_	_
+
+# sent_id = 12
+# text = След продължителна подготовка тези интересни водни обитатели успяват да постигнат отличен контакт с публиката и със своите треньори, а и изключително много се радват на овациите в залата.
+1	След	след	ADP	R	_	3	case	_	_
+2	продължителна	продължителен	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	3	amod	_	_
+3	подготовка	подготовка	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	8	obl	_	_
+4	тези	този	DET	Pde-op	Number=Plur|PronType=Dem	7	det	_	_
+5	интересни	интересен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	7	amod	_	_
+6	водни	воден	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	7	amod	_	_
+7	обитатели	обитател	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	8	nsubj	_	_
+8	успяват	успявам	VERB	Vpiif-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+9	да	да	AUX	Tx	_	10	aux	_	_
+10	постигнат	постигна	VERB	Vpptf-r3p	Aspect=Perf|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	8	xcomp	_	_
+11	отличен	отличен	ADJ	Amsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	12	amod	_	_
+12	контакт	контакт	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	10	obj	_	_
+13	с	с	ADP	R	_	14	case	_	_
+14	публиката	публика	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	12	nmod	_	_
+15	и	и	CCONJ	Cp	_	18	cc	_	_
+16	със	със	ADP	R	_	18	case	_	_
+17	своите	свой	DET	Psxlop--d	Definite=Def|Number=Plur|Poss=Yes|PronType=Prs|Reflex=Yes	18	det	_	_
+18	треньори	треньор	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	14	conj	_	SpaceAfter=No
+19	,	,	PUNCT	punct	_	20	punct	_	_
+20	а	а	CCONJ	Cp	_	25	cc	_	_
+21	и	и	CCONJ	Cp	_	25	cc	_	_
+22	изключително	изключително	ADV	Dq	Degree=Pos	23	advmod	_	_
+23	много	много	ADV	Md-pi	Definite=Ind|Degree=Pos|Number=Plur|NumType=Card	25	advmod	_	_
+24	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	25	expl	_	_
+25	радват	радвам-(се)	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	8	conj	_	_
+26	на	на	ADP	R	_	27	case	_	_
+27	овациите	овация	NOUN	Ncfpd	Definite=Def|Gender=Fem|Number=Plur	25	iobj	_	_
+28	в	в	ADP	R	_	29	case	_	_
+29	залата	зала	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	27	nmod	_	SpaceAfter=No
+30	.	.	PUNCT	punct	_	8	punct	_	SpacesAfter=\n
+
+# sent_id = 13
+# text = Думата „делфин“ е от гръцки произход, което в превод означава „с утроба“, т.е. те не са риби, а бозайници, чието самостоятелно развитие е започнало преди около 10 милиона години.
+1	Думата	дума	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	7	nsubj	_	_
+2	„	„	PUNCT	punct	_	3	punct	_	SpaceAfter=No
+3	делфин“	делфин“	PROPN	Npmsi	Definite=Ind|Gender=Masc|Number=Sing	1	nmod	_	_
+4	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	7	cop	_	_
+5	от	от	ADP	R	_	7	case	_	_
+6	гръцки	гръцки	ADJ	Amsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	7	amod	_	_
+7	произход	произход	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	0	root	_	SpaceAfter=No
+8	,	,	PUNCT	punct	_	12	punct	_	_
+9	което	който	PRON	Pre-os-n	Case=Nom|Gender=Neut|Number=Sing|PronType=Rel	12	nsubj	_	_
+10	в	в	ADP	R	_	11	case	_	_
+11	превод	превод	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	12	obl	_	_
+12	означава	означавам	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	7	acl:relcl	_	_
+13	„	„	PUNCT	punct	_	15	punct	_	SpaceAfter=No
+14	с	с	ADP	R	_	15	case	_	_
+15	утроба“	утроба“	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	12	obl	_	SpaceAfter=No
+16	,	,	PUNCT	punct	_	17	punct	_	_
+17	т.е.	т.е.	ADV	Cc	_	21	cc	_	_
+18	те	аз	PRON	Ppe-op3	Case=Nom|Number=Plur|Person=3|PronType=Prs	21	nsubj	_	_
+19	не	не	PART	Tn	Polarity=Neg	21	advmod	_	_
+20	са	съм	AUX	Vxitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	21	cop	_	_
+21	риби	риба	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	12	conj	_	SpaceAfter=No
+22	,	,	PUNCT	punct	_	23	punct	_	_
+23	а	а	CCONJ	Cp	_	24	cc	_	_
+24	бозайници	бозайник	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	21	conj	_	SpaceAfter=No
+25	,	,	PUNCT	punct	_	30	punct	_	_
+26	чието	чийто	DET	Prp--s-n	Gender=Neut|Number=Sing|PronType=Rel	28	det	_	_
+27	самостоятелно	самостоятелен	ADJ	Ansi	Definite=Ind|Degree=Pos|Gender=Neut|Number=Sing	28	amod	_	_
+28	развитие	развитие	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	30	nsubj	_	_
+29	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	30	aux	_	_
+30	започнало	започна	VERB	Vpptcao-sni	Aspect=Perf|Definite=Ind|Gender=Neut|Number=Sing|Tense=Past|VerbForm=Part|Voice=Act	21	acl:relcl	_	_
+31	преди	преди	ADP	R	_	34	case	_	_
+32	около	около	ADP	R	_	34	case	_	_
+33	10	10	NUM	Mc-pi	Definite=Ind|Number=Plur|NumType=Card	34	nummod	_	_
+34	милиона	милион	NOUN	Ncmt	Gender=Masc|Number=Count	30	obl	_	_
+35	години	година	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	34	nmod	_	SpaceAfter=No
+36	.	.	PUNCT	punct	_	7	punct	_	_
+
+# sent_id = 14
+# text = Характеризират се с неоспорима интелигентност, със силно развити сетивни органи и с анатомия, която им осигурява забележителна скорост и ловкост.
+1	Характеризират	характеризирам	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+2	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	1	expl	_	_
+3	с	с	ADP	R	_	5	case	_	_
+4	неоспорима	неоспорим	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	5	amod	_	_
+5	интелигентност	интелигентност	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	1	iobj	_	SpaceAfter=No
+6	,	,	PUNCT	punct	_	11	punct	_	_
+7	със	със	ADP	R	_	11	case	_	_
+8	силно	силно	ADV	Dm	Degree=Pos	9	advmod	_	_
+9	развити	развия-(се)	ADJ	Vpptcv--p-i	Aspect=Perf|Definite=Ind|Degree=Pos|Number=Plur|VerbForm=Part|Voice=Pass	11	amod	_	_
+10	сетивни	сетивен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	11	amod	_	_
+11	органи	орган	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	5	conj	_	_
+12	и	и	CCONJ	Cp	_	14	cc	_	_
+13	с	с	ADP	R	_	14	case	_	_
+14	анатомия	анатомия	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	5	conj	_	SpaceAfter=No
+15	,	,	PUNCT	punct	_	18	punct	_	_
+16	която	който	PRON	Pre-os-f	Case=Nom|Gender=Fem|Number=Sing|PronType=Rel	18	nsubj	_	_
+17	им	аз	PRON	Ppetdp3	Case=Dat|Number=Plur|Person=3|PronType=Prs	18	iobj	_	_
+18	осигурява	осигурявам	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	14	acl:relcl	_	_
+19	забележителна	забележителен	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	20	amod	_	_
+20	скорост	скорост	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	18	obj	_	_
+21	и	и	CCONJ	Cp	_	22	cc	_	_
+22	ловкост	ловкост	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	20	conj	_	SpaceAfter=No
+23	.	.	PUNCT	punct	_	1	punct	_	SpacesAfter=\n
+
+# sent_id = 15
+# text = Съществуват 36 вида делфини, а делфините в Делфинариума във Варна са от вида „афалина“.
+1	Съществуват	съществувам	VERB	Vpiif-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+2	36	36	NUM	Mc-pi	Definite=Ind|Number=Plur|NumType=Card	3	nummod	_	_
+3	вида	вид	NOUN	Ncmt	Gender=Masc|Number=Count	1	nsubj	_	_
+4	делфини	делфина	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	3	nmod	_	SpaceAfter=No
+5	,	,	PUNCT	punct	_	6	punct	_	_
+6	а	а	CCONJ	Cp	_	14	cc	_	_
+7	делфините	делфин	NOUN	Ncfpd	Definite=Def|Gender=Fem|Number=Plur	14	nsubj	_	_
+8	в	в	ADP	R	_	9	case	_	_
+9	Делфинариума	делфинариум	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	7	nmod	_	_
+10	във	във	ADP	R	_	11	case	_	_
+11	Варна	варна	PROPN	Npfsi	Definite=Ind|Gender=Fem|Number=Sing	9	nmod	_	_
+12	са	съм	AUX	Vxitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	14	cop	_	_
+13	от	от	ADP	R	_	14	case	_	_
+14	вида	вид	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	1	conj	_	SpacesAfter=\n
+15	„	„	PUNCT	punct	_	16	punct	_	SpaceAfter=No
+16	афалина“	афалина“	PROPN	Npmsi	Definite=Ind|Gender=Masc|Number=Sing	14	nmod	_	SpaceAfter=No
+17	.	.	PUNCT	punct	_	1	punct	_	_
+
+# sent_id = 16
+# text = Те са по-близки до хората по интелект, отколкото до животните.
+1	Те	аз	PRON	Ppe-op3	Case=Nom|Number=Plur|Person=3|PronType=Prs	3	nsubj	_	_
+2	са	съм	AUX	Vxitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	3	cop	_	_
+3	по-близки	близк	ADJ	A-pi	Definite=Ind|Degree=Cmp|Number=Plur	0	root	_	_
+4	до	до	ADP	R	_	5	case	_	_
+5	хората	хора	NOUN	Nc-ld	Definite=Def|Number=Ptan	3	obl	_	_
+6	по	по	ADP	R	_	7	case	_	_
+7	интелект	интелект	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	5	nmod	_	SpaceAfter=No
+8	,	,	PUNCT	punct	_	11	punct	_	_
+9	отколкото	колкото	ADV	Prq	NumType=Card|PronType=Rel	11	advmod	_	_
+10	до	до	ADP	R	_	11	case	_	_
+11	животните	животно	NOUN	Ncnpd	Definite=Def|Gender=Neut|Number=Plur	3	obl	_	SpaceAfter=No
+12	.	.	PUNCT	punct	_	3	punct	_	SpacesAfter=\n
+
+# sent_id = 17
+# text = Комуникират помежду си, като издават голямо разнообразие от звуци.
+1	Комуникират	комуникирам	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+2	помежду	помежду	ADP	R	_	3	case	_	_
+3	си	се	PRON	Ppxtd	Case=Dat|PronType=Prs|Reflex=Yes	1	obl	_	SpaceAfter=No
+4	,	,	PUNCT	punct	_	6	punct	_	_
+5	като	като	SCONJ	Cs	_	6	mark	_	_
+6	издават	издавам-(се)	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	1	advcl	_	_
+7	голямо	голям	ADJ	Ansi	Definite=Ind|Degree=Pos|Gender=Neut|Number=Sing	8	amod	_	_
+8	разнообразие	разнообразие	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	6	obj	_	_
+9	от	от	ADP	R	_	10	case	_	_
+10	звуци	звук	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	8	nmod	_	SpaceAfter=No
+11	.	.	PUNCT	punct	_	1	punct	_	_
+
+# sent_id = 18
+# text = Често изскачат над водата, понякога изпълнявайки сложни акробатични фигури, но все още не се знае с каква цел правят това: за собствено удоволствие, като вид ритуал или просто за бърз поглед над повърхността на водата.
+1	Често	често	ADV	Dm	Degree=Pos	2	advmod	_	_
+2	изскачат	изскачам	VERB	Vpiif-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+3	над	над	ADP	R	_	4	case	_	_
+4	водата	вода	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	2	iobj	_	SpaceAfter=No
+5	,	,	PUNCT	punct	_	7	punct	_	_
+6	понякога	някога	ADV	Pft	PronType=Ind	7	advmod	_	_
+7	изпълнявайки	изпълнявам	VERB	Vpitg	Aspect=Imp|Definite=Ind|Number=Plur|VerbForm=Part|Voice=Pass	2	advcl	_	_
+8	сложни	сложен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	10	amod	_	_
+9	акробатични	акробатичен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	10	amod	_	_
+10	фигури	фигура	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	7	obj	_	SpaceAfter=No
+11	,	,	PUNCT	punct	_	12	punct	_	_
+12	но	но	CCONJ	Cc	_	17	cc	_	_
+13	все	все	ADV	Dq	Degree=Pos	14	advmod	_	_
+14	още	още	ADV	Dq	Degree=Pos	17	advmod	_	_
+15	не	не	PART	Tn	Polarity=Neg	17	advmod	_	_
+16	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	17	expl	_	_
+17	знае	знам	VERB	Vpiif-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	2	conj	_	_
+18	с	с	ADP	R	_	20	case	_	_
+19	каква	какъв	DET	Pia--s-f	Gender=Fem|Number=Sing|PronType=Int	20	det	_	_
+20	цел	цел	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	21	obl	_	_
+21	правят	правя-(се)	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	17	csubj	_	_
+22	това	този	PRON	Pde-os-n	Case=Nom|Gender=Neut|Number=Sing|PronType=Dem	21	obj	_	SpaceAfter=No
+23	:	:	PUNCT	punct	_	26	punct	_	_
+24	за	за	ADP	R	_	26	case	_	_
+25	собствено	собствен	ADJ	Ansi	Definite=Ind|Degree=Pos|Gender=Neut|Number=Sing	26	amod	_	_
+26	удоволствие	удоволствие	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	21	obl	_	SpaceAfter=No
+27	,	,	PUNCT	punct	_	29	punct	_	_
+28	като	като	ADP	R	_	29	case	_	_
+29	вид	вид	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	26	conj	_	_
+30	ритуал	ритуал	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	29	nmod	_	_
+31	или	или	CCONJ	Cp	_	35	cc	_	_
+32	просто	просто	ADV	Dd	Degree=Pos	35	advmod	_	_
+33	за	за	ADP	R	_	35	case	_	_
+34	бърз	бърз	ADJ	Amsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	35	amod	_	_
+35	поглед	поглед	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	26	conj	_	_
+36	над	над	ADP	R	_	37	case	_	_
+37	повърхността	повърхност	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	35	nmod	_	_
+38	на	на	ADP	R	_	39	case	_	_
+39	водата	вода	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	37	nmod	_	SpaceAfter=No
+40	.	.	PUNCT	punct	_	2	punct	_	_
+
+# sent_id = 19
+# text = Тези техни умения са превърнати в атракция, която успява да въодушеви както млади, така и стари.
+1	Тези	този	DET	Pde-op	Number=Plur|PronType=Dem	3	det	_	_
+2	техни	наш	DET	Pszl-p3-i	Definite=Ind|Number=Plur|Person=3|Poss=Yes|PronType=Prs	3	det	_	_
+3	умения	умение	NOUN	Ncnpi	Definite=Ind|Gender=Neut|Number=Plur	5	nsubj:pass	_	_
+4	са	съм	AUX	Vxitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	5	aux:pass	_	_
+5	превърнати	превърна-(се)	VERB	Vpptcv--p-i	Aspect=Perf|Definite=Ind|Number=Plur|VerbForm=Part|Voice=Pass	0	root	_	_
+6	в	в	ADP	R	_	7	case	_	_
+7	атракция	атракция	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	5	iobj	_	SpaceAfter=No
+8	,	,	PUNCT	punct	_	10	punct	_	_
+9	която	който	PRON	Pre-os-f	Case=Nom|Gender=Fem|Number=Sing|PronType=Rel	10	nsubj	_	_
+10	успява	успявам	VERB	Vpiif-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	7	acl:relcl	_	_
+11	да	да	AUX	Tx	_	12	aux	_	_
+12	въодушеви	въодушевя-(се)	VERB	Vpptf-r3s	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	10	xcomp	_	_
+13	както	както	ADV	Prm	PronType=Rel	14	cc	_	_
+14	млади	млад	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	12	obj	_	SpaceAfter=No
+15	,	,	PUNCT	punct	_	16	punct	_	_
+16	така	така	ADV	Pdm	ExtPos=SCONJ|PronType=Dem	18	cc	_	_
+17	и	и	CCONJ	Cp	_	16	fixed	_	_
+18	стари	стар	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	14	conj	_	SpaceAfter=No
+19	.	.	PUNCT	punct	_	5	punct	_	SpaceAfter=No
+

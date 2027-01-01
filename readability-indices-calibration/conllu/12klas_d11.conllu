@@ -1,0 +1,215 @@
+# newdoc id = 12klas_d11
+# grade = 12
+# level = 10
+# type = informational
+# source_set = supplementary
+# generator = UDPipe 2, https://lindat.mff.cuni.cz/services/udpipe
+# udpipe_model = bulgarian-btb-ud-2.17-251125
+# udpipe_model_licence = CC BY-NC-SA
+# newdoc
+# newpar
+# sent_id = 1
+# text = Чл. 4.
+1	Чл.	чл.	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	0	root	_	_
+2	4	четири	NUM	Mc-pi	Definite=Ind|Number=Plur|NumType=Card	1	nummod	_	SpaceAfter=No
+3	.	.	PUNCT	punct	_	1	punct	_	_
+
+# sent_id = 2
+# text = Компонентите на околната среда са: атмосферният въздух, атмосферата, водите, почвата, земните недра, ландшафтът, природните обекти, минералното разнообразие, биологичното разнообразие и неговите елементи.
+1	Компонентите	компонент	NOUN	Ncmpd	Definite=Def|Gender=Masc|Number=Plur	0	root	_	_
+2	на	на	ADP	R	_	4	case	_	_
+3	околната	околен	ADJ	Afsd	Definite=Def|Degree=Pos|Gender=Fem|Number=Sing	4	amod	_	_
+4	среда	среда	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	1	nmod	_	_
+5	са	съм	AUX	Vxitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	1	cop	_	SpaceAfter=No
+6	:	:	PUNCT	punct	_	8	punct	_	_
+7	атмосферният	атмосферен	ADJ	Amsf	Definite=Def|Degree=Pos|Gender=Masc|Number=Sing	8	amod	_	_
+8	въздух	въздух	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	1	nsubj	_	SpaceAfter=No
+9	,	,	PUNCT	punct	_	10	punct	_	_
+10	атмосферата	атмосфера	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	8	conj	_	SpaceAfter=No
+11	,	,	PUNCT	punct	_	12	punct	_	_
+12	водите	вода	NOUN	Ncfpd	Definite=Def|Gender=Fem|Number=Plur	8	conj	_	SpaceAfter=No
+13	,	,	PUNCT	punct	_	14	punct	_	_
+14	почвата	почва	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	8	conj	_	SpaceAfter=No
+15	,	,	PUNCT	punct	_	17	punct	_	_
+16	земните	земен	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	17	amod	_	_
+17	недра	недро	NOUN	Ncnpi	Definite=Ind|Gender=Neut|Number=Plur	8	conj	_	SpaceAfter=No
+18	,	,	PUNCT	punct	_	19	punct	_	_
+19	ландшафтът	ландшафт	NOUN	Ncmsf	Definite=Def|Gender=Masc|Number=Sing	8	conj	_	SpaceAfter=No
+20	,	,	PUNCT	punct	_	22	punct	_	_
+21	природните	природен	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	22	amod	_	_
+22	обекти	обект	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	8	conj	_	SpaceAfter=No
+23	,	,	PUNCT	punct	_	25	punct	_	_
+24	минералното	минерален	ADJ	Ansd	Definite=Def|Degree=Pos|Gender=Neut|Number=Sing	25	amod	_	_
+25	разнообразие	разнообразие	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	8	conj	_	SpaceAfter=No
+26	,	,	PUNCT	punct	_	28	punct	_	_
+27	биологичното	биологичен	ADJ	Ansd	Definite=Def|Degree=Pos|Gender=Neut|Number=Sing	28	amod	_	_
+28	разнообразие	разнообразие	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	8	conj	_	_
+29	и	и	CCONJ	Cp	_	31	cc	_	_
+30	неговите	негов	DET	Psol-p3-dm	Definite=Def|Number=Plur|Person=3|Poss=Yes|PronType=Prs	31	det	_	_
+31	елементи	елемент	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	8	conj	_	SpaceAfter=No
+32	.	.	PUNCT	punct	_	8	punct	_	SpacesAfter=\n
+
+# sent_id = 3
+# text = Чл. 35. (1)
+1	Чл.	чл.	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	0	root	_	_
+2	35.	35.	ADJ	Mofsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing|NumType=Ord	1	amod	_	_
+3	(	(	PUNCT	punct	_	4	punct	_	SpaceAfter=No
+4	1	първи	ADJ	Mofsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing|NumType=Ord	1	amod	_	SpaceAfter=No
+5	)	)	PUNCT	punct	_	4	punct	_	_
+
+# sent_id = 4
+# text = Опазването и използването на водите и водните обекти се основават на дългосрочна държавна политика. (2)
+1	Опазването	опазване	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	10	nsubj	_	_
+2	и	и	CCONJ	Cp	_	3	cc	_	_
+3	използването	използване	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	1	conj	_	_
+4	на	на	ADP	R	_	5	case	_	_
+5	водите	вода	NOUN	Ncfpd	Definite=Def|Gender=Fem|Number=Plur	1	nmod	_	_
+6	и	и	CCONJ	Cp	_	8	cc	_	_
+7	водните	воден	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	8	amod	_	_
+8	обекти	обект	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	5	conj	_	_
+9	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	10	expl	_	_
+10	основават	основавам	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+11	на	на	ADP	R	_	14	case	_	_
+12	дългосрочна	дългосрочен	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	14	amod	_	_
+13	държавна	държавен	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	14	amod	_	_
+14	политика.	политика.	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	10	iobj	_	SpacesAfter=\n
+15	(	(	PUNCT	punct	_	16	punct	_	SpaceAfter=No
+16	2	два	NUM	Mc-pi	Definite=Ind|Number=Plur|NumType=Card	14	discourse	_	SpaceAfter=No
+17	)	)	PUNCT	punct	_	16	punct	_	_
+
+# sent_id = 5
+# text = Дългосрочната политика по опазването на водите и водните обекти е основана на рационалното управление на водите на национално и басейново равнище с основна цел постигане на добро състояние на всички води – подземни и повърхностни, за осигуряване на необходимата по количество и качество вода за: 1. питейно-битовите нужди на сегашните и бъдещите поколения; 2. благоприятното състояние и развитие на екосистемите и влажните зони; 3. стопанските и социалните дейности.
+1	Дългосрочната	дългосрочен	ADJ	Afsd	Definite=Def|Degree=Pos|Gender=Fem|Number=Sing	2	amod	_	_
+2	политика	политика	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	11	nsubj:pass	_	_
+3	по	по	ADP	R	_	4	case	_	_
+4	опазването	опазване	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	2	nmod	_	_
+5	на	на	ADP	R	_	6	case	_	_
+6	водите	вода	NOUN	Ncfpd	Definite=Def|Gender=Fem|Number=Plur	4	nmod	_	_
+7	и	и	CCONJ	Cp	_	9	cc	_	_
+8	водните	воден	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	9	amod	_	_
+9	обекти	обект	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	6	conj	_	_
+10	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	11	aux:pass	_	_
+11	основана	основа	VERB	Vpptcv--sfi	Aspect=Perf|Definite=Ind|Gender=Fem|Number=Sing|VerbForm=Part|Voice=Pass	0	root	_	_
+12	на	на	ADP	R	_	14	case	_	_
+13	рационалното	рационален	ADJ	Ansd	Definite=Def|Degree=Pos|Gender=Neut|Number=Sing	14	amod	_	_
+14	управление	управление	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	11	iobj	_	_
+15	на	на	ADP	R	_	16	case	_	_
+16	водите	вода	NOUN	Ncfpd	Definite=Def|Gender=Fem|Number=Plur	14	nmod	_	_
+17	на	на	ADP	R	_	21	case	_	_
+18	национално	национален	ADJ	Ansi	Definite=Ind|Degree=Pos|Gender=Neut|Number=Sing	21	amod	_	_
+19	и	и	CCONJ	Cp	_	20	cc	_	_
+20	басейново	басейнов	ADJ	Ansi	Definite=Ind|Degree=Pos|Gender=Neut|Number=Sing	18	conj	_	_
+21	равнище	равнище	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	14	nmod	_	_
+22	с	с	ADP	R	_	24	case	_	_
+23	основна	основен	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	24	amod	_	_
+24	цел	цел	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	11	obl	_	_
+25	постигане	постигане	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	24	nmod	_	_
+26	на	на	ADP	R	_	28	case	_	_
+27	добро	добър	ADJ	Ansi	Definite=Ind|Degree=Pos|Gender=Neut|Number=Sing	28	amod	_	_
+28	състояние	състояние	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	25	nmod	_	_
+29	на	на	ADP	R	_	31	case	_	_
+30	всички	всеки	DET	Pce-op	Case=Nom|Number=Plur|PronType=Tot	31	det	_	_
+31	води	вода	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	28	nmod	_	_
+32	–	–	PUNCT	punct	_	31	punct	_	_
+33	подземни	подземен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	31	amod	_	_
+34	и	и	CCONJ	Cp	_	35	cc	_	_
+35	повърхностни	повърхностен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	33	conj	_	SpaceAfter=No
+36	,	,	PUNCT	punct	_	38	punct	_	_
+37	за	за	ADP	R	_	38	case	_	_
+38	осигуряване	осигуряване	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	11	obl	_	_
+39	на	на	ADP	R	_	51	case	_	_
+40	необходимата	необходим	ADJ	Afsd	Definite=Def|Degree=Pos|Gender=Fem|Number=Sing	51	amod	_	_
+41	по	по	ADP	R	_	42	case	_	_
+42	количество	количество	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	40	obl	_	_
+43	и	и	CCONJ	Cp	_	44	cc	_	_
+44	качество	качество	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	42	conj	_	_
+45	вода	вода	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	51	nmod	_	_
+46	за	за	ADP	R	_	51	case	_	SpaceAfter=No
+47	:	:	PUNCT	punct	_	51	punct	_	_
+48	1	първи	ADJ	Mcnsi	Definite=Ind|Degree=Pos|Gender=Neut|Number=Sing|NumType=Ord	51	amod	_	SpaceAfter=No
+49	.	.	PUNCT	punct	_	51	punct	_	_
+50	питейно-битовите	питейно-битов	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	51	amod	_	_
+51	нужди	нужда	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	25	nmod	_	_
+52	на	на	ADP	R	_	56	case	_	_
+53	сегашните	сегашен	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	56	amod	_	_
+54	и	и	CCONJ	Cp	_	55	cc	_	_
+55	бъдещите	бъдещ	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	53	conj	_	_
+56	поколения	поколение	NOUN	Ncnpi	Definite=Ind|Gender=Neut|Number=Plur	51	nmod	_	SpaceAfter=No
+57	;	;	PUNCT	punct	_	61	punct	_	_
+58	2	втори	ADJ	Monsi	Definite=Ind|Degree=Pos|Gender=Neut|Number=Sing|NumType=Ord	61	amod	_	SpaceAfter=No
+59	.	.	PUNCT	punct	_	61	punct	_	_
+60	благоприятното	благоприятен	ADJ	Ansd	Definite=Def|Degree=Pos|Gender=Neut|Number=Sing	61	amod	_	_
+61	състояние	състояние	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	51	conj	_	_
+62	и	и	CCONJ	Cp	_	63	cc	_	_
+63	развитие	развитие	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	61	conj	_	_
+64	на	на	ADP	R	_	65	case	_	_
+65	екосистемите	екосистем	NOUN	Ncfpd	Definite=Def|Gender=Fem|Number=Plur	61	nmod	_	_
+66	и	и	CCONJ	Cp	_	68	cc	_	_
+67	влажните	влажен	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	68	amod	_	_
+68	зони	зона	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	65	conj	_	SpaceAfter=No
+69	;	;	PUNCT	punct	_	75	punct	_	_
+70	3	три	ADJ	Mc-pi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing|NumType=Ord	75	amod	_	SpaceAfter=No
+71	.	.	PUNCT	punct	_	70	punct	_	_
+72	стопанските	стопански	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	75	amod	_	_
+73	и	и	CCONJ	Cp	_	74	cc	_	_
+74	социалните	социален	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	72	conj	_	_
+75	дейности	дейност	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	61	conj	_	SpaceAfter=No
+76	.	.	PUNCT	punct	_	11	punct	_	SpacesAfter=\n
+
+# sent_id = 6
+# text = Чл. 36. (4)
+1	Чл.	чл.	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	0	root	_	_
+2	36.	36.	ADJ	Mc-pi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing|NumType=Ord	1	amod	_	_
+3	(	(	PUNCT	punct	_	4	punct	_	SpaceAfter=No
+4	4	четири	NUM	Mc-pi	Definite=Ind|Number=Plur|NumType=Card	1	discourse	_	SpaceAfter=No
+5	)	)	PUNCT	punct	_	4	punct	_	_
+
+# sent_id = 7
+# text = Водовземането и ползването на водните обекти задължително е свързано с осигуряването на допустим отток в реките.
+1	Водовземането	водовземане	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	9	nsubj:pass	_	_
+2	и	и	CCONJ	Cp	_	3	cc	_	_
+3	ползването	ползване	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	1	conj	_	_
+4	на	на	ADP	R	_	6	case	_	_
+5	водните	воден	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	6	amod	_	_
+6	обекти	обект	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	1	nmod	_	_
+7	задължително	задължително	ADV	Dm	Degree=Pos	9	advmod	_	_
+8	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	9	aux:pass	_	_
+9	свързано	свържа	VERB	Vpptcv--sni	Aspect=Perf|Definite=Ind|Gender=Neut|Number=Sing|VerbForm=Part|Voice=Pass	0	root	_	_
+10	с	с	ADP	R	_	11	case	_	_
+11	осигуряването	осигуряване	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	9	iobj	_	_
+12	на	на	ADP	R	_	14	case	_	_
+13	допустим	допустим	ADJ	Amsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	14	amod	_	_
+14	отток	отток	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	11	nmod	_	_
+15	в	в	ADP	R	_	16	case	_	_
+16	реките	река	NOUN	Ncfpd	Definite=Def|Gender=Fem|Number=Plur	14	nmod	_	SpaceAfter=No
+17	.	.	PUNCT	punct	_	9	punct	_	SpacesAfter=\n
+
+# sent_id = 8
+# text = Чл. 37.
+1	Чл.	чл.	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	0	root	_	_
+2	37	37	NUM	Mc-pi	Definite=Ind|Number=Plur|NumType=Card	1	nummod	_	SpaceAfter=No
+3	.	.	PUNCT	punct	_	1	punct	_	_
+
+# sent_id = 9
+# text = Опазването на водите и водните обекти осигурява: 1. баланса между експлоатацията на водите и естественото им възстановяване;
+1	Опазването	опазване	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	7	nsubj	_	_
+2	на	на	ADP	R	_	3	case	_	_
+3	водите	вода	NOUN	Ncfpd	Definite=Def|Gender=Fem|Number=Plur	1	nmod	_	_
+4	и	и	CCONJ	Cp	_	6	cc	_	_
+5	водните	воден	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	6	amod	_	_
+6	обекти	обект	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	3	conj	_	_
+7	осигурява	осигурявам	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	SpaceAfter=No
+8	:	:	PUNCT	punct	_	11	punct	_	_
+9	1	първи	ADJ	Mofsi	Definite=Ind|Degree=Pos|Gender=Neut|Number=Sing|NumType=Ord	11	amod	_	SpaceAfter=No
+10	.	.	PUNCT	punct	_	11	punct	_	_
+11	баланса	баланса	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	7	obj	_	_
+12	между	между	ADP	R	_	13	case	_	_
+13	експлоатацията	експлоатация	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	11	nmod	_	_
+14	на	на	ADP	R	_	15	case	_	_
+15	водите	вода	NOUN	Ncfpd	Definite=Def|Gender=Fem|Number=Plur	13	nmod	_	_
+16	и	и	CCONJ	Cp	_	19	cc	_	_
+17	естественото	естествен	ADJ	Ansd	Definite=Def|Degree=Pos|Gender=Neut|Number=Sing	19	amod	_	_
+18	им	техен	PRON	Pszt--3	Person=3|Poss=Yes|PronType=Prs	17	det	_	_
+19	възстановяване	възстановяване	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	13	conj	_	SpaceAfter=No
+20	;	;	PUNCT	punct	_	7	punct	_	SpaceAfter=No
+

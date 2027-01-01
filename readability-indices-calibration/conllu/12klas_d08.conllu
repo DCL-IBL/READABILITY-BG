@@ -1,0 +1,501 @@
+# newdoc id = 12klas_d08
+# grade = 12
+# level = 10
+# type = informational
+# source_set = supplementary
+# generator = UDPipe 2, https://lindat.mff.cuni.cz/services/udpipe
+# udpipe_model = bulgarian-btb-ud-2.17-251125
+# udpipe_model_licence = CC BY-NC-SA
+# newdoc
+# newpar
+# sent_id = 1
+# text = Днес в редовната ни рубрика „Запознайте се с…“ ще ви заведем в едно медникарско ателие и ще ви разкажем как се наследява един старинен занаят.
+1	Днес	днес	ADV	Dt	Degree=Pos	12	advmod	_	_
+2	в	в	ADP	R	_	5	case	_	_
+3	редовната	редовен	ADJ	Afsd	Definite=Def|Degree=Pos|Gender=Fem|Number=Sing	5	amod	_	_
+4	ни	наш	PRON	Pszt--1	Person=1|Poss=Yes|PronType=Prs	3	det	_	_
+5	рубрика	рубрика	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	12	obl	_	_
+6	„	„	PUNCT	punct	_	7	punct	_	SpaceAfter=No
+7	Запознайте	запозная-(се)	VERB	Vpptz--2p	Aspect=Perf|Mood=Imp|Number=Plur|Person=2|VerbForm=Fin	12	advcl	_	_
+8	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	7	expl	_	_
+9	с…“	с…“	ADV	Dm	Degree=Pos	7	advmod	_	_
+10	ще	ще	AUX	Tx	_	12	aux	_	_
+11	ви	аз	PRON	Pphtas2	Case=Dat|Number=Plur|Person=2|PronType=Prs	12	obj	_	_
+12	заведем	заведа	VERB	Vpptf-r1p	Aspect=Perf|Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+13	в	в	ADP	R	_	16	case	_	_
+14	едно	един	DET	Pfe-os-ni	Case=Nom|Definite=Ind|Gender=Neut|Number=Sing|PronType=Ind	16	det	_	_
+15	медникарско	медникарски	ADJ	Ansi	Definite=Ind|Degree=Pos|Gender=Neut|Number=Sing	16	amod	_	_
+16	ателие	ателие	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	12	iobj	_	_
+17	и	и	CCONJ	Cp	_	20	cc	_	_
+18	ще	ще	AUX	Tx	_	20	aux	_	_
+19	ви	аз	PRON	Ppetdp2	Case=Dat|Number=Plur|Person=2|PronType=Prs	20	iobj	_	_
+20	разкажем	разкажа	VERB	Vpptf-r1p	Aspect=Perf|Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin|Voice=Act	12	conj	_	_
+21	как	как	ADV	Pim	PronType=Int	23	advmod	_	_
+22	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	23	expl	_	_
+23	наследява	наследявам	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	20	ccomp	_	_
+24	един	един	DET	Pfe-os-mi	Case=Nom|Definite=Ind|Gender=Masc|Number=Sing|PronType=Ind	26	det	_	_
+25	старинен	старинен	ADJ	Amsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	26	amod	_	_
+26	занаят	занаят	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	23	nsubj	_	SpaceAfter=No
+27	.	.	PUNCT	punct	_	12	punct	_	SpacesAfter=\n
+
+# sent_id = 2
+# text = – Как избрахте своята професия?
+1	–	–	CCONJ	Cc	_	3	cc	_	_
+2	Как	как	ADV	Pim	PronType=Int	3	advmod	_	_
+3	избрахте	избря	VERB	Vpptf-o2p	Aspect=Perf|Mood=Ind|Number=Plur|Person=2|Tense=Past|VerbForm=Fin|Voice=Act	0	root	_	_
+4	своята	свой	DET	Psxlos-fd	Definite=Def|Gender=Fem|Number=Sing|Poss=Yes|PronType=Prs|Reflex=Yes	5	det	_	_
+5	професия	професия	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	3	obj	_	SpaceAfter=No
+6	?	?	PUNCT	punct	_	3	punct	_	SpacesAfter=\n
+
+# sent_id = 3
+# text = – Баща ми е самоук медникар, навремето научил и майка ми на този занаят.
+1	–	–	CCONJ	Cc	_	5	cc	_	_
+2	Баща	баща	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	5	nsubj	_	_
+3	ми	мой	PRON	Psot--1	Person=1|Poss=Yes|PronType=Prs	2	det	_	_
+4	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	5	cop	_	_
+5	самоук	самоук	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	0	root	_	_
+6	медникар	медникар	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	5	nmod	_	SpaceAfter=No
+7	,	,	PUNCT	punct	_	9	punct	_	_
+8	навремето	навремето	ADV	Dt	Degree=Pos	9	advmod	_	_
+9	научил	науча-(се)	VERB	Vpptcao-smi	Aspect=Perf|Definite=Ind|Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part|Voice=Act	5	conj	_	_
+10	и	и	CCONJ	Cp	_	11	cc	_	_
+11	майка	майка	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	9	obj	_	_
+12	ми	мой	PRON	Psot--1	Person=1|Poss=Yes|PronType=Prs	11	det	_	_
+13	на	на	ADP	R	_	15	case	_	_
+14	този	този	DET	Pde-os-m	Gender=Masc|Number=Sing|PronType=Dem	15	det	_	_
+15	занаят	занаят	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	11	nmod	_	SpaceAfter=No
+16	.	.	PUNCT	punct	_	5	punct	_	_
+
+# sent_id = 4
+# text = Растях с нагласата, че това ще е и моето бъдеще.
+1	Растях	растя	VERB	Vppif-o1s	Aspect=Imp|Mood=Ind|Number=Sing|Person=1|Tense=Past|VerbForm=Fin|Voice=Act	0	root	_	_
+2	с	с	ADP	R	_	3	case	_	_
+3	нагласата	нагласа	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	1	obl	_	SpaceAfter=No
+4	,	,	PUNCT	punct	_	11	punct	_	_
+5	че	че	SCONJ	Cs	_	11	mark	_	_
+6	това	този	PRON	Pde-os-n	Case=Nom|Gender=Neut|Number=Sing|PronType=Dem	11	nsubj	_	_
+7	ще	ще	AUX	Tx	_	11	aux	_	_
+8	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	11	cop	_	_
+9	и	и	CCONJ	Cp	_	11	cc	_	_
+10	моето	мой	DET	Psol-s1nd	Definite=Def|Gender=Neut|Number=Sing|Person=1|Poss=Yes|PronType=Prs	11	det	_	_
+11	бъдеще	бъдеще	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	3	acl	_	SpaceAfter=No
+12	.	.	PUNCT	punct	_	1	punct	_	_
+
+# sent_id = 5
+# text = Така и стана – аз съм второ поколение медникар и четвърто поколение занаятчия.
+1	Така	така	ADV	Pdm	PronType=Dem	3	advmod	_	_
+2	и	и	CCONJ	Cp	_	3	cc	_	_
+3	стана	стана	VERB	Vppif-o3s	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	0	root	_	_
+4	–	–	PRON	Npmsi	_	8	nsubj	_	_
+5	аз	аз	PRON	Ppe-os1	Case=Nom|Number=Sing|Person=1|PronType=Prs	8	nsubj	_	_
+6	съм	съм	AUX	Vxitf-r1s	Aspect=Imp|Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin|Voice=Act	8	cop	_	_
+7	второ	втори	ADJ	Monsi	Definite=Ind|Degree=Pos|Gender=Neut|Number=Sing|NumType=Ord	8	amod	_	_
+8	поколение	поколение	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	3	conj	_	_
+9	медникар	медникар	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	8	nmod	_	_
+10	и	и	CCONJ	Cp	_	12	cc	_	_
+11	четвърто	четвърти	ADJ	Monsi	Definite=Ind|Degree=Pos|Gender=Neut|Number=Sing|NumType=Ord	12	amod	_	_
+12	поколение	поколение	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	8	conj	_	_
+13	занаятчия	занаятч	NOUN	Ncfsi	Definite=Def|Gender=Masc|Number=Sing	12	nmod	_	SpaceAfter=No
+14	.	.	PUNCT	punct	_	3	punct	_	_
+
+# sent_id = 6
+# text = Затова казвам, че моят дядо е прокарал пътечка в гората, баща ми я е павирал, аз я асфалтирам, а ако дъщеря ми продължи, ще направи магистрала по този път.
+1	Затова	затова	ADV	Pds	_	2	advmod	_	_
+2	казвам	казвам-(се)	VERB	Vpitf-r1s	Aspect=Imp|Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	SpaceAfter=No
+3	,	,	PUNCT	punct	_	8	punct	_	_
+4	че	че	SCONJ	Cs	_	8	mark	_	_
+5	моят	мой	DET	Psol-s1mf	Definite=Def|Gender=Masc|Number=Sing|Person=1|Poss=Yes|PronType=Prs	6	det	_	_
+6	дядо	дядо	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	8	nsubj	_	_
+7	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	8	aux	_	_
+8	прокарал	прокарам	VERB	Vpptcao-smi	Aspect=Perf|Definite=Ind|Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part|Voice=Act	2	ccomp	_	_
+9	пътечка	пътечка	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	8	obj	_	_
+10	в	в	ADP	R	_	11	case	_	_
+11	гората	гора	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	8	obl	_	SpaceAfter=No
+12	,	,	PUNCT	punct	_	17	punct	_	_
+13	баща	баща	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	17	nsubj	_	_
+14	ми	мой	PRON	Psot--1	Person=1|Poss=Yes|PronType=Prs	13	det	_	_
+15	я	аз	PRON	Ppetas3f	Case=Acc|Gender=Fem|Number=Sing|Person=3|PronType=Prs	17	obj	_	_
+16	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	17	aux	_	_
+17	павирал	павирам	VERB	Vpitcao-smi	Aspect=Imp|Definite=Ind|Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part|Voice=Act	8	conj	_	SpaceAfter=No
+18	,	,	PUNCT	punct	_	21	punct	_	_
+19	аз	аз	PRON	Ppe-os1	Case=Nom|Number=Sing|Person=1|PronType=Prs	21	nsubj	_	_
+20	я	аз	PRON	Ppetas3f	Case=Acc|Gender=Fem|Number=Sing|Person=3|PronType=Prs	21	obj	_	_
+21	асфалтирам	асфалтирам	VERB	Vpitf-r1s	Aspect=Imp|Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin|Voice=Act	8	conj	_	SpaceAfter=No
+22	,	,	PUNCT	punct	_	23	punct	_	_
+23	а	а	CCONJ	Cp	_	30	cc	_	_
+24	ако	ако	SCONJ	Cs	_	27	mark	_	_
+25	дъщеря	дъщеря	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	27	nsubj	_	_
+26	ми	мой	PRON	Psot--1	Person=1|Poss=Yes|PronType=Prs	27	iobj	_	_
+27	продължи	продължа	VERB	Vpptf-r3s	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	30	advcl	_	SpaceAfter=No
+28	,	,	PUNCT	punct	_	27	punct	_	_
+29	ще	ще	AUX	Tx	_	30	aux	_	_
+30	направи	направя-(се)	VERB	Vpptf-r3s	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	2	conj	_	_
+31	магистрала	магистрала	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	30	obj	_	_
+32	по	по	ADP	R	_	34	case	_	_
+33	този	този	DET	Pde-os-m	Gender=Masc|Number=Sing|PronType=Dem	34	det	_	_
+34	път	път	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	30	obl	_	SpaceAfter=No
+35	.	.	PUNCT	punct	_	2	punct	_	_
+
+# sent_id = 7
+# text = Няма нищо по-хубаво от приемствеността!
+1	Няма	нямам	VERB	Vnitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+2	нищо	никой	PRON	Pne-os-ni	Case=Nom|Definite=Ind|Gender=Neut|Number=Sing|PronType=Neg	1	obj	_	_
+3	по-хубаво	хубаво	ADV	Dm	Degree=Cmp	1	obj	_	_
+4	от	от	ADP	R	_	5	case	_	_
+5	приемствеността	приемственост	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	3	obl	_	SpaceAfter=No
+6	!	!	PUNCT	punct	_	1	punct	_	SpacesAfter=\n
+
+# sent_id = 8
+# text = – Как се е променяло медникарството през годините?
+1	–	–	CCONJ	Cc	_	5	cc	_	_
+2	Как	как	ADV	Pim	PronType=Int	5	advmod	_	_
+3	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	5	expl	_	_
+4	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	5	aux	_	_
+5	променяло	променям	VERB	Vpptcao-sni	Aspect=Perf|Definite=Ind|Gender=Neut|Number=Sing|Tense=Past|VerbForm=Part|Voice=Act	0	root	_	_
+6	медникарството	медникарство	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	5	nsubj	_	_
+7	през	през	ADP	R	_	8	case	_	_
+8	годините	година	NOUN	Ncfpd	Definite=Def|Gender=Fem|Number=Plur	5	obl	_	SpaceAfter=No
+9	?	?	PUNCT	punct	_	5	punct	_	SpacesAfter=\n
+
+# sent_id = 9
+# text = – Преди 200 и повече години медникарите са се занимавали с изработка на съдове, използвани всекидневно в бита.
+1	–	–	CCONJ	Cc	_	10	cc	_	_
+2	Преди	преди	ADP	R	_	6	case	_	_
+3	200	двеста	NUM	Mc-pi	Definite=Ind|Number=Plur|NumType=Card	6	nummod	_	_
+4	и	и	CCONJ	Cp	_	5	cc	_	_
+5	повече	повече	ADV	Md-pi	Definite=Ind|Degree=Pos|Number=Plur|NumType=Card	3	conj	_	_
+6	години	година	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	10	obl	_	_
+7	медникарите	медникар	NOUN	Ncmpd	Definite=Def|Gender=Masc|Number=Plur	10	nsubj	_	_
+8	са	съм	AUX	Vxitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	10	aux	_	_
+9	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	10	expl	_	_
+10	занимавали	занимавам-(се)	VERB	Vpitcao-p-i	Aspect=Imp|Definite=Ind|Number=Plur|Tense=Past|VerbForm=Part|Voice=Act	0	root	_	_
+11	с	с	ADP	R	_	12	case	_	_
+12	изработка	изработка	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	10	iobj	_	_
+13	на	на	ADP	R	_	14	case	_	_
+14	съдове	съд	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	12	nmod	_	SpaceAfter=No
+15	,	,	PUNCT	punct	_	16	punct	_	_
+16	използвани	използвам	ADJ	Vpitcv--p-i	Aspect=Imp|Definite=Ind|Number=Plur|VerbForm=Part|Voice=Pass	14	amod	_	_
+17	всекидневно	всекидневно	ADV	Dm	Degree=Pos	16	advmod	_	_
+18	в	в	ADP	R	_	19	case	_	_
+19	бита	бито	NOUN	Ncnpi	Definite=Ind|Gender=Neut|Number=Plur	16	obl	_	SpaceAfter=No
+20	.	.	PUNCT	punct	_	10	punct	_	_
+
+# sent_id = 10
+# text = Тогава занаятът е в невероятен апогей.
+1	Тогава	тогава	ADV	Pdt	PronType=Dem	6	advmod	_	_
+2	занаятът	занаят	NOUN	Ncmsf	Definite=Def|Gender=Masc|Number=Sing	6	nsubj	_	_
+3	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	6	cop	_	_
+4	в	в	ADP	R	_	6	case	_	_
+5	невероятен	невероятен	ADJ	Amsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	6	amod	_	_
+6	апогей	апогей	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	0	root	_	SpaceAfter=No
+7	.	.	PUNCT	punct	_	6	punct	_	_
+
+# sent_id = 11
+# text = Знаете ли, че по това време имотността на едно младо семейство се е измервала в медни съдове?
+1	Знаете	знам	VERB	Vpiif-r2p	Aspect=Imp|Mood=Ind|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+2	ли	ли	PART	Ti	_	1	discourse	_	SpaceAfter=No
+3	,	,	PUNCT	punct	_	15	punct	_	_
+4	че	че	SCONJ	Cs	_	15	mark	_	_
+5	по	по	ADP	R	_	7	case	_	_
+6	това	този	DET	Pde-os-n	Case=Nom|Gender=Neut|Number=Sing|PronType=Dem	7	det	_	_
+7	време	време	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	15	obl	_	_
+8	имотността	имотност	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	15	nsubj	_	_
+9	на	на	ADP	R	_	12	case	_	_
+10	едно	един	DET	Pfe-os-ni	Case=Nom|Definite=Ind|Gender=Neut|Number=Sing|PronType=Ind	12	det	_	_
+11	младо	млад	ADJ	Ansi	Definite=Ind|Degree=Pos|Gender=Neut|Number=Sing	12	amod	_	_
+12	семейство	семейство	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	8	nmod	_	_
+13	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	15	expl	_	_
+14	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	15	aux	_	_
+15	измервала	измервам	VERB	Vpitcao-sfi	Aspect=Imp|Definite=Ind|Gender=Fem|Number=Sing|Tense=Past|VerbForm=Part|Voice=Act	1	ccomp	_	_
+16	в	в	ADP	R	_	18	case	_	_
+17	медни	меден	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	18	amod	_	_
+18	съдове	съд	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	15	iobj	_	SpaceAfter=No
+19	?	?	PUNCT	punct	_	1	punct	_	_
+
+# sent_id = 12
+# text = Днес малко х ора пият кафе от медно джезве и още по-малко са тези, които ползват медни съдове в домакинството.
+1	Днес	днес	ADV	Dt	Degree=Pos	5	advmod	_	_
+2	малко	малко	ADV	Md-pi	Definite=Ind|Degree=Pos|Number=Plur|NumType=Card	4	advmod	_	_
+3	х	х	NUM	Ncmsi	_	5	nsubj	_	_
+4	ора	ора	NOUN	Ncnpi	Definite=Ind|Gender=Neut|Number=Plur	5	nsubj	_	_
+5	пият	пия	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+6	кафе	кафе	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	5	obj	_	_
+7	от	от	ADP	R	_	9	case	_	_
+8	медно	меден	ADJ	Ansi	Definite=Ind|Degree=Pos|Gender=Neut|Number=Sing	9	amod	_	_
+9	джезве	джезве	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	6	nmod	_	_
+10	и	и	CCONJ	Cp	_	12	cc	_	_
+11	още	още	ADV	Dq	Degree=Pos	12	advmod	_	_
+12	по-малко	малко	ADV	Md-pi	Definite=Ind|Degree=Cmp|Number=Plur|NumType=Card	5	conj	_	_
+13	са	съм	AUX	Vxitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	12	cop	_	_
+14	тези	този	DET	Pde-op	Number=Plur|PronType=Dem	12	nsubj	_	SpaceAfter=No
+15	,	,	PUNCT	punct	_	17	punct	_	_
+16	които	който	PRON	Pre-op	Case=Nom|Number=Plur|PronType=Rel	17	nsubj	_	_
+17	ползват	ползвам-(се)	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	14	acl:relcl	_	_
+18	медни	меден	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	19	amod	_	_
+19	съдове	съд	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	17	obj	_	_
+20	в	в	ADP	R	_	21	case	_	_
+21	домакинството	домакинство	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	17	obl	_	SpaceAfter=No
+22	.	.	PUNCT	punct	_	5	punct	_	_
+
+# sent_id = 13
+# text = Така медникарството се пренася в областта на изкуството.
+1	Така	така	ADV	Pdm	PronType=Dem	4	advmod	_	_
+2	медникарството	медникарство	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	4	nsubj	_	_
+3	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	4	expl	_	_
+4	пренася	пренасям-(се)	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+5	в	в	ADP	R	_	6	case	_	_
+6	областта	област	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	4	iobj	_	_
+7	на	на	ADP	R	_	8	case	_	_
+8	изкуството	изкуство	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	6	nmod	_	SpaceAfter=No
+9	.	.	PUNCT	punct	_	4	punct	_	_
+
+# sent_id = 14
+# text = В момента занаятчиите като мене се броят на пръсти, а в цяла България сме само три жени.
+1	В	в	ADP	R	_	2	case	_	_
+2	момента	момент	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	7	obl	_	_
+3	занаятчиите	занаятчия	NOUN	Ncmpd	Definite=Def|Gender=Masc|Number=Plur	7	nsubj	_	_
+4	като	като	ADP	R	_	5	case	_	_
+5	мене	аз	PRON	Ppelas1	Case=Acc|Number=Sing|Person=1|PronType=Prs	3	nmod	_	_
+6	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	7	expl	_	_
+7	броят	броя-(се)	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+8	на	на	ADP	R	_	9	case	_	_
+9	пръсти	пръст	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	7	obl	_	SpaceAfter=No
+10	,	,	PUNCT	punct	_	11	punct	_	_
+11	а	а	CCONJ	Cp	_	18	cc	_	_
+12	в	в	ADP	R	_	14	case	_	_
+13	цяла	цял	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	14	amod	_	_
+14	България	българия	PROPN	Npfsi	Definite=Ind|Gender=Fem|Number=Sing	18	nmod	_	_
+15	сме	съм	AUX	Vxitf-r1p	Aspect=Imp|Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin|Voice=Act	18	cop	_	_
+16	само	само	ADV	Dd	Degree=Pos	18	advmod	_	_
+17	три	три	NUM	Mc-pi	Definite=Ind|Number=Plur|NumType=Card	18	nummod	_	_
+18	жени	жена	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	7	conj	_	SpaceAfter=No
+19	.	.	PUNCT	punct	_	7	punct	_	_
+
+# sent_id = 15
+# text = Аз изработва м медни чинии за сувенири, малки икони, а от 20 години правя и уникални картички с метални орнаменти.
+1	Аз	аз	PRON	Ppe-os1	Case=Nom|Number=Sing|Person=1|PronType=Prs	2	nsubj	_	_
+2	изработва	изработвам-(се)	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+3	м	м	PRON	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	2	iobj	_	_
+4	медни	меден	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	5	amod	_	_
+5	чинии	чиния	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	2	obj	_	_
+6	за	за	ADP	R	_	7	case	_	_
+7	сувенири	сувенир	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	5	nmod	_	SpaceAfter=No
+8	,	,	PUNCT	punct	_	10	punct	_	_
+9	малки	малък	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	10	amod	_	_
+10	икони	икона	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	7	conj	_	SpaceAfter=No
+11	,	,	PUNCT	punct	_	12	punct	_	_
+12	а	а	CCONJ	Cp	_	16	cc	_	_
+13	от	от	ADP	R	_	15	case	_	_
+14	20	двадесет	NUM	Mc-pi	Definite=Ind|Number=Plur|NumType=Card	15	nummod	_	_
+15	години	година	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	16	obl	_	_
+16	правя	правя-(се)	VERB	Vpitf-r1s	Aspect=Imp|Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin|Voice=Act	2	conj	_	_
+17	и	и	CCONJ	Cp	_	19	cc	_	_
+18	уникални	уникален	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	19	amod	_	_
+19	картички	картичка	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	16	obj	_	_
+20	с	с	ADP	R	_	22	case	_	_
+21	метални	метален	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	22	amod	_	_
+22	орнаменти	орнамент	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	19	nmod	_	SpaceAfter=No
+23	.	.	PUNCT	punct	_	2	punct	_	SpacesAfter=\n
+
+# sent_id = 16
+# text = – Трудностите на занаята Ви? –
+1	–	–	CCONJ	Cc	_	2	cc	_	_
+2	Трудностите	трудност	NOUN	Ncfpd	Definite=Def|Gender=Fem|Number=Plur	0	root	_	_
+3	на	на	ADP	R	_	4	case	_	_
+4	занаята	занаят	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	2	nmod	_	_
+5	Ви	ваш	PRON	Psht--2	Person=2|Poss=Yes|PronType=Prs	4	det	_	SpaceAfter=No
+6	?	?	PUNCT	punct	_	2	punct	_	SpacesAfter=\n
+7	–	–	PUNCT	punct	_	2	punct	_	_
+
+# sent_id = 17
+# text = Открай време медникарството се е смятало за тежък занаят, защото, освен да познаваш тънкостите на метала, трябва да разбираш и от стругарство, трябва да си и ковач.
+1	Открай	открай	ADP	R	_	2	case	_	_
+2	време	време	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	6	obl	_	_
+3	медникарството	медникарство	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	6	nsubj	_	_
+4	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	6	expl	_	_
+5	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	6	aux	_	_
+6	смятало	смятам	VERB	Vpitcao-sni	Aspect=Imp|Definite=Ind|Gender=Neut|Number=Sing|Tense=Past|VerbForm=Part|Voice=Act	0	root	_	_
+7	за	за	ADP	R	_	9	case	_	_
+8	тежък	тежък	ADJ	Amsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	9	amod	_	_
+9	занаят	занаят	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	6	iobj	_	SpaceAfter=No
+10	,	,	PUNCT	punct	_	20	punct	_	_
+11	защото	защото	ADV	Prc	_	20	advmod	_	SpaceAfter=No
+12	,	,	PUNCT	punct	_	15	punct	_	_
+13	освен	освен	ADP	R	_	15	case	_	_
+14	да	да	AUX	Tx	_	15	aux	_	_
+15	познаваш	познавам	VERB	Vpitf-r2s	Aspect=Imp|Mood=Ind|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin|Voice=Act	20	advcl	_	_
+16	тънкостите	тънкост	NOUN	Ncfpd	Definite=Def|Gender=Fem|Number=Plur	15	obj	_	_
+17	на	на	ADP	R	_	18	case	_	_
+18	метала	метал	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	16	nmod	_	SpaceAfter=No
+19	,	,	PUNCT	punct	_	15	punct	_	_
+20	трябва	трябва	VERB	Vniif-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	6	conj	_	_
+21	да	да	AUX	Tx	_	22	aux	_	_
+22	разбираш	разбирам-(се)	VERB	Vpitf-r2s	Aspect=Imp|Mood=Ind|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin|Voice=Act	20	ccomp	_	_
+23	и	и	CCONJ	Cp	_	25	cc	_	_
+24	от	от	ADP	R	_	25	case	_	_
+25	стругарство	стругарство	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	22	iobj	_	SpaceAfter=No
+26	,	,	PUNCT	punct	_	27	punct	_	_
+27	трябва	трябва	VERB	Vniif-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	20	conj	_	_
+28	да	да	AUX	Tx	_	31	aux	_	_
+29	си	се	PRON	Ppxtd	Case=Dat|PronType=Prs|Reflex=Yes	31	cop	_	_
+30	и	и	CCONJ	Cp	_	31	cc	_	_
+31	ковач	ковач	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	27	ccomp	_	SpaceAfter=No
+32	.	.	PUNCT	punct	_	6	punct	_	SpacesAfter=\n
+
+# sent_id = 18
+# text = Но най-трудно винаги ми е било да измисля какво да се роди от едно парченце мед.
+1	Но	но	CCONJ	Cc	_	2	cc	_	_
+2	най-трудно	трудно	ADV	Dm	Degree=Sup	0	root	_	_
+3	винаги	винаги	ADV	Dt	Degree=Pos	2	advmod	_	_
+4	ми	аз	PRON	Ppetds1	Case=Dat|Number=Sing|Person=1|PronType=Prs	2	iobj	_	_
+5	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	2	aux	_	_
+6	било	съм	AUX	Vxitcat-sni	Aspect=Imp|Definite=Ind|Gender=Neut|Mood=Ind|Number=Sing|VerbForm=Part|Voice=Act	2	cop	_	_
+7	да	да	AUX	Tx	_	8	aux	_	_
+8	измисля	измисля	VERB	Vpptf-r1s	Aspect=Perf|Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin|Voice=Act	6	csubj	_	_
+9	какво	какъв	DET	Pia--s-n	Gender=Neut|Number=Sing|PronType=Int	12	nsubj	_	_
+10	да	да	AUX	Tx	_	12	aux	_	_
+11	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	12	expl	_	_
+12	роди	родя-(се)	VERB	Vpptf-r3s	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	8	ccomp	_	_
+13	от	от	ADP	R	_	15	case	_	_
+14	едно	един	DET	Pfe-os-ni	Case=Nom|Definite=Ind|Gender=Neut|Number=Sing|PronType=Ind	15	det	_	_
+15	парченце	парченце	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	12	obl	_	_
+16	мед	мед	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	15	nmod	_	SpaceAfter=No
+17	.	.	PUNCT	punct	_	2	punct	_	SpacesAfter=\n
+
+# sent_id = 19
+# text = – Има ли история чукчето, с което работите?
+1	–	–	PART	Tm	_	2	discourse	_	_
+2	Има	имам	VERB	Vnitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+3	ли	ли	PART	Ti	_	2	discourse	_	_
+4	история	история	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	2	obj	_	_
+5	чукчето	чукче	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	2	obj	_	SpaceAfter=No
+6	,	,	PUNCT	punct	_	9	punct	_	_
+7	с	с	ADP	R	_	8	case	_	_
+8	което	който	PRON	Pre-os-n	Case=Nom|Gender=Neut|Number=Sing|PronType=Rel	9	iobj	_	_
+9	работите	работа	VERB	Vpitf-r2p	Aspect=Imp|Mood=Ind|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin|Voice=Act	5	acl:relcl	_	SpaceAfter=No
+10	?	?	PUNCT	punct	_	2	punct	_	SpacesAfter=\n
+
+# sent_id = 20
+# text = – Това чукче е на 110 години, наследство от дядо ми.
+1	–	–	CCONJ	Cc	_	7	cc	_	_
+2	Това	този	DET	Pde-os-n	Case=Nom|Gender=Neut|Number=Sing|PronType=Dem	3	det	_	_
+3	чукче	чукче	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	7	nsubj	_	_
+4	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	7	cop	_	_
+5	на	на	ADP	R	_	7	case	_	_
+6	110	110	NUM	Mc-pi	Definite=Ind|Number=Plur|NumType=Card	7	nummod	_	_
+7	години	година	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	0	root	_	SpaceAfter=No
+8	,	,	PUNCT	punct	_	9	punct	_	_
+9	наследство	наследство	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	7	conj	_	_
+10	от	от	ADP	R	_	11	case	_	_
+11	дядо	дядо	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	9	nmod	_	_
+12	ми	мой	PRON	Psot--1	Person=1|Poss=Yes|PronType=Prs	11	det	_	SpaceAfter=No
+13	.	.	PUNCT	punct	_	7	punct	_	_
+
+# sent_id = 21
+# text = Бащата на баща ми е бил ножар и най-младият участник в изложението в Лондон през 1900 година.
+1	Бащата	баща	NOUN	Ncmsd	Definite=Def|Gender=Masc|Number=Sing	7	nsubj	_	_
+2	на	на	ADP	R	_	3	case	_	_
+3	баща	баща	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	1	nmod	_	_
+4	ми	мой	PRON	Psot--1	Person=1|Poss=Yes|PronType=Prs	3	det	_	_
+5	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	7	aux	_	_
+6	бил	съм	AUX	Vxitcat-smi	Aspect=Imp|Definite=Ind|Gender=Masc|Mood=Ind|Number=Sing|VerbForm=Part|Voice=Act	7	cop	_	_
+7	ножар	ножар	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	0	root	_	_
+8	и	и	CCONJ	Cp	_	10	cc	_	_
+9	най-младият	млад	ADJ	Amsf	Definite=Def|Degree=Sup|Gender=Masc|Number=Sing	10	amod	_	_
+10	участник	участник	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	7	conj	_	_
+11	в	в	ADP	R	_	12	case	_	_
+12	изложението	изложение	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	10	nmod	_	_
+13	в	в	ADP	R	_	14	case	_	_
+14	Лондон	лондон	PROPN	Npmsi	Definite=Ind|Gender=Masc|Number=Sing	12	nmod	_	_
+15	през	през	ADP	R	_	17	case	_	_
+16	1900	1900	ADJ	Mofsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing|NumType=Ord	17	amod	_	_
+17	година	година	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	12	nmod	_	SpaceAfter=No
+18	.	.	PUNCT	punct	_	7	punct	_	_
+
+# sent_id = 22
+# text = На връщане му свършват парите, затова остава в Германия и започва работ а като ножар.
+1	На	на	ADP	R	_	2	case	_	_
+2	връщане	връщане	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	4	obl	_	_
+3	му	мой	PRON	Ppetss3m	Gender=Masc|Number=Sing|Person=3|PronType=Prs	4	expl	_	_
+4	свършват	свършвам-(се)	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+5	парите	пара	NOUN	Ncfpd	Definite=Def|Gender=Fem|Number=Plur	4	nsubj	_	SpaceAfter=No
+6	,	,	PUNCT	punct	_	8	punct	_	_
+7	затова	затова	ADV	Pds	_	8	advmod	_	_
+8	остава	оставам	VERB	Vpiif-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	4	advcl	_	_
+9	в	в	ADP	R	_	10	case	_	_
+10	Германия	германия	PROPN	Npfsi	Definite=Ind|Gender=Fem|Number=Sing	8	iobj	_	_
+11	и	и	CCONJ	Cp	_	12	cc	_	_
+12	започва	започвам-(се)	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	8	conj	_	_
+13	работ	работ	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	12	obj	_	_
+14	а	а	CCONJ	Cp	_	16	cc	_	_
+15	като	като	ADP	R	_	16	case	_	_
+16	ножар	ножар	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	12	obl	_	SpaceAfter=No
+17	.	.	PUNCT	punct	_	4	punct	_	_
+
+# sent_id = 23
+# text = По-късно се връща в родината си, прави собствена мелница и маслобойна и се отказва от ножарството.
+1	По-късно	късно	ADV	Dt	Degree=Cmp	3	advmod	_	_
+2	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	3	expl	_	_
+3	връща	връщам-(се)	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+4	в	в	ADP	R	_	5	case	_	_
+5	родината	родина	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	3	iobj	_	_
+6	си	свой	PRON	Psxto	Case=Nom|Poss=Yes|PronType=Prs|Reflex=Yes	5	det	_	SpaceAfter=No
+7	,	,	PUNCT	punct	_	8	punct	_	_
+8	прави	правя-(се)	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	3	conj	_	_
+9	собствена	собствен	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	10	amod	_	_
+10	мелница	мелница	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	8	obj	_	_
+11	и	и	CCONJ	Cp	_	12	cc	_	_
+12	маслобойна	маслобойна	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	10	conj	_	_
+13	и	и	CCONJ	Cp	_	15	cc	_	_
+14	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	15	expl	_	_
+15	отказва	отказвам-(се)	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	3	conj	_	_
+16	от	от	ADP	R	_	17	case	_	_
+17	ножарството	ножарство	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	15	iobj	_	SpaceAfter=No
+18	.	.	PUNCT	punct	_	3	punct	_	SpacesAfter=\n
+
+# sent_id = 24
+# text = Тогава завещава това чукче на сина си, а той – на мен.
+1	Тогава	тогава	ADV	Pdt	PronType=Dem	2	advmod	_	_
+2	завещава	завещавам	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+3	това	този	DET	Pde-os-n	Case=Nom|Gender=Neut|Number=Sing|PronType=Dem	4	det	_	_
+4	чукче	чукче	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	2	obj	_	_
+5	на	на	ADP	R	_	6	case	_	_
+6	сина	син	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	2	iobj	_	_
+7	си	свой	PRON	Psxto	Case=Nom|Poss=Yes|PronType=Prs|Reflex=Yes	6	det	_	SpaceAfter=No
+8	,	,	PUNCT	punct	_	9	punct	_	_
+9	а	а	CCONJ	Cp	_	11	cc	_	_
+10	той	аз	PRON	Ppe-os3m	Case=Nom|Gender=Masc|Number=Sing|Person=3|PronType=Prs	11	nsubj	_	_
+11	–	я	VERB	Vppif-o3s	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	2	conj	_	_
+12	на	на	ADP	R	_	13	case	_	_
+13	мен	аз	PRON	Ppelas1	Case=Acc|Number=Sing|Person=1|PronType=Prs	11	iobj	_	SpaceAfter=No
+14	.	.	PUNCT	punct	_	2	punct	_	SpacesAfter=\n
+
+# sent_id = 25
+# text = – Освен занаята какво друго научихте от предците си?
+1	–	–	CCONJ	Cc	_	6	cc	_	_
+2	Освен	освен	ADP	R	_	3	case	_	_
+3	занаята	занаят	NOUN	Ncfsd	Definite=Def|Gender=Masc|Number=Sing	6	obl	_	_
+4	какво	какъв	DET	Pia--s-n	Gender=Neut|Number=Sing|PronType=Int	6	obj	_	_
+5	друго	друг	ADJ	Ansi	Definite=Ind|Degree=Pos|Gender=Neut|Number=Sing	6	obj	_	_
+6	научихте	науча	VERB	Vpptf-o2p	Aspect=Perf|Mood=Ind|Number=Plur|Person=2|Tense=Past|VerbForm=Fin|Voice=Act	0	root	_	_
+7	от	от	ADP	R	_	8	case	_	_
+8	предците	предци	NOUN	Nc-ld	Definite=Def|Number=Ptan	6	obl	_	_
+9	си	свой	PRON	Psxto	Case=Nom|Poss=Yes|PronType=Prs|Reflex=Yes	8	det	_	SpaceAfter=No
+10	?	?	PUNCT	punct	_	6	punct	_	SpacesAfter=\n
+
+# sent_id = 26
+# text = – Че ако обичаш работата си, дори най-непривлекателният труд носи радост.
+1	–	–	CCONJ	Cc	_	11	cc	_	_
+2	Че	че	SCONJ	Cs	_	4	mark	_	_
+3	ако	ако	SCONJ	Cs	_	4	mark	_	_
+4	обичаш	обичам	VERB	Vpitf-r2s	Aspect=Imp|Mood=Ind|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin|Voice=Act	11	advcl	_	_
+5	работата	работа	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	4	obj	_	_
+6	си	свой	PRON	Psxto	Case=Nom|Poss=Yes|PronType=Prs|Reflex=Yes	5	det	_	SpaceAfter=No
+7	,	,	PUNCT	punct	_	4	punct	_	_
+8	дори	дори	PART	Te	_	11	discourse	_	_
+9	най-непривлекателният	непривлекателен	ADJ	Amsf	Definite=Def|Degree=Sup|Gender=Masc|Number=Sing	10	amod	_	_
+10	труд	труд	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	11	nsubj	_	_
+11	носи	нося-(се)	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+12	радост	радост	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	11	obj	_	SpaceAfter=No
+13	.	.	PUNCT	punct	_	11	punct	_	SpaceAfter=No
+

@@ -1,0 +1,373 @@
+# newdoc id = 12klas_d16
+# grade = 12
+# level = 10
+# type = informational
+# source_set = supplementary
+# generator = UDPipe 2, https://lindat.mff.cuni.cz/services/udpipe
+# udpipe_model = bulgarian-btb-ud-2.17-251125
+# udpipe_model_licence = CC BY-NC-SA
+# newdoc
+# newpar
+# sent_id = 1
+# text = – Защо българските издатели се насочват към електронните книги?
+1	–	–	CCONJ	Cc	_	6	cc	_	_
+2	Защо	защо	PRON	Pic	PronType=Int	6	obj	_	_
+3	българските	български	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	4	amod	_	_
+4	издатели	издател	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	6	nsubj	_	_
+5	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	6	expl	_	_
+6	насочват	насочвам-(се)	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+7	към	към	ADP	R	_	9	case	_	_
+8	електронните	електронен	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	9	amod	_	_
+9	книги	книга	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	6	iobj	_	SpaceAfter=No
+10	?	?	PUNCT	punct	_	6	punct	_	SpacesAfter=\n
+
+# sent_id = 2
+# text = – През последните години електронните книги от новост се превръщат в нещо ежедневно и намират все повече читатели.
+1	–	–	CCONJ	Cc	_	10	cc	_	_
+2	През	през	ADP	R	_	4	case	_	_
+3	последните	последен	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	4	amod	_	_
+4	години	година	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	10	obl	_	_
+5	електронните	електронен	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	6	amod	_	_
+6	книги	книга	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	10	nsubj	_	_
+7	от	от	ADP	R	_	8	case	_	_
+8	новост	новост	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	6	nmod	_	_
+9	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	10	expl	_	_
+10	превръщат	превръщам-(се)	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+11	в	в	ADP	R	_	12	case	_	_
+12	нещо	някой	PRON	Pfe-os-ni	Case=Nom|Definite=Ind|Gender=Neut|Number=Sing|PronType=Ind	10	iobj	_	_
+13	ежедневно	ежедневно	ADV	Dt	Degree=Pos	10	advmod	_	_
+14	и	и	CCONJ	Cp	_	15	cc	_	_
+15	намират	намирам-(се)	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	10	conj	_	_
+16	все	все	ADV	Dq	Degree=Pos	17	advmod	_	_
+17	повече	повече	ADV	Md-pi	Definite=Ind|Degree=Pos|Number=Plur|NumType=Card	18	advmod	_	_
+18	читатели	читател	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	15	obj	_	SpaceAfter=No
+19	.	.	PUNCT	punct	_	10	punct	_	_
+
+# sent_id = 3
+# text = Търсенето на електронни ресурси непрекъснато се увеличава.
+1	Търсенето	търсене	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	7	nsubj	_	_
+2	на	на	ADP	R	_	4	case	_	_
+3	електронни	електронен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	4	amod	_	_
+4	ресурси	ресурс	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	1	nmod	_	_
+5	непрекъснато	непрекъснато	ADV	Dm	Degree=Pos	7	advmod	_	_
+6	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	7	expl	_	_
+7	увеличава	увеличавам-(се)	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	SpaceAfter=No
+8	.	.	PUNCT	punct	_	7	punct	_	_
+
+# sent_id = 4
+# text = Съвременните технологии вече са неизменна част от ежедневието ни, а това няма как да не се отрази и върху политиките на всяко издателство.
+1	Съвременните	съвременен	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	2	amod	_	_
+2	технологии	технология	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	6	nsubj	_	_
+3	вече	вече	ADV	Dt	Degree=Pos	6	advmod	_	_
+4	са	съм	AUX	Vxitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	6	cop	_	_
+5	неизменна	неизменен	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	6	amod	_	_
+6	част	част	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	0	root	_	_
+7	от	от	ADP	R	_	8	case	_	_
+8	ежедневието	ежедневие	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	6	nmod	_	_
+9	ни	наш	PRON	Pszt--1	Person=1|Poss=Yes|PronType=Prs	8	det	_	SpaceAfter=No
+10	,	,	PUNCT	punct	_	11	punct	_	_
+11	а	а	CCONJ	Cp	_	13	cc	_	_
+12	това	този	PRON	Pde-os-n	Case=Nom|Gender=Neut|Number=Sing|PronType=Dem	13	nsubj	_	_
+13	няма	нямам	VERB	Vnitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	6	conj	_	_
+14	как	как	ADV	Pim	PronType=Int	18	advmod	_	_
+15	да	да	AUX	Tx	_	18	aux	_	_
+16	не	не	PART	Tn	Polarity=Neg	18	advmod	_	_
+17	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	18	expl	_	_
+18	отрази	отразя-(се)	VERB	Vpptf-r3s	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	13	ccomp	_	_
+19	и	и	CCONJ	Cp	_	21	cc	_	_
+20	върху	върху	ADP	R	_	21	case	_	_
+21	политиките	политика	NOUN	Ncfpd	Definite=Def|Gender=Fem|Number=Plur	18	iobj	_	_
+22	на	на	ADP	R	_	24	case	_	_
+23	всяко	всеки	DET	Pce-os-n	Case=Nom|Gender=Neut|Number=Sing|PronType=Tot	24	det	_	_
+24	издателство	издателство	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	21	nmod	_	SpaceAfter=No
+25	.	.	PUNCT	punct	_	6	punct	_	_
+
+# sent_id = 5
+# text = Малкият размер на самите устройства, наречени четци за електронни книги, допринася в голяма степен за тяхната популярност сред читателите.
+1	Малкият	малък	ADJ	Amsf	Definite=Def|Degree=Pos|Gender=Masc|Number=Sing	2	amod	_	_
+2	размер	размер	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	13	nsubj	_	_
+3	на	на	ADP	R	_	5	case	_	_
+4	самите	сам	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	5	amod	_	_
+5	устройства	устройство	NOUN	Ncnpi	Definite=Ind|Gender=Neut|Number=Plur	2	nmod	_	SpaceAfter=No
+6	,	,	PUNCT	punct	_	8	punct	_	_
+7	наречени	нарека	ADJ	Vpptcv--p-i	Aspect=Perf|Definite=Ind|Degree=Pos|Number=Plur|VerbForm=Part|Voice=Pass	8	amod	_	_
+8	четци	четец	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	2	nmod	_	_
+9	за	за	ADP	R	_	11	case	_	_
+10	електронни	електронен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	11	amod	_	_
+11	книги	книга	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	8	nmod	_	SpaceAfter=No
+12	,	,	PUNCT	punct	_	8	punct	_	_
+13	допринася	допринасям	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+14	в	в	ADP	R	_	16	case	_	_
+15	голяма	голям	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	16	amod	_	_
+16	степен	степен	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	13	obl	_	_
+17	за	за	ADP	R	_	19	case	_	_
+18	тяхната	наш	DET	Pszl-s3fd	Definite=Def|Gender=Fem|Number=Sing|Person=3|Poss=Yes|PronType=Prs	19	det	_	_
+19	популярност	популярност	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	13	iobj	_	_
+20	сред	сред	ADP	R	_	21	case	_	_
+21	читателите	читател	NOUN	Ncmpd	Definite=Def|Gender=Masc|Number=Plur	19	nmod	_	SpaceAfter=No
+22	.	.	PUNCT	punct	_	13	punct	_	_
+
+# sent_id = 6
+# text = При това те са удобни за пренасяне и дават възможност за едновременно съхранение на много голям брой електронни книги в едно устройство.
+1	При	при	ADP	R	_	2	case	_	_
+2	това	този	PRON	Pde-os-n	Case=Nom|Gender=Neut|Number=Sing|PronType=Dem	5	obl	_	_
+3	те	аз	PRON	Ppe-op3	Case=Nom|Number=Plur|Person=3|PronType=Prs	5	nsubj	_	_
+4	са	съм	AUX	Vxitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	5	cop	_	_
+5	удобни	удобен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	0	root	_	_
+6	за	за	ADP	R	_	7	case	_	_
+7	пренасяне	пренасяне	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	5	obl	_	_
+8	и	и	CCONJ	Cp	_	9	cc	_	_
+9	дават	давам-(се)	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	5	conj	_	_
+10	възможност	възможност	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	9	obj	_	_
+11	за	за	ADP	R	_	13	case	_	_
+12	едновременно	едновременен	ADJ	Ansi	Definite=Ind|Degree=Pos|Gender=Neut|Number=Sing	13	amod	_	_
+13	съхранение	съхранение	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	10	nmod	_	_
+14	на	на	ADP	R	_	17	case	_	_
+15	много	много	ADV	Md-pi	Definite=Ind|Degree=Pos|Number=Plur|NumType=Card	17	advmod	_	_
+16	голям	голям	ADJ	Amsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	17	amod	_	_
+17	брой	брой	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	13	nmod	_	_
+18	електронни	електронен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	19	amod	_	_
+19	книги	книга	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	17	nmod	_	_
+20	в	в	ADP	R	_	22	case	_	_
+21	едно	един	DET	Pfe-os-ni	Case=Nom|Definite=Ind|Gender=Neut|Number=Sing|PronType=Ind	22	det	_	_
+22	устройство	устройство	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	17	nmod	_	SpaceAfter=No
+23	.	.	PUNCT	punct	_	5	punct	_	_
+
+# sent_id = 7
+# text = Електронната книга, освен че е удобна и може да се носи в джоба, буквално е в състояние да побере цяла една библиотека.
+1	Електронната	електронен	ADJ	Afsd	Definite=Def|Degree=Pos|Gender=Fem|Number=Sing	2	amod	_	_
+2	книга	книга	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	19	nsubj	_	SpaceAfter=No
+3	,	,	PUNCT	punct	_	7	punct	_	_
+4	освен	освен	ADP	R	_	7	case	_	_
+5	че	че	SCONJ	Cs	_	7	mark	_	_
+6	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	7	cop	_	_
+7	удобна	удобен	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	19	advcl	_	_
+8	и	и	CCONJ	Cp	_	9	cc	_	_
+9	може	може	VERB	Vniif-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	7	conj	_	_
+10	да	да	AUX	Tx	_	12	aux	_	_
+11	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	12	expl	_	_
+12	носи	нося-(се)	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	9	xcomp	_	_
+13	в	в	ADP	R	_	14	case	_	_
+14	джоба	джоб	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	12	iobj	_	SpaceAfter=No
+15	,	,	PUNCT	punct	_	7	punct	_	_
+16	буквално	буквално	ADV	Dm	Degree=Pos	19	advmod	_	_
+17	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	19	cop	_	_
+18	в	в	ADP	R	_	19	case	_	_
+19	състояние	състояние	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	0	root	_	_
+20	да	да	AUX	Tx	_	21	aux	_	_
+21	побере	побера	VERB	Vpptf-r3s	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	19	acl	_	_
+22	цяла	цял	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	24	amod	_	_
+23	една	един	DET	Pfe-os-fi	Definite=Ind|Gender=Fem|Number=Sing|PronType=Ind	24	det	_	_
+24	библиотека	библиотека	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	21	obj	_	SpaceAfter=No
+25	.	.	PUNCT	punct	_	19	punct	_	SpacesAfter=\n
+
+# sent_id = 8
+# text = – Ще измести ли електронната книга традиционната, тази, която разгръщаме страница по страница?
+1	–	–	CCONJ	Cc	_	3	cc	_	_
+2	Ще	ще	AUX	Tx	_	3	aux	_	_
+3	измести	изместя-(се)	VERB	Vpptf-r3s	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+4	ли	ли	PART	Ti	_	3	discourse	_	_
+5	електронната	електронен	ADJ	Afsd	Definite=Def|Degree=Pos|Gender=Fem|Number=Sing	6	amod	_	_
+6	книга	книга	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	3	obj	_	_
+7	традиционната	традиционен	ADJ	Afsd	Definite=Def|Degree=Pos|Gender=Fem|Number=Sing	3	obj	_	SpaceAfter=No
+8	,	,	PUNCT	punct	_	9	punct	_	_
+9	тази	този	DET	Pde-os-f	Case=Nom|Gender=Fem|Number=Sing|PronType=Dem	7	conj	_	SpaceAfter=No
+10	,	,	PUNCT	punct	_	12	punct	_	_
+11	която	който	PRON	Pre-os-f	Case=Nom|Gender=Fem|Number=Sing|PronType=Rel	12	nsubj	_	_
+12	разгръщаме	разгръщам-(се)	VERB	Vpitf-r1p	Aspect=Imp|Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin|Voice=Act	9	acl:relcl	_	_
+13	страница	страница	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	12	obj	_	_
+14	по	по	ADP	R	_	15	case	_	_
+15	страница	страница	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	13	nmod	_	SpaceAfter=No
+16	?	?	PUNCT	punct	_	3	punct	_	SpacesAfter=\n
+
+# sent_id = 9
+# text = – За мен като читател няма разлика между двете, важно е съдържанието, а не форматът на една книга.
+1	–	–	CCONJ	Cc	_	6	cc	_	_
+2	За	за	ADP	R	_	3	case	_	_
+3	мен	аз	PRON	Ppelas1	Case=Acc|Number=Sing|Person=1|PronType=Prs	6	obl	_	_
+4	като	като	ADP	R	_	5	case	_	_
+5	читател	читател	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	6	obl	_	_
+6	няма	нямам	VERB	Vnitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+7	разлика	разлика	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	6	obj	_	_
+8	между	между	ADP	R	_	9	case	_	_
+9	двете	два	NUM	Mcfpd	Definite=Def|Gender=Fem|Number=Plur|NumType=Card	7	nmod	_	SpaceAfter=No
+10	,	,	PUNCT	punct	_	11	punct	_	_
+11	важно	важен	ADJ	Ansi	Definite=Ind|Degree=Pos|Gender=Neut|Number=Sing	6	conj	_	_
+12	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	11	cop	_	_
+13	съдържанието	съдържание	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	11	nsubj	_	SpaceAfter=No
+14	,	,	PUNCT	punct	_	15	punct	_	_
+15	а	а	CCONJ	Cp	_	17	cc	_	_
+16	не	не	PART	Tn	Polarity=Neg	17	advmod	_	_
+17	форматът	формат	NOUN	Ncmsf	Definite=Def|Gender=Masc|Number=Sing	13	conj	_	_
+18	на	на	ADP	R	_	20	case	_	_
+19	една	един	DET	Pfe-os-fi	Definite=Ind|Gender=Fem|Number=Sing|PronType=Ind	20	det	_	_
+20	книга	книга	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	17	nmod	_	SpaceAfter=No
+21	.	.	PUNCT	punct	_	6	punct	_	_
+
+# sent_id = 10
+# text = Както в други държави в Европа, така и у нас класическата хартиена книга все още е по-търсена от електронната ѝ версия, но електронните книги са бъдещето.
+1	Както	както	ADV	Prm	PronType=Rel	4	cc	_	_
+2	в	в	ADP	R	_	4	case	_	_
+3	други	друг	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	4	amod	_	_
+4	държави	държава	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	18	obl	_	_
+5	в	в	ADP	R	_	6	case	_	_
+6	Европа	европа	PROPN	Npfsi	Definite=Ind|Gender=Fem|Number=Sing	4	nmod	_	SpaceAfter=No
+7	,	,	PUNCT	punct	_	8	punct	_	_
+8	така	така	ADV	Pdm	ExtPos=SCONJ|PronType=Dem	11	cc	_	_
+9	и	и	CCONJ	Cp	_	8	fixed	_	_
+10	у	у	ADP	R	_	11	case	_	_
+11	нас	аз	PRON	Ppelap1	Case=Acc|Number=Plur|Person=1|PronType=Prs	4	conj	_	_
+12	класическата	класически	ADJ	Afsd	Definite=Def|Degree=Pos|Gender=Fem|Number=Sing	14	amod	_	_
+13	хартиена	хартиен	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	14	amod	_	_
+14	книга	книга	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	18	nsubj	_	_
+15	все	все	ADV	Dq	Degree=Pos	16	advmod	_	_
+16	още	още	ADV	Dq	Degree=Pos	18	advmod	_	_
+17	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	18	cop	_	_
+18	по-търсена	търсен	ADJ	Afsi	Definite=Ind|Degree=Cmp|Gender=Fem|Number=Sing	0	root	_	_
+19	от	от	ADP	R	_	22	case	_	_
+20	електронната	електронен	ADJ	Afsd	Definite=Def|Degree=Pos|Gender=Fem|Number=Sing	22	amod	_	_
+21	ѝ	вой	PRON	Psot--3--f	Person=3|Poss=Yes|PronType=Prs	20	det	_	_
+22	версия	версия	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	18	obl	_	SpaceAfter=No
+23	,	,	PUNCT	punct	_	24	punct	_	_
+24	но	но	CCONJ	Cc	_	28	cc	_	_
+25	електронните	електронен	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	26	amod	_	_
+26	книги	книга	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	28	nsubj	_	_
+27	са	съм	AUX	Vxitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	28	cop	_	_
+28	бъдещето	бъдеще	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	18	conj	_	SpaceAfter=No
+29	.	.	PUNCT	punct	_	18	punct	_	_
+
+# sent_id = 11
+# text = Малко по-различно стоят нещата обаче в Америка, където се наблюдава по- висок ръст на продажби на електронни книги за сметка на хартиените.
+1	Малко	малко	ADV	Md-pi	Definite=Ind|Degree=Pos|Number=Plur|NumType=Card	2	advmod	_	_
+2	по-различно	различно	ADV	Dm	Degree=Cmp	3	advmod	_	_
+3	стоят	стоя	VERB	Vpiif-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+4	нещата	някой	PRON	Pfe-op--d	Case=Nom|Definite=Def|Number=Plur|PronType=Ind	3	nsubj	_	_
+5	обаче	обаче	ADV	Dd	Degree=Pos	3	advmod	_	_
+6	в	в	ADP	R	_	7	case	_	_
+7	Америка	америка	PROPN	Npfsi	Definite=Ind|Gender=Fem|Number=Sing	3	obl	_	SpaceAfter=No
+8	,	,	PUNCT	punct	_	11	punct	_	_
+9	където	където	ADV	Prl	PronType=Rel	11	advmod	_	_
+10	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	11	expl	_	_
+11	наблюдава	наблюдавам	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	7	acl:relcl	_	_
+12	по-	по-	ADV	Dm	Degree=Cmp	14	advmod	_	_
+13	висок	висок	ADJ	Amsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	14	amod	_	_
+14	ръст	ръст	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	11	nsubj	_	_
+15	на	на	ADP	R	_	16	case	_	_
+16	продажби	продажба	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	14	nmod	_	_
+17	на	на	ADP	R	_	19	case	_	_
+18	електронни	електронен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	19	amod	_	_
+19	книги	книга	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	16	nmod	_	_
+20	за	за	ADP	R	_	21	case	_	_
+21	сметка	сметка	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	14	nmod	_	_
+22	на	на	ADP	R	_	23	case	_	_
+23	хартиените	хартиен	NOUN	Ncmpd	Definite=Def|Gender=Masc|Number=Plur	21	nmod	_	SpaceAfter=No
+24	.	.	PUNCT	punct	_	3	punct	_	SpacesAfter=\n
+
+# sent_id = 12
+# text = – Кои са предимствата на електронните книги?
+1	–	–	CCONJ	R	_	2	discourse	_	_
+2	Кои	кой	PRON	Pie-op	Case=Nom|Number=Plur|PronType=Int	0	root	_	_
+3	са	съм	AUX	Vxitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	2	cop	_	_
+4	предимствата	предимство	NOUN	Ncnpd	Definite=Def|Gender=Neut|Number=Plur	2	nsubj	_	_
+5	на	на	ADP	R	_	7	case	_	_
+6	електронните	електронен	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	7	amod	_	_
+7	книги	книга	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	4	nmod	_	SpaceAfter=No
+8	?	?	PUNCT	punct	_	2	punct	_	SpacesAfter=\n
+
+# sent_id = 13
+# text = – Електронната книга не оставя отпечатък върху околната среда.
+1	–	–	CCONJ	Cc	_	5	cc	_	_
+2	Електронната	електронен	ADJ	Afsd	Definite=Def|Degree=Pos|Gender=Fem|Number=Sing	3	amod	_	_
+3	книга	книга	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	5	nsubj	_	_
+4	не	не	PART	Tn	Polarity=Neg	5	advmod	_	_
+5	оставя	оставям-(се)	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+6	отпечатък	отпечатък	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	5	obj	_	_
+7	върху	върху	ADP	R	_	9	case	_	_
+8	околната	околен	ADJ	Afsd	Definite=Def|Degree=Pos|Gender=Fem|Number=Sing	9	amod	_	_
+9	среда	среда	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	6	nmod	_	SpaceAfter=No
+10	.	.	PUNCT	punct	_	5	punct	_	_
+
+# sent_id = 14
+# text = За нейното производство не са нужни хартия, химикали за обработката ѝ, мастило, електричество и машинно масло за печатните преси, лепило.
+1	За	за	ADP	R	_	3	case	_	_
+2	нейното	мой	DET	Psol-s3ndf	Definite=Def|Gender=Neut|Number=Sing|Person=3|Poss=Yes|PronType=Prs	3	det	_	_
+3	производство	производство	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	6	obl	_	_
+4	не	не	PART	Tn	Polarity=Neg	6	advmod	_	_
+5	са	съм	AUX	Vxitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	6	cop	_	_
+6	нужни	нужен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	0	root	_	_
+7	хартия	хартия	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	6	nsubj	_	SpaceAfter=No
+8	,	,	PUNCT	punct	_	9	punct	_	_
+9	химикали	химикал	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	7	conj	_	_
+10	за	за	ADP	R	_	11	case	_	_
+11	обработката	обработка	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	9	nmod	_	_
+12	ѝ	ѝ	PRON	Psot--3--f	Person=3|Poss=Yes|PronType=Prs	11	det	_	SpaceAfter=No
+13	,	,	PUNCT	punct	_	14	punct	_	_
+14	мастило	мастило	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	7	conj	_	SpaceAfter=No
+15	,	,	PUNCT	punct	_	16	punct	_	_
+16	електричество	електричество	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	7	conj	_	_
+17	и	и	CCONJ	Cp	_	19	cc	_	_
+18	машинно	машинен	ADJ	Ansi	Definite=Ind|Degree=Pos|Gender=Neut|Number=Sing	19	amod	_	_
+19	масло	масло	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	7	conj	_	_
+20	за	за	ADP	R	_	22	case	_	_
+21	печатните	печатен	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	22	amod	_	_
+22	преси	преса	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	19	nmod	_	SpaceAfter=No
+23	,	,	PUNCT	punct	_	24	punct	_	_
+24	лепило	лепило	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	7	conj	_	SpaceAfter=No
+25	.	.	PUNCT	punct	_	6	punct	_	_
+
+# sent_id = 15
+# text = Транспортирането ѝ не се осъществява от превозни средства, работещи с гориво.
+1	Транспортирането	транспортиране	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	5	nsubj:pass	_	_
+2	ѝ	ѝ	PRON	Psot--3--f	Person=3|Poss=Yes|PronType=Prs	1	det	_	_
+3	не	не	PART	Tn	Polarity=Neg	5	advmod	_	_
+4	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	5	expl	_	_
+5	осъществява	осъществявам-(се)	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+6	от	от	ADP	R	_	8	case	_	_
+7	превозни	превозен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	8	amod	_	_
+8	средства	средство	NOUN	Ncnpi	Definite=Ind|Gender=Neut|Number=Plur	5	iobj	_	SpaceAfter=No
+9	,	,	PUNCT	punct	_	10	punct	_	_
+10	работещи	работя	ADJ	Vpitcar-p-i	Aspect=Imp|Definite=Ind|Degree=Pos|Number=Plur|Tense=Pres|VerbForm=Part|Voice=Act	8	amod	_	_
+11	с	с	ADP	R	_	12	case	_	_
+12	гориво	гориво	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	10	obl	_	SpaceAfter=No
+13	.	.	PUNCT	punct	_	5	punct	_	_
+
+# sent_id = 16
+# text = От тази гледна точка електронните издания са по- екологични.
+1	От	от	ADP	R	_	4	case	_	_
+2	тази	този	DET	Pde-os-f	Case=Nom|Gender=Fem|Number=Sing|PronType=Dem	4	det	_	_
+3	гледна	гледен	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	4	amod	_	_
+4	точка	точка	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	9	obl	_	_
+5	електронните	електронен	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	6	amod	_	_
+6	издания	издание	NOUN	Ncnpi	Definite=Ind|Gender=Neut|Number=Plur	9	nsubj	_	_
+7	са	съм	AUX	Vxitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	9	cop	_	_
+8	по-	по-	ADV	Dm	Degree=Cmp	9	advmod	_	_
+9	екологични	екологичен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	0	root	_	SpaceAfter=No
+10	.	.	PUNCT	punct	_	9	punct	_	_
+
+# sent_id = 17
+# text = Електронните книги са и по-евтини от печатните им аналози, защото при тях е елиминиран рискът, свързан с реализирането на отпечатания тираж.
+1	Електронните	електронен	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	2	amod	_	_
+2	книги	книга	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	5	nsubj	_	_
+3	са	съм	AUX	Vxitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	5	cop	_	_
+4	и	и	CCONJ	Cp	_	5	cc	_	_
+5	по-евтини	евтин	ADJ	A-pi	Definite=Ind|Degree=Cmp|Number=Plur	0	root	_	_
+6	от	от	ADP	R	_	9	case	_	_
+7	печатните	печатен	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	9	amod	_	_
+8	им	техен	PRON	Pszt--3	Person=3|Poss=Yes|PronType=Prs	7	det	_	_
+9	аналози	аналог	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	5	obl	_	SpaceAfter=No
+10	,	,	PUNCT	punct	_	15	punct	_	_
+11	защото	защото	ADV	Prc	_	15	advmod	_	_
+12	при	при	ADP	R	_	13	case	_	_
+13	тях	аз	PRON	Ppelap3	Case=Acc|Number=Plur|Person=3|PronType=Prs	15	obl	_	_
+14	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	15	aux:pass	_	_
+15	елиминиран	елиминирам	VERB	Vpptcv--smi	Aspect=Perf|Definite=Ind|Gender=Masc|Number=Sing|VerbForm=Part|Voice=Pass	5	advcl	_	_
+16	рискът	риск	NOUN	Ncmsf	Definite=Def|Gender=Masc|Number=Sing	15	nsubj:pass	_	SpaceAfter=No
+17	,	,	PUNCT	punct	_	18	punct	_	_
+18	свързан	свържа	ADJ	Vpptcv--smi	Aspect=Perf|Definite=Ind|Gender=Masc|Number=Sing|VerbForm=Part|Voice=Pass	16	amod	_	_
+19	с	с	ADP	R	_	20	case	_	_
+20	реализирането	реализиране	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	18	obl	_	_
+21	на	на	ADP	R	_	23	case	_	_
+22	отпечатания	отпечатаня-(се)	ADJ	Vpptcv--smh	Aspect=Perf|Definite=Def|Degree=Pos|Gender=Masc|Number=Sing|VerbForm=Part|Voice=Pass	23	amod	_	_
+23	тираж	тираж	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	20	nmod	_	SpaceAfter=No
+24	.	.	PUNCT	punct	_	5	punct	_	SpaceAfter=No
+

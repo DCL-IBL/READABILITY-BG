@@ -1,0 +1,408 @@
+# newdoc id = 12klas_d33
+# grade = 12
+# level = 10
+# type = informational
+# source_set = supplementary
+# generator = UDPipe 2, https://lindat.mff.cuni.cz/services/udpipe
+# udpipe_model = bulgarian-btb-ud-2.17-251125
+# udpipe_model_licence = CC BY-NC-SA
+# newdoc
+# newpar
+# sent_id = 1
+# text = Кучетата имат остър слух и чувствително обоняние, поради което се използват в пасищното животновъдство, при ловуване, като домашни любимци, за защита и помощ на хората.
+1	Кучетата	куче	NOUN	Ncnpd	Definite=Def|Gender=Neut|Number=Plur	2	nsubj	_	_
+2	имат	имам	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+3	остър	остър	ADJ	Amsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	4	amod	_	_
+4	слух	слух	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	2	obj	_	_
+5	и	и	CCONJ	Cp	_	7	cc	_	_
+6	чувствително	чувствителен	ADJ	Ansi	Definite=Ind|Degree=Pos|Gender=Neut|Number=Sing	7	amod	_	_
+7	обоняние	обоняние	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	4	conj	_	SpaceAfter=No
+8	,	,	PUNCT	punct	_	12	punct	_	_
+9	поради	поради	ADP	R	_	10	case	_	_
+10	което	който	PRON	Pre-os-n	Case=Nom|Gender=Neut|Number=Sing|PronType=Rel	12	obl	_	_
+11	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	12	expl	_	_
+12	използват	използвам	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	2	advcl	_	_
+13	в	в	ADP	R	_	15	case	_	_
+14	пасищното	пасищен	ADJ	Ansd	Definite=Def|Degree=Pos|Gender=Neut|Number=Sing	15	amod	_	_
+15	животновъдство	животновъдство	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	12	iobj	_	SpaceAfter=No
+16	,	,	PUNCT	punct	_	18	punct	_	_
+17	при	при	ADP	R	_	18	case	_	_
+18	ловуване	ловуване	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	15	conj	_	SpaceAfter=No
+19	,	,	PUNCT	punct	_	22	punct	_	_
+20	като	като	ADP	R	_	22	case	_	_
+21	домашни	домашен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	22	amod	_	_
+22	любимци	любимец	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	15	conj	_	SpaceAfter=No
+23	,	,	PUNCT	punct	_	25	punct	_	_
+24	за	за	ADP	R	_	25	case	_	_
+25	защита	защита	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	15	conj	_	_
+26	и	и	CCONJ	Cp	_	27	cc	_	_
+27	помощ	помощ	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	25	conj	_	_
+28	на	на	ADP	R	_	29	case	_	_
+29	хората	хора	NOUN	Nc-ld	Definite=Def|Number=Ptan	25	nmod	_	SpaceAfter=No
+30	.	.	PUNCT	punct	_	2	punct	_	_
+
+# sent_id = 2
+# text = Кучетата, които се предлагат за водачи на незрящи хора, трябва да отговарят на редица изисквания.
+1	Кучетата	куче	NOUN	Ncnpd	Definite=Def|Gender=Neut|Number=Plur	12	nsubj	_	SpaceAfter=No
+2	,	,	PUNCT	punct	_	5	punct	_	_
+3	които	който	PRON	Pre-op	Case=Nom|Number=Plur|PronType=Rel	5	nsubj:pass	_	_
+4	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	5	expl	_	_
+5	предлагат	предлагам	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	1	acl:relcl	_	_
+6	за	за	ADP	R	_	7	case	_	_
+7	водачи	водач	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	5	iobj	_	_
+8	на	на	ADP	R	_	10	case	_	_
+9	незрящи	незрящ	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	10	amod	_	_
+10	хора	хора	NOUN	Nc-li	Definite=Ind|Number=Ptan	7	nmod	_	SpaceAfter=No
+11	,	,	PUNCT	punct	_	5	punct	_	_
+12	трябва	трябва	VERB	Vniif-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+13	да	да	AUX	Tx	_	14	aux	_	_
+14	отговарят	отговарям	VERB	Vpiif-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	12	ccomp	_	_
+15	на	на	ADP	R	_	16	case	_	_
+16	редица	редица	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	14	iobj	_	_
+17	изисквания	изискване	NOUN	Ncnpi	Definite=Ind|Gender=Neut|Number=Plur	16	nmod	_	SpaceAfter=No
+18	.	.	PUNCT	punct	_	12	punct	_	_
+
+# sent_id = 3
+# text = Подбират се здрави животни, за да могат да понасят значителното натоварване.
+1	Подбират	подбирам	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+2	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	1	expl	_	_
+3	здрави	здрав	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	4	amod	_	_
+4	животни	животно	NOUN	Ncnpi	Definite=Ind|Gender=Neut|Number=Plur	1	nsubj:pass	_	SpaceAfter=No
+5	,	,	PUNCT	punct	_	8	punct	_	_
+6	за	за	ADP	R	ExtPos=SCONJ	8	mark	_	_
+7	да	да	AUX	Tx	_	6	fixed	_	_
+8	могат	мога	VERB	Vpiif-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	1	advcl	_	_
+9	да	да	AUX	Tx	_	10	aux	_	_
+10	понасят	понася	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	8	xcomp	_	_
+11	значителното	значителен	ADJ	Ansd	Definite=Def|Degree=Pos|Gender=Neut|Number=Sing	12	amod	_	_
+12	натоварване	натоварване	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	10	obj	_	SpaceAfter=No
+13	.	.	PUNCT	punct	_	1	punct	_	_
+
+# sent_id = 4
+# text = Кучетата водачи трябва да бъдат с уравновесен характер, да не са чувствителни към шумовете от приближаващ влак и от форсиране на коли, да не са страхливи, да не проявяват силно любопитство.
+1	Кучетата	куче	NOUN	Ncnpd	Definite=Def|Gender=Neut|Number=Plur	8	nsubj	_	_
+2	водачи	водач	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	8	nsubj	_	_
+3	трябва	трябва	VERB	Vniif-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+4	да	да	AUX	Tx	_	8	aux	_	_
+5	бъдат	бъда	AUX	Vyptf-r3p	Aspect=Perf|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	8	cop	_	_
+6	с	с	ADP	R	_	8	case	_	_
+7	уравновесен	уравновесен	ADJ	Amsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	8	amod	_	_
+8	характер	характер	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	3	ccomp	_	SpaceAfter=No
+9	,	,	PUNCT	punct	_	13	punct	_	_
+10	да	да	AUX	Tx	_	13	aux	_	_
+11	не	не	PART	Tn	Polarity=Neg	13	advmod	_	_
+12	са	съм	AUX	Vxitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	13	cop	_	_
+13	чувствителни	чувствителен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	8	conj	_	_
+14	към	към	ADP	R	_	15	case	_	_
+15	шумовете	шум	NOUN	Ncmpd	Definite=Def|Gender=Masc|Number=Plur	13	obl	_	_
+16	от	от	ADP	R	_	18	case	_	_
+17	приближаващ	приближавам-(се)	ADJ	Vpitcar-smi	Aspect=Imp|Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing|Tense=Pres|VerbForm=Part|Voice=Act	18	amod	_	_
+18	влак	влак	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	15	nmod	_	_
+19	и	и	CCONJ	Cp	_	21	cc	_	_
+20	от	от	ADP	R	_	21	case	_	_
+21	форсиране	форсиране	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	18	conj	_	_
+22	на	на	ADP	R	_	23	case	_	_
+23	коли	кола	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	21	nmod	_	SpaceAfter=No
+24	,	,	PUNCT	punct	_	28	punct	_	_
+25	да	да	AUX	Tx	_	28	aux	_	_
+26	не	не	PART	Tn	Polarity=Neg	28	advmod	_	_
+27	са	съм	AUX	Vxitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	28	cop	_	_
+28	страхливи	страхлив	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	8	conj	_	SpaceAfter=No
+29	,	,	PUNCT	punct	_	32	punct	_	_
+30	да	да	AUX	Tx	_	32	aux	_	_
+31	не	не	PART	Tn	Polarity=Neg	32	advmod	_	_
+32	проявяват	проявявам-(се)	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	28	conj	_	_
+33	силно	силен	ADJ	Ansi	Definite=Ind|Degree=Pos|Gender=Neut|Number=Sing	34	amod	_	_
+34	любопитство	любопитство	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	32	obj	_	SpaceAfter=No
+35	.	.	PUNCT	punct	_	3	punct	_	SpacesAfter=\n
+
+# sent_id = 5
+# text = На базата на проучвания експертите се ориентират към породата Лабрадор ритрийвър.
+1	На	на	ADP	R	_	2	case	_	_
+2	базата	база	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	7	obl	_	_
+3	на	на	ADP	R	_	4	case	_	_
+4	проучвания	проучване	NOUN	Ncnpi	Definite=Ind|Gender=Neut|Number=Plur	2	nmod	_	_
+5	експертите	експерт	NOUN	Ncmpd	Definite=Def|Gender=Masc|Number=Plur	7	nsubj	_	_
+6	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	7	expl	_	_
+7	ориентират	ориентирам	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+8	към	към	ADP	R	_	9	case	_	_
+9	породата	порода	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	7	iobj	_	_
+10	Лабрадор	лабрадор	PROPN	Npmsi	Definite=Ind|Gender=Masc|Number=Sing	9	nmod	_	_
+11	ритрийвър	ритрийвър	PROPN	Hmsi	Definite=Ind|Gender=Masc|Number=Sing	10	flat	_	SpaceAfter=No
+12	.	.	PUNCT	punct	_	7	punct	_	_
+
+# sent_id = 6
+# text = Кучетата от тази порода са по-ниски от немската овчарка с 2-3 см, имат твърди и къси косми.
+1	Кучетата	куче	NOUN	Ncnpd	Definite=Def|Gender=Neut|Number=Plur	6	nsubj	_	_
+2	от	от	ADP	R	_	4	case	_	_
+3	тази	този	DET	Pde-os-f	Case=Nom|Gender=Fem|Number=Sing|PronType=Dem	4	det	_	_
+4	порода	порода	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	1	nmod	_	_
+5	са	съм	AUX	Vxitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	6	cop	_	_
+6	по-ниски	нисък	ADJ	A-pi	Definite=Ind|Degree=Cmp|Number=Plur	0	root	_	_
+7	от	от	ADP	R	_	9	case	_	_
+8	немската	немски	ADJ	Afsd	Definite=Def|Degree=Pos|Gender=Fem|Number=Sing	9	amod	_	_
+9	овчарка	овчарка	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	6	obl	_	_
+10	с	с	ADP	R	_	12	case	_	_
+11	2-3	2-3	NUM	Mc-pi	Definite=Ind|Number=Plur|NumType=Card	12	nummod	_	_
+12	см	сантиметър	NOUN	Ncmt	Gender=Masc|Number=Count	6	obl	_	SpaceAfter=No
+13	,	,	PUNCT	punct	_	14	punct	_	_
+14	имат	имам	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	6	conj	_	_
+15	твърди	твърд	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	18	amod	_	_
+16	и	и	CCONJ	Cp	_	17	cc	_	_
+17	къси	къс	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	15	conj	_	_
+18	косми	косма	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	14	obj	_	SpaceAfter=No
+19	.	.	PUNCT	punct	_	6	punct	_	_
+
+# sent_id = 7
+# text = Лабрадорът притежава добър и уравновесен характер, фигурата му не е така грациозна като тази на немската овчарка, но той е по-як, а и бързо се привързва към човека.
+1	Лабрадорът	лабрадор	NOUN	Ncmsf	Definite=Def|Gender=Masc|Number=Sing	2	nsubj	_	_
+2	притежава	притежавам	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+3	добър	добър	ADJ	Amsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	6	amod	_	_
+4	и	и	CCONJ	Cp	_	5	cc	_	_
+5	уравновесен	уравновесен	ADJ	Amsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	3	conj	_	_
+6	характер	характер	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	2	obj	_	SpaceAfter=No
+7	,	,	PUNCT	punct	_	13	punct	_	_
+8	фигурата	фигура	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	13	nsubj	_	_
+9	му	мой	PRON	Psot--3--m	Person=3|Poss=Yes|PronType=Prs	8	det	_	_
+10	не	не	PART	Tn	Polarity=Neg	13	advmod	_	_
+11	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	13	cop	_	_
+12	така	така	ADV	Pdm	PronType=Dem	13	advmod	_	_
+13	грациозна	грациозен	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	2	conj	_	_
+14	като	като	ADP	R	_	15	case	_	_
+15	тази	този	DET	Pde-os-f	Case=Nom|Gender=Fem|Number=Sing|PronType=Dem	13	obl	_	_
+16	на	на	ADP	R	_	18	case	_	_
+17	немската	немски	ADJ	Afsd	Definite=Def|Degree=Pos|Gender=Fem|Number=Sing	18	amod	_	_
+18	овчарка	овчарка	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	15	nmod	_	SpaceAfter=No
+19	,	,	PUNCT	punct	_	20	punct	_	_
+20	но	но	CCONJ	Cc	_	23	cc	_	_
+21	той	аз	PRON	Ppe-os3m	Case=Nom|Gender=Masc|Number=Sing|Person=3|PronType=Prs	23	nsubj	_	_
+22	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	23	cop	_	_
+23	по-як	як	ADJ	Amsi	Definite=Ind|Degree=Cmp|Gender=Masc|Number=Sing	2	conj	_	SpaceAfter=No
+24	,	,	PUNCT	punct	_	25	punct	_	_
+25	а	а	CCONJ	Cp	_	29	cc	_	_
+26	и	и	CCONJ	Cp	_	29	cc	_	_
+27	бързо	бързо	ADV	Dm	Degree=Pos	29	advmod	_	_
+28	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	29	expl	_	_
+29	привързва	привързвам	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	23	conj	_	_
+30	към	към	ADP	R	_	31	case	_	_
+31	човека	човек	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	29	iobj	_	SpaceAfter=No
+32	.	.	PUNCT	punct	_	2	punct	_	_
+
+# sent_id = 8
+# text = Той има силно изразена положителна мотивация за учене.
+1	Той	аз	PRON	Ppe-os3m	Case=Nom|Gender=Masc|Number=Sing|Person=3|PronType=Prs	2	nsubj	_	_
+2	има	имам	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+3	силно	силно	ADV	Dm	Degree=Pos	4	advmod	_	_
+4	изразена	изразя-(се)	ADJ	Vpptcv--sfi	Aspect=Perf|Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing|VerbForm=Part|Voice=Pass	6	amod	_	_
+5	положителна	положителен	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	6	amod	_	_
+6	мотивация	мотивация	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	2	obj	_	_
+7	за	за	ADP	R	_	8	case	_	_
+8	учене	учене	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	6	nmod	_	SpaceAfter=No
+9	.	.	PUNCT	punct	_	2	punct	_	_
+
+# sent_id = 9
+# text = Часовете, в които лабрадорът се обучава за водач на незрящ, са с около 30% по-малко от часовете, необходими за обучение на една немска овчарка.
+1	Часовете	час	NOUN	Ncmpd	Definite=Def|Gender=Masc|Number=Plur	17	nsubj	_	SpaceAfter=No
+2	,	,	PUNCT	punct	_	7	punct	_	_
+3	в	в	ADP	R	_	4	case	_	_
+4	които	който	PRON	Pre-op	Case=Nom|Number=Plur|PronType=Rel	7	obl	_	_
+5	лабрадорът	лабрадор	NOUN	Ncmsf	Definite=Def|Gender=Masc|Number=Sing	7	nsubj	_	_
+6	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	7	expl	_	_
+7	обучава	обучавам	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	1	acl:relcl	_	_
+8	за	за	ADP	R	_	9	case	_	_
+9	водач	водач	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	7	iobj	_	_
+10	на	на	ADP	R	_	11	case	_	_
+11	незрящ	незрящ	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	9	nmod	_	SpaceAfter=No
+12	,	,	PUNCT	punct	_	7	punct	_	_
+13	са	съм	AUX	Vxitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	17	cop	_	_
+14	с	с	ADP	R	_	17	case	_	_
+15	около	около	ADP	R	_	17	case	_	_
+16	30	тридесет	NUM	Mc-pi	Definite=Ind|Number=Plur|NumType=Card	17	nummod	_	SpaceAfter=No
+17	%	процент	NOUN	Ncmt	Gender=Masc|Number=Count	0	root	_	_
+18	по-малко	малко	ADV	Md-pi	Definite=Ind|Degree=Cmp|Number=Plur|NumType=Card	17	advmod	_	_
+19	от	от	ADP	R	_	20	case	_	_
+20	часовете	час	NOUN	Ncmpd	Definite=Def|Gender=Masc|Number=Plur	18	obl	_	SpaceAfter=No
+21	,	,	PUNCT	punct	_	22	punct	_	_
+22	необходими	необходим	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	20	amod	_	_
+23	за	за	ADP	R	_	24	case	_	_
+24	обучение	обучение	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	22	obl	_	_
+25	на	на	ADP	R	_	28	case	_	_
+26	една	един	DET	Pfe-os-fi	Definite=Ind|Gender=Fem|Number=Sing|PronType=Ind	28	det	_	_
+27	немска	немски	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	28	amod	_	_
+28	овчарка	овчарка	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	24	nmod	_	SpaceAfter=No
+29	.	.	PUNCT	punct	_	17	punct	_	_
+
+# sent_id = 10
+# text = Лабрадорът е добродушен, а при немската овчарка са необходими учебни занятия и за туширане на нейната агресивност.
+1	Лабрадорът	лабрадор	NOUN	Ncmsf	Definite=Def|Gender=Masc|Number=Sing	3	nsubj	_	_
+2	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	3	cop	_	_
+3	добродушен	добродушен	ADJ	Amsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	0	root	_	SpaceAfter=No
+4	,	,	PUNCT	punct	_	5	punct	_	_
+5	а	а	CCONJ	Cp	_	10	cc	_	_
+6	при	при	ADP	R	_	8	case	_	_
+7	немската	немски	ADJ	Afsd	Definite=Def|Degree=Pos|Gender=Fem|Number=Sing	8	amod	_	_
+8	овчарка	овчарка	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	10	obl	_	_
+9	са	съм	AUX	Vxitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	10	cop	_	_
+10	необходими	необходим	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	3	conj	_	_
+11	учебни	учебен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	12	amod	_	_
+12	занятия	занятие	NOUN	Ncnpi	Definite=Ind|Gender=Neut|Number=Plur	10	nsubj	_	_
+13	и	и	CCONJ	Cp	_	15	cc	_	_
+14	за	за	ADP	R	_	15	case	_	_
+15	туширане	туширане	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	12	conj	_	_
+16	на	на	ADP	R	_	18	case	_	_
+17	нейната	мой	DET	Psol-s3fdf	Definite=Def|Gender=Fem|Number=Sing|Person=3|Poss=Yes|PronType=Prs	18	det	_	_
+18	агресивност	агресивност	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	15	nmod	_	SpaceAfter=No
+19	.	.	PUNCT	punct	_	3	punct	_	SpacesAfter=\n
+
+# sent_id = 11
+# text = Обучението на кучетата водачи продължава няколко месеца.
+1	Обучението	обучение	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	5	nsubj	_	_
+2	на	на	ADP	R	_	4	case	_	_
+3	кучетата	куче	ADJ	Ncnpd	Definite=Def|Gender=Neut|Number=Plur	1	nmod	_	_
+4	водачи	водач	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	1	nmod	_	_
+5	продължава	продължавам	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+6	няколко	няколко	NUM	Pfq-----i	Definite=Ind|Number=Sing|NumType=Card	7	nummod	_	_
+7	месеца	месец	NOUN	Ncmt	Gender=Masc|Number=Count	5	obl	_	SpaceAfter=No
+8	.	.	PUNCT	punct	_	5	punct	_	_
+
+# sent_id = 12
+# text = Дресьорът трябва да е изключително търпелив и да е добре трениран пешеходец, защото всеки ден изминава заедно с кучето 40-50 км.
+1	Дресьорът	дресьор	NOUN	Ncmsf	Definite=Def|Gender=Masc|Number=Sing	6	nsubj	_	_
+2	трябва	трябва	VERB	Vniif-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+3	да	да	AUX	Tx	_	6	aux	_	_
+4	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	6	cop	_	_
+5	изключително	изключително	ADV	Dq	Degree=Pos	6	advmod	_	_
+6	търпелив	търпелив	ADJ	Amsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	2	ccomp	_	_
+7	и	и	CCONJ	Cp	_	12	cc	_	_
+8	да	да	AUX	Tx	_	11	aux	_	_
+9	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	12	cop	_	_
+10	добре	добре	ADV	Dm	Degree=Pos	11	advmod	_	_
+11	трениран	тренирам	ADJ	Vpptcv--smi	Aspect=Perf|Definite=Ind|Gender=Masc|Number=Sing|VerbForm=Part|Voice=Pass	6	conj	_	_
+12	пешеходец	пешеходец	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	6	conj	_	SpaceAfter=No
+13	,	,	PUNCT	punct	_	17	punct	_	_
+14	защото	защото	ADV	Prc	_	17	advmod	_	_
+15	всеки	всеки	DET	Pce-os-m	Case=Nom|Gender=Masc|Number=Sing|PronType=Tot	16	det	_	_
+16	ден	ден	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	17	obl	_	_
+17	изминава	изминавам	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	2	advcl	_	_
+18	заедно	заедно	ADV	Dm	Degree=Pos	17	advmod	_	_
+19	с	с	ADP	R	_	20	case	_	_
+20	кучето	куче	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	18	obl	_	_
+21	40-50	40-50	NUM	Mc-pi	Definite=Ind|Number=Plur|NumType=Card	22	nummod	_	_
+22	км	километър	NOUN	Ncmt	Gender=Masc|Number=Count	17	obj	_	SpaceAfter=No
+23	.	.	PUNCT	punct	_	2	punct	_	_
+
+# sent_id = 13
+# text = На врата на кучето по време на упражненията се поставя твърд повод.
+1	На	на	ADP	R	_	2	case	_	_
+2	врата	врата	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	10	iobj	_	_
+3	на	на	ADP	R	_	4	case	_	_
+4	кучето	куче	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	2	nmod	_	_
+5	по	по	ADP	R	ExtPos=ADP	6	case	_	_
+6	време	време	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	10	obl	_	_
+7	на	на	ADP	R	_	8	case	_	_
+8	упражненията	упражнение	NOUN	Ncnpd	Definite=Def|Gender=Neut|Number=Plur	6	nmod	_	_
+9	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	10	expl	_	_
+10	поставя	поставям-(се)	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+11	твърд	твърд	ADJ	Amsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	12	amod	_	_
+12	повод	повод	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	10	nsubj	_	SpaceAfter=No
+13	.	.	PUNCT	punct	_	10	punct	_	_
+
+# sent_id = 14
+# text = Това е специален нашийник с дъгообразна дръжка, приличаща на хамут.
+1	Това	този	PRON	Pde-os-n	Case=Nom|Gender=Neut|Number=Sing|PronType=Dem	4	nsubj	_	_
+2	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	4	cop	_	_
+3	специален	специален	ADJ	Amsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	4	amod	_	_
+4	нашийник	нашийник	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	0	root	_	_
+5	с	с	ADP	R	_	7	case	_	_
+6	дъгообразна	дъгообразен	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	7	amod	_	_
+7	дръжка	дръжка	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	4	nmod	_	SpaceAfter=No
+8	,	,	PUNCT	punct	_	9	punct	_	_
+9	приличаща	приличам	ADJ	Vpiicar-sfi	Aspect=Imp|Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing|Tense=Pres|VerbForm=Part|Voice=Act	7	amod	_	_
+10	на	на	ADP	R	_	11	case	_	_
+11	хамут	хамут	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	9	obl	_	SpaceAfter=No
+12	.	.	PUNCT	punct	_	4	punct	_	_
+
+# sent_id = 15
+# text = Чрез повода то свиква да различава времето, когато е на работа, от свободното време.
+1	Чрез	чрез	ADP	R	_	2	case	_	_
+2	повода	повода	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	4	obl	_	_
+3	то	аз	PRON	Ppe-os3n	Case=Nom|Gender=Neut|Number=Sing|Person=3|PronType=Prs	4	nsubj	_	_
+4	свиква	свиквам	VERB	Vpiif-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+5	да	да	AUX	Tx	_	6	aux	_	_
+6	различава	различавам-(се)	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	4	ccomp	_	_
+7	времето	време	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	6	obj	_	SpaceAfter=No
+8	,	,	PUNCT	punct	_	12	punct	_	_
+9	когато	когато	ADV	Prt	PronType=Rel	12	advmod	_	_
+10	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	12	cop	_	_
+11	на	на	ADP	R	_	12	case	_	_
+12	работа	работа	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	7	acl:relcl	_	SpaceAfter=No
+13	,	,	PUNCT	punct	_	12	punct	_	_
+14	от	от	ADP	R	_	16	case	_	_
+15	свободното	свободен	ADJ	Ansd	Definite=Def|Degree=Pos|Gender=Neut|Number=Sing	16	amod	_	_
+16	време	време	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	7	nmod	_	SpaceAfter=No
+17	.	.	PUNCT	punct	_	4	punct	_	_
+
+# sent_id = 16
+# text = Чрез повода обслужваният от кучето незрящ човек усеща движенията на животното.
+1	Чрез	чрез	ADP	R	_	2	case	_	_
+2	повода	повода	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	8	obl	_	_
+3	обслужваният	обслужвам	ADJ	Vpptcv--smf	Aspect=Perf|Definite=Def|Degree=Pos|Gender=Masc|Number=Sing|VerbForm=Part|Voice=Pass	7	amod	_	_
+4	от	от	ADP	R	_	5	case	_	_
+5	кучето	куче	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	3	obl	_	_
+6	незрящ	незрящ	ADJ	Amsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	7	amod	_	_
+7	човек	човек	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	8	nsubj	_	_
+8	усеща	усещам-(се)	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+9	движенията	движение	NOUN	Ncnpd	Definite=Def|Gender=Neut|Number=Plur	8	obj	_	_
+10	на	на	ADP	R	_	11	case	_	_
+11	животното	животно	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	9	nmod	_	SpaceAfter=No
+12	.	.	PUNCT	punct	_	8	punct	_	_
+
+# sent_id = 17
+# text = Добре обучените кучета реагират на около 40 словесни команди.
+1	Добре	добре	ADV	Dm	Degree=Pos	2	advmod	_	_
+2	обучените	обуча-(се)	ADJ	Vpptcv--p-d	Aspect=Perf|Definite=Def|Degree=Pos|Number=Plur|VerbForm=Part|Voice=Pass	3	amod	_	_
+3	кучета	куче	NOUN	Ncnpi	Definite=Ind|Gender=Neut|Number=Plur	4	nsubj	_	_
+4	реагират	реагирам	VERB	Vpiif-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+5	на	на	ADP	R	_	9	case	_	_
+6	около	около	ADP	R	_	9	case	_	_
+7	40	четиридесет	NUM	Mc-pi	Definite=Ind|Number=Plur|NumType=Card	9	nmod	_	_
+8	словесни	словесен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	9	amod	_	_
+9	команди	команд	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	4	iobj	_	SpaceAfter=No
+10	.	.	PUNCT	punct	_	4	punct	_	_
+
+# sent_id = 18
+# text = След завършване на обучението кучето се подлага на изпит.
+1	След	след	ADP	R	_	2	case	_	_
+2	завършване	завършване	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	7	obl	_	_
+3	на	на	ADP	R	_	4	case	_	_
+4	обучението	обучение	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	2	nmod	_	_
+5	кучето	куче	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	7	nsubj:pass	_	_
+6	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	7	expl	_	_
+7	подлага	подлагам	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+8	на	на	ADP	R	_	9	case	_	_
+9	изпит	изпит	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	7	iobj	_	SpaceAfter=No
+10	.	.	PUNCT	punct	_	7	punct	_	_
+
+# sent_id = 19
+# text = Дипломираното куче водач трябва да притежава следните реквизити: лична карта, ветеринарен паспорт, твърд повод и намордник.
+1	Дипломираното	дипломирам	ADJ	Vpptcv--snd	Aspect=Perf|Definite=Def|Degree=Pos|Gender=Neut|Number=Sing|VerbForm=Part|Voice=Pass	2	amod	_	_
+2	куче	куче	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	6	nsubj	_	_
+3	водач	водач	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	2	nmod	_	_
+4	трябва	трябва	VERB	Vniif-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+5	да	да	AUX	Tx	_	6	aux	_	_
+6	притежава	притежавам	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	4	ccomp	_	_
+7	следните	следен	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	8	amod	_	_
+8	реквизити	реквизит	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	6	obj	_	SpaceAfter=No
+9	:	:	PUNCT	punct	_	11	punct	_	_
+10	лична	личен	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	11	amod	_	_
+11	карта	карта	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	8	nmod	_	SpaceAfter=No
+12	,	,	PUNCT	punct	_	14	punct	_	_
+13	ветеринарен	ветеринарен	ADJ	Amsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	14	amod	_	_
+14	паспорт	паспорт	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	11	conj	_	SpaceAfter=No
+15	,	,	PUNCT	punct	_	17	punct	_	_
+16	твърд	твърд	ADJ	Amsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	17	amod	_	_
+17	повод	повод	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	11	conj	_	_
+18	и	и	CCONJ	Cp	_	19	cc	_	_
+19	намордник	намордник	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	11	conj	_	SpaceAfter=No
+20	.	.	PUNCT	punct	_	4	punct	_	SpaceAfter=No
+

@@ -1,0 +1,239 @@
+# newdoc id = 12klas_d15
+# grade = 12
+# level = 10
+# type = informational
+# source_set = supplementary
+# generator = UDPipe 2, https://lindat.mff.cuni.cz/services/udpipe
+# udpipe_model = bulgarian-btb-ud-2.17-251125
+# udpipe_model_licence = CC BY-NC-SA
+# newdoc
+# newpar
+# sent_id = 1
+# text = Чл. 39. (2)
+1	Чл.	чл.	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	0	root	_	_
+2	39.	39.	ADJ	Mofsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing|NumType=Ord	1	amod	_	_
+3	(	(	PUNCT	punct	_	4	punct	_	SpaceAfter=No
+4	2	втори	ADJ	Mofsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing|NumType=Ord	1	discourse	_	SpaceAfter=No
+5	)	)	PUNCT	punct	_	4	punct	_	_
+
+# sent_id = 2
+# text = Опазването, устойчивото ползване и възстановяването на почвата имат за цел: 1. предотвратяване на нейното увреждане; 2. трайно запазване на многофункционалната ѝ способност; 3. осигуряване на ефективна защита на здравето на човека; 4. съхраняване на качествата ѝ като среда за нормално развитие на почвените организми, растенията и животните; 5. осъществяване на превантивен контрол за предотвратяване на неблагоприятни изменения на почвата и прилагане на добри практики за земеползване.
+1	Опазването	опазване	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	9	nsubj	_	SpaceAfter=No
+2	,	,	PUNCT	punct	_	4	punct	_	_
+3	устойчивото	устойчив	ADJ	Ansd	Definite=Def|Degree=Pos|Gender=Neut|Number=Sing	4	amod	_	_
+4	ползване	ползване	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	1	conj	_	_
+5	и	и	CCONJ	Cp	_	6	cc	_	_
+6	възстановяването	възстановяване	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	1	conj	_	_
+7	на	на	ADP	R	_	8	case	_	_
+8	почвата	почва	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	6	nmod	_	_
+9	имат	имам	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+10	за	за	ADP	R	_	11	case	_	_
+11	цел	цел	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	9	iobj	_	SpaceAfter=No
+12	:	:	PUNCT	punct	_	15	punct	_	_
+13	1	първи	ADJ	Mcnsi	Definite=Ind|Degree=Pos|Gender=Neut|Number=Sing|NumType=Ord	15	amod	_	SpaceAfter=No
+14	.	.	PUNCT	punct	_	15	punct	_	_
+15	предотвратяване	предотвратяване	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	11	nmod	_	_
+16	на	на	ADP	R	_	18	case	_	_
+17	нейното	мой	DET	Psol-s3ndf	Definite=Def|Gender=Neut|Number=Sing|Person=3|Poss=Yes|PronType=Prs	18	det	_	_
+18	увреждане	увреждане	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	15	nmod	_	SpaceAfter=No
+19	;	;	PUNCT	punct	_	23	punct	_	_
+20	2	втори	ADJ	Monsi	Definite=Ind|Degree=Pos|Gender=Neut|Number=Sing|NumType=Ord	23	amod	_	SpaceAfter=No
+21	.	.	PUNCT	punct	_	23	punct	_	_
+22	трайно	траен	ADJ	Ansi	Definite=Ind|Degree=Pos|Gender=Neut|Number=Sing	23	amod	_	_
+23	запазване	запазване	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	15	conj	_	_
+24	на	на	ADP	R	_	27	case	_	_
+25	многофункционалната	многофункционален	ADJ	Afsd	Definite=Def|Degree=Pos|Gender=Fem|Number=Sing	27	amod	_	_
+26	ѝ	ѝ	PRON	Cp	Person=3|Poss=Yes|PronType=Prs	25	det	_	_
+27	способност	способност	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	23	nmod	_	SpaceAfter=No
+28	;	;	PUNCT	punct	_	29	punct	_	_
+29	3	трети	ADJ	Monsi	Definite=Ind|Degree=Pos|Gender=Neut|Number=Sing|NumType=Ord	23	amod	_	SpaceAfter=No
+30	.	.	PUNCT	punct	_	31	punct	_	_
+31	осигуряване	осигуряване	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	15	conj	_	_
+32	на	на	ADP	R	_	34	case	_	_
+33	ефективна	ефективен	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	34	amod	_	_
+34	защита	защита	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	31	nmod	_	_
+35	на	на	ADP	R	_	36	case	_	_
+36	здравето	здраве	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	34	nmod	_	_
+37	на	на	ADP	R	_	38	case	_	_
+38	човека	човек	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	36	nmod	_	SpaceAfter=No
+39	;	;	PUNCT	punct	_	29	punct	_	_
+40	4	четири	NUM	Mc-pi	Definite=Ind|Number=Plur|NumType=Card	42	conj	_	SpaceAfter=No
+41	.	.	PUNCT	punct	_	42	punct	_	_
+42	съхраняване	съхраняване	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	15	conj	_	_
+43	на	на	ADP	R	_	44	case	_	_
+44	качествата	качество	NOUN	Ncnpd	Definite=Def|Gender=Neut|Number=Plur	42	nmod	_	_
+45	ѝ	ѝ	CCONJ	Cp	_	47	cc	_	_
+46	като	като	ADP	R	_	47	case	_	_
+47	среда	среда	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	44	conj	_	_
+48	за	за	ADP	R	_	50	case	_	_
+49	нормално	нормален	ADJ	Ansi	Definite=Ind|Degree=Pos|Gender=Neut|Number=Sing	50	amod	_	_
+50	развитие	развитие	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	47	nmod	_	_
+51	на	на	ADP	R	_	53	case	_	_
+52	почвените	почвен	ADJ	Vpptcv--p-d	Aspect=Perf|Definite=Def|Degree=Pos|Number=Plur|VerbForm=Part|Voice=Pass	53	amod	_	_
+53	организми	организъм	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	50	nmod	_	SpaceAfter=No
+54	,	,	PUNCT	punct	_	55	punct	_	_
+55	растенията	растение	NOUN	Ncnpd	Definite=Def|Gender=Neut|Number=Plur	53	conj	_	_
+56	и	и	CCONJ	Cp	_	57	cc	_	_
+57	животните	животно	NOUN	Ncnpd	Definite=Def|Gender=Neut|Number=Plur	53	conj	_	SpaceAfter=No
+58	;	;	PUNCT	punct	_	61	punct	_	_
+59	5	5	NUM	Mc-pi	Definite=Ind|Number=Plur|NumType=Card	61	amod	_	SpaceAfter=No
+60	.	.	PUNCT	punct	_	61	punct	_	_
+61	осъществяване	осъществяване	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	42	conj	_	_
+62	на	на	ADP	R	_	64	case	_	_
+63	превантивен	превантивен	ADJ	Amsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	64	amod	_	_
+64	контрол	контрол	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	61	nmod	_	_
+65	за	за	ADP	R	_	66	case	_	_
+66	предотвратяване	предотвратяване	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	64	nmod	_	_
+67	на	на	ADP	R	_	69	case	_	_
+68	неблагоприятни	неблагоприятен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	69	amod	_	_
+69	изменения	изменение	NOUN	Ncnpi	Definite=Ind|Gender=Neut|Number=Plur	66	nmod	_	_
+70	на	на	ADP	R	_	71	case	_	_
+71	почвата	почва	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	69	nmod	_	_
+72	и	и	CCONJ	Cp	_	73	cc	_	_
+73	прилагане	прилагане	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	15	conj	_	_
+74	на	на	ADP	R	_	76	case	_	_
+75	добри	добър	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	76	amod	_	_
+76	практики	практика	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	73	nmod	_	_
+77	за	за	ADP	R	_	78	case	_	_
+78	земеползване	земеползване	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	76	nmod	_	SpaceAfter=No
+79	.	.	PUNCT	punct	_	9	punct	_	SpacesAfter=\n
+
+# sent_id = 3
+# text = Чл. 40.
+1	Чл.	чл.	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	0	root	_	_
+2	40	четиридесет	NUM	Mc-pi	Definite=Ind|Number=Plur|NumType=Card	1	nummod	_	SpaceAfter=No
+3	.	.	PUNCT	punct	_	1	punct	_	_
+
+# sent_id = 4
+# text = Юридическите и физическите лица, собственици и/или ползватели на поземлени имоти, са длъжни да не предизвикват вредни изменения върху почвата в собствените и в съседните поземлени имоти.
+1	Юридическите	юридически	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	4	amod	_	_
+2	и	и	CCONJ	Cp	_	3	cc	_	_
+3	физическите	физически	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	1	conj	_	_
+4	лица	лице	NOUN	Ncnpi	Definite=Ind|Gender=Neut|Number=Plur	14	nsubj	_	SpaceAfter=No
+5	,	,	PUNCT	punct	_	6	punct	_	_
+6	собственици	собственик	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	4	nmod	_	_
+7	и/или	и/или	CCONJ	Cp	_	8	cc	_	_
+8	ползватели	ползвател	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	6	conj	_	_
+9	на	на	ADP	R	_	11	case	_	_
+10	поземлени	поземлен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	11	amod	_	_
+11	имоти	имот	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	6	nmod	_	SpaceAfter=No
+12	,	,	PUNCT	punct	_	6	punct	_	_
+13	са	съм	AUX	Vxitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	14	cop	_	_
+14	длъжни	длъжен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	0	root	_	_
+15	да	да	AUX	Tx	_	17	aux	_	_
+16	не	не	PART	Tn	Polarity=Neg	17	advmod	_	_
+17	предизвикват	предизвиквам	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	14	csubj	_	_
+18	вредни	вреден	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	19	amod	_	_
+19	изменения	изменение	NOUN	Ncnpi	Definite=Ind|Gender=Neut|Number=Plur	17	obj	_	_
+20	върху	върху	ADP	R	_	21	case	_	_
+21	почвата	почва	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	19	nmod	_	_
+22	в	в	ADP	R	_	23	case	_	_
+23	собствените	собствен	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	21	nmod	_	_
+24	и	и	CCONJ	Cp	_	28	cc	_	_
+25	в	в	ADP	R	_	28	case	_	_
+26	съседните	съседен	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	28	amod	_	_
+27	поземлени	поземлен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	28	amod	_	_
+28	имоти	имот	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	23	conj	_	SpaceAfter=No
+29	.	.	PUNCT	punct	_	14	punct	_	SpacesAfter=\n
+
+# sent_id = 5
+# text = Чл. 41.
+1	Чл.	чл.	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	0	root	_	_
+2	41	41	ADJ	Mc-pi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing|NumType=Ord	1	amod	_	SpaceAfter=No
+3	.	.	PUNCT	punct	_	1	punct	_	_
+
+# sent_id = 6
+# text = Собствениците и ползвателите на поземлени имоти са длъжни да вземат мерки за предотвратяване на вредни изменения, застрашаващи почвата.
+1	Собствениците	собственик	NOUN	Ncmpd	Definite=Def|Gender=Masc|Number=Plur	8	nsubj	_	_
+2	и	и	CCONJ	Cp	_	3	cc	_	_
+3	ползвателите	ползвател	NOUN	Ncmpd	Definite=Def|Gender=Masc|Number=Plur	1	conj	_	_
+4	на	на	ADP	R	_	6	case	_	_
+5	поземлени	поземлен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	6	amod	_	_
+6	имоти	имот	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	1	nmod	_	_
+7	са	съм	AUX	Vxitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	8	cop	_	_
+8	длъжни	длъжен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	0	root	_	_
+9	да	да	AUX	Tx	_	10	aux	_	_
+10	вземат	взема	VERB	Vpptf-r3p	Aspect=Perf|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	8	csubj	_	_
+11	мерки	мярка	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	10	obj	_	_
+12	за	за	ADP	R	_	13	case	_	_
+13	предотвратяване	предотвратяване	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	11	nmod	_	_
+14	на	на	ADP	R	_	16	case	_	_
+15	вредни	вреден	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	16	amod	_	_
+16	изменения	изменение	NOUN	Ncnpi	Definite=Ind|Gender=Neut|Number=Plur	13	nmod	_	SpaceAfter=No
+17	,	,	PUNCT	punct	_	18	punct	_	_
+18	застрашаващи	застрашавам	ADJ	Vpitcar-p-i	Aspect=Imp|Definite=Ind|Degree=Pos|Number=Plur|Tense=Pres|VerbForm=Part|Voice=Act	16	amod	_	_
+19	почвата	почва	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	16	nmod	_	SpaceAfter=No
+20	.	.	PUNCT	punct	_	8	punct	_	SpacesAfter=\n
+
+# sent_id = 7
+# text = Чл. 42. (1)
+1	Чл.	чл.	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	0	root	_	_
+2	42.	42.	ADJ	Mofsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing|NumType=Ord	1	amod	_	_
+3	(	(	PUNCT	punct	_	4	punct	_	SpaceAfter=No
+4	1	първи	ADJ	Mofsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing|NumType=Ord	1	amod	_	SpaceAfter=No
+5	)	)	PUNCT	punct	_	4	punct	_	_
+
+# sent_id = 8
+# text = Който причини вредни изменения на почвата, е длъжен да възстанови за своя сметка състоянието ѝ, предхождащо увреждането. (2)
+1	Който	който	PRON	Pre-os-m	Case=Nom|Gender=Masc|Number=Sing|PronType=Rel	2	nsubj	_	_
+2	причини	причиня	VERB	Vpptf-r3s	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	9	advcl	_	_
+3	вредни	вреден	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	4	amod	_	_
+4	изменения	изменение	NOUN	Ncnpi	Definite=Ind|Gender=Neut|Number=Plur	2	obj	_	_
+5	на	на	ADP	R	_	6	case	_	_
+6	почвата	почва	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	4	nmod	_	SpaceAfter=No
+7	,	,	PUNCT	punct	_	2	punct	_	_
+8	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	9	cop	_	_
+9	длъжен	длъжен	ADJ	Amsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	0	root	_	_
+10	да	да	AUX	Tx	_	11	aux	_	_
+11	възстанови	възстановя-(се)	VERB	Vpptf-r3s	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	9	ccomp	_	_
+12	за	за	ADP	R	_	14	case	_	_
+13	своя	свой	DET	Psxlos-fi	Definite=Ind|Gender=Fem|Number=Sing|Poss=Yes|PronType=Prs|Reflex=Yes	14	det	_	_
+14	сметка	сметка	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	11	obl	_	_
+15	състоянието	състояние	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	11	obj	_	_
+16	ѝ	вой	PRON	Psot--3--f	Person=3|Poss=Yes|PronType=Prs	15	det	_	SpaceAfter=No
+17	,	,	PUNCT	punct	_	18	punct	_	_
+18	предхождащо	предхождам	ADJ	Vpitcar-sni	Aspect=Imp|Definite=Ind|Degree=Pos|Gender=Neut|Number=Sing|Tense=Pres|VerbForm=Part|Voice=Act	15	amod	_	_
+19	увреждането	увреждане	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	18	obj	_	SpaceAfter=No
+20	.	.	PUNCT	punct	_	22	punct	_	_
+21	(	(	PUNCT	punct	_	22	punct	_	SpaceAfter=No
+22	2	два	NUM	Mc-pi	Definite=Ind|Number=Plur|NumType=Card	15	appos	_	SpaceAfter=No
+23	)	)	PUNCT	punct	_	22	punct	_	_
+
+# sent_id = 9
+# text = Собствениците и ползвателите на подземни и надземни мрежи и съоръжения на техническата инфраструктура са длъжни да ги поддържат в техническа изправност и да не допускат замърсяване или друго вредно изменение на почвата около тях.
+1	Собствениците	собственик	NOUN	Ncmpd	Definite=Def|Gender=Masc|Number=Plur	15	nsubj	_	_
+2	и	и	CCONJ	Cp	_	3	cc	_	_
+3	ползвателите	ползвател	NOUN	Ncmpd	Definite=Def|Gender=Masc|Number=Plur	1	conj	_	_
+4	на	на	ADP	R	_	8	case	_	_
+5	подземни	подземен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	8	amod	_	_
+6	и	и	CCONJ	Cp	_	7	cc	_	_
+7	надземни	надземен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	5	conj	_	_
+8	мрежи	мрежа	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	1	nmod	_	_
+9	и	и	CCONJ	Cp	_	10	cc	_	_
+10	съоръжения	съоръжение	NOUN	Ncnpi	Definite=Ind|Gender=Neut|Number=Plur	8	conj	_	_
+11	на	на	ADP	R	_	13	case	_	_
+12	техническата	технически	ADJ	Afsd	Definite=Def|Degree=Pos|Gender=Fem|Number=Sing	13	amod	_	_
+13	инфраструктура	инфраструктура	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	8	nmod	_	_
+14	са	съм	AUX	Vxitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	15	cop	_	_
+15	длъжни	длъжен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	0	root	_	_
+16	да	да	AUX	Tx	_	18	aux	_	_
+17	ги	аз	PRON	Ppetap3	Case=Acc|Number=Plur|Person=3|PronType=Prs	18	obj	_	_
+18	поддържат	поддържам	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	15	csubj	_	_
+19	в	в	ADP	R	_	21	case	_	_
+20	техническа	технически	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	21	amod	_	_
+21	изправност	изправност	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	18	obl	_	_
+22	и	и	CCONJ	Cp	_	25	cc	_	_
+23	да	да	AUX	Tx	_	25	aux	_	_
+24	не	не	PART	Tn	Polarity=Neg	25	advmod	_	_
+25	допускат	допускам	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	18	conj	_	_
+26	замърсяване	замърсяване	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	25	obj	_	_
+27	или	или	CCONJ	Cp	_	30	cc	_	_
+28	друго	друг	ADJ	Ansi	Definite=Ind|Degree=Pos|Gender=Neut|Number=Sing	30	amod	_	_
+29	вредно	вреден	ADJ	Ansi	Definite=Ind|Degree=Pos|Gender=Neut|Number=Sing	30	amod	_	_
+30	изменение	изменение	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	26	conj	_	_
+31	на	на	ADP	R	_	32	case	_	_
+32	почвата	почва	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	26	nmod	_	_
+33	около	около	ADP	R	_	34	case	_	_
+34	тях	аз	PRON	Ppelap3	Case=Acc|Number=Plur|Person=3|PronType=Prs	32	nmod	_	SpaceAfter=No
+35	.	.	PUNCT	punct	_	15	punct	_	SpaceAfter=No
+

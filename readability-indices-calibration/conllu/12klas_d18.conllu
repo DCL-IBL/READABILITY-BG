@@ -1,0 +1,407 @@
+# newdoc id = 12klas_d18
+# grade = 12
+# level = 10
+# type = informational
+# source_set = supplementary
+# generator = UDPipe 2, https://lindat.mff.cuni.cz/services/udpipe
+# udpipe_model = bulgarian-btb-ud-2.17-251125
+# udpipe_model_licence = CC BY-NC-SA
+# newdoc
+# newpar
+# sent_id = 1
+# text = Понеже млякото е нетраен продукт, отдавна хората са открили начини да го преработват в други продукти, които са далеч по-устойчиви и трайни.
+1	Понеже	понеже	SCONJ	Cs	_	5	mark	_	_
+2	млякото	мляко	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	5	nsubj	_	_
+3	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	5	cop	_	_
+4	нетраен	нетраен	ADJ	Amsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	5	amod	_	_
+5	продукт	продукт	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	10	advcl	_	SpaceAfter=No
+6	,	,	PUNCT	punct	_	5	punct	_	_
+7	отдавна	отдавна	ADV	Dt	Degree=Pos	10	advmod	_	_
+8	хората	хора	NOUN	Nc-ld	Definite=Def|Number=Ptan	10	nsubj	_	_
+9	са	съм	AUX	Vxitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	10	aux	_	_
+10	открили	открия-(се)	VERB	Vpptcao-p-i	Aspect=Perf|Definite=Ind|Number=Plur|Tense=Past|VerbForm=Part|Voice=Act	0	root	_	_
+11	начини	начин	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	10	obj	_	_
+12	да	да	AUX	Tx	_	14	aux	_	_
+13	го	аз	PRON	Ppetas3n	Case=Acc|Gender=Neut|Number=Sing|Person=3|PronType=Prs	14	obj	_	_
+14	преработват	преработвам-(се)	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	11	acl	_	_
+15	в	в	ADP	R	_	17	case	_	_
+16	други	друг	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	17	amod	_	_
+17	продукти	продукт	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	14	iobj	_	SpaceAfter=No
+18	,	,	PUNCT	punct	_	22	punct	_	_
+19	които	който	PRON	Pre-op	Case=Nom|Number=Plur|PronType=Rel	22	nsubj	_	_
+20	са	съм	AUX	Vxitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	22	cop	_	_
+21	далеч	далеч	ADV	Dq	Degree=Pos	22	advmod	_	_
+22	по-устойчиви	устойчив	ADJ	A-pi	Definite=Ind|Degree=Cmp|Number=Plur	17	acl:relcl	_	_
+23	и	и	CCONJ	Cp	_	24	cc	_	_
+24	трайни	траен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	22	conj	_	SpaceAfter=No
+25	.	.	PUNCT	punct	_	10	punct	_	_
+
+# sent_id = 2
+# text = Използването на различни видове бактерии е ключът към разнообразието на тези храни.
+1	Използването	използване	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	7	nsubj	_	_
+2	на	на	ADP	R	_	4	case	_	_
+3	различни	различен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	4	amod	_	_
+4	видове	вид	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	1	nmod	_	_
+5	бактерии	бактерия	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	4	nmod	_	_
+6	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	7	cop	_	_
+7	ключът	ключ	NOUN	Ncmsf	Definite=Def|Gender=Masc|Number=Sing	0	root	_	_
+8	към	към	ADP	R	_	9	case	_	_
+9	разнообразието	разнообразие	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	7	nmod	_	_
+10	на	на	ADP	R	_	12	case	_	_
+11	тези	този	DET	Pde-op	Number=Plur|PronType=Dem	12	det	_	_
+12	храни	храна	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	9	nmod	_	SpaceAfter=No
+13	.	.	PUNCT	punct	_	7	punct	_	_
+
+# sent_id = 3
+# text = Млечните продукти включват в себе си млечни напитки, меки и твърди сирена, кисело мляко и др.
+1	Млечните	млечен	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	2	amod	_	_
+2	продукти	продукт	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	3	nsubj	_	_
+3	включват	включвам-(се)	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+4	в	в	ADP	R	_	5	case	_	_
+5	себе	себе	PRON	Ppxla	Case=Acc|ExtPos=PRON|PronType=Prs|Reflex=Yes	3	iobj	_	_
+6	си	си	PART	T	_	5	fixed	_	_
+7	млечни	млечен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	8	amod	_	_
+8	напитки	напитка	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	3	obj	_	SpaceAfter=No
+9	,	,	PUNCT	punct	_	13	punct	_	_
+10	меки	мек	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	13	amod	_	_
+11	и	и	CCONJ	Cp	_	12	cc	_	_
+12	твърди	твърд	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	10	conj	_	_
+13	сирена	сирена	NOUN	Ncnpi	Definite=Ind|Gender=Neut|Number=Plur	8	conj	_	SpaceAfter=No
+14	,	,	PUNCT	punct	_	16	punct	_	_
+15	кисело	кисел	ADJ	Ansi	Definite=Ind|Degree=Pos|Gender=Neut|Number=Sing	16	amod	_	_
+16	мляко	мляко	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	8	conj	_	_
+17	и	и	CCONJ	Cp	_	18	cc	_	_
+18	др.	друг	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	8	conj	_	SpacesAfter=\n
+
+# sent_id = 4
+# text = Изходният продукт за повечето от млечните продукти е краве, биволско, козе или овче мляко.
+1	Изходният	изходен	ADJ	Amsf	Definite=Def|Degree=Pos|Gender=Masc|Number=Sing	2	amod	_	_
+2	продукт	продукт	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	9	nsubj	_	_
+3	за	за	ADP	R	_	4	case	_	_
+4	повечето	повече	ADV	Md-pd	Definite=Def|Degree=Pos|Number=Plur|NumType=Card	2	nmod	_	_
+5	от	от	ADP	R	_	7	case	_	_
+6	млечните	млечен	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	7	amod	_	_
+7	продукти	продукт	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	4	obl	_	_
+8	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	9	cop	_	_
+9	краве	краве	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	0	root	_	SpaceAfter=No
+10	,	,	PUNCT	punct	_	11	punct	_	_
+11	биволско	биволски	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	9	conj	_	SpaceAfter=No
+12	,	,	PUNCT	punct	_	13	punct	_	_
+13	козе	козе	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	9	conj	_	_
+14	или	или	CCONJ	Cp	_	16	cc	_	_
+15	овче	овен	ADJ	Ansi	Definite=Ind|Degree=Pos|Gender=Neut|Number=Sing	16	amod	_	_
+16	мляко	мляко	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	9	conj	_	SpaceAfter=No
+17	.	.	PUNCT	punct	_	9	punct	_	_
+
+# sent_id = 5
+# text = Някои от тях се получават от пълномаслено, а други – от обезмаслено мляко.
+1	Някои	някой	DET	Pfe-op	Case=Nom|Number=Plur|PronType=Ind	5	nsubj:pass	_	_
+2	от	от	ADP	R	_	3	case	_	_
+3	тях	аз	PRON	Ppelap3	Case=Acc|Number=Plur|Person=3|PronType=Prs	1	nmod	_	_
+4	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	5	expl	_	_
+5	получават	получавам	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+6	от	от	ADP	R	_	7	case	_	_
+7	пълномаслено	пълномаслен	ADV	Dm	Degree=Pos	5	iobj	_	SpaceAfter=No
+8	,	,	PUNCT	punct	_	9	punct	_	_
+9	а	а	CCONJ	Cp	_	11	cc	_	_
+10	други	друг	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	11	amod	_	_
+11	–	–	NOUN	Ncnpi	Definite=Ind|Gender=Neut|Number=Plur	5	nsubj:pass	_	_
+12	от	от	ADP	R	_	14	case	_	_
+13	обезмаслено	обезмаслен	ADJ	Vpptcv--sni	Aspect=Perf|Definite=Ind|Gender=Neut|Number=Sing|VerbForm=Part|Voice=Pass	14	amod	_	_
+14	мляко	мляко	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	11	nmod	_	SpaceAfter=No
+15	.	.	PUNCT	punct	_	5	punct	_	SpacesAfter=\n
+
+# sent_id = 6
+# text = Млечните продукти през последните години се превърнаха в ябълката на раздора сред учените.
+1	Млечните	млечен	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	2	amod	_	_
+2	продукти	продукт	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	7	nsubj	_	_
+3	през	през	ADP	R	_	5	case	_	_
+4	последните	последен	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	5	amod	_	_
+5	години	година	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	7	obl	_	_
+6	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	7	expl	_	_
+7	превърнаха	превърна-(се)	VERB	Vpptf-o3p	Aspect=Perf|Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	0	root	_	_
+8	в	в	ADP	R	_	9	case	_	_
+9	ябълката	ябълка	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	7	iobj	_	_
+10	на	на	ADP	R	_	11	case	_	_
+11	раздора	раздор	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	9	nmod	_	_
+12	сред	сред	ADP	R	_	13	case	_	_
+13	учените	уча-(се)	NOUN	Ncmpd	Definite=Def|Gender=Masc|Number=Plur	11	nmod	_	SpaceAfter=No
+14	.	.	PUNCT	punct	_	7	punct	_	_
+
+# sent_id = 7
+# text = Мненията се поляризират, като от едната страна стоят защитниците, а от другата – противниците на тези храни.
+1	Мненията	мнение	NOUN	Ncnpd	Definite=Def|Gender=Neut|Number=Plur	3	nsubj:pass	_	_
+2	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	3	expl	_	_
+3	поляризират	поляризирам	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	SpaceAfter=No
+4	,	,	PUNCT	punct	_	9	punct	_	_
+5	като	като	SCONJ	Cs	_	9	mark	_	_
+6	от	от	ADP	R	_	8	case	_	_
+7	едната	един	DET	Pfe-os-fd	Case=Nom|Definite=Def|Gender=Fem|Number=Sing|PronType=Ind	8	det	_	_
+8	страна	страна	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	9	obl	_	_
+9	стоят	стоя	VERB	Vpiif-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	3	advcl	_	_
+10	защитниците	защитник	NOUN	Ncmpd	Definite=Def|Gender=Masc|Number=Plur	9	nsubj	_	SpaceAfter=No
+11	,	,	PUNCT	punct	_	12	punct	_	_
+12	а	а	CCONJ	Cp	_	14	cc	_	_
+13	от	от	ADP	R	_	14	case	_	_
+14	другата	друг	ADJ	Afsd	Definite=Def|Degree=Pos|Gender=Fem|Number=Sing	16	amod	_	_
+15	–	–	PRON	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	14	det	_	_
+16	противниците	противник	NOUN	Ncmpd	Definite=Def|Gender=Masc|Number=Plur	9	nsubj	_	_
+17	на	на	ADP	R	_	19	case	_	_
+18	тези	този	DET	Pde-op	Number=Plur|PronType=Dem	19	det	_	_
+19	храни	храна	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	16	nmod	_	SpaceAfter=No
+20	.	.	PUNCT	punct	_	3	punct	_	SpacesAfter=\n
+
+# sent_id = 8
+# text = Млечните продукти са полезни за човешкото здраве, защото са източник на голям брой живи млечнокисели бактерии.
+1	Млечните	млечен	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	2	amod	_	_
+2	продукти	продукт	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	4	nsubj	_	_
+3	са	съм	AUX	Vxitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	4	cop	_	_
+4	полезни	полезен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	0	root	_	_
+5	за	за	ADP	R	_	7	case	_	_
+6	човешкото	човешки	ADJ	Ansd	Definite=Def|Degree=Pos|Gender=Neut|Number=Sing	7	amod	_	_
+7	здраве	здраве	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	4	obl	_	SpaceAfter=No
+8	,	,	PUNCT	punct	_	11	punct	_	_
+9	защото	защото	ADV	Prc	_	11	advmod	_	_
+10	са	съм	AUX	Vxitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	11	cop	_	_
+11	източник	източник	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	4	advcl	_	_
+12	на	на	ADP	R	_	14	case	_	_
+13	голям	голям	ADJ	Amsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	14	amod	_	_
+14	брой	брой	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	11	nmod	_	_
+15	живи	жив	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	17	amod	_	_
+16	млечнокисели	млечнокисел	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	17	amod	_	_
+17	бактерии	бактерия	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	14	nmod	_	SpaceAfter=No
+18	.	.	PUNCT	punct	_	4	punct	_	_
+
+# sent_id = 9
+# text = Тези малки наши приятели са с ярко изразена антимикробна активност, защото потискат размножаването на вредните микроби в храната и в червата.
+1	Тези	този	DET	Pde-op	Number=Plur|PronType=Dem	4	det	_	_
+2	малки	малък	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	4	amod	_	_
+3	наши	наш	DET	Pszl-p1-i	Definite=Ind|Number=Plur|Person=1|Poss=Yes|PronType=Prs	4	det	_	_
+4	приятели	приятел	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	10	nsubj	_	_
+5	са	съм	AUX	Vxitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	10	cop	_	_
+6	с	с	ADP	R	_	10	case	_	_
+7	ярко	ярко	ADV	Dm	Degree=Pos	8	advmod	_	_
+8	изразена	изразя-(се)	ADJ	Vpptcv--sfi	Aspect=Perf|Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing|VerbForm=Part|Voice=Pass	10	amod	_	_
+9	антимикробна	антимикробен	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	10	amod	_	_
+10	активност	активност	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	0	root	_	SpaceAfter=No
+11	,	,	PUNCT	punct	_	13	punct	_	_
+12	защото	защото	ADV	Prc	_	13	advmod	_	_
+13	потискат	потискам	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	10	advcl	_	_
+14	размножаването	размножаване	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	13	obj	_	_
+15	на	на	ADP	R	_	17	case	_	_
+16	вредните	вреден	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	17	amod	_	_
+17	микроби	микроб	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	14	nmod	_	_
+18	в	в	ADP	R	_	19	case	_	_
+19	храната	храна	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	17	nmod	_	_
+20	и	и	CCONJ	Cp	_	22	cc	_	_
+21	в	в	ADP	R	_	22	case	_	_
+22	червата	черва	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	19	conj	_	SpaceAfter=No
+23	.	.	PUNCT	punct	_	10	punct	_	_
+
+# sent_id = 10
+# text = Важни са също така за доброто храносмилане, оказват благотворно влияние върху имунната система, намаляват риска от атеросклероза, защото понижават нивата на холестерола в кръвта.
+1	Важни	важен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	0	root	_	_
+2	са	съм	AUX	Vxitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	1	cop	_	_
+3	също	също	ADV	Dm	Degree=Pos	1	advmod	_	_
+4	така	така	ADV	Pdm	PronType=Dem	1	advmod	_	_
+5	за	за	ADP	R	_	7	case	_	_
+6	доброто	добър	ADJ	Ansd	Definite=Def|Degree=Pos|Gender=Neut|Number=Sing	7	amod	_	_
+7	храносмилане	храносмилане	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	1	obl	_	SpaceAfter=No
+8	,	,	PUNCT	punct	_	9	punct	_	_
+9	оказват	оказвам-(се)	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	1	conj	_	_
+10	благотворно	благотворен	ADJ	Ansi	Definite=Ind|Degree=Pos|Gender=Neut|Number=Sing	11	amod	_	_
+11	влияние	влияние	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	9	obj	_	_
+12	върху	върху	ADP	R	_	14	case	_	_
+13	имунната	имунен	ADJ	Afsd	Definite=Def|Degree=Pos|Gender=Fem|Number=Sing	14	amod	_	_
+14	система	система	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	11	nmod	_	SpaceAfter=No
+15	,	,	PUNCT	punct	_	16	punct	_	_
+16	намаляват	намалявам	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	1	conj	_	_
+17	риска	риск	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	16	obj	_	_
+18	от	от	ADP	R	_	19	case	_	_
+19	атеросклероза	атеросклероза	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	17	nmod	_	SpaceAfter=No
+20	,	,	PUNCT	punct	_	22	punct	_	_
+21	защото	защото	ADV	Prc	_	22	advmod	_	_
+22	понижават	понижавам-(се)	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	16	advcl	_	_
+23	нивата	нива	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	22	obj	_	_
+24	на	на	ADP	R	_	25	case	_	_
+25	холестерола	холестерол	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	23	nmod	_	_
+26	в	в	ADP	R	_	27	case	_	_
+27	кръвта	кръв	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	23	nmod	_	SpaceAfter=No
+28	.	.	PUNCT	punct	_	1	punct	_	_
+
+# sent_id = 11
+# text = В млечните продукти се съдържа калций, който е от жизненоважно значение за костите и за зъбите, а недостатъчният прием на мляко и млечни продукти може да увеличи риска от остеопороза.
+1	В	в	ADP	R	_	3	case	_	_
+2	млечните	млечен	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	3	amod	_	_
+3	продукти	продукт	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	5	obl	_	_
+4	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	5	expl	_	_
+5	съдържа	съдържам-(се)	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+6	калций	калций	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	5	nsubj:pass	_	SpaceAfter=No
+7	,	,	PUNCT	punct	_	12	punct	_	_
+8	който	който	PRON	Pre-os-m	Case=Nom|Gender=Masc|Number=Sing|PronType=Rel	12	nsubj	_	_
+9	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	12	cop	_	_
+10	от	от	ADP	R	_	12	case	_	_
+11	жизненоважно	жизненоважен	ADJ	Ansi	Definite=Ind|Degree=Pos|Gender=Neut|Number=Sing	12	amod	_	_
+12	значение	значение	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	6	acl:relcl	_	_
+13	за	за	ADP	R	_	14	case	_	_
+14	костите	кост	NOUN	Ncfpd	Definite=Def|Gender=Fem|Number=Plur	12	nmod	_	_
+15	и	и	CCONJ	Cp	_	17	cc	_	_
+16	за	за	ADP	R	_	17	case	_	_
+17	зъбите	зъб	NOUN	Ncmpd	Definite=Def|Gender=Masc|Number=Plur	14	conj	_	SpaceAfter=No
+18	,	,	PUNCT	punct	_	19	punct	_	_
+19	а	а	CCONJ	Cp	_	27	cc	_	_
+20	недостатъчният	недостатъчен	ADJ	Amsf	Definite=Def|Degree=Pos|Gender=Masc|Number=Sing	21	amod	_	_
+21	прием	прием	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	27	nsubj	_	_
+22	на	на	ADP	R	_	23	case	_	_
+23	мляко	мляко	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	21	nmod	_	_
+24	и	и	CCONJ	Cp	_	26	cc	_	_
+25	млечни	млечен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	26	amod	_	_
+26	продукти	продукт	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	23	conj	_	_
+27	може	мога	VERB	Vpiif-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	5	conj	_	_
+28	да	да	AUX	Tx	_	29	aux	_	_
+29	увеличи	увелича-(се)	VERB	Vpptf-r3s	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	27	xcomp	_	_
+30	риска	риск	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	29	obj	_	_
+31	от	от	ADP	R	_	32	case	_	_
+32	остеопороза	остеопороз	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	30	nmod	_	SpaceAfter=No
+33	.	.	PUNCT	punct	_	5	punct	_	_
+
+# sent_id = 12
+# text = Редовната консумация на млечни продукти ни гарантира достатъчен прием на калций, белтък и фосфор.
+1	Редовната	редовен	ADJ	Afsd	Definite=Def|Degree=Pos|Gender=Fem|Number=Sing	2	amod	_	_
+2	консумация	консумация	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	7	nsubj	_	_
+3	на	на	ADP	R	_	5	case	_	_
+4	млечни	млечен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	5	amod	_	_
+5	продукти	продукт	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	2	nmod	_	_
+6	ни	аз	PRON	Ppetdp1	Case=Dat|Number=Plur|Person=1|PronType=Prs	7	iobj	_	_
+7	гарантира	гарантирам	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+8	достатъчен	достатъчен	ADJ	Amsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	9	amod	_	_
+9	прием	прием	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	7	obj	_	_
+10	на	на	ADP	R	_	11	case	_	_
+11	калций	калций	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	9	nmod	_	SpaceAfter=No
+12	,	,	PUNCT	punct	_	13	punct	_	_
+13	белтък	белтък	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	11	conj	_	_
+14	и	и	CCONJ	Cp	_	15	cc	_	_
+15	фосфор	фосфор	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	11	conj	_	SpaceAfter=No
+16	.	.	PUNCT	punct	_	7	punct	_	SpacesAfter=\n
+
+# sent_id = 13
+# text = В същото време уважавани специалисти по хранене наричат млякото бялата отрова.
+1	В	в	ADP	R	_	3	case	_	_
+2	същото	същ	ADJ	Ansd	Definite=Def|Degree=Pos|Gender=Neut|Number=Sing	3	amod	_	_
+3	време	време	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	8	obl	_	_
+4	уважавани	уважавам	ADJ	Vpitcv--p-i	Aspect=Imp|Definite=Ind|Number=Plur|VerbForm=Part|Voice=Pass	5	amod	_	_
+5	специалисти	специалист	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	8	nsubj	_	_
+6	по	по	ADP	R	_	7	case	_	_
+7	хранене	хранене	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	5	nmod	_	_
+8	наричат	наричам-(се)	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+9	млякото	мляко	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	8	obj	_	_
+10	бялата	бял	ADJ	Afsd	Definite=Def|Degree=Pos|Gender=Fem|Number=Sing	11	amod	_	_
+11	отрова	отрова	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	8	obj	_	SpaceAfter=No
+12	.	.	PUNCT	punct	_	8	punct	_	_
+
+# sent_id = 14
+# text = Според тях млечните продукти като кравето масло, сметаната, пълномасленото сирене са сериозен източник на мазнини и наситени мастни киселини, което автоматично увеличава риска от затлъстяване и от болести на сърцето.
+1	Според	според	ADP	R	_	2	case	_	_
+2	тях	аз	PRON	Ppelap3	Case=Acc|Number=Plur|Person=3|PronType=Prs	15	nmod	_	_
+3	млечните	млечен	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	4	amod	_	_
+4	продукти	продукт	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	15	nsubj	_	_
+5	като	като	ADP	R	_	7	case	_	_
+6	кравето	краве	ADJ	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	7	amod	_	_
+7	масло	масло	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	4	nmod	_	SpaceAfter=No
+8	,	,	PUNCT	punct	_	9	punct	_	_
+9	сметаната	сметана	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	7	conj	_	SpaceAfter=No
+10	,	,	PUNCT	punct	_	12	punct	_	_
+11	пълномасленото	пълномаслен	ADJ	Ansd	Definite=Def|Degree=Pos|Gender=Neut|Number=Sing	12	amod	_	_
+12	сирене	сирене	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	7	conj	_	_
+13	са	съм	AUX	Vxitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	15	cop	_	_
+14	сериозен	сериозен	ADJ	Amsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	15	amod	_	_
+15	източник	източник	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	0	root	_	_
+16	на	на	ADP	R	_	17	case	_	_
+17	мазнини	мазнина	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	15	nmod	_	_
+18	и	и	CCONJ	Cp	_	21	cc	_	_
+19	наситени	наситя-(се)	ADJ	Vpptcv--p-i	Aspect=Perf|Definite=Ind|Degree=Pos|Number=Plur|VerbForm=Part|Voice=Pass	21	amod	_	_
+20	мастни	мастен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	21	amod	_	_
+21	киселини	киселина	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	17	conj	_	SpaceAfter=No
+22	,	,	PUNCT	punct	_	25	punct	_	_
+23	което	който	PRON	Pre-os-n	Case=Nom|Gender=Neut|Number=Sing|PronType=Rel	25	nsubj	_	_
+24	автоматично	автоматично	ADV	Dm	Degree=Pos	25	advmod	_	_
+25	увеличава	увеличавам-(се)	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	15	advcl	_	_
+26	риска	риск	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	25	obj	_	_
+27	от	от	ADP	R	_	28	case	_	_
+28	затлъстяване	затлъстяване	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	26	nmod	_	_
+29	и	и	CCONJ	Cp	_	31	cc	_	_
+30	от	от	ADP	R	_	31	case	_	_
+31	болести	болест	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	28	conj	_	_
+32	на	на	ADP	R	_	33	case	_	_
+33	сърцето	сърце	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	31	nmod	_	SpaceAfter=No
+34	.	.	PUNCT	punct	_	15	punct	_	_
+
+# sent_id = 15
+# text = При някои хора, които редовно консумират сирена, се появява често главоболие, защото от млечния белтък в продукта се образува тирамин, виновник за мигрената.
+1	При	при	ADP	R	_	3	case	_	_
+2	някои	някой	DET	Pfe-op	Case=Nom|Number=Plur|PronType=Ind	3	det	_	_
+3	хора	хора	NOUN	Nc-li	Definite=Ind|Number=Ptan	11	obl	_	SpaceAfter=No
+4	,	,	PUNCT	punct	_	7	punct	_	_
+5	които	който	PRON	Pre-op	Case=Nom|Number=Plur|PronType=Rel	7	nsubj	_	_
+6	редовно	редовно	ADV	Dm	Degree=Pos	7	advmod	_	_
+7	консумират	консумирам	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	3	acl:relcl	_	_
+8	сирена	сирена	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	7	obj	_	SpaceAfter=No
+9	,	,	PUNCT	punct	_	7	punct	_	_
+10	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	11	expl	_	_
+11	появява	появявам-се	VERB	Vpiif-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+12	често	често	ADV	Dm	Degree=Pos	11	advmod	_	_
+13	главоболие	главоболие	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	11	nsubj	_	SpaceAfter=No
+14	,	,	PUNCT	punct	_	22	punct	_	_
+15	защото	защото	ADV	Prc	_	22	advmod	_	_
+16	от	от	ADP	R	_	18	case	_	_
+17	млечния	млечен	ADJ	Amsh	Definite=Def|Degree=Pos|Gender=Masc|Number=Sing	18	amod	_	_
+18	белтък	белтък	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	22	obl	_	_
+19	в	в	ADP	R	_	20	case	_	_
+20	продукта	продукт	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	18	nmod	_	_
+21	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	22	expl	_	_
+22	образува	образувам	VERB	Vpptf-o3s	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	11	advcl	_	_
+23	тирамин	тирамин	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	22	nsubj	_	SpaceAfter=No
+24	,	,	PUNCT	punct	_	25	punct	_	_
+25	виновник	виновник	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	23	nmod	_	_
+26	за	за	ADP	R	_	27	case	_	_
+27	мигрената	мигрена	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	25	nmod	_	SpaceAfter=No
+28	.	.	PUNCT	punct	_	11	punct	_	_
+
+# sent_id = 16
+# text = Според специалистите ранното въвеждане на прясното мляко в менюто на кърмачетата повишава риска от алергии.
+1	Според	според	ADP	R	_	2	case	_	_
+2	специалистите	специалист	NOUN	Ncmpd	Definite=Def|Gender=Masc|Number=Plur	12	obl	_	_
+3	ранното	ранен	ADJ	Ansd	Definite=Def|Degree=Pos|Gender=Neut|Number=Sing	4	amod	_	_
+4	въвеждане	въвеждане	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	12	nsubj	_	_
+5	на	на	ADP	R	_	7	case	_	_
+6	прясното	прясен	ADJ	Ansd	Definite=Def|Degree=Pos|Gender=Neut|Number=Sing	7	amod	_	_
+7	мляко	мляко	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	4	nmod	_	_
+8	в	в	ADP	R	_	9	case	_	_
+9	менюто	меню	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	4	nmod	_	_
+10	на	на	ADP	R	_	11	case	_	_
+11	кърмачетата	кърмаче	NOUN	Ncnpd	Definite=Def|Gender=Neut|Number=Plur	9	nmod	_	_
+12	повишава	повишавам-(се)	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+13	риска	риск	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	12	obj	_	_
+14	от	от	ADP	R	_	15	case	_	_
+15	алергии	алергия	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	13	nmod	_	SpaceAfter=No
+16	.	.	PUNCT	punct	_	12	punct	_	_
+
+# sent_id = 17
+# text = Доказано е също така, че козето мляко предизвиква по-малко алергии в сравнение с кравето.
+1	Доказано	докажа	VERB	Vpptcv--sni	Aspect=Perf|Definite=Ind|Gender=Neut|Number=Sing|VerbForm=Part|Voice=Pass	0	root	_	_
+2	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	1	aux:pass	_	_
+3	също	също	ADV	Dm	Degree=Pos	1	advmod	_	_
+4	така	така	ADV	Pdm	PronType=Dem	1	advmod	_	SpaceAfter=No
+5	,	,	PUNCT	punct	_	9	punct	_	_
+6	че	че	SCONJ	Cs	_	9	mark	_	_
+7	козето	козе	ADJ	Ansd	Definite=Def|Degree=Pos|Gender=Neut|Number=Sing	8	amod	_	_
+8	мляко	мляко	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	9	nsubj	_	_
+9	предизвиква	предизвиквам	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	1	csubj:pass	_	_
+10	по-малко	малко	ADV	Md-pi	Definite=Ind|Degree=Cmp|Number=Plur|NumType=Card	11	advmod	_	_
+11	алергии	алергия	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	9	obj	_	_
+12	в	в	ADP	R	ExtPos=ADP	15	case	_	_
+13	сравнение	сравнение	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	12	fixed	_	_
+14	с	с	ADP	R	_	12	fixed	_	_
+15	кравето	краве	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	9	obl	_	SpaceAfter=No
+16	.	.	PUNCT	punct	_	1	punct	_	SpaceAfter=No
+

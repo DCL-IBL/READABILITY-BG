@@ -1,0 +1,451 @@
+# newdoc id = 12klas_015
+# grade = 12
+# level = 10
+# type = informational
+# source_set = exam
+# generator = UDPipe 2, https://lindat.mff.cuni.cz/services/udpipe
+# udpipe_model = bulgarian-btb-ud-2.17-251125
+# udpipe_model_licence = CC BY-NC-SA
+# newdoc
+# newpar
+# sent_id = 1
+# text = Изглежда, че надпреварата за клиенти между големите търговски вериги и малките квартални магазинчета завърши с победа на... онлайн пазаруването.
+1	Изглежда	изглежда	VERB	Vniif-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	SpaceAfter=No
+2	,	,	PUNCT	punct	_	15	punct	_	_
+3	че	че	SCONJ	Cs	_	15	mark	_	_
+4	надпреварата	надпревара	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	15	nsubj	_	_
+5	за	за	ADP	R	_	6	case	_	_
+6	клиенти	клиент	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	4	nmod	_	_
+7	между	между	ADP	R	_	10	case	_	_
+8	големите	голям	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	10	amod	_	_
+9	търговски	търговски	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	10	amod	_	_
+10	вериги	верига	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	4	nmod	_	_
+11	и	и	CCONJ	Cp	_	14	cc	_	_
+12	малките	малък	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	14	amod	_	_
+13	квартални	квартален	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	14	amod	_	_
+14	магазинчета	магазинче	NOUN	Ncnpi	Definite=Ind|Gender=Neut|Number=Plur	10	conj	_	_
+15	завърши	завърша	VERB	Vpptf-o3s	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	1	ccomp	_	_
+16	с	с	ADP	R	_	17	case	_	_
+17	победа	победа	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	15	obl	_	_
+18	на	на	ADP	R	_	21	case	_	SpaceAfter=No
+19	...	...	PUNCT	punct	_	21	punct	_	_
+20	онлайн	онлайн	ADJ	A	Degree=Pos	21	amod	_	_
+21	пазаруването	пазаруване	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	17	nmod	_	SpaceAfter=No
+22	.	.	PUNCT	punct	_	1	punct	_	SpacesAfter=\n
+
+# sent_id = 2
+# text = Инвестициите в електронната търговия стават все по-големи.
+1	Инвестициите	инвестиция	NOUN	Ncfpd	Definite=Def|Gender=Fem|Number=Plur	5	nsubj	_	_
+2	в	в	ADP	R	_	4	case	_	_
+3	електронната	електронен	ADJ	Afsd	Definite=Def|Degree=Pos|Gender=Fem|Number=Sing	4	amod	_	_
+4	търговия	търговия	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	1	nmod	_	_
+5	стават	ставам	VERB	Vpiif-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+6	все	все	ADV	Dq	Degree=Pos	7	advmod	_	_
+7	по-големи	голям	ADJ	A-pi	Definite=Ind|Degree=Cmp|Number=Plur	5	obj	_	SpaceAfter=No
+8	.	.	PUNCT	punct	_	5	punct	_	SpacesAfter=\n
+
+# sent_id = 3
+# text = Търговците я предпочитат заради по-ниските разходи, тъй като нямат нужда от продавачи, могат да съхраняват стоката си на едно място, а и в повечето случаи доставката е за сметка на потребителя.
+1	Търговците	търговец	NOUN	Ncmpd	Definite=Def|Gender=Masc|Number=Plur	3	nsubj	_	_
+2	я	аз	PRON	Ppetas3f	Case=Acc|Gender=Fem|Number=Sing|Person=3|PronType=Prs	3	obj	_	_
+3	предпочитат	предпочитам	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+4	заради	заради	ADP	R	_	6	case	_	_
+5	по-ниските	нисък	ADJ	A-pd	Definite=Def|Degree=Cmp|Number=Plur	6	amod	_	_
+6	разходи	разход	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	3	obl	_	SpaceAfter=No
+7	,	,	PUNCT	punct	_	10	punct	_	_
+8	тъй	така	ADV	Pdm	ExtPos=SCONJ|PronType=Dem	10	mark	_	_
+9	като	като	SCONJ	Cs	_	8	fixed	_	_
+10	нямат	нямам	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	3	advcl	_	_
+11	нужда	нужда	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	10	obj	_	_
+12	от	от	ADP	R	_	13	case	_	_
+13	продавачи	продавач	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	11	nmod	_	SpaceAfter=No
+14	,	,	PUNCT	punct	_	15	punct	_	_
+15	могат	мога	VERB	Vpiif-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	10	conj	_	_
+16	да	да	AUX	Tx	_	17	aux	_	_
+17	съхраняват	съхранявам-(се)	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	15	xcomp	_	_
+18	стоката	стока	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	17	obj	_	_
+19	си	свой	PRON	Psxto	Case=Nom|Poss=Yes|PronType=Prs|Reflex=Yes	18	det	_	_
+20	на	на	ADP	R	_	22	case	_	_
+21	едно	един	DET	Pfe-os-ni	Case=Nom|Definite=Ind|Gender=Neut|Number=Sing|PronType=Ind	22	det	_	_
+22	място	място	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	17	obl	_	SpaceAfter=No
+23	,	,	PUNCT	punct	_	24	punct	_	_
+24	а	а	CCONJ	Cp	_	32	cc	_	_
+25	и	и	CCONJ	Cp	_	32	cc	_	_
+26	в	в	ADP	R	_	28	case	_	_
+27	повечето	повече	ADV	Md-pd	Definite=Def|Degree=Pos|Number=Plur|NumType=Card	28	advmod	_	_
+28	случаи	случай	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	32	nmod	_	_
+29	доставката	доставка	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	32	nsubj	_	_
+30	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	32	cop	_	_
+31	за	за	ADP	R	_	32	case	_	_
+32	сметка	сметка	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	3	conj	_	_
+33	на	на	ADP	R	_	34	case	_	_
+34	потребителя	потребител	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	32	nmod	_	SpaceAfter=No
+35	.	.	PUNCT	punct	_	3	punct	_	SpacesAfter=\n
+
+# sent_id = 4
+# text = При условие че изградят добра политика за дистрибуция, търговците ще могат да извличат ползи от онлайн пазаруването дълго време.
+1	При	при	ADP	R	_	2	case	_	_
+2	условие	условие	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	12	obl	_	_
+3	че	че	SCONJ	Cs	_	4	mark	_	_
+4	изградят	изградя	VERB	Vpptf-r3p	Aspect=Perf|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	2	acl	_	_
+5	добра	добър	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	6	amod	_	_
+6	политика	политика	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	4	obj	_	_
+7	за	за	ADP	R	_	8	case	_	_
+8	дистрибуция	дистрибуция	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	6	nmod	_	SpaceAfter=No
+9	,	,	PUNCT	punct	_	4	punct	_	_
+10	търговците	търговец	NOUN	Ncmpd	Definite=Def|Gender=Masc|Number=Plur	12	nsubj	_	_
+11	ще	ще	AUX	Tx	_	12	aux	_	_
+12	могат	мога	VERB	Vpiif-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+13	да	да	AUX	Tx	_	14	aux	_	_
+14	извличат	извличам	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	12	xcomp	_	_
+15	ползи	полза	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	14	obj	_	_
+16	от	от	ADP	R	_	18	case	_	_
+17	онлайн	онлайн	ADJ	A	Degree=Pos	18	amod	_	_
+18	пазаруването	пазаруване	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	15	nmod	_	_
+19	дълго	дълъг	ADJ	Ansi	Definite=Ind|Degree=Pos|Gender=Neut|Number=Sing	20	amod	_	_
+20	време	време	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	14	obl	_	SpaceAfter=No
+21	.	.	PUNCT	punct	_	12	punct	_	SpacesAfter=\n
+
+# sent_id = 5
+# text = „Око да види, ръка да пипне“ – това пък е основният аргумент на българина срещу пазаруването онлайн.
+1	„	„	PUNCT	punct	_	14	punct	_	SpaceAfter=No
+2	Око	око	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	4	nsubj	_	_
+3	да	да	AUX	Tx	_	4	aux	_	_
+4	види	видя-(се)	VERB	Vpptf-r3s	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	14	advcl	_	SpaceAfter=No
+5	,	,	PUNCT	punct	_	6	punct	_	_
+6	ръка	ръка	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	4	obj	_	_
+7	да	да	AUX	Tx	_	8	aux	_	_
+8	пипне“	пипна	VERB	Vpptf-r3s	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	4	advcl	_	_
+9	–	–	PUNCT	punct	_	8	discourse	_	_
+10	това	този	PRON	Pde-os-n	Case=Nom|Gender=Neut|Number=Sing|PronType=Dem	14	nsubj	_	_
+11	пък	пък	PART	Te	_	14	discourse	_	_
+12	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	14	cop	_	_
+13	основният	основен	ADJ	Amsf	Definite=Def|Degree=Pos|Gender=Masc|Number=Sing	14	amod	_	_
+14	аргумент	аргумент	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	0	root	_	_
+15	на	на	ADP	R	_	16	case	_	_
+16	българина	българин	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	14	nmod	_	_
+17	срещу	срещу	ADP	R	_	18	case	_	_
+18	пазаруването	пазаруване	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	14	nmod	_	_
+19	онлайн	онлайн	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	18	nmod	_	SpaceAfter=No
+20	.	.	PUNCT	punct	_	14	punct	_	SpacesAfter=\n
+
+# sent_id = 6
+# text = За българския потребител през последните години обаче този довод отстъпва пред множеството предимства на пазаруването по интернет.
+1	За	за	ADP	R	_	3	case	_	_
+2	българския	български	ADJ	Amsh	Definite=Def|Degree=Pos|Gender=Masc|Number=Sing	3	amod	_	_
+3	потребител	потребител	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	10	obl	_	_
+4	през	през	ADP	R	_	6	case	_	_
+5	последните	последен	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	6	amod	_	_
+6	години	година	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	10	obl	_	_
+7	обаче	обаче	ADV	Dd	Degree=Pos	10	advmod	_	_
+8	този	този	DET	Pde-os-m	Gender=Masc|Number=Sing|PronType=Dem	9	det	_	_
+9	довод	довод	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	10	nsubj	_	_
+10	отстъпва	отстъпвам	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+11	пред	пред	ADP	R	_	12	case	_	_
+12	множеството	множество	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	10	iobj	_	_
+13	предимства	предимство	NOUN	Ncnpi	Definite=Ind|Gender=Neut|Number=Plur	10	obj	_	_
+14	на	на	ADP	R	_	15	case	_	_
+15	пазаруването	пазаруване	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	13	nmod	_	_
+16	по	по	ADP	R	_	17	case	_	_
+17	интернет	интернет	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	15	nmod	_	SpaceAfter=No
+18	.	.	PUNCT	punct	_	10	punct	_	SpacesAfter=\n
+
+# sent_id = 7
+# text = С други думи, няма значение къде се намира човек – всичко може да се поръча онлайн по всяко време на денонощието.
+1	С	с	ADP	R	_	3	case	_	_
+2	други	друг	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	3	amod	_	_
+3	думи	дума	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	5	obl	_	SpaceAfter=No
+4	,	,	PUNCT	punct	_	3	punct	_	_
+5	няма	нямам	VERB	Vnitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+6	значение	значение	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	5	obj	_	_
+7	къде	къде	ADV	Pil	PronType=Int	9	obj	_	_
+8	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	9	expl	_	_
+9	намира	намирам-(се)	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	6	acl	_	_
+10	човек	човек	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	9	nsubj	_	_
+11	–	–	CCONJ	Cc	_	13	cc	_	_
+12	всичко	всеки	PRON	Pce-os-n	Case=Nom|Gender=Neut|Number=Sing|PronType=Tot	13	nsubj	_	_
+13	може	мога	VERB	Vpiif-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	5	conj	_	_
+14	да	да	AUX	Tx	_	16	aux	_	_
+15	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	16	expl	_	_
+16	поръча	поръчам	VERB	Vpptf-r3s	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	13	xcomp	_	_
+17	онлайн	онлайн	ADV	Dm	Degree=Pos	16	advmod	_	_
+18	по	по	ADP	R	_	20	case	_	_
+19	всяко	всеки	DET	Pce-os-n	Case=Nom|Gender=Neut|Number=Sing|PronType=Tot	20	det	_	_
+20	време	време	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	16	obl	_	_
+21	на	на	ADP	R	_	22	case	_	_
+22	денонощието	денонощие	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	20	nmod	_	SpaceAfter=No
+23	.	.	PUNCT	punct	_	5	punct	_	SpacesAfter=\n
+
+# sent_id = 8
+# text = Интернет търговията предлага по-голямо разнообразие от стоки.
+1	Интернет	интернет	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	3	nsubj	_	_
+2	търговията	търговия	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	3	nsubj	_	_
+3	предлага	предлагам	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+4	по-голямо	голям	ADJ	Ansi	Definite=Ind|Degree=Cmp|Gender=Neut|Number=Sing	5	amod	_	_
+5	разнообразие	разнообразие	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	3	obj	_	_
+6	от	от	ADP	R	_	7	case	_	_
+7	стоки	стока	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	5	nmod	_	SpaceAfter=No
+8	.	.	PUNCT	punct	_	3	punct	_	SpacesAfter=\n
+
+# sent_id = 9
+# text = Пести се време, като не се пътува до търговския обект и не се търси място за паркиране, а и отпада носенето на тежки торби.
+1	Пести	пестя-(се)	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+2	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	1	expl	_	_
+3	време	време	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	1	nsubj:pass	_	SpaceAfter=No
+4	,	,	PUNCT	punct	_	8	punct	_	_
+5	като	като	SCONJ	Cs	_	8	mark	_	_
+6	не	не	PART	Tn	Polarity=Neg	8	advmod	_	_
+7	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	8	expl	_	_
+8	пътува	пътувам	VERB	Vpiif-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	1	advcl	_	_
+9	до	до	ADP	R	_	11	case	_	_
+10	търговския	търговски	ADJ	Amsh	Definite=Def|Degree=Pos|Gender=Masc|Number=Sing	11	amod	_	_
+11	обект	обект	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	8	iobj	_	_
+12	и	и	CCONJ	Cp	_	15	cc	_	_
+13	не	не	PART	Tn	Polarity=Neg	15	advmod	_	_
+14	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	15	expl	_	_
+15	търси	търся	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	8	conj	_	_
+16	място	място	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	15	nsubj:pass	_	_
+17	за	за	ADP	R	_	18	case	_	_
+18	паркиране	паркиране	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	16	nmod	_	SpaceAfter=No
+19	,	,	PUNCT	punct	_	20	punct	_	_
+20	а	а	CCONJ	Cp	_	22	cc	_	_
+21	и	и	CCONJ	Cp	_	22	cc	_	_
+22	отпада	отпадам	VERB	Vpiif-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	8	conj	_	_
+23	носенето	носене	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	22	nsubj	_	_
+24	на	на	ADP	R	_	26	case	_	_
+25	тежки	тежък	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	26	amod	_	_
+26	торби	торба	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	23	nmod	_	SpaceAfter=No
+27	.	.	PUNCT	punct	_	1	punct	_	SpacesAfter=\n
+
+# sent_id = 10
+# text = Много магазини правят промоционалните си оферти в онлайн среда, поради което пазаруването там е доста по-икономично за клиента.
+1	Много	много	ADV	Md-pi	Definite=Ind|Degree=Pos|Number=Plur|NumType=Card	2	advmod	_	_
+2	магазини	магазин	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	3	nsubj	_	_
+3	правят	правя-(се)	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+4	промоционалните	промоционален	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	6	amod	_	_
+5	си	свой	PRON	Psxto	Case=Nom|Poss=Yes|PronType=Prs|Reflex=Yes	4	det	_	_
+6	оферти	оферта	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	3	obj	_	_
+7	в	в	ADP	R	_	9	case	_	_
+8	онлайн	онлайн	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	9	amod	_	_
+9	среда	среда	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	3	obl	_	SpaceAfter=No
+10	,	,	PUNCT	punct	_	17	punct	_	_
+11	поради	поради	ADP	R	_	12	case	_	_
+12	което	който	PRON	Pre-os-n	Case=Nom|Gender=Neut|Number=Sing|PronType=Rel	17	obl	_	_
+13	пазаруването	пазаруване	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	17	nsubj	_	_
+14	там	там	ADV	Pdl	PronType=Dem	13	advmod	_	_
+15	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	17	cop	_	_
+16	доста	доста	ADV	Dq	Degree=Pos	17	advmod	_	_
+17	по-икономично	икономично	ADJ	Ansi	Definite=Ind|Degree=Cmp|Gender=Neut|Number=Sing	3	advcl	_	_
+18	за	за	ADP	R	_	19	case	_	_
+19	клиента	клиент	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	17	obl	_	SpaceAfter=No
+20	.	.	PUNCT	punct	_	3	punct	_	SpacesAfter=\n
+
+# sent_id = 11
+# text = Повечето сайтове имат филтри за търсене, благодарение на които бързо могат да се открият най-изгодните оферти.
+1	Повечето	повече	ADV	Md-pd	Definite=Def|Degree=Pos|Number=Plur|NumType=Card	2	advmod	_	_
+2	сайтове	сайт	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	3	nsubj	_	_
+3	имат	имам	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+4	филтри	филтър	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	3	obj	_	_
+5	за	за	ADP	R	_	6	case	_	_
+6	търсене	търсене	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	4	nmod	_	SpaceAfter=No
+7	,	,	PUNCT	punct	_	12	punct	_	_
+8	благодарение	благодарение	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	12	obl	_	_
+9	на	на	ADP	R	_	8	fixed	_	_
+10	които	който	PRON	Pre-op	Case=Nom|Number=Plur|PronType=Rel	12	obl	_	_
+11	бързо	бързо	ADV	Dm	Degree=Pos	12	advmod	_	_
+12	могат	мога	VERB	Vpiif-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	4	acl:relcl	_	_
+13	да	да	AUX	Tx	_	15	aux	_	_
+14	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	15	expl	_	_
+15	открият	открия-(се)	VERB	Vpptf-r3p	Aspect=Perf|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	12	xcomp	_	_
+16	най-изгодните	изгоден	ADJ	A-pd	Definite=Def|Degree=Sup|Number=Plur	17	amod	_	_
+17	оферти	оферта	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	15	nsubj:pass	_	SpaceAfter=No
+18	.	.	PUNCT	punct	_	3	punct	_	SpacesAfter=\n
+
+# sent_id = 12
+# text = Наред с това последните промени в Закона за защита на потребителите правят пазаруването онлайн по-сигурно от традиционното, регламентират сроковете за връщане на закупена стока и за възстановяване на парите по банков път.
+1	Наред	наред	ADV	Dm	Degree=Pos	12	advmod	_	_
+2	с	с	ADP	R	_	3	case	_	_
+3	това	този	PRON	Pde-os-n	Case=Nom|Gender=Neut|Number=Sing|PronType=Dem	1	obl	_	_
+4	последните	последен	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	5	amod	_	_
+5	промени	промяна	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	12	nsubj	_	_
+6	в	в	ADP	R	_	7	case	_	_
+7	Закона	закон	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	5	nmod	_	_
+8	за	за	ADP	R	_	9	case	_	_
+9	защита	защита	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	7	nmod	_	_
+10	на	на	ADP	R	_	11	case	_	_
+11	потребителите	потребител	NOUN	Ncmpd	Definite=Def|Gender=Masc|Number=Plur	9	nmod	_	_
+12	правят	правя-(се)	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+13	пазаруването	пазаруване	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	12	obj	_	_
+14	онлайн	онлайн	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	13	nmod	_	_
+15	по-сигурно	сигурно	ADV	Dm	Degree=Cmp	12	obj	_	_
+16	от	от	ADP	R	_	17	case	_	_
+17	традиционното	традиционен	ADJ	Ansd	Definite=Def|Degree=Pos|Gender=Neut|Number=Sing	15	obl	_	SpaceAfter=No
+18	,	,	PUNCT	punct	_	19	punct	_	_
+19	регламентират	регламентирам	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	12	conj	_	_
+20	сроковете	срок	NOUN	Ncmpd	Definite=Def|Gender=Masc|Number=Plur	19	obj	_	_
+21	за	за	ADP	R	_	22	case	_	_
+22	връщане	връщане	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	20	nmod	_	_
+23	на	на	ADP	R	_	25	case	_	_
+24	закупена	закупя	ADJ	Vpptcv--sfi	Aspect=Perf|Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing|VerbForm=Part|Voice=Pass	25	amod	_	_
+25	стока	стока	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	22	nmod	_	_
+26	и	и	CCONJ	Cp	_	28	cc	_	_
+27	за	за	ADP	R	_	28	case	_	_
+28	възстановяване	възстановяване	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	22	conj	_	_
+29	на	на	ADP	R	_	30	case	_	_
+30	парите	пара	NOUN	Ncfpd	Definite=Def|Gender=Fem|Number=Plur	28	nmod	_	_
+31	по	по	ADP	R	_	33	case	_	_
+32	банков	банков	ADJ	Amsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	33	amod	_	_
+33	път	път	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	28	nmod	_	SpaceAfter=No
+34	.	.	PUNCT	punct	_	12	punct	_	SpacesAfter=\n
+
+# sent_id = 13
+# text = Твърди се, че пазаруването онлайн е по-екологично.
+1	Твърди	твърдя	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+2	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	1	expl	_	SpaceAfter=No
+3	,	,	PUNCT	punct	_	8	punct	_	_
+4	че	че	SCONJ	Cs	_	8	mark	_	_
+5	пазаруването	пазаруване	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	8	nsubj	_	_
+6	онлайн	онлайн	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	5	nmod	_	_
+7	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	8	cop	_	_
+8	по-екологично	екологичен	ADJ	Ansi	Definite=Ind|Degree=Cmp|Gender=Neut|Number=Sing	1	csubj:pass	_	SpaceAfter=No
+9	.	.	PUNCT	punct	_	1	punct	_	SpacesAfter=\n
+
+# sent_id = 14
+# text = Но всъщност транспортирането на стоките от различни дистрибуторски центрове, пакетирането им в допълнителни опаковки и доставянето им до клиента също генерират вредни емисии и отпадъци.
+1	Но	но	CCONJ	Cc	_	22	cc	_	_
+2	всъщност	всъщност	ADV	Dd	Degree=Pos	22	advmod	_	_
+3	транспортирането	транспортиране	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	22	nsubj	_	_
+4	на	на	ADP	R	_	5	case	_	_
+5	стоките	стока	NOUN	Ncfpd	Definite=Def|Gender=Fem|Number=Plur	3	nmod	_	_
+6	от	от	ADP	R	_	9	case	_	_
+7	различни	различен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	9	amod	_	_
+8	дистрибуторски	дистрибуторски	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	9	amod	_	_
+9	центрове	център	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	3	nmod	_	SpaceAfter=No
+10	,	,	PUNCT	punct	_	11	punct	_	_
+11	пакетирането	пакетиране	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	3	conj	_	_
+12	им	техен	PRON	Pszt--3	Person=3|Poss=Yes|PronType=Prs	11	det	_	_
+13	в	в	ADP	R	_	15	case	_	_
+14	допълнителни	допълнителен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	15	amod	_	_
+15	опаковки	опаковка	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	11	nmod	_	_
+16	и	и	CCONJ	Cp	_	17	cc	_	_
+17	доставянето	доставяне	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	3	conj	_	_
+18	им	техен	PRON	Pszt--3	Person=3|Poss=Yes|PronType=Prs	17	det	_	_
+19	до	до	ADP	R	_	20	case	_	_
+20	клиента	клиент	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	17	nmod	_	_
+21	също	също	ADV	Dm	Degree=Pos	22	advmod	_	_
+22	генерират	генерирам	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+23	вредни	вреден	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	24	amod	_	_
+24	емисии	емисия	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	22	obj	_	_
+25	и	и	CCONJ	Cp	_	26	cc	_	_
+26	отпадъци	отпадък	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	24	conj	_	SpaceAfter=No
+27	.	.	PUNCT	punct	_	22	punct	_	SpacesAfter=\n
+
+# sent_id = 15
+# text = Освен това много често с една поръчка се доставят само по една-две стоки.
+1	Освен	освен	ADP	R	_	2	case	_	_
+2	това	този	PRON	Pde-os-n	Case=Nom|Gender=Neut|Number=Sing|PronType=Dem	9	obl	_	_
+3	много	много	ADV	Md-pi	Definite=Ind|Degree=Pos|Number=Plur|NumType=Card	4	advmod	_	_
+4	често	често	ADV	Dm	Degree=Pos	9	advmod	_	_
+5	с	с	ADP	R	_	7	case	_	_
+6	една	един	NUM	Mcfsi	Definite=Ind|Gender=Fem|Number=Sing|NumType=Card	7	nummod	_	_
+7	поръчка	поръчка	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	9	obl	_	_
+8	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	9	expl	_	_
+9	доставят	доставям	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+10	само	само	ADV	Dd	Degree=Pos	13	advmod	_	_
+11	по	по	ADP	R	_	13	case	_	_
+12	една-две	една-две	NUM	Mcfpi	Definite=Ind|Gender=Fem|Number=Plur|NumType=Card	13	nummod	_	_
+13	стоки	стока	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	9	nsubj:pass	_	SpaceAfter=No
+14	.	.	PUNCT	punct	_	9	punct	_	SpacesAfter=\n
+
+# sent_id = 16
+# text = По-екологичният начин за пазаруване може да се окаже традиционното посещение на търговски обект, когато с едно пътуване хората обикновено купуват много стоки наведнъж.
+1	По-екологичният	екологичниен	ADJ	Amsf	Definite=Def|Degree=Pos|Gender=Masc|Number=Sing	2	amod	_	_
+2	начин	начин	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	5	nsubj	_	_
+3	за	за	ADP	R	_	4	case	_	_
+4	пазаруване	пазаруване	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	2	nmod	_	_
+5	може	мога	VERB	Vpiif-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+6	да	да	AUX	Tx	_	8	aux	_	_
+7	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	8	expl	_	_
+8	окаже	окажа-(се)	VERB	Vpptf-r3s	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	5	xcomp	_	_
+9	традиционното	традиционен	ADJ	Ansd	Definite=Def|Degree=Pos|Gender=Neut|Number=Sing	10	amod	_	_
+10	посещение	посещение	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	8	nsubj:pass	_	_
+11	на	на	ADP	R	_	13	case	_	_
+12	търговски	търговски	ADJ	Amsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	13	amod	_	_
+13	обект	обект	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	10	nmod	_	SpaceAfter=No
+14	,	,	PUNCT	punct	_	21	punct	_	_
+15	когато	когато	ADV	Prt	PronType=Rel	21	advmod	_	_
+16	с	с	ADP	R	_	18	case	_	_
+17	едно	един	DET	Pfe-os-ni	Case=Nom|Definite=Ind|Gender=Neut|Number=Sing|PronType=Ind	18	det	_	_
+18	пътуване	пътуване	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	21	obl	_	_
+19	хората	хора	NOUN	Nc-ld	Definite=Def|Number=Ptan	21	nsubj	_	_
+20	обикновено	обикновено	ADV	Dd	Degree=Pos	21	advmod	_	_
+21	купуват	купувам	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	5	advcl	_	_
+22	много	много	ADV	Md-pi	Definite=Ind|Degree=Pos|Number=Plur|NumType=Card	23	advmod	_	_
+23	стоки	стока	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	21	obj	_	_
+24	наведнъж	наведнъж	ADV	Dq	Degree=Pos	21	advmod	_	SpaceAfter=No
+25	.	.	PUNCT	punct	_	5	punct	_	SpacesAfter=\n
+
+# sent_id = 17
+# text = Има няколко отговора на въпроса какво представлява екологичното пазаруване, и ходенето пеш до магазина е един от тях.
+1	Има	имам	VERB	Vnitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+2	няколко	няколко	NUM	Pfq-----i	Animacy=Anim|Definite=Ind|Number=Plur|NumType=Card	3	nummod	_	_
+3	отговора	отговор	NOUN	Ncmt	Gender=Masc|Number=Count	1	obj	_	_
+4	на	на	ADP	R	_	5	case	_	_
+5	въпроса	въпрос	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	3	nmod	_	_
+6	какво	какъв	DET	Pia--s-n	Gender=Neut|Number=Sing|PronType=Int	7	obj	_	_
+7	представлява	представлявам	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	5	acl	_	_
+8	екологичното	екологичен	ADJ	Ansd	Definite=Def|Degree=Pos|Gender=Neut|Number=Sing	9	amod	_	_
+9	пазаруване	пазаруване	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	7	nsubj	_	SpaceAfter=No
+10	,	,	PUNCT	punct	_	11	punct	_	_
+11	и	и	CCONJ	Cp	_	17	cc	_	_
+12	ходенето	ходене	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	17	nsubj	_	_
+13	пеш	пеш	NOUN	Dm	Definite=Ind|Gender=Masc|Number=Sing	12	nmod	_	_
+14	до	до	ADP	R	_	15	case	_	_
+15	магазина	магазин	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	13	obl	_	_
+16	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	17	cop	_	_
+17	един	един	NUM	Mcmsi	Definite=Ind|Gender=Masc|Number=Sing|NumType=Card	1	conj	_	_
+18	от	от	ADP	R	_	19	case	_	_
+19	тях	аз	PRON	Ppelap3	Case=Acc|Number=Plur|Person=3|PronType=Prs	17	nmod	_	SpaceAfter=No
+20	.	.	PUNCT	punct	_	1	punct	_	SpacesAfter=\n
+
+# sent_id = 18
+# text = Ако се налага използването на превозно средство, най-подходящи са общественият транспорт и електромобилът.
+1	Ако	ако	SCONJ	Cs	_	3	mark	_	_
+2	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	3	expl	_	_
+3	налага	налагам-(се)	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	9	advcl	_	_
+4	използването	използване	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	3	nsubj:pass	_	_
+5	на	на	ADP	R	_	7	case	_	_
+6	превозно	превозен	ADJ	Ansi	Definite=Ind|Degree=Pos|Gender=Neut|Number=Sing	7	amod	_	_
+7	средство	средство	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	4	nmod	_	SpaceAfter=No
+8	,	,	PUNCT	punct	_	3	punct	_	_
+9	най-подходящи	подходящ	ADJ	A-pi	Definite=Ind|Degree=Sup|Number=Plur	0	root	_	_
+10	са	съм	AUX	Vxitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	9	cop	_	_
+11	общественият	обществен	ADJ	Amsf	Definite=Def|Degree=Pos|Gender=Masc|Number=Sing	12	amod	_	_
+12	транспорт	транспорт	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	9	nsubj	_	_
+13	и	и	CCONJ	Cp	_	14	cc	_	_
+14	електромобилът	електромобил	NOUN	Ncmsf	Definite=Def|Gender=Masc|Number=Sing	12	conj	_	SpaceAfter=No
+15	.	.	PUNCT	punct	_	9	punct	_	SpacesAfter=\n
+
+# sent_id = 19
+# text = Затова и големите търговски центрове инсталират зарядни станции за електромобили на своите паркинги, за да насърчават екологичното пазаруване.
+1	Затова	затова	ADV	Pds	_	6	advmod	_	_
+2	и	и	CCONJ	Cp	_	5	cc	_	_
+3	големите	голям	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	5	amod	_	_
+4	търговски	търговски	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	5	amod	_	_
+5	центрове	център	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	6	nsubj	_	_
+6	инсталират	инсталирам	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+7	зарядни	заряден	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	8	amod	_	_
+8	станции	станция	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	6	obj	_	_
+9	за	за	ADP	R	_	10	case	_	_
+10	електромобили	електромобил	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	8	nmod	_	_
+11	на	на	ADP	R	_	13	case	_	_
+12	своите	свой	DET	Psxlop--d	Definite=Def|Number=Plur|Poss=Yes|PronType=Prs|Reflex=Yes	13	det	_	_
+13	паркинги	паркинг	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	8	nmod	_	SpaceAfter=No
+14	,	,	PUNCT	punct	_	17	punct	_	_
+15	за	за	ADP	R	ExtPos=SCONJ	17	mark	_	_
+16	да	да	AUX	Tx	_	15	fixed	_	_
+17	насърчават	насърчавам	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	6	advcl	_	_
+18	екологичното	екологичен	ADJ	Ansd	Definite=Def|Degree=Pos|Gender=Neut|Number=Sing	19	amod	_	_
+19	пазаруване	пазаруване	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	17	obj	_	SpaceAfter=No
+20	.	.	PUNCT	punct	_	6	punct	_	SpaceAfter=No
+

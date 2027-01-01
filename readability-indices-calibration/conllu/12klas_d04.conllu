@@ -1,0 +1,403 @@
+# newdoc id = 12klas_d04
+# grade = 12
+# level = 10
+# type = informational
+# source_set = supplementary
+# generator = UDPipe 2, https://lindat.mff.cuni.cz/services/udpipe
+# udpipe_model = bulgarian-btb-ud-2.17-251125
+# udpipe_model_licence = CC BY-NC-SA
+# newdoc
+# newpar
+# sent_id = 1
+# text = В гористите местности на Западен и на Централен Китай живее черно-бял бозайник – вид мечка, известна в науката с наименованието голяма панда, но наричана още бамбукова мечка.
+1	В	в	ADP	R	_	3	case	_	_
+2	гористите	горист	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	3	amod	_	_
+3	местности	местност	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	10	obl	_	_
+4	на	на	ADP	R	_	9	case	_	_
+5	Западен	западен	ADJ	Amsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	9	amod	_	_
+6	и	и	CCONJ	Cp	_	9	cc	_	_
+7	на	на	ADP	R	_	9	case	_	_
+8	Централен	централен	ADJ	Amsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	9	amod	_	_
+9	Китай	китай	PROPN	Npmsi	Definite=Ind|Gender=Masc|Number=Sing	3	nmod	_	_
+10	живее	живея	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+11	черно-бял	черно-бял	ADJ	Amsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	12	amod	_	_
+12	бозайник	бозайник	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	10	nsubj	_	SpacesAfter=\n
+13	–	–	ADJ	A	Degree=Pos	14	amod	_	_
+14	вид	вид	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	12	nmod	_	_
+15	мечка	мечка	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	14	nmod	_	SpaceAfter=No
+16	,	,	PUNCT	punct	_	17	punct	_	_
+17	известна	известен	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	12	amod	_	_
+18	в	в	ADP	R	_	19	case	_	_
+19	науката	наука	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	17	obl	_	_
+20	с	с	ADP	R	_	21	case	_	_
+21	наименованието	наименование	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	17	obl	_	_
+22	голяма	голям	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	23	amod	_	_
+23	панда	панда	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	21	nmod	_	SpaceAfter=No
+24	,	,	PUNCT	punct	_	25	punct	_	_
+25	но	но	CCONJ	Cc	_	26	cc	_	_
+26	наричана	наричам	ADJ	Vpptcv--sfi	Aspect=Perf|Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing|VerbForm=Part|Voice=Pass	17	conj	_	_
+27	още	още	ADV	Dq	Degree=Pos	26	advmod	_	_
+28	бамбукова	бамбуков	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	29	amod	_	_
+29	мечка	мечка	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	26	obj	_	SpaceAfter=No
+30	.	.	PUNCT	punct	_	10	punct	_	_
+
+# sent_id = 2
+# text = Названието бамбукова мечка ѝ е дадено, понеже обитава планински бамбукови гори.
+1	Названието	название	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	6	nsubj:pass	_	_
+2	бамбукова	бамбуков	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	3	amod	_	_
+3	мечка	мечка	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	1	nmod	_	_
+4	ѝ	ѝ	PRON	Cp	Case=Dat|Gender=Masc|Number=Sing|Person=3|PronType=Prs	6	iobj	_	_
+5	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	6	aux:pass	_	_
+6	дадено	дам-(се)	VERB	Vpptcv--sni	Aspect=Perf|Definite=Ind|Gender=Neut|Number=Sing|VerbForm=Part|Voice=Pass	0	root	_	SpaceAfter=No
+7	,	,	PUNCT	punct	_	9	punct	_	_
+8	понеже	понеже	SCONJ	Cs	_	9	mark	_	_
+9	обитава	обитавам	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	6	advcl	_	_
+10	планински	планински	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	12	amod	_	_
+11	бамбукови	бамбуков	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	12	amod	_	_
+12	гори	гора	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	9	obj	_	SpaceAfter=No
+13	.	.	PUNCT	punct	_	6	punct	_	_
+
+# sent_id = 3
+# text = Имало е предложение пандата да се обособи в собствено семейство, тъй като устройството на черепа ѝ и на зъбите ѝ не прилича на това на мечките.
+1	Имало	има	VERB	Vnitcam-sni	Aspect=Imp|Definite=Ind|Gender=Neut|Number=Sing|Tense=Imp|VerbForm=Part|Voice=Act	0	root	_	_
+2	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	1	aux	_	_
+3	предложение	предложение	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	1	obj	_	_
+4	пандата	панда	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	7	nsubj	_	_
+5	да	да	AUX	Tx	_	7	aux	_	_
+6	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	7	expl	_	_
+7	обособи	обособя-(се)	VERB	Vpptf-r3s	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	3	acl	_	_
+8	в	в	ADP	R	_	10	case	_	_
+9	собствено	собствен	ADJ	Ansi	Definite=Ind|Degree=Pos|Gender=Neut|Number=Sing	10	amod	_	_
+10	семейство	семейство	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	7	iobj	_	SpaceAfter=No
+11	,	,	PUNCT	punct	_	23	punct	_	_
+12	тъй	така	ADV	Pdm	ExtPos=SCONJ|PronType=Dem	23	mark	_	_
+13	като	като	SCONJ	Cs	_	12	fixed	_	_
+14	устройството	устройство	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	23	nsubj	_	_
+15	на	на	ADP	R	_	16	case	_	_
+16	черепа	череп	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	14	nmod	_	_
+17	ѝ	ѝ	CCONJ	Cp	_	20	cc	_	_
+18	и	и	CCONJ	Cp	_	20	cc	_	_
+19	на	на	ADP	R	_	20	case	_	_
+20	зъбите	зъб	NOUN	Ncmpd	Definite=Def|Gender=Masc|Number=Plur	16	conj	_	_
+21	ѝ	ѝ	CCONJ	Cp	_	23	cc	_	_
+22	не	не	PART	Tn	Polarity=Neg	23	advmod	_	_
+23	прилича	приличам	VERB	Vpiif-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	1	advcl	_	_
+24	на	на	ADP	R	_	25	case	_	_
+25	това	този	DET	Pde-os-n	Case=Nom|Gender=Neut|Number=Sing|PronType=Dem	23	iobj	_	_
+26	на	на	ADP	R	_	27	case	_	_
+27	мечките	мечка	NOUN	Ncfpd	Definite=Def|Gender=Fem|Number=Plur	25	nmod	_	SpaceAfter=No
+28	.	.	PUNCT	punct	_	1	punct	_	SpacesAfter=\n
+
+# sent_id = 4
+# text = Голямата панда достига на дължина 120 – 150 см и тежи от 30 до 160 кг.
+1	Голямата	голям	ADJ	Afsd	Definite=Def|Degree=Pos|Gender=Fem|Number=Sing	2	amod	_	_
+2	панда	панда	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	3	nsubj	_	_
+3	достига	достигам	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+4	на	на	ADP	R	_	5	case	_	_
+5	дължина	дължина	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	3	iobj	_	_
+6	120	120	NUM	Mc-pi	Definite=Ind|Number=Plur|NumType=Card	9	nummod	_	_
+7	–	–	CCONJ	Ncmt	_	8	cc	_	_
+8	150	150	NUM	Mc-pi	Definite=Ind|Number=Plur|NumType=Card	6	conj	_	_
+9	см	сантиметър	NOUN	Ncmt	Gender=Masc|Number=Count	5	nmod	_	_
+10	и	и	CCONJ	Cp	_	11	cc	_	_
+11	тежи	тежа	VERB	Vpiif-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	3	conj	_	_
+12	от	от	ADP	R	_	13	case	_	_
+13	30	тридесет	NUM	Mc-pi	Definite=Ind|Number=Plur|NumType=Card	11	iobj	_	_
+14	до	до	ADP	R	_	16	case	_	_
+15	160	160	NUM	Mc-pi	Definite=Ind|Number=Plur|NumType=Card	16	nummod	_	_
+16	кг.	килограм	NOUN	Ncmt	Gender=Masc|Number=Count	13	nmod	_	_
+
+# sent_id = 5
+# text = Опашк ата ѝ е дълга около 12 см.
+1	Опашк	опашк	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	5	nsubj	_	_
+2	ата	ата	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	1	nmod	_	_
+3	ѝ	ѝ	CCONJ	Cp	_	1	cc	_	_
+4	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	5	cop	_	_
+5	дълга	дълъг	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	0	root	_	_
+6	около	около	ADP	R	_	8	case	_	_
+7	12	12	NUM	Mc-pi	Definite=Ind|Number=Plur|NumType=Card	8	nummod	_	_
+8	см	сантиметър	NOUN	Ncmt	Gender=Masc|Number=Count	5	obl	_	SpaceAfter=No
+9	.	.	PUNCT	punct	_	5	punct	_	_
+
+# sent_id = 6
+# text = Козината ѝ е гъста, през плешките и предните ѝ крака минава широка черна ивица.
+1	Козината	козина	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	4	nsubj	_	_
+2	ѝ	ѝ	PRON	Psot--3--f	Person=3|Poss=Yes|PronType=Prs	1	det	_	_
+3	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	4	cop	_	_
+4	гъста	гъст	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	0	root	_	SpaceAfter=No
+5	,	,	PUNCT	punct	_	12	punct	_	_
+6	през	през	ADP	R	_	7	case	_	_
+7	плешките	плешка	NOUN	Ncfpd	Definite=Def|Gender=Fem|Number=Plur	12	obl	_	_
+8	и	и	CCONJ	Cp	_	11	cc	_	_
+9	предните	преден	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	11	amod	_	_
+10	ѝ	ѝ	PRON	Psot--3--f	Person=3|Poss=Yes|PronType=Prs	9	det	_	_
+11	крака	крак	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	7	conj	_	_
+12	минава	минавам-(се)	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	4	conj	_	_
+13	широка	широк	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	15	amod	_	_
+14	черна	чер	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	15	amod	_	_
+15	ивица	ивица	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	12	nsubj	_	SpaceAfter=No
+16	.	.	PUNCT	punct	_	4	punct	_	_
+
+# sent_id = 7
+# text = Задните крака са черни, има черни петънца по ушите и около очите.
+1	Задните	заден	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	2	amod	_	_
+2	крака	крак	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	4	nsubj	_	_
+3	са	съм	AUX	Vxitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	4	cop	_	_
+4	черни	черен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	0	root	_	SpaceAfter=No
+5	,	,	PUNCT	punct	_	6	punct	_	_
+6	има	има	VERB	Vnitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	4	conj	_	_
+7	черни	черен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	8	amod	_	_
+8	петънца	петънце	NOUN	Ncnpi	Definite=Ind|Gender=Neut|Number=Plur	6	obj	_	_
+9	по	по	ADP	R	_	10	case	_	_
+10	ушите	ухо	NOUN	Ncnpd	Definite=Def|Gender=Neut|Number=Plur	8	nmod	_	_
+11	и	и	CCONJ	Cp	_	13	cc	_	_
+12	около	около	ADP	R	_	13	case	_	_
+13	очите	око	NOUN	Ncnpd	Definite=Def|Gender=Neut|Number=Plur	10	conj	_	SpaceAfter=No
+14	.	.	PUNCT	punct	_	4	punct	_	SpacesAfter=\n
+
+# sent_id = 8
+# text = Заради отличителната си окраска е известна и с наименованието пъстра мечка.
+1	Заради	заради	ADP	R	_	4	case	_	_
+2	отличителната	отличителен	ADJ	Afsd	Definite=Def|Degree=Pos|Gender=Fem|Number=Sing	4	amod	_	_
+3	си	свой	PRON	Psxto	Case=Nom|Poss=Yes|PronType=Prs|Reflex=Yes	2	det	_	_
+4	окраска	окраска	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	6	obl	_	_
+5	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	6	cop	_	_
+6	известна	известен	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	0	root	_	_
+7	и	и	CCONJ	Cp	_	9	cc	_	_
+8	с	с	ADP	R	_	9	case	_	_
+9	наименованието	наименование	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	6	obl	_	_
+10	пъстра	пъстър	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	11	amod	_	_
+11	мечка	мечка	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	9	nmod	_	SpaceAfter=No
+12	.	.	PUNCT	punct	_	6	punct	_	_
+
+# sent_id = 9
+# text = Късите дебели крайници завършват с масивни лапи с огромни нокти, като в основата им са разположени специални възглавнички.
+1	Късите	къс	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	3	amod	_	_
+2	дебели	дебел	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	3	amod	_	_
+3	крайници	крайник	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	4	nsubj	_	_
+4	завършват	завършвам	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+5	с	с	ADP	R	_	7	case	_	_
+6	масивни	масивен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	7	amod	_	_
+7	лапи	лапа	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	4	iobj	_	_
+8	с	с	ADP	R	_	10	case	_	_
+9	огромни	огромен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	10	amod	_	_
+10	нокти	нокът	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	7	nmod	_	SpaceAfter=No
+11	,	,	PUNCT	punct	_	17	punct	_	_
+12	като	като	SCONJ	Cs	_	17	mark	_	_
+13	в	в	ADP	R	_	14	case	_	_
+14	основата	основа	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	17	obl	_	_
+15	им	техен	PRON	Pszt--3	Person=3|Poss=Yes|PronType=Prs	14	det	_	_
+16	са	съм	AUX	Vxitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	17	aux:pass	_	_
+17	разположени	разположа-(се)	VERB	Vpptcv--p-i	Aspect=Perf|Definite=Ind|Number=Plur|VerbForm=Part|Voice=Pass	4	advcl	_	_
+18	специални	специален	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	19	amod	_	_
+19	възглавнички	възглавничка	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	17	nsubj:pass	_	SpaceAfter=No
+20	.	.	PUNCT	punct	_	4	punct	_	_
+
+# sent_id = 10
+# text = Храни се предимно с бамбук, като хваща филизите и листата на това растение с помощта на специално приспособление на предната си лапа.
+1	Храни	храня-(се)	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+2	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	1	expl	_	_
+3	предимно	предимно	ADV	Dd	Degree=Pos	5	advmod	_	_
+4	с	с	ADP	R	_	5	case	_	_
+5	бамбук	бамбук	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	1	iobj	_	SpaceAfter=No
+6	,	,	PUNCT	punct	_	8	punct	_	_
+7	като	като	SCONJ	Cs	_	8	mark	_	_
+8	хваща	хващам-(се)	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	1	advcl	_	_
+9	филизите	филиз	NOUN	Ncmpd	Definite=Def|Gender=Masc|Number=Plur	8	obj	_	_
+10	и	и	CCONJ	Cp	_	11	cc	_	_
+11	листата	листа	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	9	conj	_	_
+12	на	на	ADP	R	_	14	case	_	_
+13	това	този	DET	Pde-os-n	Case=Nom|Gender=Neut|Number=Sing|PronType=Dem	14	det	_	_
+14	растение	растение	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	9	nmod	_	_
+15	с	с	ADP	R	_	16	case	_	_
+16	помощта	помощ	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	8	obl	_	_
+17	на	на	ADP	R	_	19	case	_	_
+18	специално	специален	ADJ	Ansi	Definite=Ind|Degree=Pos|Gender=Neut|Number=Sing	19	amod	_	_
+19	приспособление	приспособление	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	16	nmod	_	_
+20	на	на	ADP	R	_	23	case	_	_
+21	предната	преден	ADJ	Afsd	Definite=Def|Degree=Pos|Gender=Fem|Number=Sing	23	amod	_	_
+22	си	свой	PRON	Psxto	Case=Nom|Poss=Yes|PronType=Prs|Reflex=Yes	21	det	_	_
+23	лапа	лапа	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	19	nmod	_	SpaceAfter=No
+24	.	.	PUNCT	punct	_	1	punct	_	SpacesAfter=\n
+
+# sent_id = 11
+# text = Голяма та панда има тромава походка на земята, но се катери пъргаво по дърветата.
+1	Голяма	голям	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	3	amod	_	_
+2	та	та	PRON	Afsi	Definite=Ind|Gender=Fem|Number=Sing	3	det	_	_
+3	панда	панда	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	4	nsubj	_	_
+4	има	имам	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+5	тромава	тромав	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	6	amod	_	_
+6	походка	походка	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	4	obj	_	_
+7	на	на	ADP	R	_	8	case	_	_
+8	земята	земя	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	6	nmod	_	SpaceAfter=No
+9	,	,	PUNCT	punct	_	10	punct	_	_
+10	но	но	CCONJ	Cc	_	12	cc	_	_
+11	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	12	expl	_	_
+12	катери	катеря-(се)	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	4	conj	_	_
+13	пъргаво	пъргаво	ADV	Dm	Degree=Pos	12	advmod	_	_
+14	по	по	ADP	R	_	15	case	_	_
+15	дърветата	дърво	NOUN	Ncnpd	Definite=Def|Gender=Neut|Number=Plur	12	iobj	_	SpaceAfter=No
+16	.	.	PUNCT	punct	_	4	punct	_	_
+
+# sent_id = 12
+# text = Живее поединично, но не и по време на размножителния си период.
+1	Живее	живея	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+2	поединично	поединично	ADV	Dm	Degree=Pos	1	advmod	_	SpaceAfter=No
+3	,	,	PUNCT	punct	_	4	punct	_	_
+4	но	но	CCONJ	Cc	_	12	cc	_	_
+5	не	не	PART	Tn	Polarity=Neg	12	advmod	_	_
+6	и	и	CCONJ	Cp	_	7	cc	_	_
+7	по	по	ADP	R	ExtPos=ADP	12	case	_	_
+8	време	време	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	7	fixed	_	_
+9	на	на	ADP	R	_	7	fixed	_	_
+10	размножителния	размножителен	ADJ	Amsh	Definite=Def|Degree=Pos|Gender=Masc|Number=Sing	12	amod	_	_
+11	си	свой	PRON	Psxto	Case=Nom|Poss=Yes|PronType=Prs|Reflex=Yes	10	det	_	_
+12	период	период	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	1	obl	_	SpaceAfter=No
+13	.	.	PUNCT	punct	_	1	punct	_	_
+
+# sent_id = 13
+# text = Размножава се от март до май, като бременността е с продължителност 122 – 163 дена.
+1	Размножава	размножавам-(се)	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+2	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	1	expl	_	_
+3	от	от	ADP	R	_	4	case	_	_
+4	март	март	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	1	obl	_	_
+5	до	до	ADP	R	_	6	case	_	_
+6	май	май	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	4	nmod	_	SpaceAfter=No
+7	,	,	PUNCT	punct	_	12	punct	_	_
+8	като	като	SCONJ	Cs	_	12	mark	_	_
+9	бременността	бременност	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	12	nsubj	_	_
+10	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	12	cop	_	_
+11	с	с	ADP	R	_	12	case	_	_
+12	продължителност	продължителност	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	1	advcl	_	_
+13	122	122	NUM	Mc-pi	Definite=Ind|Number=Plur|NumType=Card	16	nummod	_	_
+14	–	–	ADP	R	_	15	case	_	_
+15	163	163	NUM	Mc-pi	Definite=Ind|Number=Plur|NumType=Card	13	conj	_	_
+16	дена	ден	NOUN	Ncmt	Gender=Masc|Number=Count	12	nmod	_	SpaceAfter=No
+17	.	.	PUNCT	punct	_	1	punct	_	_
+
+# sent_id = 14
+# text = Бебето панда тежи едва 100 грама и майката го носи, притискайки го към гърдите си с големите си предни лапи.
+1	Бебето	бебе	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	3	nsubj	_	_
+2	панда	панда	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	1	nmod	_	_
+3	тежи	тежа	VERB	Vpiif-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+4	едва	едва	ADV	Dq	Degree=Pos	6	advmod	_	_
+5	100	100	NUM	Mc-pi	Definite=Ind|Number=Plur|NumType=Card	6	nummod	_	_
+6	грама	грам	NOUN	Ncmt	Gender=Masc|Number=Count	3	obj	_	_
+7	и	и	CCONJ	Cp	_	10	cc	_	_
+8	майката	майка	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	10	nsubj	_	_
+9	го	аз	PRON	Ppetas3m	Case=Acc|Gender=Masc|Number=Sing|Person=3|PronType=Prs	10	obj	_	_
+10	носи	нося-(се)	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	3	conj	_	SpaceAfter=No
+11	,	,	PUNCT	punct	_	12	punct	_	_
+12	притискайки	притискам-(се)	ADV	Vpitg	_	10	advmod	_	_
+13	го	аз	PRON	Ppetas3m	Case=Acc|Gender=Masc|Number=Sing|Person=3|PronType=Prs	12	obj	_	_
+14	към	към	ADP	R	_	15	case	_	_
+15	гърдите	гръд	NOUN	Ncfpd	Definite=Def|Gender=Fem|Number=Plur	12	obl	_	_
+16	си	свой	PRON	Psxto	Case=Nom|Poss=Yes|PronType=Prs|Reflex=Yes	15	det	_	_
+17	с	с	ADP	R	_	21	case	_	_
+18	големите	голям	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	21	amod	_	_
+19	си	свой	PRON	Psxto	Case=Nom|Poss=Yes|PronType=Prs|Reflex=Yes	18	det	_	_
+20	предни	преден	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	21	amod	_	_
+21	лапи	лап	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	12	obl	_	SpaceAfter=No
+22	.	.	PUNCT	punct	_	3	punct	_	SpacesAfter=\n
+
+# sent_id = 15
+# text = Пандите са преследвани от ловци заради специфичната козина, което води до изчезването им в някои райони.
+1	Пандите	панд	NOUN	Ncmpd	Definite=Def|Gender=Masc|Number=Plur	3	nsubj:pass	_	_
+2	са	съм	AUX	Vxitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	3	aux:pass	_	_
+3	преследвани	преследвам	VERB	Vpitcv--p-i	Aspect=Imp|Definite=Ind|Number=Plur|VerbForm=Part|Voice=Pass	0	root	_	_
+4	от	от	ADP	R	_	5	case	_	_
+5	ловци	ловец	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	3	iobj	_	_
+6	заради	заради	ADP	R	_	8	case	_	_
+7	специфичната	специфичен	ADJ	Afsd	Definite=Def|Degree=Pos|Gender=Fem|Number=Sing	8	amod	_	_
+8	козина	козина	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	3	obl	_	SpaceAfter=No
+9	,	,	PUNCT	punct	_	11	punct	_	_
+10	което	който	PRON	Pre-os-n	Case=Nom|Gender=Neut|Number=Sing|PronType=Rel	11	nsubj	_	_
+11	води	водя	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	8	acl:relcl	_	_
+12	до	до	ADP	R	_	13	case	_	_
+13	изчезването	изчезване	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	11	iobj	_	_
+14	им	техен	PRON	Pszt--3	Person=3|Poss=Yes|PronType=Prs	13	det	_	_
+15	в	в	ADP	R	_	17	case	_	_
+16	някои	някой	DET	Pfe-op	Case=Nom|Number=Plur|PronType=Ind	17	det	_	_
+17	райони	район	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	13	nmod	_	SpaceAfter=No
+18	.	.	PUNCT	punct	_	3	punct	_	_
+
+# sent_id = 16
+# text = Пандите в природата имат бавен размножителен цикъл, а размножаването на уло вените панди е съпроводено с огромни затруднения.
+1	Пандите	панда	NOUN	Ncmpd	Definite=Def|Gender=Masc|Number=Plur	4	nsubj	_	_
+2	в	в	ADP	R	_	3	case	_	_
+3	природата	природа	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	1	nmod	_	_
+4	имат	имам	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+5	бавен	бавен	ADJ	Amsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	7	amod	_	_
+6	размножителен	размножителен	ADJ	Amsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	7	amod	_	_
+7	цикъл	цикъл	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	4	obj	_	SpaceAfter=No
+8	,	,	PUNCT	punct	_	9	punct	_	_
+9	а	а	CCONJ	Cp	_	16	cc	_	_
+10	размножаването	размножаване	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	16	nsubj:pass	_	_
+11	на	на	ADP	R	_	12	case	_	_
+12	уло	уло	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	10	nmod	_	_
+13	вените	вен	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	14	amod	_	_
+14	панди	панда	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	12	nmod	_	_
+15	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	16	aux:pass	_	_
+16	съпроводено	съпроводя	VERB	Vpptcv--sni	Aspect=Perf|Definite=Ind|Gender=Neut|Number=Sing|VerbForm=Part|Voice=Pass	4	conj	_	_
+17	с	с	ADP	R	_	19	case	_	_
+18	огромни	огромен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	19	amod	_	_
+19	затруднения	затруднение	NOUN	Ncnpi	Definite=Ind|Gender=Neut|Number=Plur	16	iobj	_	SpaceAfter=No
+20	.	.	PUNCT	punct	_	4	punct	_	_
+
+# sent_id = 17
+# text = Строгите наказания от страна на китайското правителство са намалили лова, но териториите, обитавани от панди, стават все по-малко.
+1	Строгите	строг	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	2	amod	_	_
+2	наказания	наказание	NOUN	Ncnpi	Definite=Ind|Gender=Neut|Number=Plur	9	nsubj	_	_
+3	от	от	ADP	R	ExtPos=ADP	4	case	_	_
+4	страна	страна	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	2	nmod	_	_
+5	на	на	ADP	R	_	7	case	_	_
+6	китайското	китайски	ADJ	Ansd	Definite=Def|Degree=Pos|Gender=Neut|Number=Sing	7	amod	_	_
+7	правителство	правителство	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	2	nmod	_	_
+8	са	съм	AUX	Vxitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	9	aux	_	_
+9	намалили	намаля	VERB	Vpptcao-p-i	Aspect=Perf|Definite=Ind|Number=Plur|Tense=Past|VerbForm=Part|Voice=Act	0	root	_	_
+10	лова	лов	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	9	obj	_	SpaceAfter=No
+11	,	,	PUNCT	punct	_	12	punct	_	_
+12	но	но	CCONJ	Cc	_	19	cc	_	_
+13	териториите	територия	NOUN	Ncfpd	Definite=Def|Gender=Fem|Number=Plur	19	nsubj	_	SpaceAfter=No
+14	,	,	PUNCT	punct	_	15	punct	_	_
+15	обитавани	обитавам	ADJ	Vpitcv--p-i	Aspect=Imp|Definite=Ind|Number=Plur|VerbForm=Part|Voice=Pass	13	amod	_	_
+16	от	от	ADP	R	_	17	case	_	_
+17	панди	панд	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	15	obl	_	SpaceAfter=No
+18	,	,	PUNCT	punct	_	15	punct	_	_
+19	стават	ставам	VERB	Vpiif-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	9	conj	_	_
+20	все	все	ADV	Dq	Degree=Pos	21	advmod	_	_
+21	по-малко	малко	ADV	Md-pi	Definite=Ind|Degree=Cmp|Number=Plur|NumType=Card	19	obj	_	SpaceAfter=No
+22	.	.	PUNCT	punct	_	9	punct	_	_
+
+# sent_id = 18
+# text = Въпреки че природните местности, в които живеят, са защитени като природни резервати, има случаи, в които бракониери продължават да ловуват и да убиват панди.
+1	Въпреки	въпреки	ADP	R	ExtPos=SCONJ	11	mark	_	_
+2	че	че	SCONJ	Cs	_	1	fixed	_	_
+3	природните	природен	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	4	amod	_	_
+4	местности	местност	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	11	nsubj:pass	_	SpaceAfter=No
+5	,	,	PUNCT	punct	_	8	punct	_	_
+6	в	в	ADP	R	_	7	case	_	_
+7	които	който	PRON	Pre-op	Case=Nom|Number=Plur|PronType=Rel	8	iobj	_	_
+8	живеят	живея	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	4	acl:relcl	_	SpaceAfter=No
+9	,	,	PUNCT	punct	_	8	punct	_	_
+10	са	съм	AUX	Vxitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	11	aux:pass	_	_
+11	защитени	защитя	VERB	Vpptcv--p-i	Aspect=Perf|Definite=Ind|Number=Plur|VerbForm=Part|Voice=Pass	16	ccomp	_	_
+12	като	като	ADP	R	_	14	case	_	_
+13	природни	природен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	14	amod	_	_
+14	резервати	резерват	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	11	obl	_	SpaceAfter=No
+15	,	,	PUNCT	punct	_	8	punct	_	_
+16	има	има	VERB	Vnitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+17	случаи	случай	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	16	obj	_	SpaceAfter=No
+18	,	,	PUNCT	punct	_	22	punct	_	_
+19	в	в	ADP	R	_	20	case	_	_
+20	които	който	PRON	Pre-op	Case=Nom|Number=Plur|PronType=Rel	22	obl	_	_
+21	бракониери	бракониер	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	22	nsubj	_	_
+22	продължават	продължавам	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	17	acl:relcl	_	_
+23	да	да	AUX	Tx	_	24	aux	_	_
+24	ловуват	ловувам	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	22	xcomp	_	_
+25	и	и	CCONJ	Cp	_	27	cc	_	_
+26	да	да	AUX	Tx	_	27	aux	_	_
+27	убиват	убивам	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	24	conj	_	_
+28	панди	панда	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	27	obj	_	SpaceAfter=No
+29	.	.	PUNCT	punct	_	16	punct	_	SpaceAfter=No
+

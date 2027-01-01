@@ -1,0 +1,396 @@
+# newdoc id = 12klas_d12
+# grade = 12
+# level = 10
+# type = informational
+# source_set = supplementary
+# generator = UDPipe 2, https://lindat.mff.cuni.cz/services/udpipe
+# udpipe_model = bulgarian-btb-ud-2.17-251125
+# udpipe_model_licence = CC BY-NC-SA
+# newdoc
+# newpar
+# sent_id = 1
+# text = С богатството си от форми, багри и украси българските народни носии са запечатали бита и традициите на българина.
+1	С	с	ADP	R	_	2	case	_	_
+2	богатството	богатство	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	14	obl	_	_
+3	си	свой	PRON	Psxto	Case=Nom|Poss=Yes|PronType=Prs|Reflex=Yes	2	det	_	_
+4	от	от	ADP	R	_	5	case	_	_
+5	форми	форма	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	2	nmod	_	SpaceAfter=No
+6	,	,	PUNCT	punct	_	7	punct	_	_
+7	багри	багра	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	5	conj	_	_
+8	и	и	CCONJ	Cp	_	9	cc	_	_
+9	украси	украс	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	5	conj	_	_
+10	българските	български	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	12	amod	_	_
+11	народни	народен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	12	amod	_	_
+12	носии	носия	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	14	nsubj	_	_
+13	са	съм	AUX	Vxitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	14	aux	_	_
+14	запечатали	запечатам	VERB	Vpptcao-p-i	Aspect=Perf|Definite=Ind|Number=Plur|Tense=Past|VerbForm=Part|Voice=Act	0	root	_	_
+15	бита	бит	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	14	obj	_	_
+16	и	и	CCONJ	Cp	_	17	cc	_	_
+17	традициите	традиция	NOUN	Ncfpd	Definite=Def|Gender=Fem|Number=Plur	15	conj	_	_
+18	на	на	ADP	R	_	19	case	_	_
+19	българина	българин	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	15	nmod	_	SpaceAfter=No
+20	.	.	PUNCT	punct	_	14	punct	_	_
+
+# sent_id = 2
+# text = Традиционните народни костюми съставляват един от значителните по съдържание дялове на българската материална култура.
+1	Традиционните	традиционен	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	3	amod	_	_
+2	народни	народен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	3	amod	_	_
+3	костюми	костюм	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	4	nsubj	_	_
+4	съставляват	съставлявам	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+5	един	един	NUM	Mcmsi	Definite=Ind|Gender=Masc|Number=Sing|NumType=Card	4	obj	_	_
+6	от	от	ADP	R	_	10	case	_	_
+7	значителните	значителен	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	10	amod	_	_
+8	по	по	ADP	R	_	9	case	_	_
+9	съдържание	съдържание	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	7	obl	_	_
+10	дялове	дял	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	5	nmod	_	_
+11	на	на	ADP	R	_	14	case	_	_
+12	българската	български	ADJ	Afsd	Definite=Def|Degree=Pos|Gender=Fem|Number=Sing	14	amod	_	_
+13	материална	материален	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	14	amod	_	_
+14	култура	култура	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	10	nmod	_	SpaceAfter=No
+15	.	.	PUNCT	punct	_	4	punct	_	_
+
+# sent_id = 3
+# text = Носията свидетелства за богати знания у народа относно свойствата на текстилните материали – въздухопроницаемост, топлозащитност, хигроскопичност и др.
+1	Носията	носия	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	2	nsubj	_	_
+2	свидетелства	свидетелствам	VERB	Vpiif-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+3	за	за	ADP	R	_	5	case	_	_
+4	богати	богат	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	5	amod	_	_
+5	знания	знание	NOUN	Ncnpi	Definite=Ind|Gender=Neut|Number=Plur	2	iobj	_	_
+6	у	у	ADP	R	_	7	case	_	_
+7	народа	народ	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	5	nmod	_	_
+8	относно	относно	ADP	R	_	9	case	_	_
+9	свойствата	свойство	NOUN	Ncnpd	Definite=Def|Gender=Neut|Number=Plur	2	obl	_	_
+10	на	на	ADP	R	_	12	case	_	_
+11	текстилните	текстилен	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	12	amod	_	_
+12	материали	материал	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	9	nmod	_	_
+13	–	–	PUNCT	punct	_	14	punct	_	_
+14	въздухопроницаемост	въздухопроницаемост	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	12	nmod	_	SpaceAfter=No
+15	,	,	PUNCT	punct	_	16	punct	_	_
+16	топлозащитност	топлозащитност	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	14	conj	_	SpaceAfter=No
+17	,	,	PUNCT	punct	_	18	punct	_	_
+18	хигроскопичност	хигроскопичност	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	14	conj	_	_
+19	и	и	CCONJ	Cp	_	20	cc	_	_
+20	др.	друг	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	14	conj	_	_
+
+# sent_id = 4
+# text = Не е случайно, че в зноя на жътвата се предпочитат дрехи от ленени тъкани, които лесно поглъщат и лесно изпаряват влагата.
+1	Не	не	PART	Tn	Polarity=Neg	3	advmod	_	_
+2	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	3	cop	_	_
+3	случайно	случайно	ADV	Dm	Degree=Pos	0	root	_	SpaceAfter=No
+4	,	,	PUNCT	punct	_	11	punct	_	_
+5	че	че	SCONJ	Cs	_	11	mark	_	_
+6	в	в	ADP	R	_	7	case	_	_
+7	зноя	зной	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	11	obl	_	_
+8	на	на	ADP	R	_	9	case	_	_
+9	жътвата	жътва	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	7	nmod	_	_
+10	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	11	expl	_	_
+11	предпочитат	предпочитам	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	3	csubj	_	_
+12	дрехи	дреха	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	11	nsubj:pass	_	_
+13	от	от	ADP	R	_	15	case	_	_
+14	ленени	леня-(се)	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	15	amod	_	_
+15	тъкани	тъкан	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	12	nmod	_	SpaceAfter=No
+16	,	,	PUNCT	punct	_	19	punct	_	_
+17	които	който	PRON	Pre-op	Case=Nom|Number=Plur|PronType=Rel	19	nsubj	_	_
+18	лесно	лесно	ADV	Dm	Degree=Pos	19	advmod	_	_
+19	поглъщат	поглъщам	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	12	acl:relcl	_	_
+20	и	и	CCONJ	Cp	_	22	cc	_	_
+21	лесно	лесно	ADV	Dm	Degree=Pos	22	advmod	_	_
+22	изпаряват	изпарявам	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	19	conj	_	_
+23	влагата	влага	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	22	obj	_	SpaceAfter=No
+24	.	.	PUNCT	punct	_	3	punct	_	_
+
+# sent_id = 5
+# text = Така кожата се охлажда.
+1	Така	така	ADV	Pdm	PronType=Dem	4	advmod	_	_
+2	кожата	кожа	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	4	nsubj:pass	_	_
+3	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	4	expl	_	_
+4	охлажда	охлаждам-(се)	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	SpaceAfter=No
+5	.	.	PUNCT	punct	_	4	punct	_	_
+
+# sent_id = 6
+# text = Топлозащитността и хигроскопичността са свойствата, заради които народът предпочита вълнените тъкани при работа в планината и при зимни условия.
+1	Топлозащитността	топлозащитност	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	5	nsubj	_	_
+2	и	и	CCONJ	Cp	_	3	cc	_	_
+3	хигроскопичността	хигроскопичност	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	1	conj	_	_
+4	са	съм	AUX	Vxitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	5	cop	_	_
+5	свойствата	свойство	NOUN	Ncnpd	Definite=Def|Gender=Neut|Number=Plur	0	root	_	SpaceAfter=No
+6	,	,	PUNCT	punct	_	10	punct	_	_
+7	заради	заради	ADP	R	_	8	case	_	_
+8	които	който	PRON	Pre-op	Case=Nom|Number=Plur|PronType=Rel	10	obl	_	_
+9	народът	народ	NOUN	Ncmsf	Definite=Def|Gender=Masc|Number=Sing	10	nsubj	_	_
+10	предпочита	предпочитам	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	5	acl:relcl	_	_
+11	вълнените	вълня-(се)	ADJ	Vpptcv--p-d	Aspect=Perf|Definite=Def|Degree=Pos|Number=Plur|VerbForm=Part|Voice=Pass	12	amod	_	_
+12	тъкани	тъкан	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	10	obj	_	_
+13	при	при	ADP	R	_	14	case	_	_
+14	работа	работа	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	10	obl	_	_
+15	в	в	ADP	R	_	16	case	_	_
+16	планината	планина	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	14	nmod	_	_
+17	и	и	CCONJ	Cp	_	20	cc	_	_
+18	при	при	ADP	R	_	20	case	_	_
+19	зимни	зимен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	20	amod	_	_
+20	условия	условие	NOUN	Ncnpi	Definite=Ind|Gender=Neut|Number=Plur	14	conj	_	SpaceAfter=No
+21	.	.	PUNCT	punct	_	5	punct	_	SpacesAfter=\n
+
+# sent_id = 7
+# text = Българските народни носии имат множество разнообразни компоненти, т.е. те са със сложен състав.
+1	Българските	български	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	3	amod	_	_
+2	народни	народен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	3	amod	_	_
+3	носии	носия	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	4	nsubj	_	_
+4	имат	имам	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+5	множество	множество	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	4	obj	_	_
+6	разнообразни	разнообразен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	7	amod	_	_
+7	компоненти	компонент	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	5	nmod	_	SpaceAfter=No
+8	,	,	PUNCT	punct	_	9	punct	_	_
+9	т.е.	т.е.	CCONJ	Cc	_	14	cc	_	_
+10	те	аз	PRON	Ppe-op3	Case=Nom|Number=Plur|Person=3|PronType=Prs	14	nsubj	_	_
+11	са	съм	AUX	Vxitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	14	cop	_	_
+12	със	със	ADP	R	_	14	case	_	_
+13	сложен	сложен	ADJ	Amsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	14	amod	_	_
+14	състав	състав	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	4	conj	_	SpaceAfter=No
+15	.	.	PUNCT	punct	_	4	punct	_	_
+
+# sent_id = 8
+# text = Пълната премяна, която се облича на празници и тържества, включва значителен брой дрехи и допълнителни принадлежности, украшения и накити.
+1	Пълната	пълен	ADJ	Afsd	Definite=Def|Degree=Pos|Gender=Fem|Number=Sing	2	amod	_	_
+2	премяна	премяна	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	12	nsubj	_	SpaceAfter=No
+3	,	,	PUNCT	punct	_	6	punct	_	_
+4	която	който	PRON	Pre-os-f	Case=Nom|Gender=Fem|Number=Sing|PronType=Rel	6	nsubj:pass	_	_
+5	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	6	expl	_	_
+6	облича	обличам	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	2	acl:relcl	_	_
+7	на	на	ADP	R	_	8	case	_	_
+8	празници	празник	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	6	obl	_	_
+9	и	и	CCONJ	Cp	_	10	cc	_	_
+10	тържества	тържество	NOUN	Ncnpi	Definite=Ind|Gender=Neut|Number=Plur	8	conj	_	SpaceAfter=No
+11	,	,	PUNCT	punct	_	6	punct	_	_
+12	включва	включвам-(се)	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+13	значителен	значителен	ADJ	Amsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	14	amod	_	_
+14	брой	брой	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	12	obj	_	_
+15	дрехи	дреха	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	14	nmod	_	_
+16	и	и	CCONJ	Cp	_	18	cc	_	_
+17	допълнителни	допълнителен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	18	amod	_	_
+18	принадлежности	принадлежност	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	15	conj	_	SpaceAfter=No
+19	,	,	PUNCT	punct	_	20	punct	_	_
+20	украшения	украшение	NOUN	Ncnpi	Definite=Ind|Gender=Neut|Number=Plur	15	conj	_	_
+21	и	и	CCONJ	Cp	_	22	cc	_	_
+22	накити	накит	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	15	conj	_	SpaceAfter=No
+23	.	.	PUNCT	punct	_	12	punct	_	SpacesAfter=\n
+
+# sent_id = 9
+# text = Народният костюм е свързан с усилената полска и домакинска работа.
+1	Народният	народен	ADJ	Amsf	Definite=Def|Degree=Pos|Gender=Masc|Number=Sing	2	amod	_	_
+2	костюм	костюм	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	4	nsubj:pass	_	_
+3	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	4	aux:pass	_	_
+4	свързан	свържа	VERB	Vpptcv--smi	Aspect=Perf|Definite=Ind|Gender=Masc|Number=Sing|VerbForm=Part|Voice=Pass	0	root	_	_
+5	с	с	ADP	R	_	10	case	_	_
+6	усилената	усиля-(се)	ADJ	Vpptcv--sfd	Aspect=Perf|Definite=Def|Degree=Pos|Gender=Fem|Number=Sing|VerbForm=Part|Voice=Pass	10	amod	_	_
+7	полска	полски	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	10	amod	_	_
+8	и	и	CCONJ	Cp	_	9	cc	_	_
+9	домакинска	домакински	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	7	conj	_	_
+10	работа	работа	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	4	iobj	_	SpaceAfter=No
+11	.	.	PUNCT	punct	_	4	punct	_	_
+
+# sent_id = 10
+# text = Горни дрехи при женските костюми са сукманът и саята.
+1	Горни	горен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	2	amod	_	_
+2	дрехи	дреха	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	0	root	_	_
+3	при	при	ADP	R	_	5	case	_	_
+4	женските	женски	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	5	amod	_	_
+5	костюми	костюм	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	2	nmod	_	_
+6	са	съм	AUX	Vxitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	2	cop	_	_
+7	сукманът	сукман	NOUN	Ncmsf	Definite=Def|Gender=Masc|Number=Sing	2	nsubj	_	_
+8	и	и	CCONJ	Cp	_	9	cc	_	_
+9	саята	сая	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	7	conj	_	SpaceAfter=No
+10	.	.	PUNCT	punct	_	2	punct	_	_
+
+# sent_id = 11
+# text = Във всички народни носии (мъжки и женски) основна дреха е ризата, наричана в някои части на България кошуля.
+1	Във	във	ADP	R	_	4	case	_	_
+2	всички	всеки	DET	Pce-op	Case=Nom|Number=Plur|PronType=Tot	4	det	_	_
+3	народни	народен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	4	amod	_	_
+4	носии	носия	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	11	nmod	_	_
+5	(	(	PUNCT	punct	_	6	punct	_	SpaceAfter=No
+6	мъжки	мъжък	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	11	amod	_	_
+7	и	и	CCONJ	Cp	_	8	cc	_	_
+8	женски	женски	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	6	conj	_	SpaceAfter=No
+9	)	)	PUNCT	punct	_	6	punct	_	_
+10	основна	основен	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	11	amod	_	_
+11	дреха	дреха	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	0	root	_	_
+12	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	11	cop	_	_
+13	ризата	риза	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	11	nsubj	_	SpaceAfter=No
+14	,	,	PUNCT	punct	_	15	punct	_	_
+15	наричана	наричам	ADJ	Vpptcv--sfi	Aspect=Perf|Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing|VerbForm=Part|Voice=Pass	13	amod	_	_
+16	в	в	ADP	R	_	18	case	_	_
+17	някои	някой	DET	Pfe-op	Case=Nom|Number=Plur|PronType=Ind	18	det	_	_
+18	части	част	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	15	obl	_	_
+19	на	на	ADP	R	_	20	case	_	_
+20	България	българия	PROPN	Npfsi	Definite=Ind|Gender=Fem|Number=Sing	18	nmod	_	_
+21	кошуля	кошуля	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	13	nmod	_	SpaceAfter=No
+22	.	.	PUNCT	punct	_	11	punct	_	_
+
+# sent_id = 12
+# text = Шие се от ленено, конопено или памучно платно.
+1	Шие	шия	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+2	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	1	expl	_	_
+3	от	от	ADP	R	_	9	case	_	_
+4	ленено	ленен	ADJ	Ansi	Definite=Ind|Degree=Pos|Gender=Neut|Number=Sing	9	amod	_	SpaceAfter=No
+5	,	,	PUNCT	punct	_	6	punct	_	_
+6	конопено	конопен	ADJ	Ansi	Definite=Ind|Degree=Pos|Gender=Neut|Number=Sing	4	conj	_	_
+7	или	или	CCONJ	Cp	_	8	cc	_	_
+8	памучно	памучен	ADJ	Ansi	Definite=Ind|Degree=Pos|Gender=Neut|Number=Sing	4	conj	_	_
+9	платно	платно	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	1	iobj	_	SpaceAfter=No
+10	.	.	PUNCT	punct	_	1	punct	_	_
+
+# sent_id = 13
+# text = Тя е дълга и е с ръкави.
+1	Тя	аз	PRON	Ppe-os3f	Case=Nom|Gender=Fem|Number=Sing|Person=3|PronType=Prs	3	nsubj	_	_
+2	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	3	cop	_	_
+3	дълга	дълъг	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	0	root	_	_
+4	и	и	CCONJ	Cp	_	7	cc	_	_
+5	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	7	cop	_	_
+6	с	с	ADP	R	_	7	case	_	_
+7	ръкави	ръкав	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	3	conj	_	SpaceAfter=No
+8	.	.	PUNCT	punct	_	3	punct	_	_
+
+# sent_id = 14
+# text = Към основния състав на женските костюми принадлежи престилката, а на мъжките – поясът.
+1	Към	към	ADP	R	_	3	case	_	_
+2	основния	основен	ADJ	Amsh	Definite=Def|Degree=Pos|Gender=Masc|Number=Sing	3	amod	_	_
+3	състав	състав	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	7	iobj	_	_
+4	на	на	ADP	R	_	6	case	_	_
+5	женските	женски	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	6	amod	_	_
+6	костюми	костюм	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	3	nmod	_	_
+7	принадлежи	принадлежа	VERB	Vpiif-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+8	престилката	престилка	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	7	nsubj	_	SpaceAfter=No
+9	,	,	PUNCT	punct	_	10	punct	_	_
+10	а	а	CCONJ	Cp	_	12	cc	_	_
+11	на	на	ADP	R	_	12	case	_	_
+12	мъжките	мъжка	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	14	amod	_	_
+13	–	–	PRON	A	Person=3|Poss=Yes|PronType=Prs	12	det	_	_
+14	поясът	пояс	NOUN	Ncmsf	Definite=Def|Gender=Masc|Number=Sing	7	nsubj	_	SpaceAfter=No
+15	.	.	PUNCT	punct	_	7	punct	_	SpacesAfter=\n
+
+# sent_id = 15
+# text = Принадлежностите, свързани с прическата, украсата и покриването на косата при жените, също са част от костюма, както и коженият калпак при мъжете.
+1	Принадлежностите	принадлежност	NOUN	Ncfpd	Definite=Def|Gender=Fem|Number=Plur	17	nsubj	_	SpaceAfter=No
+2	,	,	PUNCT	punct	_	3	punct	_	_
+3	свързани	свържа	ADJ	Vpptcv--p-i	Aspect=Perf|Definite=Ind|Degree=Pos|Number=Plur|VerbForm=Part|Voice=Pass	1	amod	_	_
+4	с	с	ADP	R	_	5	case	_	_
+5	прическата	прически	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	3	obl	_	SpaceAfter=No
+6	,	,	PUNCT	punct	_	7	punct	_	_
+7	украсата	украса	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	5	conj	_	_
+8	и	и	CCONJ	Cp	_	9	cc	_	_
+9	покриването	покриване	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	5	conj	_	_
+10	на	на	ADP	R	_	11	case	_	_
+11	косата	коса	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	5	nmod	_	_
+12	при	при	ADP	R	_	13	case	_	_
+13	жените	жена	NOUN	Ncfpd	Definite=Def|Gender=Fem|Number=Plur	5	nmod	_	SpaceAfter=No
+14	,	,	PUNCT	punct	_	3	punct	_	_
+15	също	също	ADV	Dm	Degree=Pos	17	advmod	_	_
+16	са	съм	AUX	Vxitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	17	cop	_	_
+17	част	част	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	0	root	_	_
+18	от	от	ADP	R	_	19	case	_	_
+19	костюма	костюм	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	17	nmod	_	SpaceAfter=No
+20	,	,	PUNCT	punct	_	21	punct	_	_
+21	както	както	ADV	Prm	ExtPos=SCONJ|PronType=Rel	24	cc	_	_
+22	и	и	CCONJ	Cp	_	21	fixed	_	_
+23	коженият	кожен	ADJ	Amsf	Definite=Def|Degree=Pos|Gender=Masc|Number=Sing	24	amod	_	_
+24	калпак	калпак	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	19	conj	_	_
+25	при	при	ADP	R	_	26	case	_	_
+26	мъжете	мъж	NOUN	Ncmpd	Definite=Def|Gender=Masc|Number=Plur	24	nmod	_	SpaceAfter=No
+27	.	.	PUNCT	punct	_	17	punct	_	_
+
+# sent_id = 16
+# text = Обединяващ елемент на българските народни носии са кожените цървули (опинци), които имат лодковидна форма, тъп или остър връх и върви, които се стягат при използване на цървулите.
+1	Обединяващ	обединявам-(се)	ADJ	Vpitcar-smi	Aspect=Imp|Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing|Tense=Pres|VerbForm=Part|Voice=Act	2	amod	_	_
+2	елемент	елемент	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	0	root	_	_
+3	на	на	ADP	R	_	6	case	_	_
+4	българските	български	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	6	amod	_	_
+5	народни	народен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	6	amod	_	_
+6	носии	носия	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	2	nmod	_	_
+7	са	съм	AUX	Vxitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	2	cop	_	_
+8	кожените	кожен	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	9	amod	_	_
+9	цървули	цървул	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	2	nsubj	_	_
+10	(	(	PUNCT	punct	_	11	punct	_	SpaceAfter=No
+11	опинци	опинец	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	9	discourse	_	SpaceAfter=No
+12	)	)	PUNCT	punct	_	11	punct	_	SpaceAfter=No
+13	,	,	PUNCT	punct	_	15	punct	_	_
+14	които	който	PRON	Pre-op	Case=Nom|Number=Plur|PronType=Rel	15	nsubj	_	_
+15	имат	имам	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	9	acl:relcl	_	_
+16	лодковидна	лодковиден	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	17	amod	_	_
+17	форма	форма	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	15	obj	_	SpaceAfter=No
+18	,	,	PUNCT	punct	_	19	punct	_	_
+19	тъп	тъп	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	17	conj	_	_
+20	или	или	CCONJ	Cp	_	22	cc	_	_
+21	остър	остър	ADJ	Amsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	22	amod	_	_
+22	връх	връх	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	19	conj	_	_
+23	и	и	CCONJ	Cp	_	24	cc	_	_
+24	върви	върв	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	17	conj	_	SpaceAfter=No
+25	,	,	PUNCT	punct	_	28	punct	_	_
+26	които	който	PRON	Pre-op	Case=Nom|Number=Plur|PronType=Rel	28	nsubj:pass	_	_
+27	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	28	expl	_	_
+28	стягат	стягам-(се)	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	24	acl:relcl	_	_
+29	при	при	ADP	R	_	30	case	_	_
+30	използване	използване	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	28	obl	_	_
+31	на	на	ADP	R	_	32	case	_	_
+32	цървулите	цървул	NOUN	Ncmpd	Definite=Def|Gender=Masc|Number=Plur	30	nmod	_	SpaceAfter=No
+33	.	.	PUNCT	punct	_	2	punct	_	SpacesAfter=\n
+
+# sent_id = 17
+# text = Освен основното си предназначение – да предпазва тялото от климатичните влияния и да улеснява трудовата дейност, българският народен костюм изпълнява функцията на социален знак, тъй като носията, отделните дрехи, допълнителните части или видът украса отразяват половото или възрастовото деление, семейното положение, местожителството, принадлежността към даден слой от обществото.
+1	Освен	освен	ADP	R	_	4	case	_	_
+2	основното	основен	ADJ	Ansd	Definite=Def|Degree=Pos|Gender=Neut|Number=Sing	4	amod	_	_
+3	си	свой	PRON	Psxto	Case=Nom|Poss=Yes|PronType=Prs|Reflex=Yes	2	det	_	_
+4	предназначение	предназначение	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	21	obl	_	_
+5	–	–	PRON	Npmsi	_	7	nsubj	_	_
+6	да	да	AUX	Tx	_	7	aux	_	_
+7	предпазва	предпазвам-(се)	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	4	acl	_	_
+8	тялото	тяло	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	7	obj	_	_
+9	от	от	ADP	R	_	11	case	_	_
+10	климатичните	климатичен	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	11	amod	_	_
+11	влияния	влияние	NOUN	Ncnpi	Definite=Ind|Gender=Neut|Number=Plur	7	obl	_	_
+12	и	и	CCONJ	Cp	_	14	cc	_	_
+13	да	да	AUX	Tx	_	14	aux	_	_
+14	улеснява	улеснявам	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	7	conj	_	_
+15	трудовата	трудов	ADJ	Afsd	Definite=Def|Degree=Pos|Gender=Fem|Number=Sing	16	amod	_	_
+16	дейност	дейност	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	14	obj	_	SpaceAfter=No
+17	,	,	PUNCT	punct	_	7	punct	_	_
+18	българският	български	ADJ	Amsf	Definite=Def|Degree=Pos|Gender=Masc|Number=Sing	20	amod	_	_
+19	народен	народен	ADJ	Amsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	20	amod	_	_
+20	костюм	костюм	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	21	nsubj	_	_
+21	изпълнява	изпълнявам	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+22	функцията	функция	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	21	obj	_	_
+23	на	на	ADP	R	_	25	case	_	_
+24	социален	социален	ADJ	Amsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	25	amod	_	_
+25	знак	знак	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	22	nmod	_	SpaceAfter=No
+26	,	,	PUNCT	punct	_	39	punct	_	_
+27	тъй	така	ADV	Pdm	ExtPos=SCONJ|PronType=Dem	39	mark	_	_
+28	като	като	SCONJ	Cs	_	27	fixed	_	_
+29	носията	носия	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	39	nsubj	_	SpaceAfter=No
+30	,	,	PUNCT	punct	_	32	punct	_	_
+31	отделните	отделен	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	32	amod	_	_
+32	дрехи	дреха	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	29	conj	_	SpaceAfter=No
+33	,	,	PUNCT	punct	_	35	punct	_	_
+34	допълнителните	допълнителен	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	35	amod	_	_
+35	части	част	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	29	conj	_	_
+36	или	или	CCONJ	Cp	_	37	cc	_	_
+37	видът	вид	NOUN	Ncmsf	Definite=Def|Gender=Masc|Number=Sing	29	conj	_	_
+38	украса	украс	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	37	nmod	_	_
+39	отразяват	отразявам-(се)	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	21	advcl	_	_
+40	половото	полов	ADJ	Ansd	Definite=Def|Degree=Pos|Gender=Neut|Number=Sing	43	amod	_	_
+41	или	или	CCONJ	Cp	_	42	cc	_	_
+42	възрастовото	възрастов	ADJ	Ansd	Definite=Def|Degree=Pos|Gender=Neut|Number=Sing	40	conj	_	_
+43	деление	деление	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	39	obj	_	SpaceAfter=No
+44	,	,	PUNCT	punct	_	46	punct	_	_
+45	семейното	семеен	ADJ	Ansd	Definite=Def|Degree=Pos|Gender=Neut|Number=Sing	46	amod	_	_
+46	положение	положение	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	43	conj	_	SpaceAfter=No
+47	,	,	PUNCT	punct	_	48	punct	_	_
+48	местожителството	местожителство	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	43	conj	_	SpaceAfter=No
+49	,	,	PUNCT	punct	_	50	punct	_	_
+50	принадлежността	принадлежност	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	43	conj	_	_
+51	към	към	ADP	R	_	53	case	_	_
+52	даден	даден	ADJ	Amsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	53	amod	_	_
+53	слой	слой	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	50	nmod	_	_
+54	от	от	ADP	R	_	55	case	_	_
+55	обществото	общество	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	53	nmod	_	SpaceAfter=No
+56	.	.	PUNCT	punct	_	21	punct	_	SpaceAfter=No
+

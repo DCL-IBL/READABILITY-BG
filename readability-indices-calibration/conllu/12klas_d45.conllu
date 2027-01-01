@@ -1,0 +1,352 @@
+# newdoc id = 12klas_d45
+# grade = 12
+# level = 10
+# type = informational
+# source_set = supplementary
+# generator = UDPipe 2, https://lindat.mff.cuni.cz/services/udpipe
+# udpipe_model = bulgarian-btb-ud-2.17-251125
+# udpipe_model_licence = CC BY-NC-SA
+# newdoc
+# newpar
+# sent_id = 1
+# text = Като много други истински чудеса за здравето и гинко билобата идва от Китай.
+1	Като	като	ADP	R	_	5	case	_	_
+2	много	много	ADV	Md-pi	Definite=Ind|Degree=Pos|Number=Plur|NumType=Card	5	advmod	_	_
+3	други	друг	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	5	amod	_	_
+4	истински	истински	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	5	amod	_	_
+5	чудеса	чудо	NOUN	Ncnpi	Definite=Ind|Gender=Neut|Number=Plur	11	obl	_	_
+6	за	за	ADP	R	_	7	case	_	_
+7	здравето	здраве	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	5	nmod	_	_
+8	и	и	CCONJ	Cp	_	9	cc	_	_
+9	гинко	гинко	ADV	Dm	Degree=Pos	7	conj	_	_
+10	билобата	билобат	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	11	nsubj	_	_
+11	идва	идвам	VERB	Vpiif-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+12	от	от	ADP	R	_	13	case	_	_
+13	Китай	китай	PROPN	Npmsi	Definite=Ind|Gender=Masc|Number=Sing	11	iobj	_	SpaceAfter=No
+14	.	.	PUNCT	punct	_	11	punct	_	SpacesAfter=\n
+
+# sent_id = 2
+# text = Според археолозите билката се е появила преди поне хиляда години.
+1	Според	според	ADP	R	_	2	case	_	_
+2	археолозите	археолог	NOUN	Ncmpd	Definite=Def|Gender=Masc|Number=Plur	6	obl	_	_
+3	билката	билка	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	6	nsubj	_	_
+4	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	6	expl	_	_
+5	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	6	aux	_	_
+6	появила	появя-се	VERB	Vppicao-sfi	Aspect=Perf|Definite=Ind|Gender=Fem|Number=Sing|Tense=Past|VerbForm=Part|Voice=Act	0	root	_	_
+7	преди	преди	ADP	R	_	9	case	_	_
+8	поне	поне	ADV	Dd	Degree=Pos	9	advmod	_	_
+9	хиляда	хиляда	NOUN	Ncfsi	Gender=Masc|Number=Count	6	obl	_	_
+10	години	година	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	9	nmod	_	SpaceAfter=No
+11	.	.	PUNCT	punct	_	6	punct	_	_
+
+# sent_id = 3
+# text = Гинко билобата е най-старият дървесен вид, който води началото си от юрския период, когато по планетата ни все още са обикаляли динозаврите.
+1	Гинко	гинко	PROPN	Npmsi	Definite=Ind|Gender=Masc|Number=Sing	6	nsubj	_	_
+2	билобата	билобат	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	6	nsubj	_	_
+3	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	6	cop	_	_
+4	най-старият	стар	ADJ	Amsf	Definite=Def|Degree=Sup|Gender=Masc|Number=Sing	6	amod	_	_
+5	дървесен	дървесен	ADJ	Amsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	6	amod	_	_
+6	вид	вид	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	0	root	_	SpaceAfter=No
+7	,	,	PUNCT	punct	_	9	punct	_	_
+8	който	който	PRON	Pre-os-m	Case=Nom|Gender=Masc|Number=Sing|PronType=Rel	9	nsubj	_	_
+9	води	водя	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	6	acl:relcl	_	_
+10	началото	начало	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	9	obj	_	_
+11	си	свой	PRON	Psxto	Case=Nom|Poss=Yes|PronType=Prs|Reflex=Yes	10	det	_	_
+12	от	от	ADP	R	_	14	case	_	_
+13	юрския	юрски	ADJ	Amsh	Definite=Def|Degree=Pos|Gender=Masc|Number=Sing	14	amod	_	_
+14	период	период	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	10	nmod	_	SpaceAfter=No
+15	,	,	PUNCT	punct	_	23	punct	_	_
+16	когато	когато	ADV	Prt	PronType=Rel	23	advmod	_	_
+17	по	по	ADP	R	_	18	case	_	_
+18	планетата	планета	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	23	obl	_	_
+19	ни	наш	PRON	Pszt--1	Person=1|Poss=Yes|PronType=Prs	18	det	_	_
+20	все	все	ADV	Dq	Degree=Pos	21	advmod	_	_
+21	още	още	ADV	Dq	Degree=Pos	23	advmod	_	_
+22	са	съм	AUX	Vxitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	23	aux	_	_
+23	обикаляли	обикалям	VERB	Vpitcao-p-i	Aspect=Imp|Definite=Ind|Number=Plur|Tense=Past|VerbForm=Part|Voice=Act	14	acl:relcl	_	_
+24	динозаврите	динозавър	NOUN	Ncmpd	Definite=Def|Gender=Masc|Number=Plur	23	obj	_	SpaceAfter=No
+25	.	.	PUNCT	punct	_	6	punct	_	_
+
+# sent_id = 4
+# text = В края на XIX век стига до Европа, за да се превърне в една от най-доказаните и използвани билки.
+1	В	в	ADP	R	_	2	case	_	_
+2	края	край	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	6	obl	_	_
+3	на	на	ADP	R	_	5	case	_	_
+4	XIX	деветнадесети	ADJ	Momsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing|NumType=Ord	5	amod	_	_
+5	век	век	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	2	nmod	_	_
+6	стига	стигам	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+7	до	до	ADP	R	_	8	case	_	_
+8	Европа	европа	PROPN	Npfsi	Definite=Ind|Gender=Fem|Number=Sing	6	iobj	_	SpaceAfter=No
+9	,	,	PUNCT	punct	_	13	punct	_	_
+10	за	за	ADP	R	ExtPos=SCONJ	13	mark	_	_
+11	да	да	AUX	Tx	_	10	fixed	_	_
+12	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	13	expl	_	_
+13	превърне	превърна-(се)	VERB	Vpptf-r3s	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	6	advcl	_	_
+14	в	в	ADP	R	_	15	case	_	_
+15	една	един	NUM	Mcfsi	Definite=Ind|Gender=Fem|Number=Sing|NumType=Card	13	iobj	_	_
+16	от	от	ADP	R	_	20	case	_	_
+17	най-доказаните	доказам	ADJ	Vpptcv--p-d	Aspect=Imp|Definite=Def|Degree=Sup|Number=Plur|VerbForm=Part|Voice=Pass	20	amod	_	_
+18	и	и	CCONJ	Cp	_	19	cc	_	_
+19	използвани	използвам	ADJ	Vpitcv--p-i	Aspect=Imp|Definite=Ind|Number=Plur|VerbForm=Part|Voice=Pass	17	conj	_	_
+20	билки	билка	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	15	nmod	_	SpaceAfter=No
+21	.	.	PUNCT	punct	_	6	punct	_	_
+
+# sent_id = 5
+# text = Днес лековитото дърво расте почти на всички континенти.
+1	Днес	днес	ADV	Dt	Degree=Pos	4	advmod	_	_
+2	лековитото	лековит	ADJ	Ansd	Definite=Def|Degree=Pos|Gender=Neut|Number=Sing	3	amod	_	_
+3	дърво	дърво	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	4	nsubj	_	_
+4	расте	раста	VERB	Vpiif-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+5	почти	почти	ADV	Dq	Degree=Pos	8	advmod	_	_
+6	на	на	ADP	R	_	8	case	_	_
+7	всички	всеки	DET	Pce-op	Case=Nom|Number=Plur|PronType=Tot	8	det	_	_
+8	континенти	континент	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	4	iobj	_	SpaceAfter=No
+9	.	.	PUNCT	punct	_	4	punct	_	SpacesAfter=\n
+
+# sent_id = 6
+# text = Гинко билобата вирее на надморска височина до 1500 метра и понася температури до минус 30 градуса.
+1	Гинко	гинко	PROPN	Npmsi	Definite=Ind|Gender=Masc|Number=Sing	3	nsubj	_	_
+2	билобата	билобат	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	1	flat	_	_
+3	вирее	вирея	VERB	Vpiif-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+4	на	на	ADP	R	_	6	case	_	_
+5	надморска	надморски	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	6	amod	_	_
+6	височина	височина	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	3	iobj	_	_
+7	до	до	ADP	R	_	9	case	_	_
+8	1500	1500	NUM	Mc-pi	Definite=Ind|Number=Plur|NumType=Card	9	nummod	_	_
+9	метра	метър	NOUN	Ncmt	Gender=Masc|Number=Count	6	nmod	_	_
+10	и	и	CCONJ	Cp	_	11	cc	_	_
+11	понася	понасям-(се)	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	3	conj	_	_
+12	температури	температура	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	11	obj	_	_
+13	до	до	ADP	R	_	14	case	_	_
+14	минус	минус	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	12	nmod	_	_
+15	30	тридесет	NUM	Mc-pi	Definite=Ind|Number=Plur|NumType=Card	16	nummod	_	_
+16	градуса	градус	NOUN	Ncmt	Gender=Masc|Number=Count	14	nmod	_	SpaceAfter=No
+17	.	.	PUNCT	punct	_	3	punct	_	_
+
+# sent_id = 7
+# text = Най-добре се развива на слънчево място, което поне половината от деня е пряко огряно от слънцето.
+1	Най-добре	добре	ADV	Dm	Degree=Sup	3	advmod	_	_
+2	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	3	expl	_	_
+3	развива	развивам-(се)	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+4	на	на	ADP	R	_	6	case	_	_
+5	слънчево	слънчев	ADJ	Ansi	Definite=Ind|Degree=Pos|Gender=Neut|Number=Sing	6	amod	_	_
+6	място	място	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	3	iobj	_	SpaceAfter=No
+7	,	,	PUNCT	punct	_	15	punct	_	_
+8	което	който	PRON	Pre-os-n	Case=Nom|Gender=Neut|Number=Sing|PronType=Rel	15	nsubj:pass	_	_
+9	поне	поне	ADV	Dd	Degree=Pos	10	advmod	_	_
+10	половината	половина	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	15	nsubj:pass	_	_
+11	от	от	ADP	R	_	12	case	_	_
+12	деня	ден	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	10	nmod	_	_
+13	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	15	aux:pass	_	_
+14	пряко	пряко	ADV	Dm	Degree=Pos	15	advmod	_	_
+15	огряно	огра-(се)	VERB	Vpptcv--sni	Aspect=Perf|Definite=Ind|Gender=Neut|Number=Sing|VerbForm=Part|Voice=Pass	6	acl:relcl	_	_
+16	от	от	ADP	R	_	17	case	_	_
+17	слънцето	слънце	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	15	iobj	_	SpaceAfter=No
+18	.	.	PUNCT	punct	_	3	punct	_	_
+
+# sent_id = 8
+# text = Притежава висока устойчивост на атаки от насекоми и на вирусни и бактериални болести, поради което свободно расте и в токсичните градски зони.
+1	Притежава	притежавам	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+2	висока	висок	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	3	amod	_	_
+3	устойчивост	устойчивост	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	1	obj	_	_
+4	на	на	ADP	R	_	5	case	_	_
+5	атаки	атака	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	3	nmod	_	_
+6	от	от	ADP	R	_	7	case	_	_
+7	насекоми	насеком	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	5	nmod	_	_
+8	и	и	CCONJ	Cp	_	13	cc	_	_
+9	на	на	ADP	R	_	13	case	_	_
+10	вирусни	вирусен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	13	amod	_	_
+11	и	и	CCONJ	Cp	_	12	cc	_	_
+12	бактериални	бактериален	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	10	conj	_	_
+13	болести	болест	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	5	conj	_	SpaceAfter=No
+14	,	,	PUNCT	punct	_	18	punct	_	_
+15	поради	поради	ADP	R	_	16	case	_	_
+16	което	който	PRON	Pre-os-n	Case=Nom|Gender=Neut|Number=Sing|PronType=Rel	18	obl	_	_
+17	свободно	свободно	ADV	Dm	Degree=Pos	18	advmod	_	_
+18	расте	раста	VERB	Vpiif-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	1	advcl	_	_
+19	и	и	CCONJ	Cp	_	23	cc	_	_
+20	в	в	ADP	R	_	23	case	_	_
+21	токсичните	токсичен	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	23	amod	_	_
+22	градски	градски	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	23	amod	_	_
+23	зони	зона	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	18	iobj	_	SpaceAfter=No
+24	.	.	PUNCT	punct	_	1	punct	_	_
+
+# sent_id = 9
+# text = В големите летни горещини малките дръвчета се нуждаят от редовно поливане поне един път седмично.
+1	В	в	ADP	R	_	4	case	_	_
+2	големите	голям	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	4	amod	_	_
+3	летни	летен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	4	amod	_	_
+4	горещини	горещина	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	8	obl	_	_
+5	малките	малък	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	6	amod	_	_
+6	дръвчета	дръвче	NOUN	Ncnpi	Definite=Ind|Gender=Neut|Number=Plur	8	nsubj	_	_
+7	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	8	expl	_	_
+8	нуждаят	нуждая-се	VERB	Vpiif-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+9	от	от	ADP	R	_	11	case	_	_
+10	редовно	редовен	ADJ	Ansi	Definite=Ind|Degree=Pos|Gender=Neut|Number=Sing	11	amod	_	_
+11	поливане	поливане	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	8	iobj	_	_
+12	поне	поне	ADV	Dd	Degree=Pos	14	advmod	_	_
+13	един	един	NUM	Mcmsi	Definite=Ind|Gender=Masc|Number=Sing|NumType=Card	14	nummod	_	_
+14	път	път	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	8	obl	_	_
+15	седмично	седмично	ADV	Dt	Degree=Pos	14	advmod	_	SpaceAfter=No
+16	.	.	PUNCT	punct	_	8	punct	_	_
+
+# sent_id = 10
+# text = В България разсаждането на гинко билобата се извършва от началото на ноември до края на март.
+1	В	в	ADP	R	_	2	case	_	_
+2	България	българия	PROPN	Npfsi	Definite=Ind|Gender=Fem|Number=Sing	8	obl	_	_
+3	разсаждането	разсаждане	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	8	nsubj	_	_
+4	на	на	ADP	R	_	5	case	_	_
+5	гинко	гинко	NOUN	Dm	Definite=Ind|Gender=Neut|Number=Sing	3	nmod	_	_
+6	билобата	билобат	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	8	nsubj:pass	_	_
+7	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	8	expl	_	_
+8	извършва	извършвам	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+9	от	от	ADP	R	_	10	case	_	_
+10	началото	начало	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	8	obl	_	_
+11	на	на	ADP	R	_	12	case	_	_
+12	ноември	ноември	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	10	nmod	_	_
+13	до	до	ADP	R	_	14	case	_	_
+14	края	край	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	8	obl	_	_
+15	на	на	ADP	R	_	16	case	_	_
+16	март	март	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	14	nmod	_	SpaceAfter=No
+17	.	.	PUNCT	punct	_	8	punct	_	SpacesAfter=\n
+
+# sent_id = 11
+# text = Учените забелязват билката едва през ХХ век, когато се натъкват на факта, че четири растения от този вид са единствените оцелели съвсем близо до мястото на ядрения взрив в Хирошима.
+1	Учените	учен	NOUN	Ncmpd	Definite=Def|Gender=Masc|Number=Plur	2	nsubj	_	_
+2	забелязват	забелязвам-(се)	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+3	билката	билка	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	2	obj	_	_
+4	едва	едва	ADV	Dq	Degree=Pos	7	advmod	_	_
+5	през	през	ADP	R	_	7	case	_	_
+6	ХХ	хх	ADJ	Momsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing|NumType=Ord	7	amod	_	_
+7	век	век	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	2	obl	_	SpaceAfter=No
+8	,	,	PUNCT	punct	_	11	punct	_	_
+9	когато	когато	ADV	Prt	PronType=Rel	11	advmod	_	_
+10	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	11	expl	_	_
+11	натъкват	натъквам	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	2	advcl	_	_
+12	на	на	ADP	R	_	13	case	_	_
+13	факта	факт	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	11	iobj	_	SpaceAfter=No
+14	,	,	PUNCT	punct	_	23	punct	_	_
+15	че	че	SCONJ	Cs	_	23	mark	_	_
+16	четири	четири	NUM	Mc-pi	Definite=Ind|Number=Plur|NumType=Card	17	nummod	_	_
+17	растения	растение	NOUN	Ncnpi	Definite=Ind|Gender=Neut|Number=Plur	23	nsubj	_	_
+18	от	от	ADP	R	_	20	case	_	_
+19	този	този	DET	Pde-os-m	Gender=Masc|Number=Sing|PronType=Dem	20	det	_	_
+20	вид	вид	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	17	nmod	_	_
+21	са	съм	AUX	Vxitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	23	aux	_	_
+22	единствените	единствен	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	23	nsubj	_	_
+23	оцелели	оцелея	VERB	Vppicao-p-i	Aspect=Perf|Definite=Ind|Number=Plur|Tense=Past|VerbForm=Part|Voice=Act	13	acl	_	_
+24	съвсем	съвсем	ADV	Dq	Degree=Pos	25	advmod	_	_
+25	близо	близо	ADV	Dl	Degree=Pos	23	advmod	_	_
+26	до	до	ADP	R	_	27	case	_	_
+27	мястото	място	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	25	obl	_	_
+28	на	на	ADP	R	_	30	case	_	_
+29	ядрения	ядрен	ADJ	Amsh	Definite=Def|Degree=Pos|Gender=Masc|Number=Sing	30	amod	_	_
+30	взрив	взрив	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	27	nmod	_	_
+31	в	в	ADP	R	_	32	case	_	_
+32	Хирошима	хирошима	PROPN	Npfsi	Definite=Ind|Gender=Fem|Number=Sing	30	nmod	_	SpaceAfter=No
+33	.	.	PUNCT	punct	_	2	punct	_	_
+
+# sent_id = 12
+# text = Истинският здравословен бисер се крие в листата, които съдържат почти 200 активни съставки.
+1	Истинският	истински	ADJ	Amsf	Definite=Def|Degree=Pos|Gender=Masc|Number=Sing	3	amod	_	_
+2	здравословен	здравословен	ADJ	Amsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	3	amod	_	_
+3	бисер	бисер	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	5	nsubj	_	_
+4	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	5	expl	_	_
+5	крие	крия-(се)	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+6	в	в	ADP	R	_	7	case	_	_
+7	листата	листа	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	5	obl	_	SpaceAfter=No
+8	,	,	PUNCT	punct	_	10	punct	_	_
+9	които	който	PRON	Pre-op	Case=Nom|Number=Plur|PronType=Rel	10	nsubj	_	_
+10	съдържат	съдържам-(се)	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	7	acl:relcl	_	_
+11	почти	почти	ADV	Dq	Degree=Pos	12	advmod	_	_
+12	200	двеста	NUM	Mc-pi	Definite=Ind|Number=Plur|NumType=Card	14	nummod	_	_
+13	активни	активен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	14	amod	_	_
+14	съставки	съставка	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	10	obj	_	SpaceAfter=No
+15	.	.	PUNCT	punct	_	5	punct	_	_
+
+# sent_id = 13
+# text = Благодарение на екстракта от тях се подобрява кръвоснабдяването и достигането на кислород до мозъка и до останалите органи.
+1	Благодарение	благодарение	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	7	obl	_	_
+2	на	на	ADP	R	_	1	fixed	_	_
+3	екстракта	екстракт	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	1	nmod	_	_
+4	от	от	ADP	R	_	5	case	_	_
+5	тях	аз	PRON	Ppelap3	Case=Acc|Number=Plur|Person=3|PronType=Prs	3	nmod	_	_
+6	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	7	expl	_	_
+7	подобрява	подобрявам	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+8	кръвоснабдяването	кръвоснабдяване	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	7	nsubj:pass	_	_
+9	и	и	CCONJ	Cp	_	10	cc	_	_
+10	достигането	достигане	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	8	conj	_	_
+11	на	на	ADP	R	_	12	case	_	_
+12	кислород	кислород	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	10	nmod	_	_
+13	до	до	ADP	R	_	14	case	_	_
+14	мозъка	мозък	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	10	nmod	_	_
+15	и	и	CCONJ	Cp	_	18	cc	_	_
+16	до	до	ADP	R	_	18	case	_	_
+17	останалите	остана	ADJ	Vppicao-p-d	Aspect=Perf|Definite=Def|Degree=Pos|Number=Plur|Tense=Past|VerbForm=Part|Voice=Act	18	amod	_	_
+18	органи	орган	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	14	conj	_	SpaceAfter=No
+19	.	.	PUNCT	punct	_	7	punct	_	_
+
+# sent_id = 14
+# text = Помага също и при отслабване на паметта, при някои видове главоболие, при болестта на Алцхаймер, при шум в ушите и т.н.
+1	Помага	помагам	VERB	Vpiif-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+2	също	също	ADV	Dm	Degree=Pos	1	advmod	_	_
+3	и	и	CCONJ	Cp	_	5	cc	_	_
+4	при	при	ADP	R	_	5	case	_	_
+5	отслабване	отслабване	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	1	obj	_	_
+6	на	на	ADP	R	_	7	case	_	_
+7	паметта	памет	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	5	nmod	_	SpaceAfter=No
+8	,	,	PUNCT	punct	_	11	punct	_	_
+9	при	при	ADP	R	_	11	case	_	_
+10	някои	някой	DET	Pfe-op	Case=Nom|Number=Plur|PronType=Ind	11	det	_	_
+11	видове	вид	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	5	conj	_	_
+12	главоболие	главоболие	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	11	nmod	_	SpaceAfter=No
+13	,	,	PUNCT	punct	_	15	punct	_	_
+14	при	при	ADP	R	_	15	case	_	_
+15	болестта	болест	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	5	conj	_	_
+16	на	на	ADP	R	_	17	case	_	SpacesAfter=\n
+17	Алцхаймер	алцхаймер	PROPN	Hmsi	Definite=Ind|Gender=Masc|Number=Sing	15	nmod	_	SpaceAfter=No
+18	,	,	PUNCT	punct	_	20	punct	_	_
+19	при	при	ADP	R	_	20	case	_	_
+20	шум	шум	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	5	conj	_	_
+21	в	в	ADP	R	_	22	case	_	_
+22	ушите	ухо	NOUN	Ncnpd	Definite=Def|Gender=Neut|Number=Plur	20	nmod	_	_
+23	и	и	CCONJ	Cp	_	24	cc	_	_
+24	т.н.	т.н.	ADV	D	Degree=Pos	5	conj	_	_
+
+# sent_id = 15
+# text = Билката е известна и като един от най-силните антиоксиданти.
+1	Билката	билка	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	3	nsubj	_	_
+2	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	3	cop	_	_
+3	известна	известен	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	0	root	_	_
+4	и	и	CCONJ	Cp	_	6	cc	_	_
+5	като	като	ADP	R	_	6	case	_	_
+6	един	един	NUM	Mcmsi	Definite=Ind|Gender=Masc|Number=Sing|NumType=Card	3	obl	_	_
+7	от	от	ADP	R	_	9	case	_	_
+8	най-силните	силен	ADJ	A-pd	Definite=Def|Degree=Sup|Number=Plur	9	amod	_	_
+9	антиоксиданти	антиоксидант	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	6	nmod	_	SpaceAfter=No
+10	.	.	PUNCT	punct	_	3	punct	_	_
+
+# sent_id = 16
+# text = Помага при умора и при лекуване на депресии, намалява ефектите от остаряването, предпазва от инфаркт и от инсулт.
+1	Помага	помагам	VERB	Vpiif-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+2	при	при	ADP	R	_	3	case	_	_
+3	умора	умор	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	1	iobj	_	_
+4	и	и	CCONJ	Cp	_	6	cc	_	_
+5	при	при	ADP	R	_	6	case	_	_
+6	лекуване	лекуване	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	3	conj	_	_
+7	на	на	ADP	R	_	8	case	_	_
+8	депресии	депресия	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	6	nmod	_	SpaceAfter=No
+9	,	,	PUNCT	punct	_	10	punct	_	_
+10	намалява	намалявам	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	1	conj	_	_
+11	ефектите	ефект	NOUN	Ncmpd	Definite=Def|Gender=Masc|Number=Plur	10	obj	_	_
+12	от	от	ADP	R	_	13	case	_	_
+13	остаряването	остаряване	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	11	nmod	_	SpaceAfter=No
+14	,	,	PUNCT	punct	_	15	punct	_	_
+15	предпазва	предпазвам-(се)	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	1	conj	_	_
+16	от	от	ADP	R	_	17	case	_	_
+17	инфаркт	инфаркт	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	15	iobj	_	_
+18	и	и	CCONJ	Cp	_	20	cc	_	_
+19	от	от	ADP	R	_	20	case	_	_
+20	инсулт	инсулт	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	17	conj	_	SpaceAfter=No
+21	.	.	PUNCT	punct	_	1	punct	_	SpaceAfter=No
+

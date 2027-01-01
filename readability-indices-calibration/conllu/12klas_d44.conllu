@@ -1,0 +1,298 @@
+# newdoc id = 12klas_d44
+# grade = 12
+# level = 10
+# type = informational
+# source_set = supplementary
+# generator = UDPipe 2, https://lindat.mff.cuni.cz/services/udpipe
+# udpipe_model = bulgarian-btb-ud-2.17-251125
+# udpipe_model_licence = CC BY-NC-SA
+# newdoc
+# newpar
+# sent_id = 1
+# text = Крал Артур използвал
+1	Крал	крал	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	3	nsubj	_	_
+2	Артур	артур	PROPN	Npmsi	Definite=Ind|Gender=Masc|Number=Sing	1	nmod	_	_
+3	използвал	използвам	VERB	Vpitcao-smi	Aspect=Imp|Definite=Ind|Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part|Voice=Act	0	root	_	_
+
+# sent_id = 2
+# text = Кръглата маса, за да подчертае, че всички негови рицари са равни по авторитет и обществено положение.
+1	Кръглата	кръгъл	ADJ	Afsd	Definite=Def|Degree=Pos|Gender=Fem|Number=Sing	2	amod	_	_
+2	маса	маса	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	0	root	_	SpaceAfter=No
+3	,	,	PUNCT	punct	_	6	punct	_	_
+4	за	за	ADP	R	ExtPos=SCONJ	6	mark	_	_
+5	да	да	AUX	Tx	_	4	fixed	_	_
+6	подчертае	подчертая	VERB	Vpptf-r3s	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	2	acl	_	SpaceAfter=No
+7	,	,	PUNCT	punct	_	13	punct	_	_
+8	че	че	SCONJ	Cs	_	13	mark	_	_
+9	всички	всеки	DET	Pce-op	Case=Nom|Number=Plur|PronType=Tot	11	det	_	_
+10	негови	мой	DET	Psol-p3-im	Definite=Ind|Number=Plur|Person=3|Poss=Yes|PronType=Prs	11	det	_	_
+11	рицари	рицар	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	13	nsubj	_	_
+12	са	съм	AUX	Vxitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	13	cop	_	_
+13	равни	равен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	6	ccomp	_	_
+14	по	по	ADP	R	_	15	case	_	_
+15	авторитет	авторитет	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	13	obl	_	_
+16	и	и	CCONJ	Cp	_	18	cc	_	_
+17	обществено	обществен	ADJ	Ansi	Definite=Ind|Degree=Pos|Gender=Neut|Number=Sing	18	amod	_	_
+18	положение	положение	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	15	conj	_	SpaceAfter=No
+19	.	.	PUNCT	punct	_	2	punct	_	_
+
+# sent_id = 3
+# text = Кръглата маса създава атмосфера на непринуденост и освободеност и е идеалният вариант за сядане, когато хора с еднакво положение в обществото трябва да обсъдят даден въпрос, тъй като всеки от тях ще разполага с еднаква по големина територия.
+1	Кръглата	кръгъл	ADJ	Afsd	Definite=Def|Degree=Pos|Gender=Fem|Number=Sing	2	amod	_	_
+2	маса	маса	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	3	nsubj	_	_
+3	създава	създавам	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+4	атмосфера	атмосфера	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	3	obj	_	_
+5	на	на	ADP	R	_	6	case	_	_
+6	непринуденост	непринуденост	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	4	nmod	_	_
+7	и	и	CCONJ	Cp	_	8	cc	_	_
+8	освободеност	освободеност	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	6	conj	_	_
+9	и	и	CCONJ	Cp	_	12	cc	_	_
+10	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	12	cop	_	_
+11	идеалният	идеален	ADJ	Amsf	Definite=Def|Degree=Pos|Gender=Masc|Number=Sing	12	amod	_	_
+12	вариант	вариант	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	3	conj	_	_
+13	за	за	ADP	R	_	14	case	_	_
+14	сядане	сядане	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	12	nmod	_	SpaceAfter=No
+15	,	,	PUNCT	punct	_	23	punct	_	_
+16	когато	когато	ADV	Prt	PronType=Rel	23	advmod	_	_
+17	хора	хора	NOUN	Nc-li	Definite=Ind|Number=Ptan	25	nsubj	_	_
+18	с	с	ADP	R	_	20	case	_	_
+19	еднакво	еднакъв	ADJ	Ansi	Definite=Ind|Degree=Pos|Gender=Neut|Number=Sing	20	amod	_	_
+20	положение	положение	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	17	nmod	_	_
+21	в	в	ADP	R	_	22	case	_	_
+22	обществото	общество	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	20	nmod	_	_
+23	трябва	трябва	VERB	Vniif-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	12	advcl	_	_
+24	да	да	AUX	Tx	_	25	aux	_	_
+25	обсъдят	обсъдя	VERB	Vpptf-r3p	Aspect=Perf|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	23	ccomp	_	_
+26	даден	даден	ADJ	Amsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	27	amod	_	_
+27	въпрос	въпрос	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	25	obj	_	SpaceAfter=No
+28	,	,	PUNCT	punct	_	35	punct	_	_
+29	тъй	така	ADV	Pdm	ExtPos=SCONJ|PronType=Dem	35	mark	_	_
+30	като	като	SCONJ	Cs	_	29	fixed	_	_
+31	всеки	всеки	DET	Pce-os-m	Case=Nom|Gender=Masc|Number=Sing|PronType=Tot	35	nsubj	_	_
+32	от	от	ADP	R	_	33	case	_	_
+33	тях	аз	PRON	Ppelap3	Case=Acc|Number=Plur|Person=3|PronType=Prs	31	nmod	_	_
+34	ще	ще	AUX	Tx	_	35	aux	_	_
+35	разполага	разполагам	VERB	Vpiif-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	25	advcl	_	_
+36	с	с	ADP	R	_	40	case	_	_
+37	еднаква	еднакъв	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	40	amod	_	_
+38	по	по	ADP	R	_	39	case	_	_
+39	големина	големина	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	37	obl	_	_
+40	територия	територия	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	35	iobj	_	SpaceAfter=No
+41	.	.	PUNCT	punct	_	3	punct	_	_
+
+# sent_id = 4
+# text = Резултатът ще е същият дори ако масата я няма, но хората насядат в кръг.
+1	Резултатът	резултат	NOUN	Ncmsf	Definite=Def|Gender=Masc|Number=Sing	4	nsubj	_	_
+2	ще	ще	AUX	Tx	_	4	aux	_	_
+3	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	4	cop	_	_
+4	същият	същ	ADJ	Amsf	Definite=Def|Degree=Pos|Gender=Masc|Number=Sing	0	root	_	_
+5	дори	дори	PART	Te	_	9	discourse	_	_
+6	ако	ако	SCONJ	Cs	_	9	mark	_	_
+7	масата	маса	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	9	nsubj	_	_
+8	я	аз	PRON	Ppetas3f	Case=Acc|Gender=Fem|Number=Sing|Person=3|PronType=Prs	9	obj	_	_
+9	няма	нямам	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	4	advcl	_	SpaceAfter=No
+10	,	,	PUNCT	punct	_	11	punct	_	_
+11	но	но	CCONJ	Cc	_	13	cc	_	_
+12	хората	хора	NOUN	Nc-ld	Definite=Def|Number=Ptan	13	nsubj	_	_
+13	насядат	насядам	VERB	Vpiif-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	4	conj	_	_
+14	в	в	ADP	R	_	15	case	_	_
+15	кръг	кръг	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	13	obl	_	SpaceAfter=No
+16	.	.	PUNCT	punct	_	4	punct	_	SpacesAfter=\n
+
+# sent_id = 5
+# text = За жалост крал Артур не е знаел, че ако статусът макар и само на един човек от групата е по-висок от този на останалите, това ще се отрази върху властта и авторитета на всеки от тях.
+1	За	за	ADP	R	_	2	case	_	_
+2	жалост	жалост	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	7	obl	_	_
+3	крал	крал	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	7	nsubj	_	_
+4	Артур	артур	PROPN	Npmsi	Definite=Ind|Gender=Masc|Number=Sing	3	nmod	_	_
+5	не	не	PART	Tn	Polarity=Neg	7	advmod	_	_
+6	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	7	aux	_	_
+7	знаел	знам	VERB	Vpiicam-smi	Aspect=Imp|Definite=Ind|Gender=Masc|Number=Sing|Tense=Imp|VerbForm=Part|Voice=Act	0	root	_	SpaceAfter=No
+8	,	,	PUNCT	punct	_	30	punct	_	_
+9	че	че	SCONJ	Cs	_	30	mark	_	_
+10	ако	ако	SCONJ	Cs	_	21	mark	_	_
+11	статусът	статус	NOUN	Ncmsf	Definite=Def|Gender=Masc|Number=Sing	21	nsubj	_	_
+12	макар	макар	ADP	R	_	17	case	_	_
+13	и	и	CCONJ	Cp	_	17	cc	_	_
+14	само	само	ADV	Dd	Degree=Pos	17	advmod	_	_
+15	на	на	ADP	R	_	17	case	_	_
+16	един	един	NUM	Mcmsi	Definite=Ind|Gender=Masc|Number=Sing|NumType=Card	17	nummod	_	_
+17	човек	човек	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	11	nmod	_	_
+18	от	от	ADP	R	_	19	case	_	_
+19	групата	група	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	17	nmod	_	_
+20	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	21	cop	_	_
+21	по-висок	висок	ADJ	Amsi	Definite=Ind|Degree=Cmp|Gender=Masc|Number=Sing	7	advcl	_	_
+22	от	от	ADP	R	_	23	case	_	_
+23	този	този	DET	Pde-os-m	Gender=Masc|Number=Sing|PronType=Dem	21	obl	_	_
+24	на	на	ADP	R	_	25	case	_	_
+25	останалите	остана	ADJ	Vppicao-p-d	Aspect=Perf|Definite=Def|Degree=Pos|Number=Plur|Tense=Past|VerbForm=Part|Voice=Act	23	nmod	_	SpaceAfter=No
+26	,	,	PUNCT	punct	_	21	punct	_	_
+27	това	този	PRON	Pde-os-n	Case=Nom|Gender=Neut|Number=Sing|PronType=Dem	30	nsubj	_	_
+28	ще	ще	AUX	Tx	_	30	aux	_	_
+29	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	30	expl	_	_
+30	отрази	отразя-(се)	VERB	Vpptf-r3s	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	7	ccomp	_	_
+31	върху	върху	ADP	R	_	32	case	_	_
+32	властта	власт	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	30	iobj	_	_
+33	и	и	CCONJ	Cp	_	34	cc	_	_
+34	авторитета	авторитет	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	32	conj	_	_
+35	на	на	ADP	R	_	36	case	_	_
+36	всеки	всеки	DET	Pce-os-m	Case=Nom|Gender=Masc|Number=Sing|PronType=Tot	32	nmod	_	_
+37	от	от	ADP	R	_	38	case	_	_
+38	тях	аз	PRON	Ppelap3	Case=Acc|Number=Plur|Person=3|PronType=Prs	36	nmod	_	SpaceAfter=No
+39	.	.	PUNCT	punct	_	7	punct	_	_
+
+# sent_id = 6
+# text = На Кръглата маса кралят е бил с най-високо обществено положение и е имал най-много власт.
+1	На	на	ADP	R	_	3	case	_	_
+2	Кръглата	кръгъл	ADJ	Afsd	Definite=Def|Degree=Pos|Gender=Fem|Number=Sing	3	amod	_	_
+3	маса	маса	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	10	nmod	_	_
+4	кралят	крал	NOUN	Ncmsf	Definite=Def|Gender=Masc|Number=Sing	10	nsubj	_	_
+5	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	10	aux	_	_
+6	бил	съм	AUX	Vxitcat-smi	Aspect=Imp|Definite=Ind|Gender=Masc|Mood=Ind|Number=Sing|VerbForm=Part|Voice=Act	10	cop	_	_
+7	с	с	ADP	R	_	10	case	_	_
+8	най-високо	висок	ADJ	Ansi	Definite=Ind|Degree=Sup|Gender=Neut|Number=Sing	10	amod	_	_
+9	обществено	обществен	ADJ	Ansi	Definite=Ind|Degree=Pos|Gender=Neut|Number=Sing	10	amod	_	_
+10	положение	положение	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	0	root	_	_
+11	и	и	CCONJ	Cp	_	13	cc	_	_
+12	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	13	aux	_	_
+13	имал	имам	VERB	Vpitcao-smi	Aspect=Imp|Definite=Ind|Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part|Voice=Act	10	conj	_	_
+14	най-много	много	ADV	Md-pi	Definite=Ind|Degree=Sup|Number=Plur|NumType=Card	15	advmod	_	_
+15	власт	власт	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	13	obj	_	SpaceAfter=No
+16	.	.	PUNCT	punct	_	10	punct	_	_
+
+# sent_id = 7
+# text = Но това пък означава, че рицарите, седнали непосредствено от двете му страни, несловесно получават следващата по значимост степен на статус и власт, като този откъм дясната му ръка има малко повечко от онзи, седнал откъм лявата му ръка.
+1	Но	но	CCONJ	Cc	_	4	cc	_	_
+2	това	този	PRON	Pde-os-n	Case=Nom|Gender=Neut|Number=Sing|PronType=Dem	4	nsubj	_	_
+3	пък	пък	PART	Te	_	4	discourse	_	_
+4	означава	означавам	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	SpaceAfter=No
+5	,	,	PUNCT	punct	_	17	punct	_	_
+6	че	че	SCONJ	Cs	_	17	mark	_	_
+7	рицарите	рицар	NOUN	Ncmpd	Definite=Def|Gender=Masc|Number=Plur	17	nsubj	_	SpaceAfter=No
+8	,	,	PUNCT	punct	_	9	punct	_	_
+9	седнали	седна	ADJ	Vppicao-p-i	Aspect=Perf|Definite=Ind|Number=Plur|Tense=Past|VerbForm=Part|Voice=Act	7	amod	_	_
+10	непосредствено	непосредствено	ADV	Dm	Degree=Pos	9	advmod	_	_
+11	от	от	ADP	R	_	14	case	_	_
+12	двете	два	NUM	Mcfpd	Definite=Def|Gender=Fem|Number=Plur|NumType=Card	14	nummod	_	_
+13	му	мой	PRON	Psot--3--m	Person=3|Poss=Yes|PronType=Prs	12	det	_	_
+14	страни	страна	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	9	obl	_	SpaceAfter=No
+15	,	,	PUNCT	punct	_	9	punct	_	_
+16	несловесно	несловесно	ADV	Dm	Degree=Pos	17	advmod	_	_
+17	получават	получавам	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	4	ccomp	_	_
+18	следващата	следвам	ADJ	Vpitcar-sfd	Aspect=Imp|Definite=Def|Degree=Pos|Gender=Fem|Number=Sing|Tense=Pres|VerbForm=Part|Voice=Act	21	amod	_	_
+19	по	по	ADP	R	_	20	case	_	_
+20	значимост	значимост	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	18	obl	_	_
+21	степен	степен	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	17	obj	_	_
+22	на	на	ADP	R	_	23	case	_	_
+23	статус	статус	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	21	nmod	_	_
+24	и	и	CCONJ	Cp	_	25	cc	_	_
+25	власт	власт	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	23	conj	_	SpaceAfter=No
+26	,	,	PUNCT	punct	_	33	punct	_	_
+27	като	като	SCONJ	Cs	_	33	mark	_	_
+28	този	този	DET	Pde-os-m	Gender=Masc|Number=Sing|PronType=Dem	33	nsubj	_	_
+29	откъм	откъм	ADP	R	_	32	case	_	_
+30	дясната	десен	ADJ	Afsd	Definite=Def|Degree=Pos|Gender=Fem|Number=Sing	32	amod	_	_
+31	му	мой	PRON	Psot--3--m	Person=3|Poss=Yes|PronType=Prs	30	det	_	_
+32	ръка	ръка	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	33	obl	_	_
+33	има	имам	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	17	advcl	_	_
+34	малко	малко	ADV	Md-pi	Definite=Ind|Degree=Pos|Number=Plur|NumType=Card	35	advmod	_	_
+35	повечко	повече	ADV	Dm	Definite=Ind|Degree=Pos|Number=Plur|NumType=Card	33	obj	_	_
+36	от	от	ADP	R	_	37	case	_	_
+37	онзи	този	DET	Pde-os-m	Gender=Masc|Number=Sing|PronType=Dem	35	obl	_	SpaceAfter=No
+38	,	,	PUNCT	punct	_	39	punct	_	_
+39	седнал	седна	ADJ	Vppicao-smi	Aspect=Perf|Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part|Voice=Act	37	amod	_	_
+40	откъм	откъм	ADP	R	_	43	case	_	_
+41	лявата	ляв	ADJ	Afsd	Definite=Def|Degree=Pos|Gender=Fem|Number=Sing	43	amod	_	_
+42	му	мой	PRON	Psot--3--m	Person=3|Poss=Yes|PronType=Prs	41	det	_	_
+43	ръка	ръка	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	39	obl	_	SpaceAfter=No
+44	.	.	PUNCT	punct	_	4	punct	_	_
+
+# sent_id = 8
+# text = И така, малко по малко, властта и авторитетът на рицарите намаляват правопропорционално на отдалечеността им от мястото на краля.
+1	И	и	CCONJ	Cp	_	13	cc	_	_
+2	така	така	ADV	Pdm	PronType=Dem	13	advmod	_	SpaceAfter=No
+3	,	,	PUNCT	punct	_	6	punct	_	_
+4	малко	малко	ADV	Md-pi	Definite=Ind|Degree=Pos|Number=Plur|NumType=Card	6	advmod	_	_
+5	по	по	ADP	R	_	6	case	_	_
+6	малко	малко	ADV	Md-pi	Definite=Ind|Degree=Pos|Number=Plur|NumType=Card	2	advmod	_	SpaceAfter=No
+7	,	,	PUNCT	punct	_	6	punct	_	_
+8	властта	власт	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	13	nsubj	_	_
+9	и	и	CCONJ	Cp	_	10	cc	_	_
+10	авторитетът	авторитет	NOUN	Ncmsf	Definite=Def|Gender=Masc|Number=Sing	8	conj	_	_
+11	на	на	ADP	R	_	12	case	_	_
+12	рицарите	рицар	NOUN	Ncmpd	Definite=Def|Gender=Masc|Number=Plur	8	nmod	_	_
+13	намаляват	намалявам	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+14	правопропорционално	правопропорционално	ADV	Dm	Degree=Pos	13	advmod	_	_
+15	на	на	ADP	R	_	16	case	_	_
+16	отдалечеността	отдалеченост	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	13	obl	_	_
+17	им	техен	PRON	Pszt--3	Person=3|Poss=Yes|PronType=Prs	16	det	_	_
+18	от	от	ADP	R	_	19	case	_	_
+19	мястото	място	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	16	nmod	_	_
+20	на	на	ADP	R	_	21	case	_	_
+21	краля	крал	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	19	nmod	_	SpaceAfter=No
+22	.	.	PUNCT	punct	_	13	punct	_	SpacesAfter=\n
+
+# sent_id = 9
+# text = ( Алън Пийз, Алън Гарнър, “ Езикът на тялото ”) 1.
+1	(	(	PUNCT	punct	_	2	punct	_	_
+2	Алън	алън	PROPN	Npmsi	Definite=Ind|Gender=Masc|Number=Sing	0	root	_	_
+3	Пийз	пийз	PROPN	Hmsi	Definite=Ind|Gender=Masc|Number=Sing	2	flat	_	SpaceAfter=No
+4	,	,	PUNCT	punct	_	5	punct	_	_
+5	Алън	алън	PROPN	Npmsi	Definite=Ind|Gender=Masc|Number=Sing	2	conj	_	_
+6	Гарнър	гарнър	PROPN	Hmsi	Definite=Ind|Gender=Masc|Number=Sing	5	flat	_	SpaceAfter=No
+7	,	,	PUNCT	punct	_	8	punct	_	_
+8	“	“	CCONJ	Cp	_	9	cc	_	_
+9	Езикът	език	NOUN	Ncmsf	Definite=Def|Gender=Masc|Number=Sing	2	conj	_	_
+10	на	на	ADP	R	_	11	case	_	_
+11	тялото	тяло	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	9	nmod	_	_
+12	”	”	PROPN	Npnsi	_	9	nmod	_	SpaceAfter=No
+13	)	)	PUNCT	punct	_	2	punct	_	_
+14	1	един	ADJ	Mofsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing|NumType=Ord	9	amod	_	SpaceAfter=No
+15	.	.	PUNCT	punct	_	2	punct	_	_
+
+# sent_id = 10
+# text = Текстът е: а ) художествено описание на дискусия около кръгла маса б ) репортаж от мястото на събитието в ) научнопопулярно изложение по темата “ Кръгла маса ” г ) хроника за крал Артур и рицарите на
+1	Текстът	текст	NOUN	Ncmsf	Definite=Def|Gender=Masc|Number=Sing	2	nsubj	_	_
+2	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	7	cop	_	SpaceAfter=No
+3	:	:	PUNCT	punct	_	7	punct	_	_
+4	а	а	CCONJ	Ncnsi	_	7	discourse	_	_
+5	)	)	PUNCT	punct	_	7	punct	_	_
+6	художествено	художествен	ADJ	Ansi	Definite=Ind|Degree=Pos|Gender=Neut|Number=Sing	7	amod	_	_
+7	описание	описание	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	0	root	_	_
+8	на	на	ADP	R	_	9	case	_	_
+9	дискусия	дискусия	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	7	nmod	_	_
+10	около	около	ADP	R	_	12	case	_	_
+11	кръгла	кръгъл	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	12	amod	_	_
+12	маса	маса	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	9	nmod	_	_
+13	б	съм	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	15	nmod	_	_
+14	)	)	PUNCT	punct	_	15	punct	_	_
+15	репортаж	репортаж	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	7	conj	_	_
+16	от	от	ADP	R	_	17	case	_	_
+17	мястото	място	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	15	nmod	_	_
+18	на	на	ADP	R	_	19	case	_	_
+19	събитието	събитие	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	17	nmod	_	_
+20	в	в	ADP	R	_	23	case	_	_
+21	)	)	PUNCT	punct	_	23	punct	_	_
+22	научнопопулярно	научнопопулярен	ADJ	Ansi	Definite=Ind|Degree=Pos|Gender=Neut|Number=Sing	23	amod	_	_
+23	изложение	изложение	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	7	nmod	_	_
+24	по	по	ADP	R	_	25	case	_	_
+25	темата	тема	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	23	nmod	_	_
+26	“	“	CCONJ	R	_	28	case	_	_
+27	Кръгла	кръгъл	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	28	amod	_	_
+28	маса	маса	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	25	nmod	_	_
+29	”	”	ADJ	Cc	_	30	cc	_	_
+30	г	г	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	23	nmod	_	_
+31	)	)	PUNCT	punct	_	32	punct	_	_
+32	хроника	хроника	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	23	nmod	_	_
+33	за	за	ADP	R	_	34	case	_	_
+34	крал	крал	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	32	nmod	_	_
+35	Артур	артур	PROPN	Npmsi	Definite=Ind|Gender=Masc|Number=Sing	34	nmod	_	_
+36	и	и	CCONJ	Cp	_	37	cc	_	_
+37	рицарите	рицар	NOUN	Ncmpd	Definite=Def|Gender=Masc|Number=Plur	34	conj	_	_
+38	на	на	ADP	R	_	34	case	_	_
+
+# sent_id = 11
+# text = Кръглата маса
+1	Кръглата	кръгъл	ADJ	Afsd	Definite=Def|Degree=Pos|Gender=Fem|Number=Sing	2	amod	_	_
+2	маса	маса	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	0	root	_	SpaceAfter=No
+

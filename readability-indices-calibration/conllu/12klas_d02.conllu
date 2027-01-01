@@ -1,0 +1,267 @@
+# newdoc id = 12klas_d02
+# grade = 12
+# level = 10
+# type = informational
+# source_set = supplementary
+# generator = UDPipe 2, https://lindat.mff.cuni.cz/services/udpipe
+# udpipe_model = bulgarian-btb-ud-2.17-251125
+# udpipe_model_licence = CC BY-NC-SA
+# newdoc
+# newpar
+# sent_id = 1
+# text = Чл. 1. (1)
+1	Чл.	чл.	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	0	root	_	_
+2	1.	1.	ADJ	Mofsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing|NumType=Ord	1	amod	_	_
+3	(	(	PUNCT	punct	_	4	punct	_	SpaceAfter=No
+4	1	първи	ADJ	Mofsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing|NumType=Ord	1	amod	_	SpaceAfter=No
+5	)	)	PUNCT	punct	_	4	punct	_	_
+
+# sent_id = 2
+# text = С наредбата се определят изискванията към бутилираните натурални минерални, изворни и трапезни води, предназначени за питейни цели, условията и редът за из ползване на методите за обработка на натуралните минерални и изворни води и за внос на минерални води.
+1	С	с	ADP	R	_	2	case	_	_
+2	наредбата	наредба	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	4	obl	_	_
+3	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	4	expl	_	_
+4	определят	определям-(се)	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+5	изискванията	изискване	NOUN	Ncnpd	Definite=Def|Gender=Neut|Number=Plur	4	nsubj:pass	_	_
+6	към	към	ADP	R	_	14	case	_	_
+7	бутилираните	бутилирам	ADJ	Vpptcv--p-d	Aspect=Perf|Definite=Def|Degree=Pos|Number=Plur|VerbForm=Part|Voice=Pass	14	amod	_	_
+8	натурални	натурален	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	14	amod	_	_
+9	минерални	минерален	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	14	amod	_	SpaceAfter=No
+10	,	,	PUNCT	punct	_	11	punct	_	_
+11	изворни	изворен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	9	conj	_	_
+12	и	и	CCONJ	Cp	_	13	cc	_	_
+13	трапезни	трапезен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	9	conj	_	_
+14	води	вода	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	5	nmod	_	SpaceAfter=No
+15	,	,	PUNCT	punct	_	16	punct	_	_
+16	предназначени	предназнача	ADJ	Vpptcv--p-i	Aspect=Perf|Definite=Ind|Degree=Pos|Number=Plur|VerbForm=Part|Voice=Pass	14	amod	_	_
+17	за	за	ADP	R	_	19	case	_	_
+18	питейни	питеен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	19	amod	_	_
+19	цели	цел	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	16	obl	_	SpaceAfter=No
+20	,	,	PUNCT	punct	_	21	punct	_	_
+21	условията	условие	NOUN	Ncnpd	Definite=Def|Gender=Neut|Number=Plur	5	conj	_	_
+22	и	и	CCONJ	Cp	_	23	cc	_	_
+23	редът	ред	NOUN	Ncmsf	Definite=Def|Gender=Masc|Number=Sing	21	conj	_	_
+24	за	за	ADP	R	_	26	case	_	_
+25	из	из	ADP	R	_	26	case	_	_
+26	ползване	ползване	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	23	nmod	_	_
+27	на	на	ADP	R	_	28	case	_	_
+28	методите	метод	NOUN	Ncmpd	Definite=Def|Gender=Masc|Number=Plur	26	nmod	_	_
+29	за	за	ADP	R	_	30	case	_	_
+30	обработка	обработка	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	28	nmod	_	_
+31	на	на	ADP	R	_	36	case	_	_
+32	натуралните	натурален	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	36	amod	_	_
+33	минерални	минерален	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	36	amod	_	_
+34	и	и	CCONJ	Cp	_	35	cc	_	_
+35	изворни	изворен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	33	conj	_	_
+36	води	вода	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	30	nmod	_	_
+37	и	и	CCONJ	Cp	_	39	cc	_	_
+38	за	за	ADP	R	_	39	case	_	_
+39	внос	внос	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	30	conj	_	_
+40	на	на	ADP	R	_	42	case	_	_
+41	минерални	минерален	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	42	amod	_	_
+42	води	вода	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	39	nmod	_	SpaceAfter=No
+43	.	.	PUNCT	punct	_	4	punct	_	SpacesAfter=\n
+
+# sent_id = 3
+# text = Чл. 2. (2)
+1	Чл.	чл.	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	0	root	_	_
+2	2.	2.	ADJ	Mofsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing|NumType=Ord	1	nmod	_	_
+3	(	(	PUNCT	punct	_	4	punct	_	SpaceAfter=No
+4	2	два	NUM	Mc-pi	Definite=Ind|Number=Plur|NumType=Card	1	discourse	_	SpaceAfter=No
+5	)	)	PUNCT	punct	_	4	punct	_	_
+
+# sent_id = 4
+# text = Видовете бутилирани води са: 1. „натурална минерална вода“ – минерална вода, която произхожда от находище на минерална вода, добива се от един или повече естествени извори или изкуствено изградени водоизточници, има строго определен и постоянен дебит, температура, минерален състав, съдържание на микроелементи и други компоненти; 2. „изворна вода“ – вода, която произхожда от дълбоко разпо ложен воден хоризонт, който не е находище на минерална вода; 3. „трапезна вода“ – всяка вода от подземен или повърхностен водоизточник, третирана или нетретирана, която отговаря на изискванията за качеството на водата; 4. „натурална минерална вода – естествено газирана“ – минерална вода, която в природното си състояние съдържа въглероден диоксид; Чл. 4.
+1	Видовете	вид	NOUN	Ncmpd	Definite=Def|Gender=Masc|Number=Plur	10	nsubj	_	_
+2	бутилирани	бутилирам	ADJ	Vpptcv--p-i	Aspect=Perf|Definite=Ind|Degree=Pos|Number=Plur|VerbForm=Part|Voice=Pass	3	amod	_	_
+3	води	вода	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	1	nmod	_	_
+4	са	съм	AUX	Vxitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	10	cop	_	SpaceAfter=No
+5	:	:	PUNCT	punct	_	10	punct	_	_
+6	1.	първи	ADJ	Mofsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing|NumType=Ord	10	amod	_	_
+7	„	„	PUNCT	punct	_	10	punct	_	SpaceAfter=No
+8	натурална	натурален	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	10	amod	_	_
+9	минерална	минерален	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	10	amod	_	_
+10	вода“	вода“	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	0	root	_	_
+11	–	–	CCONJ	punct	_	13	cc	_	_
+12	минерална	минерален	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	13	amod	_	_
+13	вода	вода	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	10	conj	_	SpaceAfter=No
+14	,	,	PUNCT	punct	_	16	punct	_	_
+15	която	който	PRON	Pre-os-f	Case=Nom|Gender=Fem|Number=Sing|PronType=Rel	16	nsubj	_	_
+16	произхожда	произхождам	VERB	Vpiif-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	10	acl:relcl	_	_
+17	от	от	ADP	R	_	18	case	_	_
+18	находище	находище	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	16	iobj	_	_
+19	на	на	ADP	R	_	21	case	_	_
+20	минерална	минерален	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	21	amod	_	_
+21	вода	вода	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	18	nmod	_	SpaceAfter=No
+22	,	,	PUNCT	punct	_	23	punct	_	_
+23	добива	добивам-(си)	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	10	conj	_	_
+24	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	23	expl	_	_
+25	от	от	ADP	R	_	30	case	_	_
+26	един	един	NUM	Mcmsi	Definite=Ind|Gender=Masc|Number=Sing|NumType=Card	30	nummod	_	_
+27	или	или	CCONJ	Cp	_	28	cc	_	_
+28	повече	повече	ADV	Md-pi	Definite=Ind|Degree=Pos|Number=Plur|NumType=Card	26	conj	_	_
+29	естествени	естествен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	30	amod	_	_
+30	извори	извор	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	23	iobj	_	_
+31	или	или	CCONJ	Cp	_	34	cc	_	_
+32	изкуствено	изкуствено	ADV	Dm	Degree=Pos	33	advmod	_	_
+33	изградени	изградя	ADJ	Vpptcv--p-i	Aspect=Perf|Definite=Ind|Degree=Pos|Number=Plur|VerbForm=Part|Voice=Pass	34	amod	_	_
+34	водоизточници	водоизточник	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	30	conj	_	SpaceAfter=No
+35	,	,	PUNCT	punct	_	36	punct	_	_
+36	има	имам	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	10	conj	_	_
+37	строго	строго	ADV	Dm	Degree=Pos	38	advmod	_	_
+38	определен	определя-(се)	ADJ	Vpptcv--smi	Aspect=Perf|Definite=Ind|Gender=Masc|Number=Sing|VerbForm=Part|Voice=Pass	41	amod	_	_
+39	и	и	CCONJ	Cp	_	40	cc	_	_
+40	постоянен	постоянен	ADJ	Amsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	38	conj	_	_
+41	дебит	дебит	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	36	obj	_	SpaceAfter=No
+42	,	,	PUNCT	punct	_	43	punct	_	_
+43	температура	температура	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	41	conj	_	SpaceAfter=No
+44	,	,	PUNCT	punct	_	46	punct	_	_
+45	минерален	минерален	ADJ	Amsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	46	amod	_	_
+46	състав	състав	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	41	conj	_	SpaceAfter=No
+47	,	,	PUNCT	punct	_	48	punct	_	_
+48	съдържание	съдържание	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	10	conj	_	_
+49	на	на	ADP	R	_	50	case	_	_
+50	микроелементи	микроелемент	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	48	nmod	_	_
+51	и	и	CCONJ	Cp	_	53	cc	_	_
+52	други	друг	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	34	amod	_	_
+53	компоненти	компонент	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	30	conj	_	SpaceAfter=No
+54	;	;	PUNCT	punct	_	10	punct	_	_
+55	2.	2.	ADJ	Mofsi	_	58	amod	_	_
+56	„	„	PUNCT	punct	_	58	punct	_	SpaceAfter=No
+57	изворна	изворен	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	58	amod	_	_
+58	вода“	вода“	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	10	nsubj	_	_
+59	–	–	CCONJ	Cr	_	60	cc	_	_
+60	вода	вода	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	58	nmod	_	SpaceAfter=No
+61	,	,	PUNCT	punct	_	63	punct	_	_
+62	която	който	PRON	Pre-os-f	Case=Nom|Gender=Fem|Number=Sing|PronType=Rel	63	nsubj	_	_
+63	произхожда	произхождам	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	60	acl:relcl	_	_
+64	от	от	ADP	R	_	69	case	_	_
+65	дълбоко	дълбоко	ADV	Dm	Degree=Pos	112	advmod	_	_
+66	разпо	разпо	ADV	Dm	Degree=Pos	38	advmod	_	_
+67	ложен	ложен	ADJ	Amsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	69	amod	_	_
+68	воден	воден	ADJ	Amsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	69	amod	_	_
+69	хоризонт	хоризонт	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	23	iobj	_	SpaceAfter=No
+70	,	,	PUNCT	punct	_	63	punct	_	_
+71	който	който	PRON	Pre-os-m	Case=Nom|Gender=Masc|Number=Sing|PronType=Rel	63	nsubj	_	_
+72	не	не	PART	Tn	Polarity=Neg	74	advmod	_	_
+73	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	74	cop	_	_
+74	находище	находище	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	69	acl:relcl	_	_
+75	на	на	ADP	R	_	77	case	_	_
+76	минерална	минерален	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	77	amod	_	_
+77	вода	вода	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	30	nmod	_	SpaceAfter=No
+78	;	;	PUNCT	punct	_	10	punct	_	_
+79	3.	трети	ADJ	Mofsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing|NumType=Ord	82	amod	_	_
+80	„	„	PUNCT	punct	_	82	punct	_	SpaceAfter=No
+81	трапезна	трапезен	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	82	amod	_	_
+82	вода“	вода“	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	10	conj	_	_
+83	–	–	PUNCT	Dd	_	82	punct	_	_
+84	всяка	всеки	DET	Pce-os-f	Gender=Fem|Number=Sing|PronType=Tot	85	det	_	_
+85	вода	вода	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	82	nmod	_	_
+86	от	от	ADP	R	_	90	case	_	_
+87	подземен	подземен	ADJ	Amsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	90	amod	_	_
+88	или	или	CCONJ	Cp	_	40	cc	_	_
+89	повърхностен	повърхностен	ADJ	Amsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	87	conj	_	_
+90	водоизточник	водоизточник	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	85	nmod	_	SpaceAfter=No
+91	,	,	PUNCT	punct	_	92	punct	_	_
+92	третирана	третирам	ADJ	Vpptcv--sfi	Aspect=Perf|Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing|VerbForm=Part|Voice=Pass	109	amod	_	_
+93	или	или	CCONJ	Cp	_	40	cc	_	_
+94	нетретирана	нетретирам	ADJ	Vpptcv--sfi	Aspect=Perf|Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing|VerbForm=Part|Voice=Pass	38	conj	_	SpaceAfter=No
+95	,	,	PUNCT	punct	_	97	punct	_	_
+96	която	който	PRON	Pre-os-f	Case=Nom|Gender=Fem|Number=Sing|PronType=Rel	97	nsubj	_	_
+97	отговаря	отговарям	VERB	Vpiif-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	115	acl:relcl	_	_
+98	на	на	ADP	R	_	99	case	_	_
+99	изискванията	изискване	NOUN	Ncnpd	Definite=Def|Gender=Neut|Number=Plur	97	iobj	_	_
+100	за	за	ADP	R	_	101	case	_	_
+101	качеството	качество	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	99	nmod	_	_
+102	на	на	ADP	R	_	103	case	_	_
+103	водата	вода	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	101	nmod	_	SpaceAfter=No
+104	;	;	PUNCT	punct	_	82	punct	_	_
+105	4.	четири	ADJ	Mofsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing|NumType=Ord	82	amod	_	_
+106	„	„	PUNCT	punct	_	109	punct	_	SpaceAfter=No
+107	натурална	натурален	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	109	amod	_	_
+108	минерална	минерален	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	109	amod	_	_
+109	вода	вода	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	82	conj	_	_
+110	–	–	PUNCT	punct	_	115	punct	_	_
+111	естествено	естествено	ADV	Dm	Degree=Pos	112	advmod	_	_
+112	газирана“	газирана“	ADJ	Vpptcv--sni	Aspect=Perf|Definite=Ind|Gender=Neut|Number=Sing|VerbForm=Part|Voice=Pass	115	amod	_	_
+113	–	–	CCONJ	Dd	_	115	cc	_	_
+114	минерална	минерален	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	115	amod	_	_
+115	вода	вода	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	109	conj	_	SpaceAfter=No
+116	,	,	PUNCT	punct	_	122	punct	_	_
+117	която	който	PRON	Pre-os-f	Case=Nom|Gender=Fem|Number=Sing|PronType=Rel	122	nsubj	_	_
+118	в	в	ADP	R	_	121	case	_	_
+119	природното	природен	ADJ	Ansd	Definite=Def|Degree=Pos|Gender=Neut|Number=Sing	121	amod	_	_
+120	си	свой	PRON	Psxto	Case=Nom|Poss=Yes|PronType=Prs|Reflex=Yes	119	det	_	_
+121	състояние	състояние	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	122	obl	_	_
+122	съдържа	съдържам-(се)	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	115	acl:relcl	_	_
+123	въглероден	въглероден	ADJ	Amsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	124	amod	_	_
+124	диоксид	диоксид	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	122	obj	_	SpaceAfter=No
+125	;	;	PUNCT	punct	_	126	punct	_	SpacesAfter=\n
+126	Чл.	чл.	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	115	nmod	_	_
+127	4	четири	NUM	Mc-pi	Definite=Ind|Number=Plur|NumType=Card	126	nummod	_	SpaceAfter=No
+128	.	.	PUNCT	punct	_	10	punct	_	_
+
+# sent_id = 5
+# text = Бутилиране и пускане на пазара на натурална минерална вода, добита на територията на Република България, се извършва, при условие че са спазени следните изисквания: 1. минералната вода е определена като такава по реда на Закона за водите; 4. водоизточниците и съоръженията за транспортиране и съхраняване на минералната вода отговарят на действащите санитарно-технически изисквания.
+1	Бутилиране	бутилиране	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	19	nsubj	_	_
+2	и	и	CCONJ	Cp	_	3	cc	_	_
+3	пускане	пускане	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	1	conj	_	_
+4	на	на	ADP	R	_	5	case	_	_
+5	пазара	пазар	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	1	nmod	_	_
+6	на	на	ADP	R	_	9	case	_	_
+7	натурална	натурален	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	9	amod	_	_
+8	минерална	минерален	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	9	amod	_	_
+9	вода	вода	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	5	nmod	_	SpaceAfter=No
+10	,	,	PUNCT	punct	_	11	punct	_	_
+11	добита	добия	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	1	amod	_	_
+12	на	на	ADP	R	_	13	case	_	_
+13	територията	територия	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	11	obl	_	_
+14	на	на	ADP	R	_	15	case	_	_
+15	Република	република	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	13	nmod	_	_
+16	България	българия	PROPN	Npfsi	Definite=Ind|Gender=Fem|Number=Sing	15	nmod	_	SpaceAfter=No
+17	,	,	PUNCT	punct	_	11	punct	_	_
+18	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	19	expl	_	_
+19	извършва	извършвам	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	SpaceAfter=No
+20	,	,	PUNCT	punct	_	22	punct	_	_
+21	при	при	ADP	R	_	22	case	_	_
+22	условие	условие	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	19	obl	_	_
+23	че	че	SCONJ	Cs	_	25	mark	_	_
+24	са	съм	AUX	Vxitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	25	aux:pass	_	_
+25	спазени	спазя	VERB	Vpptcv--p-i	Aspect=Perf|Definite=Ind|Number=Plur|VerbForm=Part|Voice=Pass	22	acl	_	_
+26	следните	следен	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	27	amod	_	_
+27	изисквания	изискване	NOUN	Ncnpi	Definite=Ind|Gender=Neut|Number=Plur	25	nsubj:pass	_	SpaceAfter=No
+28	:	:	PUNCT	punct	_	34	punct	_	_
+29	1	един	NUM	Mcnsi	Definite=Ind|Gender=Neut|Number=Sing|NumType=Card	27	amod	_	SpaceAfter=No
+30	.	.	PUNCT	punct	_	34	punct	_	_
+31	минералната	минерален	ADJ	Afsd	Definite=Def|Degree=Pos|Gender=Fem|Number=Sing	32	amod	_	_
+32	вода	вода	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	34	nsubj:pass	_	_
+33	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	34	aux:pass	_	_
+34	определена	определя-(се)	VERB	Vpptcv--sfi	Aspect=Perf|Definite=Ind|Gender=Fem|Number=Sing|VerbForm=Part|Voice=Pass	27	acl	_	_
+35	като	като	ADP	R	_	38	case	_	_
+36	такава	такъв	DET	Pda--s-f	Gender=Fem|Number=Sing|PronType=Dem	34	obl	_	_
+37	по	по	ADP	R	_	38	case	_	_
+38	реда	ред	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	34	obl	_	_
+39	на	на	ADP	R	_	40	case	_	_
+40	Закона	закон	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	38	nmod	_	_
+41	за	за	ADP	R	_	42	case	_	_
+42	водите	вода	NOUN	Ncfpd	Definite=Def|Gender=Fem|Number=Plur	40	nmod	_	SpaceAfter=No
+43	;	;	PUNCT	punct	_	44	punct	_	_
+44	4	четири	NUM	Mc-pi	Definite=Ind|Number=Plur|NumType=Card	34	nsubj:pass	_	SpaceAfter=No
+45	.	.	PUNCT	punct	_	46	punct	_	_
+46	водоизточниците	водоизточник	NOUN	Ncmpd	Definite=Def|Gender=Masc|Number=Plur	56	nsubj	_	_
+47	и	и	CCONJ	Cp	_	48	cc	_	_
+48	съоръженията	съоръжение	NOUN	Ncnpd	Definite=Def|Gender=Neut|Number=Plur	46	conj	_	_
+49	за	за	ADP	R	_	50	case	_	_
+50	транспортиране	транспортиране	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	46	nmod	_	_
+51	и	и	CCONJ	Cp	_	52	cc	_	_
+52	съхраняване	съхраняване	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	50	conj	_	_
+53	на	на	ADP	R	_	55	case	_	_
+54	минералната	минерален	ADJ	Afsd	Definite=Def|Degree=Pos|Gender=Fem|Number=Sing	55	amod	_	_
+55	вода	вода	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	50	nmod	_	_
+56	отговарят	отговарям	VERB	Vpiif-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	34	conj	_	_
+57	на	на	ADP	R	_	60	case	_	_
+58	действащите	действам	ADJ	Vpiicar-p-d	Aspect=Imp|Definite=Def|Degree=Pos|Number=Plur|Tense=Pres|VerbForm=Part|Voice=Act	60	amod	_	_
+59	санитарно-технически	санитарно-технически	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	60	amod	_	_
+60	изисквания	изискване	NOUN	Ncnpi	Definite=Ind|Gender=Neut|Number=Plur	56	iobj	_	SpaceAfter=No
+61	.	.	PUNCT	punct	_	19	punct	_	SpaceAfter=No
+

@@ -1,0 +1,341 @@
+# newdoc id = 12klas_d40
+# grade = 12
+# level = 10
+# type = informational
+# source_set = supplementary
+# generator = UDPipe 2, https://lindat.mff.cuni.cz/services/udpipe
+# udpipe_model = bulgarian-btb-ud-2.17-251125
+# udpipe_model_licence = CC BY-NC-SA
+# newdoc
+# newpar
+# sent_id = 1
+# text = Непушачите, след 30-минутен престой в помещение, където се пуши, имат почти толкова въглероден моноoксид в кръвта, колкото активните пушачи, когато изпушат една цигара.
+1	Непушачите	непушач	NOUN	Ncmpd	Definite=Def|Gender=Masc|Number=Plur	13	nsubj	_	SpaceAfter=No
+2	,	,	PUNCT	punct	_	5	punct	_	_
+3	след	след	ADP	R	_	5	case	_	_
+4	30-минутен	30-минутен	ADJ	Amsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	5	amod	_	_
+5	престой	престой	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	13	obl	_	_
+6	в	в	ADP	R	_	7	case	_	_
+7	помещение	помещение	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	5	nmod	_	SpaceAfter=No
+8	,	,	PUNCT	punct	_	11	punct	_	_
+9	където	където	ADV	Prl	PronType=Rel	11	advmod	_	_
+10	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	11	expl	_	_
+11	пуши	пуши-ми-се	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	7	acl:relcl	_	SpaceAfter=No
+12	,	,	PUNCT	punct	_	11	punct	_	_
+13	имат	имам	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+14	почти	почти	ADV	Dq	Degree=Pos	15	advmod	_	_
+15	толкова	толкова	ADV	Pdq	NumType=Card|PronType=Dem	17	advmod	_	_
+16	въглероден	въглероден	ADJ	Amsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	17	amod	_	_
+17	моноoксид	моноoксид	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	13	obj	_	_
+18	в	в	ADP	R	_	19	case	_	_
+19	кръвта	кръв	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	17	nmod	_	SpaceAfter=No
+20	,	,	PUNCT	punct	_	26	punct	_	_
+21	колкото	колкото	ADV	Prq	NumType=Card|PronType=Rel	23	advmod	_	_
+22	активните	активен	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	23	amod	_	_
+23	пушачи	пушач	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	13	nsubj	_	SpaceAfter=No
+24	,	,	PUNCT	punct	_	26	punct	_	_
+25	когато	когато	ADV	Prt	PronType=Rel	26	advmod	_	_
+26	изпушат	изпуша	VERB	Vpptf-r3p	Aspect=Perf|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	23	acl:relcl	_	_
+27	една	един	NUM	Mcfsi	Definite=Ind|Gender=Fem|Number=Sing|NumType=Card	28	nummod	_	_
+28	цигара	цигара	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	26	obj	_	SpaceAfter=No
+29	.	.	PUNCT	punct	_	13	punct	_	_
+
+# sent_id = 2
+# text = Цигареният дим е причина за редица здравни проблеми у пасивните пушачи, възникващи при престой в задимено помещение: кашлица, главоболие, дразнене на очите, дразнене на гърлото, кихане и отделяне на секрет от носа, гадене, дихателни нарушения, ускорена сърдечна дейност.
+1	Цигареният	цигарен	ADJ	Amsf	Definite=Def|Degree=Pos|Gender=Masc|Number=Sing	2	amod	_	_
+2	дим	дим	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	4	nsubj	_	_
+3	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	4	cop	_	_
+4	причина	причина	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	0	root	_	_
+5	за	за	ADP	R	_	6	case	_	_
+6	редица	редица	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	4	nmod	_	_
+7	здравни	здравен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	8	amod	_	_
+8	проблеми	проблем	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	6	nmod	_	_
+9	у	у	ADP	R	_	11	case	_	_
+10	пасивните	пасивен	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	11	amod	_	_
+11	пушачи	пушач	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	8	nmod	_	SpaceAfter=No
+12	,	,	PUNCT	punct	_	13	punct	_	_
+13	възникващи	възниквам	ADJ	Vpiicar-p-i	Aspect=Imp|Definite=Ind|Degree=Pos|Number=Plur|Tense=Pres|VerbForm=Part|Voice=Act	11	amod	_	_
+14	при	при	ADP	R	_	15	case	_	_
+15	престой	престой	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	13	obl	_	_
+16	в	в	ADP	R	_	18	case	_	_
+17	задимено	задимя-(се)	ADJ	Vpptcv--sni	Definite=Ind|Degree=Pos|Gender=Neut|Number=Sing	18	amod	_	_
+18	помещение	помещение	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	15	nmod	_	SpaceAfter=No
+19	:	:	PUNCT	punct	_	20	punct	_	_
+20	кашлица	кашлица	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	6	nmod	_	SpaceAfter=No
+21	,	,	PUNCT	punct	_	22	punct	_	_
+22	главоболие	главоболие	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	20	conj	_	SpaceAfter=No
+23	,	,	PUNCT	punct	_	24	punct	_	_
+24	дразнене	дразнене	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	20	conj	_	_
+25	на	на	ADP	R	_	26	case	_	_
+26	очите	око	NOUN	Ncnpd	Definite=Def|Gender=Neut|Number=Plur	24	nmod	_	SpaceAfter=No
+27	,	,	PUNCT	punct	_	28	punct	_	_
+28	дразнене	дразнене	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	20	conj	_	_
+29	на	на	ADP	R	_	30	case	_	_
+30	гърлото	гърло	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	28	nmod	_	SpaceAfter=No
+31	,	,	PUNCT	punct	_	32	punct	_	_
+32	кихане	кихане	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	20	conj	_	_
+33	и	и	CCONJ	Cp	_	34	cc	_	_
+34	отделяне	отделяне	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	20	conj	_	_
+35	на	на	ADP	R	_	36	case	_	_
+36	секрет	секрет	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	34	nmod	_	_
+37	от	от	ADP	R	_	38	case	_	_
+38	носа	нос	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	34	nmod	_	SpaceAfter=No
+39	,	,	PUNCT	punct	_	40	punct	_	_
+40	гадене	гадене	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	20	conj	_	SpaceAfter=No
+41	,	,	PUNCT	punct	_	43	punct	_	_
+42	дихателни	дихателен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	43	amod	_	_
+43	нарушения	нарушение	NOUN	Ncnpi	Definite=Ind|Gender=Neut|Number=Plur	20	conj	_	SpaceAfter=No
+44	,	,	PUNCT	punct	_	47	punct	_	_
+45	ускорена	ускоря	ADJ	Vpptcv--sfi	Aspect=Perf|Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing|VerbForm=Part|Voice=Pass	47	amod	_	_
+46	сърдечна	сърдечен	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	47	amod	_	_
+47	дейност	дейност	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	20	conj	_	SpaceAfter=No
+48	.	.	PUNCT	punct	_	4	punct	_	_
+
+# sent_id = 3
+# text = Пасивното пушене носи по-висок риск за хора, страдащи от астма, сенна хрема, бронхит, белодробен емфизем, сърдечни заболявания.
+1	Пасивното	пасивен	ADJ	Ansd	Definite=Def|Degree=Pos|Gender=Neut|Number=Sing	2	amod	_	_
+2	пушене	пушене	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	3	nsubj	_	_
+3	носи	нося-(се)	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+4	по-висок	висок	ADJ	Amsi	Definite=Ind|Degree=Cmp|Gender=Masc|Number=Sing	5	amod	_	_
+5	риск	риск	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	3	obj	_	_
+6	за	за	ADP	R	_	7	case	_	_
+7	хора	хора	NOUN	Nc-li	Definite=Ind|Number=Ptan	3	obl	_	SpaceAfter=No
+8	,	,	PUNCT	punct	_	9	punct	_	_
+9	страдащи	страдам	ADJ	Vpiicar-p-i	Aspect=Imp|Definite=Ind|Degree=Pos|Number=Plur|Tense=Pres|VerbForm=Part|Voice=Act	7	amod	_	_
+10	от	от	ADP	R	_	11	case	_	_
+11	астма	астма	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	9	obl	_	SpaceAfter=No
+12	,	,	PUNCT	punct	_	14	punct	_	_
+13	сенна	сенен	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	14	amod	_	_
+14	хрема	хрема	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	11	conj	_	SpaceAfter=No
+15	,	,	PUNCT	punct	_	16	punct	_	_
+16	бронхит	бронхит	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	11	conj	_	SpaceAfter=No
+17	,	,	PUNCT	punct	_	19	punct	_	_
+18	белодробен	белодробен	ADJ	Amsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	19	amod	_	_
+19	емфизем	емфизем	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	11	conj	_	SpaceAfter=No
+20	,	,	PUNCT	punct	_	22	punct	_	_
+21	сърдечни	сърдечен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	22	amod	_	_
+22	заболявания	заболяване	NOUN	Ncnpi	Definite=Ind|Gender=Neut|Number=Plur	11	conj	_	SpaceAfter=No
+23	.	.	PUNCT	punct	_	3	punct	_	SpacesAfter=\n
+
+# sent_id = 4
+# text = Според изследване на Европейското дружество по респираторни заболявания в държавите от ЕС над 79 000 пълнолетни лица умират годишно вследствие на заболявания, причинени от пасивно пушене.
+1	Според	според	ADP	R	_	2	case	_	_
+2	изследване	изследване	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	18	obl	_	_
+3	на	на	ADP	R	_	5	case	_	_
+4	Европейското	европейски	ADJ	Ansd	Definite=Def|Degree=Pos|Gender=Neut|Number=Sing	5	amod	_	_
+5	дружество	дружество	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	2	nmod	_	_
+6	по	по	ADP	R	_	8	case	_	_
+7	респираторни	респираторен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	8	amod	_	_
+8	заболявания	заболяване	NOUN	Ncnpi	Definite=Ind|Gender=Neut|Number=Plur	5	nmod	_	_
+9	в	в	ADP	R	_	10	case	_	_
+10	държавите	държава	NOUN	Ncfpd	Definite=Def|Gender=Fem|Number=Plur	5	nmod	_	_
+11	от	от	ADP	R	_	12	case	_	_
+12	ЕС	ес	PROPN	Npmsi	Definite=Ind|Gender=Masc|Number=Sing	10	nmod	_	_
+13	над	над	ADP	R	_	17	case	_	_
+14	79	79	NUM	Mc-pi	Definite=Ind|Number=Plur|NumType=Card	17	nmod	_	_
+15	000	000	NUM	Mc-pi	Definite=Ind|Number=Plur|NumType=Card	14	flat	_	_
+16	пълнолетни	пълнолетен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	17	amod	_	_
+17	лица	лице	NOUN	Ncnpi	Definite=Ind|Gender=Neut|Number=Plur	18	nsubj	_	_
+18	умират	умирам	VERB	Vpiif-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+19	годишно	годишно	ADV	Dt	Degree=Pos	18	advmod	_	_
+20	вследствие	вследствие	ADP	R	_	22	case	_	_
+21	на	на	ADP	R	_	22	case	_	_
+22	заболявания	заболяване	NOUN	Ncnpi	Definite=Ind|Gender=Neut|Number=Plur	18	obl	_	SpaceAfter=No
+23	,	,	PUNCT	punct	_	24	punct	_	_
+24	причинени	причиня	ADJ	Vpptcv--p-i	Aspect=Perf|Definite=Ind|Degree=Pos|Number=Plur|VerbForm=Part|Voice=Pass	22	amod	_	_
+25	от	от	ADP	R	_	27	case	_	_
+26	пасивно	пасивен	ADJ	Ansi	Definite=Ind|Degree=Pos|Gender=Neut|Number=Sing	27	amod	_	_
+27	пушене	пушене	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	24	obl	_	SpaceAfter=No
+28	.	.	PUNCT	punct	_	18	punct	_	_
+
+# sent_id = 5
+# text = Световната здравна организация класифицира пасивното тютюнопушене като канцероген от клас А.
+1	Световната	световен	ADJ	Afsd	Definite=Def|Degree=Pos|Gender=Fem|Number=Sing	3	amod	_	_
+2	здравна	здравен	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	3	amod	_	_
+3	организация	организация	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	4	nsubj	_	_
+4	класифицира	класифицирам	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+5	пасивното	пасивен	ADJ	Ansd	Definite=Def|Degree=Pos|Gender=Neut|Number=Sing	6	amod	_	_
+6	тютюнопушене	тютюнопушене	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	4	obj	_	_
+7	като	като	ADP	R	_	8	case	_	_
+8	канцероген	канцероген	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	4	obl	_	_
+9	от	от	ADP	R	_	10	case	_	_
+10	клас	клас	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	8	nmod	_	_
+11	А	а	PROPN	Npnsi	Definite=Ind|Gender=Neut|Number=Sing	10	nmod	_	SpaceAfter=No
+12	.	.	PUNCT	punct	_	4	punct	_	_
+
+# sent_id = 6
+# text = Американски учени са открили, че пасивното пушене може да доведе до неалкохолна стеатозна болест на черния дроб.
+1	Американски	американски	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	2	amod	_	_
+2	учени	учен	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	4	nsubj	_	_
+3	са	съм	AUX	Vxitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	4	aux	_	_
+4	открили	открия-(се)	VERB	Vpptcao-p-i	Aspect=Perf|Definite=Ind|Number=Plur|Tense=Past|VerbForm=Part|Voice=Act	0	root	_	SpaceAfter=No
+5	,	,	PUNCT	punct	_	9	punct	_	_
+6	че	че	SCONJ	Cs	_	9	mark	_	_
+7	пасивното	пасивен	ADJ	Ansd	Definite=Def|Degree=Pos|Gender=Neut|Number=Sing	8	amod	_	_
+8	пушене	пушене	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	9	nsubj	_	_
+9	може	мога	VERB	Vpiif-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	4	ccomp	_	_
+10	да	да	AUX	Tx	_	11	aux	_	_
+11	доведе	доведа	VERB	Vpptf-r3s	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	9	xcomp	_	_
+12	до	до	ADP	R	_	15	case	_	_
+13	неалкохолна	неалкохолен	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	15	amod	_	_
+14	стеатозна	стеатозен	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	15	amod	_	_
+15	болест	болест	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	11	iobj	_	_
+16	на	на	ADP	R	_	18	case	_	_
+17	черния	чер	ADJ	Amsh	Definite=Def|Degree=Pos|Gender=Masc|Number=Sing	18	amod	_	_
+18	дроб	дроб	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	15	nmod	_	SpaceAfter=No
+19	.	.	PUNCT	punct	_	4	punct	_	_
+
+# sent_id = 7
+# text = Проучването, публикувано в Journal of Hepatology, разкрива, че дълготрайното излагане на цигарен дим може да предизвика натрупване на мазнини в черния дроб, което причинява нарушаване на функциите му.
+1	Проучването	проучване	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	9	nsubj	_	SpaceAfter=No
+2	,	,	PUNCT	punct	_	3	punct	_	_
+3	публикувано	публикувам	ADJ	Vpptcv--sni	Aspect=Perf|Definite=Ind|Gender=Neut|Number=Sing|VerbForm=Part|Voice=Pass	1	amod	_	_
+4	в	в	ADP	R	_	5	case	_	_
+5	Journal	journal	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	3	obl	_	_
+6	of	of	PROPN	Ncmsi	_	5	nmod	_	_
+7	Hepatology	hepatology	PROPN	Npmsi	Definite=Ind|Gender=Masc|Number=Sing	5	nmod	_	SpaceAfter=No
+8	,	,	PUNCT	punct	_	3	punct	_	_
+9	разкрива	разкривам-(се)	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	SpaceAfter=No
+10	,	,	PUNCT	punct	_	17	punct	_	_
+11	че	че	SCONJ	Cs	_	17	mark	_	_
+12	дълготрайното	дълготраен	ADJ	Ansd	Definite=Def|Degree=Pos|Gender=Neut|Number=Sing	13	amod	_	_
+13	излагане	излагане	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	17	nsubj	_	_
+14	на	на	ADP	R	_	16	case	_	_
+15	цигарен	цигарен	ADJ	Amsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	16	amod	_	_
+16	дим	дим	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	13	nmod	_	_
+17	може	мога	VERB	Vpiif-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	9	ccomp	_	_
+18	да	да	AUX	Tx	_	19	aux	_	_
+19	предизвика	предизвикам	VERB	Vpptf-r3s	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	17	xcomp	_	_
+20	натрупване	натрупване	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	19	obj	_	_
+21	на	на	ADP	R	_	22	case	_	_
+22	мазнини	мазнина	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	20	nmod	_	_
+23	в	в	ADP	R	_	25	case	_	_
+24	черния	чер	ADJ	Amsh	Definite=Def|Degree=Pos|Gender=Masc|Number=Sing	25	amod	_	_
+25	дроб	дроб	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	22	nmod	_	SpaceAfter=No
+26	,	,	PUNCT	punct	_	28	punct	_	_
+27	което	който	PRON	Pre-os-n	Case=Nom|Gender=Neut|Number=Sing|PronType=Rel	28	nsubj	_	_
+28	причинява	причинявам	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	17	advcl	_	_
+29	нарушаване	нарушаване	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	28	obj	_	_
+30	на	на	ADP	R	_	31	case	_	_
+31	функциите	функция	NOUN	Ncfpd	Definite=Def|Gender=Fem|Number=Plur	29	nmod	_	_
+32	му	мой	PRON	Psot--3--m	Person=3|Poss=Yes|PronType=Prs	31	det	_	SpaceAfter=No
+33	.	.	PUNCT	punct	_	9	punct	_	SpacesAfter=\n
+
+# sent_id = 8
+# text = Според изследване на "Евробарометър", публикувано през 2009, 14% от непушачите и близо една четвърт от пушачите са изложени ежедневно на тютюневия дим на други пушачи.
+1	Според	според	ADP	R	_	2	case	_	_
+2	изследване	изследване	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	23	obl	_	_
+3	на	на	ADP	R	_	5	case	_	_
+4	"	"	PUNCT	punct	_	5	punct	_	SpaceAfter=No
+5	Евробарометър	евробарометър	PROPN	Npmsi	Definite=Ind|Gender=Masc|Number=Sing	2	nmod	_	SpaceAfter=No
+6	"	"	PUNCT	punct	_	5	punct	_	SpaceAfter=No
+7	,	,	PUNCT	punct	_	8	punct	_	_
+8	публикувано	публикувам	ADJ	Vpptcv--sni	Aspect=Perf|Definite=Ind|Gender=Neut|Number=Sing|VerbForm=Part|Voice=Pass	2	amod	_	_
+9	през	през	ADP	R	_	10	case	_	_
+10	2009	2009	ADJ	Mofsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing|NumType=Ord	8	obl	_	SpaceAfter=No
+11	,	,	PUNCT	punct	_	8	punct	_	_
+12	14	14	NUM	Mc-pi	Definite=Ind|Number=Plur|NumType=Card	13	nummod	_	SpaceAfter=No
+13	%	процент	NOUN	Ncmt	Gender=Masc|Number=Count	23	nsubj:pass	_	_
+14	от	от	ADP	R	_	15	case	_	_
+15	непушачите	непушач	NOUN	Ncmpd	Definite=Def|Gender=Masc|Number=Plur	13	nmod	_	_
+16	и	и	CCONJ	Cp	_	19	cc	_	_
+17	близо	близо	ADV	Dl	Degree=Pos	18	advmod	_	_
+18	една	един	NUM	Mcfsi	Definite=Ind|Gender=Fem|Number=Sing|NumType=Card	19	nummod	_	_
+19	четвърт	четвърт	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	13	conj	_	_
+20	от	от	ADP	R	_	21	case	_	_
+21	пушачите	пушач	NOUN	Ncmpd	Definite=Def|Gender=Masc|Number=Plur	19	nmod	_	_
+22	са	съм	AUX	Vxitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	23	aux:pass	_	_
+23	изложени	изложа-(се)	VERB	Vpptcv--p-i	Aspect=Perf|Definite=Ind|Number=Plur|VerbForm=Part|Voice=Pass	0	root	_	_
+24	ежедневно	ежедневно	ADV	Dt	Degree=Pos	23	advmod	_	_
+25	на	на	ADP	R	_	27	case	_	_
+26	тютюневия	тютюнев	ADJ	Amsh	Definite=Def|Degree=Pos|Gender=Masc|Number=Sing	27	amod	_	_
+27	дим	дим	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	23	iobj	_	_
+28	на	на	ADP	R	_	30	case	_	_
+29	други	друг	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	30	amod	_	_
+30	пушачи	пушач	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	27	nmod	_	SpaceAfter=No
+31	.	.	PUNCT	punct	_	23	punct	_	_
+
+# sent_id = 9
+# text = Ето някои особено показателни факти за непушачи, изложени на тютюнев дим: - увеличен е комбинираният риск от белодробен рак с 24%; - увеличен е рискът от исхемична болест на сърцето с около 25%, а от мозъчен инсулт – с 82%; - с 25% се изострят хроничните респираторни заболявания (главно хроничната обструктивна белодробна болест); - доказателствата показват, че е налице 40-50% повишен риск от развитие на астма.
+1	Ето	ето	PART	Tv	_	0	root	_	_
+2	някои	някой	DET	Pfe-op	Case=Nom|Number=Plur|PronType=Ind	5	det	_	_
+3	особено	особено	ADV	Dd	Degree=Pos	4	advmod	_	_
+4	показателни	показателен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	5	amod	_	_
+5	факти	факт	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	1	obj	_	_
+6	за	за	ADP	R	_	7	case	_	_
+7	непушачи	непушач	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	5	nmod	_	SpaceAfter=No
+8	,	,	PUNCT	punct	_	9	punct	_	_
+9	изложени	изложа-(се)	ADJ	Vpptcv--p-i	Aspect=Perf|Definite=Ind|Degree=Pos|Number=Plur|VerbForm=Part|Voice=Pass	7	amod	_	_
+10	на	на	ADP	R	_	12	case	_	_
+11	тютюнев	тютюнев	ADJ	Amsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	12	amod	_	_
+12	дим	дим	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	9	obl	_	SpaceAfter=No
+13	:	:	PUNCT	punct	_	15	punct	_	_
+14	-	-	PUNCT	punct	_	15	punct	_	_
+15	увеличен	увелича-(се)	VERB	Vpptcv--smi	Aspect=Perf|Definite=Ind|Gender=Masc|Number=Sing|VerbForm=Part|Voice=Pass	1	ccomp	_	_
+16	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	15	aux:pass	_	_
+17	комбинираният	комбинирам	ADJ	Vpptcv--smf	Aspect=Perf|Definite=Def|Degree=Pos|Gender=Masc|Number=Sing|VerbForm=Part|Voice=Pass	18	amod	_	_
+18	риск	риск	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	15	nsubj:pass	_	_
+19	от	от	ADP	R	_	21	case	_	_
+20	белодробен	белодробен	ADJ	Amsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	21	amod	_	_
+21	рак	рак	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	18	nmod	_	_
+22	с	с	ADP	R	_	24	case	_	_
+23	24	24	NUM	Mc-pi	Definite=Ind|Number=Plur|NumType=Card	24	nummod	_	SpaceAfter=No
+24	%	процент	NOUN	Ncmt	Gender=Masc|Number=Count	21	nmod	_	SpaceAfter=No
+25	;	;	PUNCT	punct	_	27	punct	_	_
+26	-	-	PUNCT	punct	_	27	punct	_	_
+27	увеличен	увелича-(се)	VERB	Vpptcv--smi	Aspect=Perf|Definite=Ind|Gender=Masc|Number=Sing|VerbForm=Part|Voice=Pass	15	conj	_	_
+28	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	27	aux:pass	_	_
+29	рискът	риск	NOUN	Ncmsf	Definite=Def|Gender=Masc|Number=Sing	27	nsubj:pass	_	_
+30	от	от	ADP	R	_	32	case	_	_
+31	исхемична	исхемичен	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	32	amod	_	_
+32	болест	болест	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	29	nmod	_	_
+33	на	на	ADP	R	_	34	case	_	_
+34	сърцето	сърце	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	32	nmod	_	_
+35	с	с	ADP	R	_	38	case	_	_
+36	около	около	ADP	R	_	38	case	_	_
+37	25	25	NUM	Mc-pi	Definite=Ind|Number=Plur|NumType=Card	38	nummod	_	SpaceAfter=No
+38	%	процент	NOUN	Ncmt	Gender=Masc|Number=Count	32	nmod	_	SpaceAfter=No
+39	,	,	PUNCT	punct	_	40	punct	_	_
+40	а	а	CCONJ	Cp	_	54	cc	_	_
+41	от	от	ADP	R	_	43	case	_	_
+42	мозъчен	мозъчен	ADJ	Amsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	43	amod	_	_
+43	инсулт	инсулт	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	32	conj	_	_
+44	–	–	PROPN	Npmsi	Definite=Ind|Gender=Masc|Number=Sing	43	nmod	_	_
+45	с	с	ADP	R	_	47	case	_	_
+46	82	82	NUM	Mc-pi	Definite=Ind|Number=Plur|NumType=Card	47	nummod	_	SpaceAfter=No
+47	%	процент	NOUN	Ncmt	Gender=Masc|Number=Count	54	obl	_	SpaceAfter=No
+48	;	;	PUNCT	punct	_	27	punct	_	_
+49	-	-	PUNCT	punct	_	54	punct	_	_
+50	с	с	ADP	R	_	52	case	_	_
+51	25	25	NUM	Mc-pi	Definite=Ind|Number=Plur|NumType=Card	52	nummod	_	SpaceAfter=No
+52	%	процент	NOUN	Ncmt	Gender=Masc|Number=Count	54	obl	_	_
+53	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	54	expl	_	_
+54	изострят	изостря	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	1	conj	_	_
+55	хроничните	хроничен	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	57	amod	_	_
+56	респираторни	респираторен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	57	amod	_	_
+57	заболявания	заболяване	NOUN	Ncnpi	Definite=Ind|Gender=Neut|Number=Plur	54	nsubj:pass	_	_
+58	(	(	PUNCT	punct	_	63	punct	_	SpaceAfter=No
+59	главно	главно	ADV	Dd	Degree=Pos	63	advmod	_	_
+60	хроничната	хроничен	ADJ	Afsd	Definite=Def|Degree=Pos|Gender=Fem|Number=Sing	63	amod	_	_
+61	обструктивна	обструктивен	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	63	amod	_	_
+62	белодробна	белодробен	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	63	amod	_	_
+63	болест	болест	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	57	appos	_	SpaceAfter=No
+64	)	)	PUNCT	punct	_	63	punct	_	SpaceAfter=No
+65	;	;	PUNCT	punct	_	15	punct	_	_
+66	-	-	PUNCT	punct	_	68	punct	_	_
+67	доказателствата	доказателство	NOUN	Ncnpd	Definite=Def|Gender=Neut|Number=Plur	68	nsubj	_	_
+68	показват	показвам-(се)	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	1	conj	_	SpaceAfter=No
+69	,	,	PUNCT	punct	_	72	punct	_	_
+70	че	че	SCONJ	Cs	_	72	mark	_	_
+71	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	72	cop	_	_
+72	налице	налице	ADV	Dm	Degree=Pos	68	ccomp	_	_
+73	40-50	40-50	NUM	Mc-pi	Definite=Ind|Number=Plur|NumType=Card	74	nummod	_	SpaceAfter=No
+74	%	процент	NOUN	Ncmt	Gender=Masc|Number=Count	72	nsubj	_	_
+75	повишен	повишен	ADJ	Amsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	76	amod	_	_
+76	риск	риск	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	74	nmod	_	_
+77	от	от	ADP	R	_	78	case	_	_
+78	развитие	развитие	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	74	nmod	_	_
+79	на	на	ADP	R	_	80	case	_	_
+80	астма	астма	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	78	nmod	_	SpaceAfter=No
+81	.	.	PUNCT	punct	_	1	punct	_	SpaceAfter=No
+

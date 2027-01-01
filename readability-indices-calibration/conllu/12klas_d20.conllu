@@ -1,0 +1,428 @@
+# newdoc id = 12klas_d20
+# grade = 12
+# level = 10
+# type = informational
+# source_set = supplementary
+# generator = UDPipe 2, https://lindat.mff.cuni.cz/services/udpipe
+# udpipe_model = bulgarian-btb-ud-2.17-251125
+# udpipe_model_licence = CC BY-NC-SA
+# newdoc
+# newpar
+# sent_id = 1
+# text = Пчелният мед е хранителен течен или кристализирал продукт, произвеждан от медоносни пчели от нектара на цветовете.
+1	Пчелният	пчелен	ADJ	Amsf	Definite=Def|Degree=Pos|Gender=Masc|Number=Sing	2	amod	_	_
+2	мед	мед	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	8	nsubj	_	_
+3	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	8	cop	_	_
+4	хранителен	хранителен	ADJ	Amsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	8	amod	_	_
+5	течен	течен	ADJ	Amsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	8	amod	_	_
+6	или	или	CCONJ	Cp	_	7	cc	_	_
+7	кристализирал	кристализирам	ADJ	Vppicao-smi	Aspect=Perf|Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part|Voice=Act	5	conj	_	_
+8	продукт	продукт	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	0	root	_	SpaceAfter=No
+9	,	,	PUNCT	punct	_	10	punct	_	_
+10	произвеждан	произвеждам	ADJ	Vpitcv--smi	Aspect=Imp|Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing|VerbForm=Part|Voice=Pass	8	amod	_	_
+11	от	от	ADP	R	_	13	case	_	_
+12	медоносни	медоносен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	13	amod	_	_
+13	пчели	пчела	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	10	obl	_	_
+14	от	от	ADP	R	_	15	case	_	_
+15	нектара	нектар	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	10	obl	_	_
+16	на	на	ADP	R	_	17	case	_	_
+17	цветовете	цвет	NOUN	Ncmpd	Definite=Def|Gender=Masc|Number=Plur	15	nmod	_	SpaceAfter=No
+18	.	.	PUNCT	punct	_	8	punct	_	_
+
+# sent_id = 2
+# text = Медоносните пчели спомагат и за опрашването на растенията.
+1	Медоносните	медоносен	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	2	amod	_	_
+2	пчели	пчела	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	3	nsubj	_	_
+3	спомагат	спомагам	VERB	Vpiif-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+4	и	и	CCONJ	Cp	_	6	cc	_	_
+5	за	за	ADP	R	_	6	case	_	_
+6	опрашването	опрашване	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	3	iobj	_	_
+7	на	на	ADP	R	_	8	case	_	_
+8	растенията	растение	NOUN	Ncnpd	Definite=Def|Gender=Neut|Number=Plur	6	nmod	_	SpaceAfter=No
+9	.	.	PUNCT	punct	_	3	punct	_	_
+
+# sent_id = 3
+# text = Пчелите изсмукват с хоботчето си нектара от растението и го събират в медовото си стомахче.
+1	Пчелите	пчела	NOUN	Ncfpd	Definite=Def|Gender=Fem|Number=Plur	2	nsubj	_	_
+2	изсмукват	изсмуквам	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+3	с	с	ADP	R	_	4	case	_	_
+4	хоботчето	хоботче	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	2	obl	_	_
+5	си	свой	PRON	Psxto	Case=Nom|Poss=Yes|PronType=Prs|Reflex=Yes	4	det	_	_
+6	нектара	нектар	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	2	obj	_	_
+7	от	от	ADP	R	_	8	case	_	_
+8	растението	растение	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	6	nmod	_	_
+9	и	и	CCONJ	Cp	_	11	cc	_	_
+10	го	аз	PRON	Ppetas3n	Case=Acc|Gender=Neut|Number=Sing|Person=3|PronType=Prs	11	obj	_	_
+11	събират	събирам-(се)	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	2	conj	_	_
+12	в	в	ADP	R	_	15	case	_	_
+13	медовото	медов	ADJ	Ansd	Definite=Def|Degree=Pos|Gender=Neut|Number=Sing	15	amod	_	_
+14	си	свой	PRON	Psxto	Case=Nom|Poss=Yes|PronType=Prs|Reflex=Yes	13	det	_	_
+15	стомахче	стомахче	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	11	obl	_	SpaceAfter=No
+16	.	.	PUNCT	punct	_	2	punct	_	_
+
+# sent_id = 4
+# text = Обогатеният с ензими нектар се пренася от пчелата към кошера.
+1	Обогатеният	обогатя	ADJ	Vpptcv--smf	Aspect=Perf|Definite=Def|Degree=Pos|Gender=Masc|Number=Sing|VerbForm=Part|Voice=Pass	4	amod	_	_
+2	с	с	ADP	R	_	3	case	_	_
+3	ензими	ензим	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	1	obl	_	_
+4	нектар	нектар	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	6	nsubj	_	_
+5	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	6	expl	_	_
+6	пренася	пренасям-(се)	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+7	от	от	ADP	R	_	8	case	_	_
+8	пчелата	пчела	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	6	iobj	_	_
+9	към	към	ADP	R	_	10	case	_	_
+10	кошера	кошер	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	6	iobj	_	SpaceAfter=No
+11	.	.	PUNCT	punct	_	6	punct	_	_
+
+# sent_id = 5
+# text = Количеството нектар, което донася една пчела, е от 45 до 60 мг.
+1	Количеството	количество	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	14	nsubj	_	_
+2	нектар	нектар	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	1	nmod	_	SpaceAfter=No
+3	,	,	PUNCT	punct	_	5	punct	_	_
+4	което	който	PRON	Pre-os-n	Case=Nom|Gender=Neut|Number=Sing|PronType=Rel	5	obj	_	_
+5	донася	донасям-(се)	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	1	acl:relcl	_	_
+6	една	един	DET	Pfe-os-fi	Definite=Ind|Gender=Fem|Number=Sing|PronType=Ind	7	det	_	_
+7	пчела	пчела	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	5	nsubj	_	SpaceAfter=No
+8	,	,	PUNCT	punct	_	5	punct	_	_
+9	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	14	cop	_	_
+10	от	от	ADP	R	_	11	case	_	_
+11	45	45	NUM	Mc-pi	Definite=Ind|Number=Plur|NumType=Card	14	nmod	_	_
+12	до	до	ADP	R	_	13	case	_	_
+13	60	шестдесет	NUM	Mc-pi	Definite=Ind|Number=Plur|NumType=Card	11	nmod	_	_
+14	мг.	мгодина	NOUN	Ncmt	Gender=Masc|Number=Count	0	root	_	_
+
+# sent_id = 6
+# text = То се предава на 4 – 5 кошерни пчели, които на свой ред го предават на 8 – 10 други, наречени приемачки.
+1	То	аз	PRON	Ppe-os3n	Case=Nom|Gender=Neut|Number=Sing|Person=3|PronType=Prs	3	nsubj:pass	_	_
+2	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	3	expl	_	_
+3	предава	предавам-(се)	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+4	на	на	ADP	R	_	6	case	_	_
+5	4	четири	NUM	Mc-pi	Definite=Ind|Number=Plur|NumType=Card	6	nummod	_	_
+6	–	–	NOUN	Ncmt	Gender=Masc|Number=Count	3	obl	_	_
+7	5	5	NUM	Mc-pi	Definite=Ind|Number=Plur|NumType=Card	9	nummod	_	_
+8	кошерни	кошерен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	9	amod	_	_
+9	пчели	пчела	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	3	obj	_	SpaceAfter=No
+10	,	,	PUNCT	punct	_	16	punct	_	_
+11	които	който	PRON	Pre-op	Case=Nom|Number=Plur|PronType=Rel	16	nsubj	_	_
+12	на	на	ADP	R	_	14	case	_	_
+13	свой	свой	DET	Psxlos-mi	Definite=Ind|Gender=Masc|Number=Sing|Poss=Yes|PronType=Prs|Reflex=Yes	14	det	_	_
+14	ред	ред	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	16	obl	_	_
+15	го	аз	PRON	Ppetas3n	Case=Acc|Gender=Neut|Number=Sing|Person=3|PronType=Prs	16	obj	_	_
+16	предават	предавам-(се)	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	9	acl:relcl	_	_
+17	на	на	ADP	R	_	21	case	_	_
+18	8	осем	NUM	Mc-pi	Definite=Ind|Number=Plur|NumType=Card	21	nummod	_	_
+19	–	–	NOUN	Ncmt	_	21	obl	_	_
+20	10	10	NUM	Mc-pi	Definite=Ind|Number=Plur|NumType=Card	21	obl	_	_
+21	други	друг	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	16	iobj	_	SpaceAfter=No
+22	,	,	PUNCT	punct	_	24	punct	_	_
+23	наречени	нарека	ADJ	Vpptcv--p-i	Aspect=Perf|Definite=Ind|Degree=Pos|Number=Plur|VerbForm=Part|Voice=Pass	24	amod	_	_
+24	приемачки	приемачка	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	16	obj	_	SpaceAfter=No
+25	.	.	PUNCT	punct	_	3	punct	_	_
+
+# sent_id = 7
+# text = Пчелите го преместват многократно от медовото си стомахче към хоботчето, като така изпаряват водата от нектара.
+1	Пчелите	пчела	NOUN	Ncfpd	Definite=Def|Gender=Fem|Number=Plur	3	nsubj	_	_
+2	го	аз	PRON	Ppetas3n	Case=Acc|Gender=Neut|Number=Sing|Person=3|PronType=Prs	3	obj	_	_
+3	преместват	премествам-(се)	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+4	многократно	многократно	ADV	Dm	Degree=Pos	3	advmod	_	_
+5	от	от	ADP	R	_	8	case	_	_
+6	медовото	медов	ADJ	Ansd	Definite=Def|Degree=Pos|Gender=Neut|Number=Sing	8	amod	_	_
+7	си	свой	PRON	Psxto	Case=Nom|Poss=Yes|PronType=Prs|Reflex=Yes	6	det	_	_
+8	стомахче	стомахче	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	3	obl	_	_
+9	към	към	ADP	R	_	10	case	_	_
+10	хоботчето	хоботче	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	3	iobj	_	SpaceAfter=No
+11	,	,	PUNCT	punct	_	14	punct	_	_
+12	като	като	SCONJ	Cs	_	14	mark	_	_
+13	така	така	ADV	Pdm	PronType=Dem	14	advmod	_	_
+14	изпаряват	изпарявам	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	3	advcl	_	_
+15	водата	вода	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	14	obj	_	_
+16	от	от	ADP	R	_	17	case	_	_
+17	нектара	нектар	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	14	iobj	_	SpaceAfter=No
+18	.	.	PUNCT	punct	_	3	punct	_	_
+
+# sent_id = 8
+# text = Когато водното съдържание намалее до 35 – 40%, пчелите го отлагат под формата на малки капчици по стените или дъното на восъчната килийка и постепенно я изпълват.
+1	Когато	когато	ADV	Prt	PronType=Rel	4	advmod	_	_
+2	водното	воден	ADJ	Ansd	Definite=Def|Degree=Pos|Gender=Neut|Number=Sing	3	amod	_	_
+3	съдържание	съдържание	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	4	nsubj	_	_
+4	намалее	намалея	VERB	Vppif-r3s	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	13	advcl	_	_
+5	до	до	ADP	R	_	9	case	_	_
+6	35	35	NUM	Mc-pi	Definite=Ind|Number=Plur|NumType=Card	9	nummod	_	_
+7	–	–	NOUN	Ncmt	_	9	case	_	_
+8	40	четиридесет	NUM	Mc-pi	Definite=Ind|Number=Plur|NumType=Card	9	nummod	_	SpaceAfter=No
+9	%	процент	NOUN	Ncmt	Gender=Masc|Number=Count	4	obl	_	SpaceAfter=No
+10	,	,	PUNCT	punct	_	4	punct	_	_
+11	пчелите	пчела	NOUN	Ncfpd	Definite=Def|Gender=Fem|Number=Plur	13	nsubj	_	_
+12	го	аз	PRON	Ppetas3n	Case=Acc|Gender=Neut|Number=Sing|Person=3|PronType=Prs	13	obj	_	_
+13	отлагат	отлагам-(се)	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+14	под	под	ADP	R	_	15	case	_	_
+15	формата	форма	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	13	obl	_	_
+16	на	на	ADP	R	_	18	case	_	_
+17	малки	малък	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	18	amod	_	_
+18	капчици	капчица	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	15	nmod	_	_
+19	по	по	ADP	R	_	20	case	_	_
+20	стените	стена	NOUN	Ncfpd	Definite=Def|Gender=Fem|Number=Plur	18	nmod	_	_
+21	или	или	CCONJ	Cp	_	22	cc	_	_
+22	дъното	дъно	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	20	conj	_	_
+23	на	на	ADP	R	_	25	case	_	_
+24	восъчната	восъчен	ADJ	Afsd	Definite=Def|Degree=Pos|Gender=Fem|Number=Sing	25	amod	_	_
+25	килийка	килийка	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	20	nmod	_	_
+26	и	и	CCONJ	Cp	_	29	cc	_	_
+27	постепенно	постепенно	ADV	Dm	Degree=Pos	29	advmod	_	_
+28	я	аз	PRON	Ppetas3f	Case=Acc|Gender=Fem|Number=Sing|Person=3|PronType=Prs	29	obj	_	_
+29	изпълват	изпълвам-(се)	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	13	conj	_	SpaceAfter=No
+30	.	.	PUNCT	punct	_	13	punct	_	_
+
+# sent_id = 9
+# text = Когато водното съдържание в нектара достигне 15 – 20%, а количеството на захарозата под действието на ензимите достигне до 5%, нектарът се превръща в пчелен мед.
+1	Когато	когато	ADV	Prt	PronType=Rel	6	advmod	_	_
+2	водното	воден	ADJ	Ansd	Definite=Def|Degree=Pos|Gender=Neut|Number=Sing	3	amod	_	_
+3	съдържание	съдържание	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	6	nsubj	_	_
+4	в	в	ADP	R	_	5	case	_	_
+5	нектара	нектар	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	3	nmod	_	_
+6	достигне	достигна	VERB	Vpptf-r3s	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	27	advcl	_	_
+7	15	15	NUM	Mc-pi	Definite=Ind|Number=Plur|NumType=Card	10	nummod	_	_
+8	–	–	ADP	Ncmt	_	10	case	_	_
+9	20	двадесет	NUM	Mc-pi	Definite=Ind|Number=Plur|NumType=Card	7	conj	_	SpaceAfter=No
+10	%	процент	NOUN	Ncmt	Gender=Masc|Number=Count	6	obl	_	SpaceAfter=No
+11	,	,	PUNCT	punct	_	12	punct	_	_
+12	а	а	CCONJ	Cp	_	20	cc	_	_
+13	количеството	количество	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	20	nsubj	_	_
+14	на	на	ADP	R	_	15	case	_	_
+15	захарозата	захароза	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	13	nmod	_	_
+16	под	под	ADP	R	_	17	case	_	_
+17	действието	действие	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	13	nmod	_	_
+18	на	на	ADP	R	_	19	case	_	_
+19	ензимите	ензим	NOUN	Ncmpd	Definite=Def|Gender=Masc|Number=Plur	17	nmod	_	_
+20	достигне	достигна	VERB	Vpptf-o3s	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	6	conj	_	_
+21	до	до	ADP	R	_	23	case	_	_
+22	5	5	NUM	Mc-pi	Definite=Ind|Number=Plur|NumType=Card	23	nummod	_	SpaceAfter=No
+23	%	процент	NOUN	Ncmt	Gender=Masc|Number=Count	20	obl	_	SpaceAfter=No
+24	,	,	PUNCT	punct	_	6	punct	_	_
+25	нектарът	нектар	NOUN	Ncmsf	Definite=Def|Gender=Masc|Number=Sing	27	nsubj	_	_
+26	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	27	expl	_	_
+27	превръща	превръщам-(се)	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+28	в	в	ADP	R	_	30	case	_	_
+29	пчелен	пчелен	ADJ	Amsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	30	amod	_	_
+30	мед	мед	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	27	iobj	_	SpaceAfter=No
+31	.	.	PUNCT	punct	_	27	punct	_	SpacesAfter=\n
+
+# sent_id = 10
+# text = Медът е комбинация от захари и други съставки.
+1	Медът	мед	NOUN	Ncmsf	Definite=Def|Gender=Masc|Number=Sing	3	nsubj	_	_
+2	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	3	cop	_	_
+3	комбинация	комбинация	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	0	root	_	_
+4	от	от	ADP	R	_	5	case	_	_
+5	захари	захар	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	3	nmod	_	_
+6	и	и	CCONJ	Cp	_	8	cc	_	_
+7	други	друг	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	8	amod	_	_
+8	съставки	съставка	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	5	conj	_	SpaceAfter=No
+9	.	.	PUNCT	punct	_	3	punct	_	_
+
+# sent_id = 11
+# text = Медът е основно фруктоза (около 38,5%) и глюкоза (около 31%), което го прави сходен до синтетично получения захарен сироп, който е около 48% фруктоза, 47% глюкоза и 5% захароза.
+1	Медът	мед	NOUN	Ncmsf	Definite=Def|Gender=Masc|Number=Sing	4	nsubj	_	_
+2	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	4	cop	_	_
+3	основно	основно	ADV	Dd	Degree=Pos	4	advmod	_	_
+4	фруктоза	фруктоз	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	0	root	_	SpacesAfter=\n
+5	(	(	PUNCT	punct	_	8	punct	_	SpaceAfter=No
+6	около	около	ADP	R	_	8	case	_	_
+7	38,5	38,5	NUM	Mc-pi	Definite=Ind|Number=Plur|NumType=Card	8	nummod	_	SpaceAfter=No
+8	%	процент	NOUN	Ncmt	Gender=Masc|Number=Count	4	nmod	_	SpaceAfter=No
+9	)	)	PUNCT	punct	_	8	punct	_	_
+10	и	и	CCONJ	Cp	_	11	cc	_	_
+11	глюкоза	глюкоза	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	4	conj	_	_
+12	(	(	PUNCT	punct	_	15	punct	_	SpaceAfter=No
+13	около	около	ADP	R	_	15	case	_	_
+14	31	31	NUM	Mc-pi	Definite=Ind|Number=Plur|NumType=Card	15	nummod	_	SpaceAfter=No
+15	%	процент	NOUN	Ncmt	Gender=Masc|Number=Count	11	nmod	_	SpaceAfter=No
+16	)	)	PUNCT	punct	_	15	punct	_	SpaceAfter=No
+17	,	,	PUNCT	punct	_	20	punct	_	_
+18	което	който	PRON	Pre-os-n	Case=Nom|Gender=Neut|Number=Sing|PronType=Rel	20	nsubj	_	_
+19	го	аз	PRON	Ppetas3m	Case=Acc|Gender=Masc|Number=Sing|Person=3|PronType=Prs	20	obj	_	_
+20	прави	правя-(се)	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	4	advcl	_	_
+21	сходен	сходен	ADJ	Amsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	20	obj	_	_
+22	до	до	ADP	R	_	26	case	_	_
+23	синтетично	синтетично	ADV	Dm	Degree=Pos	24	advmod	_	_
+24	получения	получа	ADJ	Vpptcv--smh	Aspect=Perf|Definite=Def|Degree=Pos|Gender=Masc|Number=Sing|VerbForm=Part|Voice=Pass	26	amod	_	_
+25	захарен	захарен	ADJ	Amsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	26	amod	_	_
+26	сироп	сироп	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	21	obl	_	SpaceAfter=No
+27	,	,	PUNCT	punct	_	32	punct	_	_
+28	който	който	PRON	Pre-os-m	Case=Nom|Gender=Masc|Number=Sing|PronType=Rel	32	nsubj	_	_
+29	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	32	cop	_	_
+30	около	около	ADP	R	_	32	case	_	_
+31	48	48	NUM	Mc-pi	Definite=Ind|Number=Plur|NumType=Card	32	nummod	_	SpaceAfter=No
+32	%	процент	NOUN	Ncmt	Gender=Masc|Number=Count	26	acl:relcl	_	_
+33	фруктоза	фруктоз	NOUN	Ncmt	Gender=Masc|Number=Count	32	nmod	_	SpaceAfter=No
+34	,	,	PUNCT	punct	_	36	punct	_	_
+35	47	47	NUM	Mc-pi	Definite=Ind|Number=Plur|NumType=Card	36	nummod	_	SpaceAfter=No
+36	%	процент	NOUN	Ncmt	Gender=Masc|Number=Count	33	conj	_	_
+37	глюкоза	глюкоза	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	36	nmod	_	_
+38	и	и	CCONJ	Cp	_	40	cc	_	_
+39	5	5	NUM	Mc-pi	Definite=Ind|Number=Plur|NumType=Card	40	nummod	_	SpaceAfter=No
+40	%	процент	NOUN	Ncmt	Gender=Masc|Number=Count	32	conj	_	_
+41	захароза	захароза	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	40	nmod	_	SpaceAfter=No
+42	.	.	PUNCT	punct	_	4	punct	_	_
+
+# sent_id = 12
+# text = В меда има и други въглехидрати, следи от някои витамини и минерали, ензими и др.
+1	В	в	ADP	R	_	2	case	_	_
+2	меда	мед	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	3	obl	_	_
+3	има	има	VERB	Vnitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+4	и	и	CCONJ	Cp	_	6	cc	_	_
+5	други	друг	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	6	amod	_	_
+6	въглехидрати	въглехидрат	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	3	obj	_	SpaceAfter=No
+7	,	,	PUNCT	punct	_	8	punct	_	_
+8	следи	следа	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	6	conj	_	_
+9	от	от	ADP	R	_	11	case	_	_
+10	някои	някой	DET	Pfe-op	Case=Nom|Number=Plur|PronType=Ind	11	det	_	_
+11	витамини	витамина	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	8	nmod	_	_
+12	и	и	CCONJ	Cp	_	13	cc	_	_
+13	минерали	минерал	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	11	conj	_	SpaceAfter=No
+14	,	,	PUNCT	punct	_	15	punct	_	_
+15	ензими	ензим	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	11	conj	_	_
+16	и	и	CCONJ	Cp	_	17	cc	_	_
+17	др.	друг	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	11	conj	_	_
+
+# sent_id = 13
+# text = Както всички останали хранителни подсладители, медът е основно захари и не е значим източник на витамини и минерали.
+1	Както	както	ADV	Prm	PronType=Rel	5	advmod	_	_
+2	всички	всеки	DET	Pce-op	Case=Nom|Number=Plur|PronType=Tot	5	det	_	_
+3	останали	остана	ADJ	Vppicao-p-i	Aspect=Perf|Definite=Ind|Number=Plur|Tense=Past|VerbForm=Part|Voice=Act	5	amod	_	_
+4	хранителни	хранителен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	5	amod	_	_
+5	подсладители	подсладител	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	10	nsubj	_	SpaceAfter=No
+6	,	,	PUNCT	punct	_	5	punct	_	_
+7	медът	мед	NOUN	Ncmsf	Definite=Def|Gender=Masc|Number=Sing	10	nsubj	_	_
+8	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	10	cop	_	_
+9	основно	основно	ADV	Dd	Degree=Pos	10	advmod	_	_
+10	захари	захари	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	0	root	_	_
+11	и	и	CCONJ	Cp	_	15	cc	_	_
+12	не	не	PART	Tn	Polarity=Neg	15	advmod	_	_
+13	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	15	cop	_	_
+14	значим	значим	ADJ	Amsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	15	amod	_	_
+15	източник	източник	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	10	conj	_	_
+16	на	на	ADP	R	_	17	case	_	_
+17	витамини	витамина	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	15	nmod	_	_
+18	и	и	CCONJ	Cp	_	19	cc	_	_
+19	минерали	минерал	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	17	conj	_	SpaceAfter=No
+20	.	.	PUNCT	punct	_	10	punct	_	_
+
+# sent_id = 14
+# text = Точният състав на меда зависи от цветовете, които пчелите са опрашвали.
+1	Точният	точен	ADJ	Amsf	Definite=Def|Degree=Pos|Gender=Masc|Number=Sing	2	amod	_	_
+2	състав	състав	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	5	nsubj	_	_
+3	на	на	ADP	R	_	4	case	_	_
+4	меда	мед	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	2	nmod	_	_
+5	зависи	завися	VERB	Vpiif-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+6	от	от	ADP	R	_	7	case	_	_
+7	цветовете	цвет	NOUN	Ncmpd	Definite=Def|Gender=Masc|Number=Plur	5	iobj	_	SpaceAfter=No
+8	,	,	PUNCT	punct	_	12	punct	_	_
+9	които	който	PRON	Pre-op	Case=Nom|Number=Plur|PronType=Rel	12	obj	_	_
+10	пчелите	пчела	NOUN	Ncfpd	Definite=Def|Gender=Fem|Number=Plur	12	nsubj	_	_
+11	са	съм	AUX	Vxitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	12	aux	_	_
+12	опрашвали	опрашвам	VERB	Vpitcam-p-i	Aspect=Imp|Definite=Ind|Number=Plur|Tense=Past|VerbForm=Part|Voice=Act	7	acl:relcl	_	SpaceAfter=No
+13	.	.	PUNCT	punct	_	5	punct	_	SpacesAfter=\n
+
+# sent_id = 15
+# text = Пчелният мед се използва основно като хранителен продукт.
+1	Пчелният	пчелен	ADJ	Amsf	Definite=Def|Degree=Pos|Gender=Masc|Number=Sing	2	amod	_	_
+2	мед	мед	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	4	nsubj:pass	_	_
+3	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	4	expl	_	_
+4	използва	използвам	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+5	основно	основно	ADV	Dd	Degree=Pos	8	advmod	_	_
+6	като	като	ADP	R	_	8	case	_	_
+7	хранителен	хранителен	ADJ	Amsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	8	amod	_	_
+8	продукт	продукт	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	4	iobj	_	SpaceAfter=No
+9	.	.	PUNCT	punct	_	4	punct	_	_
+
+# sent_id = 16
+# text = Той е източник на освобождаваща се бързо енергия и на лесноусвоими въглехидрати.
+1	Той	аз	PRON	Ppe-os3m	Case=Nom|Gender=Masc|Number=Sing|Person=3|PronType=Prs	3	nsubj	_	_
+2	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	3	cop	_	_
+3	източник	източник	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	0	root	_	_
+4	на	на	ADP	R	_	8	case	_	_
+5	освобождаваща	освобождавам-(се)	ADJ	Vpitcar-sfi	Aspect=Imp|Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing|Tense=Pres|VerbForm=Part|Voice=Act	8	amod	_	_
+6	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	5	expl	_	_
+7	бързо	бързо	ADV	Dm	Degree=Pos	5	advmod	_	_
+8	енергия	енергия	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	3	nmod	_	_
+9	и	и	CCONJ	Cp	_	12	cc	_	_
+10	на	на	ADP	R	_	12	case	_	_
+11	лесноусвоими	лесноусвоим	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	12	amod	_	_
+12	въглехидрати	въглехидрат	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	8	conj	_	SpaceAfter=No
+13	.	.	PUNCT	punct	_	3	punct	_	_
+
+# sent_id = 17
+# text = Използва се при лечение на гастрити и на променена киселинност на стомаха.
+1	Използва	използвам	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+2	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	1	expl	_	_
+3	при	при	ADP	R	_	4	case	_	_
+4	лечение	лечение	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	1	obl	_	_
+5	на	на	ADP	R	_	6	case	_	_
+6	гастрити	гастрит	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	4	nmod	_	_
+7	и	и	CCONJ	Cp	_	10	cc	_	_
+8	на	на	ADP	R	_	10	case	_	_
+9	променена	променя-(се)	ADJ	Vpptcv--sfi	Aspect=Perf|Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing|VerbForm=Part|Voice=Pass	10	amod	_	_
+10	киселинност	киселинност	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	6	conj	_	_
+11	на	на	ADP	R	_	12	case	_	_
+12	стомаха	стомах	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	10	nmod	_	SpaceAfter=No
+13	.	.	PUNCT	punct	_	1	punct	_	_
+
+# sent_id = 18
+# text = Оказва лечебен ефект при заболявания на дихателната система, при чернодробни заболявания, а също и при възпаления на кожата и на лигавиците, което се дължи на антибактериалното му действие.
+1	Оказва	оказвам-(се)	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+2	лечебен	лечебен	ADJ	Amsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	3	amod	_	_
+3	ефект	ефект	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	1	obj	_	_
+4	при	при	ADP	R	_	5	case	_	_
+5	заболявания	заболяване	NOUN	Ncnpi	Definite=Ind|Gender=Neut|Number=Plur	1	obl	_	_
+6	на	на	ADP	R	_	8	case	_	_
+7	дихателната	дихателен	ADJ	Afsd	Definite=Def|Degree=Pos|Gender=Fem|Number=Sing	8	amod	_	_
+8	система	система	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	5	nmod	_	SpaceAfter=No
+9	,	,	PUNCT	punct	_	12	punct	_	_
+10	при	при	ADP	R	_	12	case	_	_
+11	чернодробни	чернодробен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	12	amod	_	_
+12	заболявания	заболяване	NOUN	Ncnpi	Definite=Ind|Gender=Neut|Number=Plur	8	conj	_	SpaceAfter=No
+13	,	,	PUNCT	punct	_	14	punct	_	_
+14	а	а	CCONJ	Cp	_	18	cc	_	_
+15	също	също	ADV	Dm	Degree=Pos	18	advmod	_	_
+16	и	и	CCONJ	Cp	_	18	cc	_	_
+17	при	при	ADP	R	_	18	case	_	_
+18	възпаления	възпаление	NOUN	Ncnpi	Definite=Ind|Gender=Neut|Number=Plur	5	conj	_	_
+19	на	на	ADP	R	_	20	case	_	_
+20	кожата	кожа	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	18	nmod	_	_
+21	и	и	CCONJ	Cp	_	23	cc	_	_
+22	на	на	ADP	R	_	23	case	_	_
+23	лигавиците	лигавица	NOUN	Ncfpd	Definite=Def|Gender=Fem|Number=Plur	20	conj	_	SpaceAfter=No
+24	,	,	PUNCT	punct	_	27	punct	_	_
+25	което	който	PRON	Pre-os-n	Case=Nom|Gender=Neut|Number=Sing|PronType=Rel	27	nsubj	_	_
+26	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	27	expl	_	_
+27	дължи	дължа	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	18	acl:relcl	_	_
+28	на	на	ADP	R	_	31	case	_	_
+29	антибактериалното	антибактериален	ADJ	Ansd	Definite=Def|Degree=Pos|Gender=Neut|Number=Sing	31	amod	_	_
+30	му	мой	PRON	Psot--3--m	Person=3|Poss=Yes|PronType=Prs	29	det	_	_
+31	действие	действие	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	27	iobj	_	SpaceAfter=No
+32	.	.	PUNCT	punct	_	1	punct	_	_
+
+# sent_id = 19
+# text = Пчелният мед се използва и в козметиката под формата на маски и кремове, в които влизат и други съставки.
+1	Пчелният	пчелен	ADJ	Amsf	Definite=Def|Degree=Pos|Gender=Masc|Number=Sing	2	amod	_	_
+2	мед	мед	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	4	nsubj:pass	_	_
+3	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	4	expl	_	_
+4	използва	използвам	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+5	и	и	CCONJ	Cp	_	7	cc	_	_
+6	в	в	ADP	R	_	7	case	_	_
+7	козметиката	козметика	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	4	iobj	_	_
+8	под	под	ADP	R	_	9	case	_	_
+9	формата	форма	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	4	obl	_	_
+10	на	на	ADP	R	_	11	case	_	_
+11	маски	маска	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	9	nmod	_	_
+12	и	и	CCONJ	Cp	_	13	cc	_	_
+13	кремове	крем	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	11	conj	_	SpaceAfter=No
+14	,	,	PUNCT	punct	_	17	punct	_	_
+15	в	в	ADP	R	_	16	case	_	_
+16	които	който	PRON	Pre-op	Case=Nom|Number=Plur|PronType=Rel	17	iobj	_	_
+17	влизат	влизам	VERB	Vpiif-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	11	acl:relcl	_	_
+18	и	и	CCONJ	Cp	_	20	cc	_	_
+19	други	друг	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	20	amod	_	_
+20	съставки	съставка	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	17	nsubj	_	SpaceAfter=No
+21	.	.	PUNCT	punct	_	4	punct	_	SpaceAfter=No
+

@@ -1,0 +1,341 @@
+# newdoc id = 12klas_d48
+# grade = 12
+# level = 10
+# type = informational
+# source_set = supplementary
+# generator = UDPipe 2, https://lindat.mff.cuni.cz/services/udpipe
+# udpipe_model = bulgarian-btb-ud-2.17-251125
+# udpipe_model_licence = CC BY-NC-SA
+# newdoc
+# newpar
+# sent_id = 1
+# text = Дяволското гърло е пропастна пещера, която е формирана в резултат на пропадането на земните пластове.
+1	Дяволското	дяволски	ADJ	Ansd	Definite=Def|Degree=Pos|Gender=Neut|Number=Sing	2	amod	_	_
+2	гърло	гърло	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	5	nsubj	_	_
+3	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	5	cop	_	_
+4	пропастна	пропастен	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	5	amod	_	_
+5	пещера	пещера	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	0	root	_	SpaceAfter=No
+6	,	,	PUNCT	punct	_	9	punct	_	_
+7	която	който	PRON	Pre-os-f	Case=Nom|Gender=Fem|Number=Sing|PronType=Rel	9	nsubj:pass	_	_
+8	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	9	aux:pass	_	_
+9	формирана	формирам	VERB	Vpptcv--sfi	Aspect=Perf|Definite=Ind|Gender=Fem|Number=Sing|VerbForm=Part|Voice=Pass	5	acl:relcl	_	_
+10	в	в	ADP	R	ExtPos=ADP	11	case	_	_
+11	резултат	резултат	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	9	obl	_	_
+12	на	на	ADP	R	_	13	case	_	_
+13	пропадането	пропадане	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	11	nmod	_	_
+14	на	на	ADP	R	_	16	case	_	_
+15	земните	земен	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	16	amod	_	_
+16	пластове	пласт	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	13	nmod	_	SpaceAfter=No
+17	.	.	PUNCT	punct	_	5	punct	_	_
+
+# sent_id = 2
+# text = Пещерата е разположена на два километра северно от Триград в Триградското ждрело в Родопите.
+1	Пещерата	пещера	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	3	nsubj:pass	_	_
+2	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	3	aux:pass	_	_
+3	разположена	разположа-(се)	VERB	Vpptcv--sfi	Aspect=Perf|Definite=Ind|Gender=Fem|Number=Sing|VerbForm=Part|Voice=Pass	0	root	_	_
+4	на	на	ADP	R	_	6	case	_	_
+5	два	два	NUM	Mcmpi	Definite=Ind|Gender=Masc|Number=Plur|NumType=Card	6	nummod	_	_
+6	километра	километър	NOUN	Ncmt	Gender=Masc|Number=Count	3	obl	_	_
+7	северно	северно	ADV	Dl	Degree=Pos	6	advmod	_	_
+8	от	от	ADP	R	_	9	case	_	_
+9	Триград	триград	PROPN	Npmsi	Definite=Ind|Gender=Masc|Number=Sing	7	obl	_	_
+10	в	в	ADP	R	_	12	case	_	_
+11	Триградското	триградски	ADJ	Ansd	Definite=Def|Degree=Pos|Gender=Neut|Number=Sing	12	amod	_	_
+12	ждрело	ждрело	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	3	obl	_	_
+13	в	в	ADP	R	_	14	case	_	_
+14	Родопите	родоп	PROPN	Npmpd	Definite=Def|Gender=Masc|Number=Plur	12	nmod	_	SpaceAfter=No
+15	.	.	PUNCT	punct	_	3	punct	_	_
+
+# sent_id = 3
+# text = Основната ù част е заета от Вариант 2 5 голяма зала, в която се намира най-високият подземен водопад на Балканския полуостров.
+1	Основната	основен	ADJ	Afsd	Definite=Def|Degree=Pos|Gender=Fem|Number=Sing	3	amod	_	_
+2	ù	вой	ADJ	Psot--3--m	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing|NumType=Ord	3	amod	_	_
+3	част	част	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	5	nsubj:pass	_	_
+4	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	5	aux:pass	_	_
+5	заета	заема-(се)	VERB	Vpptcv--sfi	Aspect=Perf|Definite=Ind|Gender=Fem|Number=Sing|VerbForm=Part|Voice=Pass	0	root	_	_
+6	от	от	ADP	R	_	7	case	_	SpacesAfter=\n
+7	Вариант	вариант	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	5	iobj	_	_
+8	2	два	NUM	Mc-pi	Definite=Ind|Number=Plur|NumType=Card	11	nummod	_	_
+9	5	5	NUM	Mc-pi	Definite=Ind|Number=Plur|NumType=Card	8	flat	_	_
+10	голяма	голям	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	11	amod	_	_
+11	зала	зала	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	7	nmod	_	SpaceAfter=No
+12	,	,	PUNCT	punct	_	16	punct	_	_
+13	в	в	ADP	R	_	14	case	_	_
+14	която	който	PRON	Pre-os-f	Case=Nom|Gender=Fem|Number=Sing|PronType=Rel	16	obl	_	_
+15	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	16	expl	_	_
+16	намира	намирам-(се)	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	7	acl:relcl	_	_
+17	най-високият	висок	ADJ	Amsf	Definite=Def|Degree=Sup|Gender=Masc|Number=Sing	19	amod	_	_
+18	подземен	подземен	ADJ	Amsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	19	amod	_	_
+19	водопад	водопад	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	16	nsubj	_	_
+20	на	на	ADP	R	_	22	case	_	_
+21	Балканския	балкански	ADJ	Amsh	Definite=Def|Degree=Pos|Gender=Masc|Number=Sing	22	amod	_	_
+22	полуостров	полуостров	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	19	nmod	_	SpaceAfter=No
+23	.	.	PUNCT	punct	_	5	punct	_	SpacesAfter=\n
+
+# sent_id = 4
+# text = Името на пещерата идва от формата на бившия вход ( сега изход ), наподобяваща дяволска глава.
+1	Името	име	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	4	nsubj	_	_
+2	на	на	ADP	R	_	3	case	_	_
+3	пещерата	пещера	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	1	nmod	_	_
+4	идва	идвам	VERB	Vpiif-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+5	от	от	ADP	R	_	6	case	_	_
+6	формата	форма	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	4	iobj	_	_
+7	на	на	ADP	R	_	9	case	_	_
+8	бившия	бивш	ADJ	Amsh	Definite=Def|Degree=Pos|Gender=Masc|Number=Sing	9	amod	_	_
+9	вход	вход	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	6	nmod	_	_
+10	(	(	PUNCT	punct	_	12	punct	_	_
+11	сега	сега	ADV	Dt	Degree=Pos	12	advmod	_	_
+12	изход	изход	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	9	nmod	_	_
+13	)	)	PUNCT	punct	_	12	punct	_	SpaceAfter=No
+14	,	,	PUNCT	punct	_	17	punct	_	_
+15	наподобяваща	наподобявам	ADJ	Vpitcar-sfi	Aspect=Imp|Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing|Tense=Pres|VerbForm=Part|Voice=Act	17	amod	_	_
+16	дяволска	дяволски	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	17	amod	_	_
+17	глава	глава	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	9	nmod	_	SpaceAfter=No
+18	.	.	PUNCT	punct	_	4	punct	_	_
+
+# sent_id = 5
+# text = Пещерата се е получила от река, падаща под земята от 42 метра височина, образувайки огромна зала, наречена Бучащата зала.
+1	Пещерата	пещера	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	4	nsubj	_	_
+2	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	4	expl	_	_
+3	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	4	aux	_	_
+4	получила	получа	VERB	Vpptcao-sfi	Aspect=Perf|Definite=Ind|Gender=Fem|Number=Sing|Tense=Past|VerbForm=Part|Voice=Act	0	root	_	_
+5	от	от	ADP	R	_	6	case	_	_
+6	река	река	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	4	iobj	_	SpaceAfter=No
+7	,	,	PUNCT	punct	_	8	punct	_	_
+8	падаща	падам-(се)	ADJ	Vpiicar-sfi	Aspect=Imp|Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing|Tense=Pres|VerbForm=Part|Voice=Act	6	amod	_	_
+9	под	под	ADP	R	_	10	case	_	_
+10	земята	земя	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	8	obl	_	_
+11	от	от	ADP	R	_	13	case	_	_
+12	42	42	NUM	Mcmpi	Definite=Ind|Gender=Masc|Number=Plur|NumType=Card	13	nummod	_	_
+13	метра	метър	NOUN	Ncmt	Gender=Masc|Number=Count	8	obl	_	_
+14	височина	височина	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	13	nmod	_	SpaceAfter=No
+15	,	,	PUNCT	punct	_	16	punct	_	_
+16	образувайки	образувам	VERB	Vpptf-o3s	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	4	conj	_	_
+17	огромна	огромен	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	18	amod	_	_
+18	зала	зала	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	16	obj	_	SpaceAfter=No
+19	,	,	PUNCT	punct	_	20	punct	_	_
+20	наречена	нарека	ADJ	Vpptcv--sfi	Aspect=Perf|Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing|VerbForm=Part|Voice=Pass	18	amod	_	_
+21	Бучащата	бучащ	ADJ	Afsd	Definite=Def|Degree=Pos|Gender=Fem|Number=Sing	22	amod	_	_
+22	зала	зала	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	18	nmod	_	SpaceAfter=No
+23	.	.	PUNCT	punct	_	4	punct	_	_
+
+# sent_id = 6
+# text = Дължината ù е 110 метра, ширината е 40 метра, а височината ù достига до 35 метра.
+1	Дължината	дължина	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	5	nsubj	_	_
+2	ù	ù	PROPN	Npfsi	Definite=Ind|Gender=Neut|Number=Sing	1	det	_	_
+3	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	5	cop	_	_
+4	110	110	NUM	Mc-pi	Definite=Ind|Number=Plur|NumType=Card	5	nummod	_	_
+5	метра	метър	NOUN	Ncmt	Gender=Masc|Number=Count	0	root	_	SpaceAfter=No
+6	,	,	PUNCT	punct	_	10	punct	_	_
+7	ширината	ширина	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	10	nsubj	_	_
+8	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	10	cop	_	_
+9	40	четиридесет	NUM	Mc-pi	Definite=Ind|Number=Plur|NumType=Card	10	nummod	_	_
+10	метра	метър	NOUN	Ncmt	Gender=Masc|Number=Count	5	conj	_	SpaceAfter=No
+11	,	,	PUNCT	punct	_	12	punct	_	_
+12	а	а	CCONJ	Cp	_	15	cc	_	_
+13	височината	височина	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	15	nsubj	_	_
+14	ù	ù	PROPN	Npnsi	Definite=Ind|Gender=Neut|Number=Sing	13	nmod	_	_
+15	достига	достигам	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	5	conj	_	_
+16	до	до	ADP	R	_	18	case	_	_
+17	35	35	NUM	Mc-pi	Definite=Ind|Number=Plur|NumType=Card	18	nummod	_	_
+18	метра	метър	NOUN	Ncmt	Gender=Masc|Number=Count	15	iobj	_	SpaceAfter=No
+19	.	.	PUNCT	punct	_	5	punct	_	_
+
+# sent_id = 7
+# text = Това е най-голямата зала в българските пещери след входната зала на Деветашката пещера – в нея може да се побере катедралата „ Александър Невски ”.
+1	Това	този	PRON	Pde-os-n	Case=Nom|Gender=Neut|Number=Sing|PronType=Dem	4	nsubj	_	_
+2	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	4	cop	_	_
+3	най-голямата	голям	ADJ	Afsd	Definite=Def|Degree=Sup|Gender=Fem|Number=Sing	4	amod	_	_
+4	зала	зала	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	0	root	_	_
+5	в	в	ADP	R	_	7	case	_	_
+6	българските	български	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	7	amod	_	_
+7	пещери	пещер	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	4	nmod	_	_
+8	след	след	ADP	R	_	10	case	_	_
+9	входната	входен	ADJ	Afsd	Definite=Def|Degree=Pos|Gender=Fem|Number=Sing	10	amod	_	_
+10	зала	зала	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	4	nmod	_	_
+11	на	на	ADP	R	_	13	case	_	_
+12	Деветашката	деветашки	ADJ	Afsd	Definite=Def|Degree=Pos|Gender=Fem|Number=Sing	13	amod	_	_
+13	пещера	пещера	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	10	nmod	_	_
+14	–	–	CCONJ	Cc	_	17	cc	_	_
+15	в	в	ADP	R	_	16	case	_	_
+16	нея	аз	PRON	Ppelas3f	Case=Acc|Gender=Fem|Number=Sing|Person=3|PronType=Prs	20	obl	_	_
+17	може	може	VERB	Vniif-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	4	conj	_	_
+18	да	да	AUX	Tx	_	20	aux	_	_
+19	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	20	expl	_	_
+20	побере	побера	VERB	Vpptf-r3s	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	17	ccomp	_	_
+21	катедралата	катедрала	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	20	nsubj:pass	_	_
+22	„	„	PUNCT	punct	_	23	punct	_	_
+23	Александър	александър	PROPN	Npmsi	Definite=Ind|Gender=Masc|Number=Sing	21	nmod	_	_
+24	Невски	невски	PROPN	Hmsi	Definite=Ind|Gender=Masc|Number=Sing	23	flat	_	_
+25	”	”	PRON	Mc-pi	_	23	flat	_	SpaceAfter=No
+26	.	.	PUNCT	punct	_	4	punct	_	_
+
+# sent_id = 8
+# text = В пещерата се влиза през изкуствена галерия с дължина 150 метра, през която се достига до основата на водното течение.
+1	В	в	ADP	R	_	2	case	_	_
+2	пещерата	пещера	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	4	iobj	_	_
+3	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	4	expl	_	_
+4	влиза	влизам	VERB	Vpiif-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+5	през	през	ADP	R	_	7	case	_	_
+6	изкуствена	изкуствен	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	7	amod	_	_
+7	галерия	галерия	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	4	iobj	_	_
+8	с	с	ADP	R	_	9	case	_	_
+9	дължина	дължина	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	7	nmod	_	_
+10	150	150	NUM	Mc-pi	Definite=Ind|Number=Plur|NumType=Card	11	nummod	_	_
+11	метра	метър	NOUN	Ncmt	Gender=Masc|Number=Count	9	nmod	_	SpaceAfter=No
+12	,	,	PUNCT	punct	_	16	punct	_	_
+13	през	през	ADP	R	_	14	case	_	_
+14	която	който	PRON	Pre-os-f	Case=Nom|Gender=Fem|Number=Sing|PronType=Rel	16	obl	_	_
+15	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	16	expl	_	_
+16	достига	достигам	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	9	acl:relcl	_	_
+17	до	до	ADP	R	_	18	case	_	_
+18	основата	основа	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	16	iobj	_	_
+19	на	на	ADP	R	_	21	case	_	_
+20	водното	воден	ADJ	Ansd	Definite=Def|Degree=Pos|Gender=Neut|Number=Sing	21	amod	_	_
+21	течение	течение	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	18	nmod	_	SpaceAfter=No
+22	.	.	PUNCT	punct	_	4	punct	_	_
+
+# sent_id = 9
+# text = Оттук 301 стъпала нагоре извеждат покрай подземния водопад през стария вход до повърхността.
+1	Оттук	там	ADV	Pdl	PronType=Dem	5	advmod	_	_
+2	301	301	NUM	Mc-pi	Definite=Ind|Number=Plur|NumType=Card	3	nummod	_	_
+3	стъпала	стъпало	NOUN	Ncnpi	Definite=Ind|Gender=Neut|Number=Plur	5	nsubj	_	_
+4	нагоре	нагоре	ADV	Dl	Degree=Pos	3	advmod	_	_
+5	извеждат	извеждам	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+6	покрай	покрай	ADP	R	_	8	case	_	_
+7	подземния	подземен	ADJ	Amsh	Definite=Def|Degree=Pos|Gender=Masc|Number=Sing	8	amod	_	_
+8	водопад	водопад	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	5	obl	_	_
+9	през	през	ADP	R	_	11	case	_	_
+10	стария	стар	ADJ	Amsh	Definite=Def|Degree=Pos|Gender=Masc|Number=Sing	11	amod	_	_
+11	вход	вход	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	5	obl	_	_
+12	до	до	ADP	R	_	13	case	_	_
+13	повърхността	повърхност	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	11	nmod	_	SpaceAfter=No
+14	.	.	PUNCT	punct	_	5	punct	_	_
+
+# sent_id = 10
+# text = На близо 400 метра от входа на Дяволското гърло водите на подземната река се губят в галерия.
+1	На	на	ADP	R	_	4	case	_	_
+2	близо	близо	ADV	Dl	Degree=Pos	4	advmod	_	_
+3	400	четиристотин	NUM	Mc-pi	Definite=Ind|Number=Plur|NumType=Card	4	nummod	_	_
+4	метра	метър	NOUN	Ncmt	Gender=Masc|Number=Count	15	obl	_	_
+5	от	от	ADP	R	_	6	case	_	_
+6	входа	вход	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	4	nmod	_	_
+7	на	на	ADP	R	_	9	case	_	_
+8	Дяволското	дяволски	ADJ	Ansd	Definite=Def|Degree=Pos|Gender=Neut|Number=Sing	9	amod	_	_
+9	гърло	гърло	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	6	nmod	_	_
+10	водите	вода	NOUN	Ncfpd	Definite=Def|Gender=Fem|Number=Plur	15	nsubj	_	_
+11	на	на	ADP	R	_	13	case	_	_
+12	подземната	подземен	ADJ	Afsd	Definite=Def|Degree=Pos|Gender=Fem|Number=Sing	13	amod	_	_
+13	река	река	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	10	nmod	_	_
+14	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	15	expl	_	_
+15	губят	губя-(се)	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+16	в	в	ADP	R	_	17	case	_	_
+17	галерия	галерия	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	15	obl	_	SpaceAfter=No
+18	.	.	PUNCT	punct	_	15	punct	_	_
+
+# sent_id = 11
+# text = След 210 метра подземната река напуска пещерата и излиза отново на повърхността.
+1	След	след	ADP	R	_	3	case	_	_
+2	210	210	NUM	Mc-pi	Definite=Ind|Number=Plur|NumType=Card	3	nummod	_	_
+3	метра	метър	NOUN	Ncmt	Gender=Masc|Number=Count	6	obl	_	_
+4	подземната	подземен	ADJ	Afsd	Definite=Def|Degree=Pos|Gender=Fem|Number=Sing	5	amod	_	_
+5	река	река	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	6	nsubj	_	_
+6	напуска	напускам	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+7	пещерата	пещера	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	6	obj	_	_
+8	и	и	CCONJ	Cp	_	9	cc	_	_
+9	излиза	излизам	VERB	Vpiif-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	6	conj	_	_
+10	отново	отново	ADV	Dt	Degree=Pos	9	advmod	_	_
+11	на	на	ADP	R	_	12	case	_	_
+12	повърхността	повърхност	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	9	iobj	_	SpaceAfter=No
+13	.	.	PUNCT	punct	_	6	punct	_	SpacesAfter=\n
+
+# sent_id = 12
+# text = В тази пещера зимува най-голямата в България и на Балканите колония на пещерния дългокрил прилеп.
+1	В	в	ADP	R	_	3	case	_	_
+2	тази	този	DET	Pde-os-f	Case=Nom|Gender=Fem|Number=Sing|PronType=Dem	3	det	_	_
+3	пещера	пещера	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	4	obl	_	_
+4	зимува	зимувам	VERB	Vpiif-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+5	най-голямата	голям	ADJ	Afsd	Definite=Def|Degree=Sup|Gender=Fem|Number=Sing	11	amod	_	_
+6	в	в	ADP	R	_	7	case	_	_
+7	България	българия	PROPN	Npfsi	Definite=Ind|Gender=Fem|Number=Sing	5	obl	_	_
+8	и	и	CCONJ	Cp	_	10	cc	_	_
+9	на	на	ADP	R	_	10	case	_	_
+10	Балканите	балкан	PROPN	Npmpd	Definite=Def|Gender=Masc|Number=Plur	7	conj	_	_
+11	колония	колония	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	4	nsubj	_	_
+12	на	на	ADP	R	_	15	case	_	_
+13	пещерния	пещерен	ADJ	Amsh	Definite=Def|Degree=Pos|Gender=Masc|Number=Sing	15	amod	_	_
+14	дългокрил	дългокрил	ADJ	Amsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	15	amod	_	_
+15	прилеп	прилеп	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	11	nmod	_	SpaceAfter=No
+16	.	.	PUNCT	punct	_	4	punct	_	_
+
+# sent_id = 13
+# text = Това е вид дребен бозайник от семейство Гладконоси прилепи.
+1	Това	този	PRON	Pde-os-n	Case=Nom|Gender=Neut|Number=Sing|PronType=Dem	3	nsubj	_	_
+2	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	3	cop	_	_
+3	вид	вид	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	0	root	_	_
+4	дребен	дребен	ADJ	Amsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	5	amod	_	_
+5	бозайник	бозайник	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	3	nmod	_	_
+6	от	от	ADP	R	_	7	case	_	_
+7	семейство	семейство	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	5	nmod	_	_
+8	Гладконоси	гладконос	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	9	amod	_	_
+9	прилепи	прилеп	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	7	nmod	_	SpaceAfter=No
+10	.	.	PUNCT	punct	_	3	punct	_	_
+
+# sent_id = 14
+# text = Видът се среща в Африка, в Австралия, в Япония, в Китай и на други места.
+1	Видът	вид	NOUN	Ncmsf	Definite=Def|Gender=Masc|Number=Sing	3	nsubj	_	_
+2	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	3	expl	_	_
+3	среща	срещам-(се)	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+4	в	в	ADP	R	_	5	case	_	_
+5	Африка	африка	PROPN	Npfsi	Definite=Ind|Gender=Fem|Number=Sing	3	iobj	_	SpaceAfter=No
+6	,	,	PUNCT	punct	_	8	punct	_	_
+7	в	в	ADP	R	_	8	case	_	_
+8	Австралия	австралия	PROPN	Npfsi	Definite=Ind|Gender=Fem|Number=Sing	5	conj	_	SpaceAfter=No
+9	,	,	PUNCT	punct	_	11	punct	_	_
+10	в	в	ADP	R	_	11	case	_	_
+11	Япония	япония	PROPN	Npfsi	Definite=Ind|Gender=Fem|Number=Sing	5	conj	_	SpaceAfter=No
+12	,	,	PUNCT	punct	_	14	punct	_	_
+13	в	в	ADP	R	_	14	case	_	_
+14	Китай	китай	PROPN	Npmsi	Definite=Ind|Gender=Masc|Number=Sing	5	conj	_	_
+15	и	и	CCONJ	Cp	_	18	cc	_	_
+16	на	на	ADP	R	_	18	case	_	_
+17	други	друг	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	18	amod	_	_
+18	места	място	NOUN	Ncnpi	Definite=Ind|Gender=Neut|Number=Plur	5	conj	_	SpaceAfter=No
+19	.	.	PUNCT	punct	_	3	punct	_	SpacesAfter=\n
+
+# sent_id = 15
+# text = В България е разпространен в цялата страна и е най-често срещаният вид прилеп в пещерите.
+1	В	в	ADP	R	_	2	case	_	_
+2	България	българия	PROPN	Npfsi	Definite=Ind|Gender=Fem|Number=Sing	4	obl	_	_
+3	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	4	aux:pass	_	_
+4	разпространен	разпространя-(се)	VERB	Vpptcv--smi	Aspect=Perf|Definite=Ind|Gender=Masc|Number=Sing|VerbForm=Part|Voice=Pass	0	root	_	_
+5	в	в	ADP	R	_	7	case	_	_
+6	цялата	цял	ADJ	Afsd	Definite=Def|Degree=Pos|Gender=Fem|Number=Sing	7	amod	_	_
+7	страна	страна	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	4	obl	_	_
+8	и	и	CCONJ	Cp	_	12	cc	_	_
+9	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	12	cop	_	_
+10	най-често	често	ADV	Dm	Degree=Sup	12	advmod	_	_
+11	срещаният	срещам	ADJ	Vpitcar-smf	Aspect=Imp|Definite=Def|Degree=Pos|Gender=Masc|Number=Sing|Tense=Pres|VerbForm=Part|Voice=Act	12	amod	_	_
+12	вид	вид	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	4	nsubj:pass	_	_
+13	прилеп	прилеп	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	12	nmod	_	_
+14	в	в	ADP	R	_	15	case	_	_
+15	пещерите	пещер	NOUN	Ncmpd	Definite=Def|Gender=Masc|Number=Plur	12	nmod	_	SpaceAfter=No
+16	.	.	PUNCT	punct	_	4	punct	_	_
+
+# sent_id = 16
+# text = Издръжлив летец е и често се храни на голямо разстояние от убежището си.
+1	Издръжлив	издръжлив	ADJ	Amsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	2	amod	_	_
+2	летец	летец	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	0	root	_	_
+3	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	2	cop	_	_
+4	и	и	CCONJ	Cp	_	7	cc	_	_
+5	често	често	ADV	Dm	Degree=Pos	7	advmod	_	_
+6	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	7	expl	_	_
+7	храни	храня-(се)	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	2	conj	_	_
+8	на	на	ADP	R	_	10	case	_	_
+9	голямо	голям	ADJ	Ansi	Definite=Ind|Degree=Pos|Gender=Neut|Number=Sing	10	amod	_	_
+10	разстояние	разстояние	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	7	iobj	_	_
+11	от	от	ADP	R	_	12	case	_	_
+12	убежището	убежище	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	10	nmod	_	_
+13	си	свой	PRON	Psxto	Case=Nom|Poss=Yes|PronType=Prs|Reflex=Yes	12	det	_	SpaceAfter=No
+14	.	.	PUNCT	punct	_	2	punct	_	SpaceAfter=No
+

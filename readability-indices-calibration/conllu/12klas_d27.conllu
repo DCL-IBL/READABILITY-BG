@@ -1,0 +1,267 @@
+# newdoc id = 12klas_d27
+# grade = 12
+# level = 10
+# type = informational
+# source_set = supplementary
+# generator = UDPipe 2, https://lindat.mff.cuni.cz/services/udpipe
+# udpipe_model = bulgarian-btb-ud-2.17-251125
+# udpipe_model_licence = CC BY-NC-SA
+# newdoc
+# newpar
+# sent_id = 1
+# text = В широк смисъл архитектурата включва не само проектирането и изграждането на сгради, но и други разнородни дейности – планиране на цели области и държави, проектиране на населени места и на открити пространства, конструиране на детайли или на обзавеждане.
+1	В	в	ADP	R	_	3	case	_	_
+2	широк	широк	ADJ	Amsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	3	amod	_	_
+3	смисъл	смисъл	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	5	obl	_	_
+4	архитектурата	архитектура	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	5	nsubj	_	_
+5	включва	включвам-(се)	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+6	не	не	PART	Tn	Polarity=Neg	7	advmod	_	_
+7	само	само	ADV	Dd	Degree=Pos	8	advmod	_	_
+8	проектирането	проектиране	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	5	obj	_	_
+9	и	и	CCONJ	Cp	_	10	cc	_	_
+10	изграждането	изграждане	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	8	conj	_	_
+11	на	на	ADP	R	_	12	case	_	_
+12	сгради	сграда	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	8	nmod	_	SpaceAfter=No
+13	,	,	PUNCT	punct	_	14	punct	_	_
+14	но	но	CCONJ	Cc	_	18	cc	_	_
+15	и	и	CCONJ	Cp	_	18	cc	_	_
+16	други	друг	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	18	amod	_	_
+17	разнородни	разнороден	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	18	amod	_	_
+18	дейности	дейност	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	8	conj	_	_
+19	–	–	PUNCT	punct	_	20	case	_	_
+20	планиране	планиране	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	18	nmod	_	_
+21	на	на	ADP	R	_	23	case	_	_
+22	цели	цел	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	23	amod	_	_
+23	области	област	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	20	nmod	_	_
+24	и	и	CCONJ	Cp	_	25	cc	_	_
+25	държави	държава	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	23	conj	_	SpaceAfter=No
+26	,	,	PUNCT	punct	_	27	punct	_	_
+27	проектиране	проектиране	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	20	conj	_	_
+28	на	на	ADP	R	_	30	case	_	_
+29	населени	населя	ADJ	Vpptcv--p-i	Aspect=Perf|Definite=Ind|Degree=Pos|Number=Plur|VerbForm=Part|Voice=Pass	30	amod	_	_
+30	места	място	NOUN	Ncnpi	Definite=Ind|Gender=Neut|Number=Plur	27	nmod	_	_
+31	и	и	CCONJ	Cp	_	34	cc	_	_
+32	на	на	ADP	R	_	34	case	_	_
+33	открити	открит	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	34	amod	_	_
+34	пространства	пространство	NOUN	Ncnpi	Definite=Ind|Gender=Neut|Number=Plur	30	conj	_	SpaceAfter=No
+35	,	,	PUNCT	punct	_	36	punct	_	_
+36	конструиране	конструиране	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	20	conj	_	_
+37	на	на	ADP	R	_	38	case	_	_
+38	детайли	детайл	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	36	nmod	_	_
+39	или	или	CCONJ	Cp	_	41	cc	_	_
+40	на	на	ADP	R	_	41	case	_	_
+41	обзавеждане	обзавеждане	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	38	conj	_	SpaceAfter=No
+42	.	.	PUNCT	punct	_	5	punct	_	SpacesAfter=\n
+
+# sent_id = 2
+# text = Архитектурната дейност изисква отчитането на широк кръг функционални, технически, обществени и естетически фактори и ограничения, които се отразяват в завършения продукт.
+1	Архитектурната	архитектурен	ADJ	Afsd	Definite=Def|Degree=Pos|Gender=Fem|Number=Sing	2	amod	_	_
+2	дейност	дейност	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	3	nsubj	_	_
+3	изисква	изисквам	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+4	отчитането	отчитане	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	3	obj	_	_
+5	на	на	ADP	R	_	7	case	_	_
+6	широк	широк	ADJ	Amsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	7	amod	_	_
+7	кръг	кръг	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	4	nmod	_	_
+8	функционални	функционален	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	15	amod	_	SpaceAfter=No
+9	,	,	PUNCT	punct	_	10	punct	_	_
+10	технически	технически	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	8	conj	_	SpaceAfter=No
+11	,	,	PUNCT	punct	_	12	punct	_	_
+12	обществени	обществен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	8	conj	_	_
+13	и	и	CCONJ	Cp	_	14	cc	_	_
+14	естетически	естетически	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	8	conj	_	_
+15	фактори	фактор	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	7	nmod	_	_
+16	и	и	CCONJ	Cp	_	17	cc	_	_
+17	ограничения	ограничение	NOUN	Ncnpi	Definite=Ind|Gender=Neut|Number=Plur	7	conj	_	SpaceAfter=No
+18	,	,	PUNCT	punct	_	21	punct	_	_
+19	които	който	PRON	Pre-op	Case=Nom|Number=Plur|PronType=Rel	21	nsubj:pass	_	_
+20	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	21	expl	_	_
+21	отразяват	отразявам-(се)	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	17	acl:relcl	_	_
+22	в	в	ADP	R	_	24	case	_	_
+23	завършения	завършя	ADJ	Vpptcv--smh	Aspect=Perf|Definite=Def|Degree=Pos|Gender=Masc|Number=Sing|VerbForm=Part|Voice=Pass	24	amod	_	_
+24	продукт	продукт	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	21	iobj	_	SpaceAfter=No
+25	.	.	PUNCT	punct	_	3	punct	_	_
+
+# sent_id = 3
+# text = Тя е свързана с креативното използване и съчетаване на материали, технологии и обеми, както и с организацията на строителния процес, със сроковете за изпълнение.
+1	Тя	аз	PRON	Ppe-os3f	Case=Nom|Gender=Fem|Number=Sing|Person=3|PronType=Prs	3	nsubj:pass	_	_
+2	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	3	aux:pass	_	_
+3	свързана	свържа	VERB	Vpptcv--sfi	Aspect=Perf|Definite=Ind|Gender=Fem|Number=Sing|VerbForm=Part|Voice=Pass	0	root	_	_
+4	с	с	ADP	R	_	6	case	_	_
+5	креативното	креативен	ADJ	Ansd	Definite=Def|Degree=Pos|Gender=Neut|Number=Sing	6	amod	_	_
+6	използване	използване	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	3	iobj	_	_
+7	и	и	CCONJ	Cp	_	8	cc	_	_
+8	съчетаване	съчетаване	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	6	conj	_	_
+9	на	на	ADP	R	_	10	case	_	_
+10	материали	материал	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	6	nmod	_	SpaceAfter=No
+11	,	,	PUNCT	punct	_	12	punct	_	_
+12	технологии	технология	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	10	conj	_	_
+13	и	и	CCONJ	Cp	_	14	cc	_	_
+14	обеми	обем	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	10	conj	_	SpaceAfter=No
+15	,	,	PUNCT	punct	_	16	punct	_	_
+16	както	както	ADV	Prm	ExtPos=SCONJ|PronType=Rel	19	cc	_	_
+17	и	и	CCONJ	Cp	_	16	fixed	_	_
+18	с	с	ADP	R	_	19	case	_	_
+19	организацията	организация	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	6	conj	_	_
+20	на	на	ADP	R	_	22	case	_	_
+21	строителния	строителен	ADJ	Amsh	Definite=Def|Degree=Pos|Gender=Masc|Number=Sing	22	amod	_	_
+22	процес	процес	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	19	nmod	_	SpaceAfter=No
+23	,	,	PUNCT	punct	_	25	punct	_	_
+24	със	със	ADP	R	_	25	case	_	_
+25	сроковете	срок	NOUN	Ncmpd	Definite=Def|Gender=Masc|Number=Plur	6	conj	_	_
+26	за	за	ADP	R	_	27	case	_	_
+27	изпълнение	изпълнение	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	25	nmod	_	SpaceAfter=No
+28	.	.	PUNCT	punct	_	3	punct	_	_
+
+# sent_id = 4
+# text = Документацията, създавана от архитекта (архитектурен проект) и включваща чертежи и технически спецификации, определя конструкцията и общите характеристики на проектираната сграда.
+1	Документацията	документация	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	17	nsubj	_	SpaceAfter=No
+2	,	,	PUNCT	punct	_	3	punct	_	_
+3	създавана	създавам	ADJ	Vpitcv--sfi	Aspect=Imp|Definite=Ind|Gender=Fem|Number=Sing|VerbForm=Part|Voice=Pass	1	amod	_	_
+4	от	от	ADP	R	_	5	case	_	_
+5	архитекта	архитект	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	3	obl	_	_
+6	(	(	PUNCT	punct	_	8	punct	_	SpaceAfter=No
+7	архитектурен	архитектурен	ADJ	Amsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	8	amod	_	_
+8	проект	проект	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	5	appos	_	SpaceAfter=No
+9	)	)	PUNCT	punct	_	8	punct	_	_
+10	и	и	CCONJ	Cp	_	12	cc	_	_
+11	включваща	включвам-(се)	ADJ	Vpitcar-sfi	Aspect=Imp|Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing|Tense=Pres|VerbForm=Part|Voice=Act	12	amod	_	_
+12	чертежи	чертеж	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	5	conj	_	_
+13	и	и	CCONJ	Cp	_	15	cc	_	_
+14	технически	технически	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	15	amod	_	_
+15	спецификации	спецификация	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	12	conj	_	SpaceAfter=No
+16	,	,	PUNCT	punct	_	3	punct	_	_
+17	определя	определям-(се)	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+18	конструкцията	конструкция	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	17	obj	_	_
+19	и	и	CCONJ	Cp	_	21	cc	_	_
+20	общите	общ	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	21	amod	_	_
+21	характеристики	характеристика	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	18	conj	_	_
+22	на	на	ADP	R	_	24	case	_	_
+23	проектираната	проектирам	ADJ	Vpptcv--sfd	Aspect=Perf|Definite=Def|Degree=Pos|Gender=Fem|Number=Sing|VerbForm=Part|Voice=Pass	24	amod	_	_
+24	сграда	сграда	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	18	nmod	_	SpaceAfter=No
+25	.	.	PUNCT	punct	_	17	punct	_	SpacesAfter=\n
+
+# sent_id = 5
+# text = Средновековната архитектура в Европа показва, че основната ù функция е защитна.
+1	Средновековната	средновековен	ADJ	Afsd	Definite=Def|Degree=Pos|Gender=Fem|Number=Sing	2	amod	_	_
+2	архитектура	архитектура	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	5	nsubj	_	_
+3	в	в	ADP	R	_	4	case	_	_
+4	Европа	европа	PROPN	Npfsi	Definite=Ind|Gender=Fem|Number=Sing	2	nmod	_	_
+5	показва	показвам-(се)	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	SpaceAfter=No
+6	,	,	PUNCT	punct	_	12	punct	_	_
+7	че	че	SCONJ	Cs	_	12	mark	_	_
+8	основната	основен	ADJ	Afsd	Definite=Def|Degree=Pos|Gender=Fem|Number=Sing	10	amod	_	_
+9	ù	ù	PRON	Np	Person=3|Poss=Yes|PronType=Prs	8	det	_	_
+10	функция	функция	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	12	nsubj	_	_
+11	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	12	cop	_	_
+12	защитна	защитен	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	5	ccomp	_	SpaceAfter=No
+13	.	.	PUNCT	punct	_	5	punct	_	SpacesAfter=\n
+
+# sent_id = 6
+# text = Замъците и крепостите са най-добре запазените примери на сгради от Средновековието, ако не се считат религиозните катедрали.
+1	Замъците	замък	NOUN	Ncmpd	Definite=Def|Gender=Masc|Number=Plur	7	nsubj	_	_
+2	и	и	CCONJ	Cp	_	3	cc	_	_
+3	крепостите	крепост	NOUN	Ncfpd	Definite=Def|Gender=Fem|Number=Plur	1	conj	_	_
+4	са	съм	AUX	Vxitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	7	cop	_	_
+5	най-добре	добре	ADV	Dm	Degree=Sup	7	advmod	_	_
+6	запазените	запазя-(се)	ADJ	Vpptcv--p-d	Aspect=Perf|Definite=Def|Degree=Pos|Number=Plur|VerbForm=Part|Voice=Pass	7	amod	_	_
+7	примери	пример	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	0	root	_	_
+8	на	на	ADP	R	_	9	case	_	_
+9	сгради	сграда	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	7	nmod	_	_
+10	от	от	ADP	R	_	11	case	_	_
+11	Средновековието	средновековие	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	9	nmod	_	SpaceAfter=No
+12	,	,	PUNCT	punct	_	16	punct	_	_
+13	ако	ако	SCONJ	Cs	_	16	mark	_	_
+14	не	не	PART	Tn	Polarity=Neg	16	advmod	_	_
+15	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	16	expl	_	_
+16	считат	считам-(се)	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	7	advcl	_	_
+17	религиозните	религиозен	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	18	amod	_	_
+18	катедрали	катедрал	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	16	nsubj:pass	_	SpaceAfter=No
+19	.	.	PUNCT	punct	_	7	punct	_	SpacesAfter=\n
+
+# sent_id = 7
+# text = По-късно ренесансовата архитектура показва различно чувство за пространство, концептуална чистота и сила на перспективата.
+1	По-късно	късно	ADV	Dt	Degree=Cmp	4	advmod	_	_
+2	ренесансовата	ренесансов	ADJ	Afsd	Definite=Def|Degree=Pos|Gender=Fem|Number=Sing	3	amod	_	_
+3	архитектура	архитектура	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	4	nsubj	_	_
+4	показва	показвам-(се)	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+5	различно	различен	ADJ	Ansi	Definite=Ind|Degree=Pos|Gender=Neut|Number=Sing	6	amod	_	_
+6	чувство	чувство	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	4	obj	_	_
+7	за	за	ADP	R	_	8	case	_	_
+8	пространство	пространство	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	6	nmod	_	SpaceAfter=No
+9	,	,	PUNCT	punct	_	11	punct	_	_
+10	концептуална	концептуален	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	11	amod	_	_
+11	чистота	чистота	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	8	conj	_	_
+12	и	и	CCONJ	Cp	_	13	cc	_	_
+13	сила	сила	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	8	conj	_	_
+14	на	на	ADP	R	_	15	case	_	_
+15	перспективата	перспектива	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	13	nmod	_	SpaceAfter=No
+16	.	.	PUNCT	punct	_	4	punct	_	_
+
+# sent_id = 8
+# text = В строителството се акцентира предимно на обществени сгради, дворци, градски къщи и други подобни от светски характер.
+1	В	в	ADP	R	_	2	case	_	_
+2	строителството	строителство	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	4	obl	_	_
+3	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	4	expl	_	_
+4	акцентира	акцентирам	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+5	предимно	предимно	ADV	Dd	Degree=Pos	8	advmod	_	_
+6	на	на	ADP	R	_	8	case	_	_
+7	обществени	обществен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	8	amod	_	_
+8	сгради	сграда	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	4	iobj	_	SpaceAfter=No
+9	,	,	PUNCT	punct	_	10	punct	_	_
+10	дворци	дворец	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	8	conj	_	SpaceAfter=No
+11	,	,	PUNCT	punct	_	13	punct	_	_
+12	градски	градски	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	13	amod	_	_
+13	къщи	къща	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	8	conj	_	_
+14	и	и	CCONJ	Cp	_	16	cc	_	_
+15	други	друг	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	8	conj	_	_
+16	подобни	подобен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	8	amod	_	_
+17	от	от	ADP	R	_	19	case	_	_
+18	светски	светски	ADJ	Amsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	19	amod	_	_
+19	характер	характер	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	16	obl	_	SpaceAfter=No
+20	.	.	PUNCT	punct	_	4	punct	_	_
+
+# sent_id = 9
+# text = Характерни са ордерното разчленяване на стенните плоскости, аркадите, колонадите, куполите, логическата съразмерност, хармоничността, основани на законите на перспективата и пропорциите.
+1	Характерни	характерен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	0	root	_	_
+2	са	съм	AUX	Vxitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	1	cop	_	_
+3	ордерното	ордерен	ADJ	Ansd	Definite=Def|Degree=Pos|Gender=Neut|Number=Sing	4	amod	_	_
+4	разчленяване	разчленяване	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	1	nsubj	_	_
+5	на	на	ADP	R	_	7	case	_	_
+6	стенните	стенен	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	7	amod	_	_
+7	плоскости	плоскост	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	4	nmod	_	SpaceAfter=No
+8	,	,	PUNCT	punct	_	9	punct	_	_
+9	аркадите	аркад	NOUN	Ncmpd	Definite=Def|Gender=Masc|Number=Plur	7	conj	_	SpaceAfter=No
+10	,	,	PUNCT	punct	_	11	punct	_	_
+11	колонадите	колонад	NOUN	Ncmpd	Definite=Def|Gender=Masc|Number=Plur	7	conj	_	SpaceAfter=No
+12	,	,	PUNCT	punct	_	13	punct	_	_
+13	куполите	купол	NOUN	Ncmpd	Definite=Def|Gender=Masc|Number=Plur	7	conj	_	SpaceAfter=No
+14	,	,	PUNCT	punct	_	16	punct	_	_
+15	логическата	логически	ADJ	Afsd	Definite=Def|Degree=Pos|Gender=Fem|Number=Sing	16	amod	_	_
+16	съразмерност	съразмерност	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	4	conj	_	SpaceAfter=No
+17	,	,	PUNCT	punct	_	18	punct	_	_
+18	хармоничността	хармоничност	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	4	conj	_	SpaceAfter=No
+19	,	,	PUNCT	punct	_	20	punct	_	_
+20	основани	основа	ADJ	Vpptcv--p-i	Aspect=Perf|Definite=Ind|Degree=Pos|Number=Plur|VerbForm=Part|Voice=Pass	18	amod	_	_
+21	на	на	ADP	R	_	22	case	_	_
+22	законите	закон	NOUN	Ncmpd	Definite=Def|Gender=Masc|Number=Plur	20	obl	_	_
+23	на	на	ADP	R	_	24	case	_	_
+24	перспективата	перспектива	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	22	nmod	_	_
+25	и	и	CCONJ	Cp	_	26	cc	_	_
+26	пропорциите	пропорция	NOUN	Ncfpd	Definite=Def|Gender=Fem|Number=Plur	24	conj	_	SpaceAfter=No
+27	.	.	PUNCT	punct	_	1	punct	_	_
+
+# sent_id = 10
+# text = Появяват се мащабни архитектурни ансамбли, подчинени на цялостен художествен замисъл.
+1	Появяват	появявам-се	VERB	Vpiif-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+2	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	1	expl	_	_
+3	мащабни	мащабен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	5	amod	_	_
+4	архитектурни	архитектурен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	5	amod	_	_
+5	ансамбли	ансамбл	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	1	nsubj	_	SpaceAfter=No
+6	,	,	PUNCT	punct	_	7	punct	_	_
+7	подчинени	подчиня-(се)	ADJ	Vpptcv--p-i	Aspect=Perf|Definite=Ind|Degree=Pos|Number=Plur|VerbForm=Part|Voice=Pass	5	amod	_	_
+8	на	на	ADP	R	_	11	case	_	_
+9	цялостен	цялостен	ADJ	Amsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	11	amod	_	_
+10	художествен	художествен	ADJ	Amsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	11	amod	_	_
+11	замисъл	замисъл	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	7	obl	_	SpaceAfter=No
+12	.	.	PUNCT	punct	_	1	punct	_	SpaceAfter=No
+

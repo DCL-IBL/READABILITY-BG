@@ -1,0 +1,645 @@
+# newdoc id = 12klas_d41
+# grade = 12
+# level = 10
+# type = informational
+# source_set = supplementary
+# generator = UDPipe 2, https://lindat.mff.cuni.cz/services/udpipe
+# udpipe_model = bulgarian-btb-ud-2.17-251125
+# udpipe_model_licence = CC BY-NC-SA
+# newdoc
+# newpar
+# sent_id = 1
+# text = Отворете вратата, прекрачете прага, вдишайте.
+1	Отворете	отворя	VERB	Vpptz--2p	Aspect=Perf|Mood=Imp|Number=Plur|Person=2|VerbForm=Fin	0	root	_	_
+2	вратата	врата	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	1	obj	_	SpaceAfter=No
+3	,	,	PUNCT	punct	_	4	punct	_	_
+4	прекрачете	прекрача	VERB	Vpptz--2p	Aspect=Perf|Mood=Imp|Number=Plur|Person=2|VerbForm=Fin	1	conj	_	_
+5	прага	праг	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	4	obj	_	SpaceAfter=No
+6	,	,	PUNCT	punct	_	7	punct	_	_
+7	вдишайте	вдишам-(се)	VERB	Vpitz--2p	Aspect=Imp|Mood=Imp|Number=Plur|Person=2|VerbForm=Fin	1	conj	_	SpaceAfter=No
+8	.	.	PUNCT	punct	_	1	punct	_	_
+
+# sent_id = 2
+# text = Добре дошли в средностатистическо българско кафене.
+1	Добре	добре	ADV	Dm	Degree=Pos	2	advmod	_	_
+2	дошли	дойда	VERB	Vppicao-p-i	Aspect=Perf|Definite=Ind|Number=Plur|Tense=Past|VerbForm=Part|Voice=Act	0	root	_	_
+3	в	в	ADP	R	_	6	case	_	_
+4	средностатистическо	средностатистически	ADJ	Ansi	Definite=Ind|Degree=Pos|Gender=Neut|Number=Sing	6	amod	_	_
+5	българско	български	ADJ	Ansi	Definite=Ind|Degree=Pos|Gender=Neut|Number=Sing	6	amod	_	_
+6	кафене	кафене	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	2	iobj	_	SpaceAfter=No
+7	.	.	PUNCT	punct	_	2	punct	_	_
+
+# sent_id = 3
+# text = Разтъркайте насълзените си от дима очи, преди да прочетете менюто: днес заведението предлага над 4000 химикала, за 250 от които се знае, че са вредни, а 50 от тези 250 са сред причинителите на рак.
+1	Разтъркайте	разтъркам	VERB	Vpptz--2p	Aspect=Perf|Mood=Imp|Number=Plur|Person=2|VerbForm=Fin	0	root	_	_
+2	насълзените	насълзя-(се)	ADJ	Vpptcv--p-d	Aspect=Perf|Definite=Def|Degree=Pos|Number=Plur|VerbForm=Part|Voice=Pass	6	amod	_	_
+3	си	свой	PRON	Psxto	Case=Nom|Poss=Yes|PronType=Prs|Reflex=Yes	2	det	_	_
+4	от	от	ADP	R	_	6	case	_	_
+5	дима	дим	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	2	obl	_	_
+6	очи	око	NOUN	Ncnpi	Definite=Ind|Gender=Neut|Number=Plur	1	obj	_	SpaceAfter=No
+7	,	,	PUNCT	punct	_	10	punct	_	_
+8	преди	преди	ADP	R	_	10	case	_	_
+9	да	да	AUX	Tx	_	10	aux	_	_
+10	прочетете	прочета	VERB	Vpptf-r2p	Aspect=Perf|Mood=Ind|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin|Voice=Act	1	advcl	_	_
+11	менюто	меню	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	10	obj	_	SpaceAfter=No
+12	:	:	PUNCT	punct	_	15	punct	_	_
+13	днес	днес	ADV	Dt	Degree=Pos	15	advmod	_	_
+14	заведението	заведение	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	15	nsubj	_	_
+15	предлага	предлагам	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	1	conj	_	_
+16	над	над	ADP	R	_	17	case	_	_
+17	4000	4000	NUM	Mc-pi	Definite=Ind|Number=Plur|NumType=Card	18	nmod	_	_
+18	химикала	химикал	NOUN	Ncmt	Gender=Masc|Number=Count	15	obj	_	SpaceAfter=No
+19	,	,	PUNCT	punct	_	25	punct	_	_
+20	за	за	ADP	R	_	21	case	_	_
+21	250	250	NUM	Mc-pi	Definite=Ind|Number=Plur|NumType=Card	25	obl	_	_
+22	от	от	ADP	R	_	23	case	_	_
+23	които	който	PRON	Pre-op	Case=Nom|Number=Plur|PronType=Rel	21	nmod	_	_
+24	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	25	expl	_	_
+25	знае	знам	VERB	Vniif-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	18	acl:relcl	_	SpaceAfter=No
+26	,	,	PUNCT	punct	_	29	punct	_	_
+27	че	че	SCONJ	Cs	_	29	mark	_	_
+28	са	съм	AUX	Vxitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	29	cop	_	_
+29	вредни	вреден	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	25	csubj	_	SpaceAfter=No
+30	,	,	PUNCT	punct	_	31	punct	_	_
+31	а	а	CCONJ	Cp	_	38	cc	_	_
+32	50	петдесет	NUM	Mc-pi	Definite=Ind|Number=Plur|NumType=Card	38	nsubj	_	_
+33	от	от	ADP	R	_	34	case	_	_
+34	тези	този	DET	Pde-op	Number=Plur|PronType=Dem	32	nmod	_	_
+35	250	250	NUM	Mc-pi	Definite=Ind|Number=Plur|NumType=Card	32	nmod	_	_
+36	са	съм	AUX	Vxitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	38	cop	_	_
+37	сред	сред	ADP	R	_	38	case	_	_
+38	причинителите	причинител	NOUN	Ncmpd	Definite=Def|Gender=Masc|Number=Plur	29	conj	_	_
+39	на	на	ADP	R	_	40	case	_	_
+40	рак	рак	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	38	nmod	_	SpaceAfter=No
+41	.	.	PUNCT	punct	_	1	punct	_	SpacesAfter=\n
+
+# sent_id = 4
+# text = Всичко това е само част от екстрите на пасивното пушене, на което са изложени и главните действащи лица, и статистите във филма за пушенето на обществени места.
+1	Всичко	всеки	PRON	Pce-os-n	Case=Nom|Gender=Neut|Number=Sing|PronType=Tot	5	nsubj	_	_
+2	това	този	PRON	Pde-os-n	Case=Nom|Gender=Neut|Number=Sing|PronType=Dem	5	nsubj	_	_
+3	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	5	cop	_	_
+4	само	само	ADV	Dd	Degree=Pos	5	advmod	_	_
+5	част	част	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	0	root	_	_
+6	от	от	ADP	R	_	7	case	_	_
+7	екстрите	екстра	NOUN	Ncfpd	Definite=Def|Gender=Fem|Number=Plur	5	nmod	_	_
+8	на	на	ADP	R	_	10	case	_	_
+9	пасивното	пасивен	ADJ	Ansd	Definite=Def|Degree=Pos|Gender=Neut|Number=Sing	10	amod	_	_
+10	пушене	пушене	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	7	nmod	_	SpaceAfter=No
+11	,	,	PUNCT	punct	_	15	punct	_	_
+12	на	на	ADP	R	_	13	case	_	_
+13	което	който	PRON	Pre-os-n	Case=Nom|Gender=Neut|Number=Sing|PronType=Rel	15	iobj	_	_
+14	са	съм	AUX	Vxitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	15	aux:pass	_	_
+15	изложени	изложа-(се)	VERB	Vpptcv--p-i	Aspect=Perf|Definite=Ind|Number=Plur|VerbForm=Part|Voice=Pass	7	acl:relcl	_	_
+16	и	и	CCONJ	Cp	_	19	cc	_	_
+17	главните	главен	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	19	amod	_	_
+18	действащи	действам	ADJ	Vpiicar-p-i	Aspect=Imp|Definite=Ind|Degree=Pos|Number=Plur|Tense=Pres|VerbForm=Part|Voice=Act	19	amod	_	_
+19	лица	лице	NOUN	Ncnpi	Definite=Ind|Gender=Neut|Number=Plur	15	nsubj:pass	_	SpaceAfter=No
+20	,	,	PUNCT	punct	_	21	punct	_	_
+21	и	и	CCONJ	Cp	_	22	cc	_	_
+22	статистите	статист	NOUN	Ncmpd	Definite=Def|Gender=Masc|Number=Plur	19	conj	_	_
+23	във	във	ADP	R	_	24	case	_	_
+24	филма	филм	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	22	nmod	_	_
+25	за	за	ADP	R	_	26	case	_	_
+26	пушенето	пушене	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	22	nmod	_	_
+27	на	на	ADP	R	_	29	case	_	_
+28	обществени	обществен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	29	amod	_	_
+29	места	място	NOUN	Ncnpi	Definite=Ind|Gender=Neut|Number=Plur	26	nmod	_	SpaceAfter=No
+30	.	.	PUNCT	punct	_	5	punct	_	SpacesAfter=\n
+
+# sent_id = 5
+# text = Тази серия вече сте я гледали.
+1	Тази	този	DET	Pde-os-f	Case=Nom|Gender=Fem|Number=Sing|PronType=Dem	2	det	_	_
+2	серия	серия	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	6	nsubj	_	_
+3	вече	вече	ADV	Dt	Degree=Pos	6	advmod	_	_
+4	сте	съм	AUX	Vxitf-r2p	Aspect=Imp|Mood=Ind|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin|Voice=Act	6	aux	_	_
+5	я	аз	PRON	Ppetas3f	Case=Acc|Gender=Fem|Number=Sing|Person=3|PronType=Prs	6	obj	_	_
+6	гледали	гледам	VERB	Vpitcao-p-i	Aspect=Imp|Definite=Ind|Number=Plur|Tense=Past|VerbForm=Part|Voice=Act	0	root	_	SpaceAfter=No
+7	.	.	PUNCT	punct	_	6	punct	_	_
+
+# sent_id = 6
+# text = Трейлърът на продължението предлагаше сериозна промяна в сценария.
+1	Трейлърът	трейлър	NOUN	Ncmsf	Definite=Def|Gender=Masc|Number=Sing	4	nsubj	_	_
+2	на	на	ADP	R	_	3	case	_	_
+3	продължението	продължение	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	1	nmod	_	_
+4	предлагаше	предлагам	VERB	Vpitf-m3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin|Voice=Act	0	root	_	_
+5	сериозна	сериозен	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	6	amod	_	_
+6	промяна	промяна	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	4	obj	_	_
+7	в	в	ADP	R	_	8	case	_	_
+8	сценария	сценарий	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	6	nmod	_	SpaceAfter=No
+9	.	.	PUNCT	punct	_	4	punct	_	_
+
+# sent_id = 7
+# text = Ако нещата вървят, както са тръгнали обаче, различното бъдеще може и да не се състои и димът ще продължи да люти в гърлата ви – независимо дали го искате, или не.
+1	Ако	ако	SCONJ	Cs	_	3	mark	_	_
+2	нещата	някой	PRON	Pfe-op--d	Case=Nom|Definite=Def|Number=Plur|PronType=Ind	3	nsubj	_	_
+3	вървят	вървя	VERB	Vpiif-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	12	advcl	_	SpaceAfter=No
+4	,	,	PUNCT	punct	_	7	punct	_	_
+5	както	както	ADV	Prm	PronType=Rel	7	advmod	_	_
+6	са	съм	AUX	Vxitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	7	aux	_	_
+7	тръгнали	тръгна-(се)	VERB	Vppicao-p-i	Aspect=Perf|Definite=Ind|Number=Plur|Tense=Past|VerbForm=Part|Voice=Act	3	advcl	_	_
+8	обаче	обаче	ADV	Dd	Degree=Pos	7	advmod	_	SpaceAfter=No
+9	,	,	PUNCT	punct	_	3	punct	_	_
+10	различното	различен	ADJ	Ansd	Definite=Def|Degree=Pos|Gender=Neut|Number=Sing	11	amod	_	_
+11	бъдеще	бъдеще	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	12	nsubj	_	_
+12	може	може	VERB	Vniif-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+13	и	и	CCONJ	Cp	_	17	cc	_	_
+14	да	да	AUX	Tx	_	17	aux	_	_
+15	не	не	PART	Tn	Polarity=Neg	17	advmod	_	_
+16	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	17	expl	_	_
+17	състои	състоя-се	VERB	Vpiif-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	12	ccomp	_	_
+18	и	и	CCONJ	Cp	_	21	cc	_	_
+19	димът	дим	NOUN	Ncmsf	Definite=Def|Gender=Masc|Number=Sing	21	nsubj	_	_
+20	ще	ще	AUX	Tx	_	21	aux	_	_
+21	продължи	продължа	VERB	Vpptf-r3s	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	12	conj	_	_
+22	да	да	AUX	Tx	_	23	aux	_	_
+23	люти	лютя	VERB	Vpiif-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	21	xcomp	_	_
+24	в	в	ADP	R	_	25	case	_	_
+25	гърлата	гърла	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	23	iobj	_	_
+26	ви	ваш	PRON	Psht--2	Person=2|Poss=Yes|PronType=Prs	25	det	_	_
+27	–	–	ADV	Cc	_	28	advmod	_	_
+28	независимо	независимо	ADV	Dm	Degree=Pos	31	advmod	_	_
+29	дали	дали	PART	Ti	_	31	discourse	_	_
+30	го	аз	PRON	Ppetas3n	Case=Acc|Gender=Neut|Number=Sing|Person=3|PronType=Prs	31	obj	_	_
+31	искате	искам	VERB	Vpitf-r2p	Aspect=Imp|Mood=Ind|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin|Voice=Act	21	advcl	_	SpaceAfter=No
+32	,	,	PUNCT	punct	_	33	punct	_	_
+33	или	или	CCONJ	Cp	_	34	cc	_	_
+34	не	не	PART	Tn	Polarity=Neg	31	advmod	_	SpaceAfter=No
+35	.	.	PUNCT	punct	_	12	punct	_	SpacesAfter=\n
+
+# sent_id = 8
+# text = Каква я мислехме, каква стана
+1	Каква	какъв	DET	Pia--s-f	Gender=Fem|Number=Sing|PronType=Int	3	obj	_	_
+2	я	аз	PRON	Ppetas3f	Case=Acc|Gender=Fem|Number=Sing|Person=3|PronType=Prs	3	obj	_	_
+3	мислехме	мислея	VERB	Vpitf-m1p	Aspect=Imp|Mood=Ind|Number=Plur|Person=1|Tense=Imp|VerbForm=Fin|Voice=Act	0	root	_	SpaceAfter=No
+4	,	,	PUNCT	punct	_	6	punct	_	_
+5	каква	какъв	DET	Pia--s-f	Gender=Fem|Number=Sing|PronType=Int	6	nsubj	_	_
+6	стана	стана	VERB	Vppif-o3s	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	3	conj	_	SpacesAfter=\n
+
+# sent_id = 9
+# text = През май миналата година, по време на предишното управление, парламентът прие промени в Закона за здравето, които забраниха пушенето на закрити обществени места.
+1	През	през	ADP	R	_	2	case	_	_
+2	май	май	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	13	obl	_	_
+3	миналата	мина-(се)	ADJ	Vpptcao-sfd	Aspect=Perf|Definite=Def|Degree=Pos|Gender=Fem|Number=Sing|Tense=Past|VerbForm=Part|Voice=Act	4	amod	_	_
+4	година	година	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	2	nmod	_	SpaceAfter=No
+5	,	,	PUNCT	punct	_	2	punct	_	_
+6	по	по	ADP	R	ExtPos=ADP	10	case	_	_
+7	време	време	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	6	fixed	_	_
+8	на	на	ADP	R	_	6	fixed	_	_
+9	предишното	предишен	ADJ	Ansd	Definite=Def|Degree=Pos|Gender=Neut|Number=Sing	10	amod	_	_
+10	управление	управление	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	2	nmod	_	SpaceAfter=No
+11	,	,	PUNCT	punct	_	2	punct	_	_
+12	парламентът	парламент	NOUN	Ncmsf	Definite=Def|Gender=Masc|Number=Sing	13	nsubj	_	_
+13	прие	приема	VERB	Vpptf-o3s	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	0	root	_	_
+14	промени	промяна	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	13	obj	_	_
+15	в	в	ADP	R	_	16	case	_	_
+16	Закона	закон	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	14	nmod	_	_
+17	за	за	ADP	R	_	18	case	_	_
+18	здравето	здраве	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	16	nmod	_	SpaceAfter=No
+19	,	,	PUNCT	punct	_	21	punct	_	_
+20	които	който	PRON	Pre-op	Case=Nom|Number=Plur|PronType=Rel	21	nsubj	_	_
+21	забраниха	забраня	VERB	Vpptf-o3p	Aspect=Perf|Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	16	acl:relcl	_	_
+22	пушенето	пушене	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	21	obj	_	_
+23	на	на	ADP	R	_	26	case	_	_
+24	закрити	закрия	ADJ	Vpptcv--p-i	Aspect=Perf|Definite=Ind|Degree=Pos|Number=Plur|VerbForm=Part|Voice=Pass	26	amod	_	_
+25	обществени	обществен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	26	amod	_	_
+26	места	място	NOUN	Ncnpi	Definite=Ind|Gender=Neut|Number=Plur	22	nmod	_	SpaceAfter=No
+27	.	.	PUNCT	punct	_	13	punct	_	_
+
+# sent_id = 10
+# text = Ограничението трябваше да влезе в сила от 1 юни 2010 г.
+1	Ограничението	ограничение	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	4	nsubj	_	_
+2	трябваше	трябва	VERB	Vniif-m3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin|Voice=Act	0	root	_	_
+3	да	да	AUX	Tx	_	4	aux	_	_
+4	влезе	вляза	VERB	Vppif-r3s	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	2	ccomp	_	_
+5	в	в	ADP	R	_	6	case	_	_
+6	сила	сила	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	4	iobj	_	_
+7	от	от	ADP	R	_	9	case	_	_
+8	1	първи	ADJ	Momsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing|NumType=Ord	9	amod	_	_
+9	юни	юни	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	4	obl	_	_
+10	2010	2010	ADJ	Mofsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing|NumType=Ord	11	amod	_	_
+11	г.	година	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	9	nmod	_	_
+
+# sent_id = 11
+# text = Това означаваше всички барове, дискотеки и заведения за хранене да осъмнат с въздух, лишен от тежкия аромат на тютюна.
+1	Това	този	PRON	Pde-os-n	Case=Nom|Gender=Neut|Number=Sing|PronType=Dem	2	nsubj	_	_
+2	означаваше	означавам	VERB	Vpitf-m3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin|Voice=Act	0	root	_	_
+3	всички	всеки	DET	Pce-op	Case=Nom|Number=Plur|PronType=Tot	4	det	_	_
+4	барове	бар	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	12	obj	_	SpaceAfter=No
+5	,	,	PUNCT	punct	_	6	punct	_	_
+6	дискотеки	дискотека	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	4	conj	_	_
+7	и	и	CCONJ	Cp	_	8	cc	_	_
+8	заведения	заведение	NOUN	Ncnpi	Definite=Ind|Gender=Neut|Number=Plur	4	conj	_	_
+9	за	за	ADP	R	_	10	case	_	_
+10	хранене	хранене	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	8	nmod	_	_
+11	да	да	AUX	Tx	_	12	aux	_	_
+12	осъмнат	осъмна	VERB	Vppif-r3p	Aspect=Perf|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	2	ccomp	_	_
+13	с	с	ADP	R	_	14	case	_	_
+14	въздух	въздух	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	12	iobj	_	SpaceAfter=No
+15	,	,	PUNCT	punct	_	16	punct	_	_
+16	лишен	лишен	ADJ	Amsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	14	amod	_	_
+17	от	от	ADP	R	_	19	case	_	_
+18	тежкия	тежки	ADJ	Amsh	Definite=Def|Degree=Pos|Gender=Masc|Number=Sing	19	amod	_	_
+19	аромат	аромат	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	16	obl	_	_
+20	на	на	ADP	R	_	21	case	_	_
+21	тютюна	тютюн	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	19	nmod	_	SpaceAfter=No
+22	.	.	PUNCT	punct	_	2	punct	_	_
+
+# sent_id = 12
+# text = Още по време на гласуването на поправките драматичната дискусия разграничи два ясно обособени лагера: на пушачите и на непушачите.
+1	Още	още	ADV	Dq	Degree=Pos	3	advmod	_	_
+2	по	по	ADP	R	ExtPos=ADP	3	case	_	_
+3	време	време	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	10	obl	_	_
+4	на	на	ADP	R	_	5	case	_	_
+5	гласуването	гласуване	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	3	nmod	_	_
+6	на	на	ADP	R	_	7	case	_	_
+7	поправките	поправка	NOUN	Ncfpd	Definite=Def|Gender=Fem|Number=Plur	5	nmod	_	_
+8	драматичната	драматичен	ADJ	Afsd	Definite=Def|Degree=Pos|Gender=Fem|Number=Sing	9	amod	_	_
+9	дискусия	дискусия	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	10	nsubj	_	_
+10	разграничи	разгранича-(се)	VERB	Vpptf-o3s	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	0	root	_	_
+11	два	два	NUM	Mcmpi	Definite=Ind|Gender=Masc|Number=Plur|NumType=Card	14	nummod	_	_
+12	ясно	ясно	ADV	Dm	Degree=Pos	13	advmod	_	_
+13	обособени	обособя	ADJ	Vpptcv--p-i	Aspect=Perf|Definite=Ind|Degree=Pos|Number=Plur|VerbForm=Part|Voice=Pass	14	amod	_	_
+14	лагера	лагер	NOUN	Ncmt	Gender=Masc|Number=Count	10	obj	_	SpaceAfter=No
+15	:	:	PUNCT	punct	_	17	punct	_	_
+16	на	на	ADP	R	_	17	case	_	_
+17	пушачите	пушач	NOUN	Ncmpd	Definite=Def|Gender=Masc|Number=Plur	14	nmod	_	_
+18	и	и	CCONJ	Cp	_	20	cc	_	_
+19	на	на	ADP	R	_	20	case	_	_
+20	непушачите	непушач	NOUN	Ncmpd	Definite=Def|Gender=Masc|Number=Plur	17	conj	_	SpaceAfter=No
+21	.	.	PUNCT	punct	_	10	punct	_	_
+
+# sent_id = 13
+# text = И докато противниците на дима празнуваха, от страна на пристрастените към цигарите се чуха възражения срещу своеобразното дискриминиране на правото им да палят цигара и съмнения, че подобен силно рестриктивен закон би се спазвал.
+1	И	и	CCONJ	Cp	_	15	cc	_	_
+2	докато	докато	SCONJ	Cs	_	6	mark	_	_
+3	противниците	противник	NOUN	Ncmpd	Definite=Def|Gender=Masc|Number=Plur	6	nsubj	_	_
+4	на	на	ADP	R	_	5	case	_	_
+5	дима	дим	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	3	nmod	_	_
+6	празнуваха	празнувам	VERB	Vpitf-m3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Imp|VerbForm=Fin|Voice=Act	15	advcl	_	SpaceAfter=No
+7	,	,	PUNCT	punct	_	6	punct	_	_
+8	от	от	ADP	R	_	9	case	_	_
+9	страна	страна	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	15	obl	_	_
+10	на	на	ADP	R	_	11	case	_	_
+11	пристрастените	пристрастя	ADJ	Vpptcv--p-d	Aspect=Perf|Definite=Def|Degree=Pos|Number=Plur|VerbForm=Part|Voice=Pass	9	nmod	_	_
+12	към	към	ADP	R	_	13	case	_	_
+13	цигарите	цигара	NOUN	Ncfpd	Definite=Def|Gender=Fem|Number=Plur	11	obl	_	_
+14	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	15	expl	_	_
+15	чуха	чуя	VERB	Vpptf-o3p	Aspect=Perf|Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	0	root	_	_
+16	възражения	възражение	NOUN	Ncnpi	Definite=Ind|Gender=Neut|Number=Plur	15	nsubj	_	_
+17	срещу	срещу	ADP	R	_	19	case	_	_
+18	своеобразното	своеобразен	ADJ	Ansd	Definite=Def|Degree=Pos|Gender=Neut|Number=Sing	19	amod	_	_
+19	дискриминиране	дискриминиране	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	16	nmod	_	_
+20	на	на	ADP	R	_	21	case	_	_
+21	правото	право	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	19	nmod	_	_
+22	им	техен	PRON	Pszt--3	Person=3|Poss=Yes|PronType=Prs	21	det	_	_
+23	да	да	AUX	Tx	_	24	aux	_	_
+24	палят	паля-(се)	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	21	acl	_	_
+25	цигара	цигара	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	24	obj	_	_
+26	и	и	CCONJ	Cp	_	27	cc	_	_
+27	съмнения	съмнение	NOUN	Ncnpi	Definite=Ind|Gender=Neut|Number=Plur	19	conj	_	SpaceAfter=No
+28	,	,	PUNCT	punct	_	36	punct	_	_
+29	че	че	SCONJ	Cs	_	36	mark	_	_
+30	подобен	подобен	ADJ	Amsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	33	amod	_	_
+31	силно	силно	ADV	Dm	Degree=Pos	32	advmod	_	_
+32	рестриктивен	рестриктивен	ADJ	Amsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	33	amod	_	_
+33	закон	закон	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	36	nsubj	_	_
+34	би	съм	AUX	Vxitu-o3s	Aspect=Imp|Mood=Cnd|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	36	aux	_	_
+35	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	36	expl	_	_
+36	спазвал	спазвам	VERB	Vpitcao-smi	Aspect=Imp|Definite=Ind|Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part|Voice=Act	27	acl	_	SpaceAfter=No
+37	.	.	PUNCT	punct	_	15	punct	_	SpacesAfter=\n
+
+# sent_id = 14
+# text = Няколко месеца по-късно, когато споровете бяха отшумели, войната се разгоря с нова сила.
+1	Няколко	няколко	ADV	Md-pi	NumType=Card|PronType=Int	2	advmod	_	_
+2	месеца	месец	NOUN	Ncmt	Gender=Masc|Number=Count	12	obl	_	_
+3	по-късно	късно	ADV	Dt	Degree=Cmp	2	advmod	_	SpaceAfter=No
+4	,	,	PUNCT	punct	_	8	punct	_	_
+5	когато	когато	ADV	Prt	PronType=Rel	8	advmod	_	_
+6	споровете	спор	NOUN	Ncmpd	Definite=Def|Gender=Masc|Number=Plur	8	nsubj	_	_
+7	бяха	съм	AUX	Vxitf-t3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	8	aux	_	_
+8	отшумели	отшумея	VERB	Vppicao-p-i	Aspect=Perf|Definite=Ind|Number=Plur|Tense=Past|VerbForm=Part|Voice=Act	2	acl:relcl	_	SpaceAfter=No
+9	,	,	PUNCT	punct	_	8	punct	_	_
+10	войната	война	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	12	nsubj	_	_
+11	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	12	expl	_	_
+12	разгоря	разгорея-(се)	VERB	Vpptf-o3s	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	0	root	_	_
+13	с	с	ADP	R	_	15	case	_	_
+14	нова	нов	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	15	amod	_	_
+15	сила	сила	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	12	obl	_	SpaceAfter=No
+16	.	.	PUNCT	punct	_	12	punct	_	_
+
+# sent_id = 15
+# text = На 18 февруари депутати внесоха предложение за промяна в Закона за здравето, с която да се либерализира забраната за пушене на обществени места.
+1	На	на	ADP	R	_	3	case	_	_
+2	18	18	ADJ	Momsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing|NumType=Ord	3	amod	_	_
+3	февруари	февруари	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	5	obl	_	_
+4	депутати	депутат	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	5	nsubj	_	_
+5	внесоха	внеса	VERB	Vpptf-o3p	Aspect=Perf|Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	0	root	_	_
+6	предложение	предложение	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	5	obj	_	_
+7	за	за	ADP	R	_	8	case	_	_
+8	промяна	промяна	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	6	nmod	_	_
+9	в	в	ADP	R	_	10	case	_	_
+10	Закона	закон	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	8	nmod	_	_
+11	за	за	ADP	R	_	12	case	_	_
+12	здравето	здраве	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	10	nmod	_	SpaceAfter=No
+13	,	,	PUNCT	punct	_	18	punct	_	_
+14	с	с	ADP	R	_	15	case	_	_
+15	която	който	PRON	Pre-os-f	Case=Nom|Gender=Fem|Number=Sing|PronType=Rel	18	obl	_	_
+16	да	да	AUX	Tx	_	18	aux	_	_
+17	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	18	expl	_	_
+18	либерализира	либерализирам	VERB	Vpptf-r3s	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	10	acl:relcl	_	_
+19	забраната	забрана	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	18	nsubj:pass	_	_
+20	за	за	ADP	R	_	21	case	_	_
+21	пушене	пушене	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	19	nmod	_	_
+22	на	на	ADP	R	_	24	case	_	_
+23	обществени	обществен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	24	amod	_	_
+24	места	място	NOUN	Ncnpi	Definite=Ind|Gender=Neut|Number=Plur	21	nmod	_	SpaceAfter=No
+25	.	.	PUNCT	punct	_	5	punct	_	SpacesAfter=\n
+
+# sent_id = 16
+# text = Желанието за промяна е политическо решение, взето след дебат и подкрепено от 65 представители на управляващите.
+1	Желанието	желание	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	6	nsubj	_	_
+2	за	за	ADP	R	_	3	case	_	_
+3	промяна	промяна	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	1	nmod	_	_
+4	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	6	cop	_	_
+5	политическо	политически	ADJ	Ansi	Definite=Ind|Degree=Pos|Gender=Neut|Number=Sing	6	amod	_	_
+6	решение	решение	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	0	root	_	SpaceAfter=No
+7	,	,	PUNCT	punct	_	8	punct	_	_
+8	взето	взема	ADJ	Vpptcv--sni	Aspect=Perf|Definite=Ind|Gender=Neut|Number=Sing|VerbForm=Part|Voice=Pass	6	amod	_	_
+9	след	след	ADP	R	_	10	case	_	_
+10	дебат	дебат	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	8	obl	_	_
+11	и	и	CCONJ	Cp	_	12	cc	_	_
+12	подкрепено	подкрепя	ADJ	Vpptcv--sni	Aspect=Perf|Definite=Ind|Gender=Neut|Number=Sing|VerbForm=Part|Voice=Pass	8	conj	_	_
+13	от	от	ADP	R	_	15	case	_	_
+14	65	65	NUM	Mc-pi	Definite=Ind|Number=Plur|NumType=Card	15	nummod	_	_
+15	представители	представител	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	12	iobj	_	_
+16	на	на	ADP	R	_	17	case	_	_
+17	управляващите	управлявам	ADJ	Vpitcar-p-d	Aspect=Imp|Definite=Def|Degree=Pos|Number=Plur|Tense=Pres|VerbForm=Part|Voice=Act	15	nmod	_	SpaceAfter=No
+18	.	.	PUNCT	punct	_	6	punct	_	_
+
+# sent_id = 17
+# text = Идеята им е да се облекчи рестриктивният режим при заведенията за хранене, баровете и дискотеките.
+1	Идеята	идея	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	3	nsubj	_	_
+2	им	техен	PRON	Pszt--3	Person=3|Poss=Yes|PronType=Prs	1	det	_	_
+3	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+4	да	да	AUX	Tx	_	6	aux	_	_
+5	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	6	expl	_	_
+6	облекчи	облекча-(се)	VERB	Vpptf-r3s	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	3	ccomp	_	_
+7	рестриктивният	рестриктивен	ADJ	Amsf	Definite=Def|Degree=Pos|Gender=Masc|Number=Sing	8	amod	_	_
+8	режим	режим	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	6	nsubj:pass	_	_
+9	при	при	ADP	R	_	10	case	_	_
+10	заведенията	заведение	NOUN	Ncnpd	Definite=Def|Gender=Neut|Number=Plur	8	nmod	_	_
+11	за	за	ADP	R	_	12	case	_	_
+12	хранене	хранене	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	10	nmod	_	SpaceAfter=No
+13	,	,	PUNCT	punct	_	14	punct	_	_
+14	баровете	бар	NOUN	Ncmpd	Definite=Def|Gender=Masc|Number=Plur	12	conj	_	_
+15	и	и	CCONJ	Cp	_	16	cc	_	_
+16	дискотеките	дискотека	NOUN	Ncfpd	Definite=Def|Gender=Fem|Number=Plur	12	conj	_	SpaceAfter=No
+17	.	.	PUNCT	punct	_	3	punct	_	_
+
+# sent_id = 18
+# text = Основните им мотиви са насочени в защита на икономиката и хотелско-ресторантьорския и развлекателния бизнес, които по техни думи може да претърпят големи финансови загуби при въвеждане на пълна забрана по време на криза.
+1	Основните	основен	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	3	amod	_	_
+2	им	техен	PRON	Pszt--3	Person=3|Poss=Yes|PronType=Prs	1	det	_	_
+3	мотиви	мотив	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	5	nsubj:pass	_	_
+4	са	съм	AUX	Vxitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	5	aux:pass	_	_
+5	насочени	насоча-(се)	VERB	Vpptcv--p-i	Aspect=Perf|Definite=Ind|Number=Plur|VerbForm=Part|Voice=Pass	0	root	_	_
+6	в	в	ADP	R	_	7	case	_	_
+7	защита	защита	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	5	iobj	_	_
+8	на	на	ADP	R	_	9	case	_	_
+9	икономиката	икономика	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	7	nmod	_	_
+10	и	и	CCONJ	Cp	_	14	cc	_	_
+11	хотелско-ресторантьорския	хотелско-ресторантьорски	ADJ	Amsh	Definite=Def|Degree=Pos|Gender=Masc|Number=Sing	14	amod	_	_
+12	и	и	CCONJ	Cp	_	13	cc	_	_
+13	развлекателния	развлекателен	ADJ	Amsh	Definite=Def|Degree=Pos|Gender=Masc|Number=Sing	11	conj	_	_
+14	бизнес	бизнес	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	9	conj	_	SpaceAfter=No
+15	,	,	PUNCT	punct	_	20	punct	_	_
+16	които	който	PRON	Pre-op	Case=Nom|Number=Plur|PronType=Rel	20	nsubj	_	_
+17	по	по	ADP	R	_	19	case	_	_
+18	техни	наш	DET	Pszl-p3-i	Definite=Ind|Number=Plur|Person=3|Poss=Yes|PronType=Prs	19	det	_	_
+19	думи	дума	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	20	obl	_	_
+20	може	мога	VERB	Vpiif-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	14	acl:relcl	_	_
+21	да	да	AUX	Tx	_	22	aux	_	_
+22	претърпят	претърпя	VERB	Vpptf-r3p	Aspect=Perf|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	20	xcomp	_	_
+23	големи	голям	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	25	amod	_	_
+24	финансови	финансов	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	25	amod	_	_
+25	загуби	загуба	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	22	obj	_	_
+26	при	при	ADP	R	_	27	case	_	_
+27	въвеждане	въвеждане	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	22	obl	_	_
+28	на	на	ADP	R	_	30	case	_	_
+29	пълна	пълен	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	30	amod	_	_
+30	забрана	забрана	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	27	nmod	_	_
+31	по	по	ADP	R	ExtPos=ADP	34	case	_	_
+32	време	време	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	31	fixed	_	_
+33	на	на	ADP	R	_	31	fixed	_	_
+34	криза	криза	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	27	nmod	_	SpaceAfter=No
+35	.	.	PUNCT	punct	_	5	punct	_	_
+
+# sent_id = 19
+# text = „Икономически проблем е.
+1	„	„	PUNCT	punct	_	3	punct	_	SpaceAfter=No
+2	Икономически	икономически	ADJ	Amsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	3	amod	_	_
+3	проблем	проблем	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	0	root	_	_
+4	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	3	cop	_	SpaceAfter=No
+5	.	.	PUNCT	punct	_	3	punct	_	_
+
+# sent_id = 20
+# text = Знаем, че отглеждането, производството и преработката на тютюн е традиционен отрасъл в селското стопанство”, загрижи се за тютюневата индустрия един от вносителите на предложенията за либерализиране.
+1	Знаем	знам	VERB	Vpiif-r1p	Aspect=Imp|Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	SpaceAfter=No
+2	,	,	PUNCT	punct	_	13	punct	_	_
+3	че	че	SCONJ	Cs	_	13	mark	_	_
+4	отглеждането	отглеждане	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	13	nsubj	_	SpaceAfter=No
+5	,	,	PUNCT	punct	_	6	punct	_	_
+6	производството	производство	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	4	conj	_	_
+7	и	и	CCONJ	Cp	_	8	cc	_	_
+8	преработката	преработка	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	4	conj	_	_
+9	на	на	ADP	R	_	10	case	_	_
+10	тютюн	тютюн	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	4	nmod	_	_
+11	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	13	cop	_	_
+12	традиционен	традиционен	ADJ	Amsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	13	amod	_	_
+13	отрасъл	отрасъл	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	1	ccomp	_	_
+14	в	в	ADP	R	_	16	case	_	_
+15	селското	селски	ADJ	Ansd	Definite=Def|Degree=Pos|Gender=Neut|Number=Sing	16	amod	_	_
+16	стопанство”	стопанство”	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	13	nmod	_	SpaceAfter=No
+17	,	,	PUNCT	punct	_	18	punct	_	_
+18	загрижи	загрижа-(се)	VERB	Vpptf-o3s	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	13	conj	_	_
+19	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	18	expl	_	_
+20	за	за	ADP	R	_	22	case	_	_
+21	тютюневата	тютюнев	ADJ	Afsd	Definite=Def|Degree=Pos|Gender=Fem|Number=Sing	22	amod	_	_
+22	индустрия	индустрия	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	18	iobj	_	_
+23	един	един	NUM	Mcmsi	Definite=Ind|Gender=Masc|Number=Sing|NumType=Card	18	obj	_	_
+24	от	от	ADP	R	_	25	case	_	_
+25	вносителите	вносител	NOUN	Ncmpd	Definite=Def|Gender=Masc|Number=Plur	23	nmod	_	_
+26	на	на	ADP	R	_	27	case	_	_
+27	предложенията	предложение	NOUN	Ncnpd	Definite=Def|Gender=Neut|Number=Plur	25	nmod	_	_
+28	за	за	ADP	R	_	29	case	_	_
+29	либерализиране	либерализиране	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	27	nmod	_	SpaceAfter=No
+30	.	.	PUNCT	punct	_	1	punct	_	_
+
+# sent_id = 21
+# text = А председателят на здравната комисия в парламента изрази притеснението си към правата на пушачите, които по думите му са по-важни от икономическия фактор: „И аз не пуша, обаче има хора, които пушат и може би те са 50 на 50.
+1	А	а	CCONJ	Cp	_	8	cc	_	_
+2	председателят	председател	NOUN	Ncmsf	Definite=Def|Gender=Masc|Number=Sing	8	nsubj	_	_
+3	на	на	ADP	R	_	5	case	_	_
+4	здравната	здравен	ADJ	Afsd	Definite=Def|Degree=Pos|Gender=Fem|Number=Sing	5	amod	_	_
+5	комисия	комисия	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	2	nmod	_	_
+6	в	в	ADP	R	_	7	case	_	_
+7	парламента	парламент	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	5	nmod	_	_
+8	изрази	изразя-(се)	VERB	Vpptf-o3s	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	0	root	_	_
+9	притеснението	притеснение	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	8	obj	_	_
+10	си	свой	PRON	Psxto	Case=Nom|Poss=Yes|PronType=Prs|Reflex=Yes	9	det	_	_
+11	към	към	ADP	R	_	12	case	_	_
+12	правата	право	NOUN	Ncnpd	Definite=Def|Gender=Neut|Number=Plur	9	nmod	_	_
+13	на	на	ADP	R	_	14	case	_	_
+14	пушачите	пушач	NOUN	Ncmpd	Definite=Def|Gender=Masc|Number=Plur	12	nmod	_	SpaceAfter=No
+15	,	,	PUNCT	punct	_	21	punct	_	_
+16	които	който	PRON	Pre-op	Case=Nom|Number=Plur|PronType=Rel	21	nsubj	_	_
+17	по	по	ADP	R	_	18	case	_	_
+18	думите	дума	NOUN	Ncfpd	Definite=Def|Gender=Fem|Number=Plur	21	obl	_	_
+19	му	мой	PRON	Psot--3--m	Person=3|Poss=Yes|PronType=Prs	18	det	_	_
+20	са	съм	AUX	Vxitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	21	cop	_	_
+21	по-важни	важен	ADJ	A-pi	Definite=Ind|Degree=Cmp|Number=Plur	12	acl:relcl	_	_
+22	от	от	ADP	R	_	24	case	_	_
+23	икономическия	икономически	ADJ	Amsh	Definite=Def|Degree=Pos|Gender=Masc|Number=Sing	24	amod	_	_
+24	фактор	фактор	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	21	obl	_	SpaceAfter=No
+25	:	:	PUNCT	punct	_	21	punct	_	_
+26	„	„	PUNCT	punct	_	30	punct	_	SpaceAfter=No
+27	И	и	CCONJ	Cp	_	30	cc	_	_
+28	аз	аз	PRON	Ppe-os1	Case=Nom|Number=Sing|Person=1|PronType=Prs	30	nsubj	_	_
+29	не	не	PART	Tn	Polarity=Neg	30	advmod	_	_
+30	пуша	пуша	VERB	Vpitf-r1s	Aspect=Imp|Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin|Voice=Act	21	conj	_	SpaceAfter=No
+31	,	,	PUNCT	punct	_	33	punct	_	_
+32	обаче	обаче	ADV	Dd	Degree=Pos	33	advmod	_	_
+33	има	има	VERB	Vnitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	8	conj	_	_
+34	хора	хора	NOUN	Nc-li	Definite=Ind|Number=Ptan	33	obj	_	SpaceAfter=No
+35	,	,	PUNCT	punct	_	37	punct	_	_
+36	които	който	PRON	Pre-op	Case=Nom|Number=Plur|PronType=Rel	37	nsubj	_	_
+37	пушат	пуша	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	34	acl:relcl	_	_
+38	и	и	CCONJ	Cp	_	43	cc	_	_
+39	може	може	VERB	Vniif-r3s	Aspect=Imp|ExtPos=ADV|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	43	advcl	_	_
+40	би	съм	AUX	Vxitu-o3s	Aspect=Imp|Mood=Cnd|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	39	fixed	_	_
+41	те	аз	PRON	Ppe-op3	Case=Nom|Number=Plur|Person=3|PronType=Prs	43	nsubj	_	_
+42	са	съм	AUX	Vxitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	43	cop	_	_
+43	50	петдесет	NUM	Mc-pi	Definite=Ind|Number=Plur|NumType=Card	37	conj	_	_
+44	на	на	ADP	R	_	45	case	_	_
+45	50	петдесет	NUM	Mc-pi	Definite=Ind|Number=Plur|NumType=Card	43	nmod	_	SpaceAfter=No
+46	.	.	PUNCT	punct	_	8	punct	_	_
+
+# sent_id = 22
+# text = Тоест правата на едните не трябва да бъдат засягани за сметка на правата на другите.”
+1	Тоест	тоест	CCONJ	Cc	_	6	cc	_	_
+2	правата	право	NOUN	Ncnpd	Definite=Def|Gender=Neut|Number=Plur	9	nsubj:pass	_	_
+3	на	на	ADP	R	_	4	case	_	_
+4	едните	еден	NUM	A-pd	Definite=Def|Gender=Fem|Number=Plur	2	nmod	_	_
+5	не	не	PART	Tn	Polarity=Neg	6	advmod	_	_
+6	трябва	трябва	VERB	Vniif-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+7	да	да	AUX	Tx	_	9	aux	_	_
+8	бъдат	бъда	AUX	Vyptf-r3p	Aspect=Perf|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	9	aux:pass	_	_
+9	засягани	засягам-(се)	VERB	Vpitcv--p-i	Aspect=Imp|Definite=Ind|Number=Plur|VerbForm=Part|Voice=Pass	6	ccomp	_	_
+10	за	за	ADP	R	ExtPos=ADP	11	case	_	_
+11	сметка	сметка	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	9	obl	_	_
+12	на	на	ADP	R	_	13	case	_	_
+13	правата	право	NOUN	Ncnpd	Definite=Def|Gender=Neut|Number=Plur	11	nmod	_	_
+14	на	на	ADP	R	_	15	case	_	_
+15	другите	друг	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	13	nmod	_	SpaceAfter=No
+16	.	.	PUNCT	punct	_	6	punct	_	SpaceAfter=No
+17	”	”	PUNCT	punct	_	6	punct	_	SpacesAfter=\n
+
+# sent_id = 23
+# text = Изборът да субсидират тютюневата индустрия за своя сметка е избор на 2.9 млн. българи (тяхна е заслугата за третото ни място в класация на ЕС – след Гърция и Унгария).
+1	Изборът	избор	NOUN	Ncmsf	Definite=Def|Gender=Masc|Number=Sing	10	nsubj	_	_
+2	да	да	AUX	Tx	_	3	aux	_	_
+3	субсидират	субсидирам	VERB	Vpptf-r3p	Aspect=Perf|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	1	acl	_	_
+4	тютюневата	тютюнев	ADJ	Afsd	Definite=Def|Degree=Pos|Gender=Fem|Number=Sing	5	amod	_	_
+5	индустрия	индустрия	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	3	obj	_	_
+6	за	за	ADP	R	_	8	case	_	_
+7	своя	свой	DET	Psxlos-fi	Definite=Ind|Gender=Fem|Number=Sing|Poss=Yes|PronType=Prs|Reflex=Yes	8	det	_	_
+8	сметка	сметка	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	3	obl	_	_
+9	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	10	cop	_	_
+10	избор	избор	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	0	root	_	_
+11	на	на	ADP	R	_	13	case	_	_
+12	2.9	2.9	NUM	Mc-pi	Definite=Ind|Number=Plur|NumType=Card	13	nummod	_	_
+13	млн.	милион	NOUN	Ncmt	Gender=Masc|Number=Count	10	nmod	_	_
+14	българи	българин	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	13	nmod	_	_
+15	(	(	PUNCT	punct	_	16	punct	_	SpaceAfter=No
+16	тяхна	наш	DET	Pszl-s3fi	Definite=Ind|Gender=Fem|Number=Sing|Person=3|Poss=Yes|PronType=Prs	10	advcl	_	_
+17	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	16	cop	_	_
+18	заслугата	заслуга	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	16	nsubj	_	_
+19	за	за	ADP	R	_	22	case	_	_
+20	третото	трети	ADJ	Monsd	Definite=Def|Degree=Pos|Gender=Neut|Number=Sing|NumType=Ord	22	amod	_	_
+21	ни	наш	PRON	Pszt--1	Person=1|Poss=Yes|PronType=Prs	20	det	_	_
+22	място	място	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	18	nmod	_	_
+23	в	в	ADP	R	_	24	case	_	_
+24	класация	класация	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	22	nmod	_	_
+25	на	на	ADP	R	_	26	case	_	_
+26	ЕС	ес	PROPN	Npmsi	Definite=Ind|Gender=Masc|Number=Sing	24	nmod	_	_
+27	–	–	PROPN	Npnsi	Degree=Pos	29	advmod	_	_
+28	след	след	ADP	R	_	29	case	_	_
+29	Гърция	гърция	PROPN	Npfsi	Definite=Ind|Gender=Fem|Number=Sing	22	nmod	_	_
+30	и	и	CCONJ	Cp	_	31	cc	_	SpacesAfter=\n
+31	Унгария	унгария	PROPN	Npfsi	Definite=Ind|Gender=Fem|Number=Sing	29	conj	_	SpaceAfter=No
+32	)	)	PUNCT	punct	_	29	punct	_	SpaceAfter=No
+33	.	.	PUNCT	punct	_	10	punct	_	_
+
+# sent_id = 24
+# text = Тяхното свободно право върху собствения им живот е неоспоримо.
+1	Тяхното	наш	DET	Pszl-s3nd	Definite=Def|Gender=Neut|Number=Sing|Person=3|Poss=Yes|PronType=Prs	3	det	_	_
+2	свободно	свободен	ADJ	Ansi	Definite=Ind|Degree=Pos|Gender=Neut|Number=Sing	3	amod	_	_
+3	право	право	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	9	nsubj	_	_
+4	върху	върху	ADP	R	_	7	case	_	_
+5	собствения	собствен	ADJ	Amsh	Definite=Def|Degree=Pos|Gender=Masc|Number=Sing	7	amod	_	_
+6	им	техен	PRON	Pszt--3	Person=3|Poss=Yes|PronType=Prs	5	det	_	_
+7	живот	живот	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	3	nmod	_	_
+8	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	9	cop	_	_
+9	неоспоримо	неоспорим	ADJ	Ansi	Definite=Ind|Degree=Pos|Gender=Neut|Number=Sing	0	root	_	SpaceAfter=No
+10	.	.	PUNCT	punct	_	9	punct	_	_
+
+# sent_id = 25
+# text = Отвъд правата на пристрастените към никотина обаче остава повече от половината непушещо население, обречено на мълчаливо преглъщане на статуквото.
+1	Отвъд	отвъд	ADP	R	_	2	case	_	_
+2	правата	право	NOUN	Ncnpd	Definite=Def|Gender=Neut|Number=Plur	8	obl	_	_
+3	на	на	ADP	R	_	4	case	_	_
+4	пристрастените	пристрастя	ADJ	Vpptcv--p-d	Aspect=Perf|Definite=Def|Degree=Pos|Number=Plur|VerbForm=Part|Voice=Pass	2	nmod	_	_
+5	към	към	ADP	R	_	6	case	_	_
+6	никотина	никотина	NOUN	Npfsi	Definite=Ind|Gender=Fem|Number=Sing	4	obl	_	_
+7	обаче	обаче	ADV	Dd	Degree=Pos	8	advmod	_	_
+8	остава	оставам	VERB	Vpiif-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+9	повече	повече	ADV	Md-pi	Definite=Ind|Degree=Pos|Number=Plur|NumType=Card	8	nsubj	_	_
+10	от	от	ADP	R	_	11	case	_	_
+11	половината	половина	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	9	obl	_	_
+12	непушещо	непушещ	ADJ	Ansi	Definite=Ind|Degree=Pos|Gender=Neut|Number=Sing	13	amod	_	_
+13	население	население	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	11	nmod	_	SpaceAfter=No
+14	,	,	PUNCT	punct	_	15	punct	_	_
+15	обречено	обрека-(се)	ADJ	Vpptcv--sni	Aspect=Perf|Definite=Ind|Gender=Neut|Number=Sing|VerbForm=Part|Voice=Pass	13	amod	_	_
+16	на	на	ADP	R	_	18	case	_	_
+17	мълчаливо	мълчалив	ADJ	Ansi	Definite=Ind|Degree=Pos|Gender=Neut|Number=Sing	18	amod	_	_
+18	преглъщане	преглъщане	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	15	obl	_	_
+19	на	на	ADP	R	_	20	case	_	_
+20	статуквото	статукво	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	18	nmod	_	SpaceAfter=No
+21	.	.	PUNCT	punct	_	8	punct	_	_
+
+# sent_id = 26
+# text = Именно тази част от хората са и основният таргет на рестрикциите за пушене на обществено място, които трябва да бъдат въведени.
+1	Именно	именно	ADV	Dd	Degree=Pos	3	advmod	_	_
+2	тази	този	DET	Pde-os-f	Case=Nom|Gender=Fem|Number=Sing|PronType=Dem	3	det	_	_
+3	част	част	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	9	nsubj	_	_
+4	от	от	ADP	R	_	5	case	_	_
+5	хората	хора	NOUN	Nc-ld	Definite=Def|Number=Ptan	3	nmod	_	_
+6	са	съм	AUX	Vxitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	9	cop	_	_
+7	и	и	CCONJ	Cp	_	9	cc	_	_
+8	основният	основен	ADJ	Amsf	Definite=Def|Degree=Pos|Gender=Masc|Number=Sing	9	amod	_	_
+9	таргет	таргет	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	0	root	_	_
+10	на	на	ADP	R	_	11	case	_	_
+11	рестрикциите	рестрикция	NOUN	Ncfpd	Definite=Def|Gender=Fem|Number=Plur	9	nmod	_	_
+12	за	за	ADP	R	_	13	case	_	_
+13	пушене	пушене	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	11	nmod	_	_
+14	на	на	ADP	R	_	16	case	_	_
+15	обществено	обществен	ADJ	Ansi	Definite=Ind|Degree=Pos|Gender=Neut|Number=Sing	16	amod	_	_
+16	място	място	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	13	nmod	_	SpaceAfter=No
+17	,	,	PUNCT	punct	_	19	punct	_	_
+18	които	който	PRON	Pre-op	Case=Nom|Number=Plur|PronType=Rel	22	nsubj:pass	_	_
+19	трябва	трябва	VERB	Vniif-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	11	acl:relcl	_	_
+20	да	да	AUX	Tx	_	22	aux	_	_
+21	бъдат	бъда	AUX	Vyptf-r3p	Aspect=Perf|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	22	aux:pass	_	_
+22	въведени	въведа	VERB	Vpptcv--p-i	Aspect=Perf|Definite=Ind|Number=Plur|VerbForm=Part|Voice=Pass	19	ccomp	_	SpaceAfter=No
+23	.	.	PUNCT	punct	_	9	punct	_	SpaceAfter=No
+

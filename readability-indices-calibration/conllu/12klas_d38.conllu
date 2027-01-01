@@ -1,0 +1,396 @@
+# newdoc id = 12klas_d38
+# grade = 12
+# level = 10
+# type = literary
+# source_set = supplementary
+# generator = UDPipe 2, https://lindat.mff.cuni.cz/services/udpipe
+# udpipe_model = bulgarian-btb-ud-2.17-251125
+# udpipe_model_licence = CC BY-NC-SA
+# newdoc
+# newpar
+# sent_id = 1
+# text = Мъглив и влажен есенен ден е сподавил малкото селце.
+1	Мъглив	мъглив	ADJ	Amsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	5	amod	_	_
+2	и	и	CCONJ	Cp	_	3	cc	_	_
+3	влажен	влажен	ADJ	Amsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	1	conj	_	_
+4	есенен	есенен	ADJ	Amsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	5	amod	_	_
+5	ден	ден	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	7	nsubj	_	_
+6	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	7	aux	_	_
+7	сподавил	сподавя	VERB	Vpptcao-smi	Aspect=Perf|Definite=Ind|Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part|Voice=Act	0	root	_	_
+8	малкото	малък	ADJ	Ansd	Definite=Def|Degree=Pos|Gender=Neut|Number=Sing	9	amod	_	_
+9	селце	селце	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	7	obj	_	SpaceAfter=No
+10	.	.	PUNCT	punct	_	7	punct	_	_
+
+# sent_id = 2
+# text = Ситен дъжд непрестанно ръми и рони последните жълти листа на оголелите тополи, които стърчат край старата черквица, печални и тъжни като вдовици.
+1	Ситен	ситен	ADJ	Amsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	2	amod	_	_
+2	дъжд	дъжд	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	4	nsubj	_	_
+3	непрестанно	непрестанно	ADV	Dm	Degree=Pos	4	advmod	_	_
+4	ръми	ръма	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+5	и	и	CCONJ	Cp	_	6	cc	_	_
+6	рони	роня-(се)	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	4	conj	_	_
+7	последните	последен	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	9	amod	_	_
+8	жълти	жълт	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	9	amod	_	_
+9	листа	листо	NOUN	Ncnpi	Definite=Ind|Gender=Neut|Number=Plur	4	obj	_	_
+10	на	на	ADP	R	_	12	case	_	_
+11	оголелите	оголея	ADJ	Vppicao-p-d	Aspect=Perf|Definite=Def|Degree=Pos|Number=Plur|Tense=Past|VerbForm=Part|Voice=Act	12	amod	_	_
+12	тополи	топол	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	9	nmod	_	SpaceAfter=No
+13	,	,	PUNCT	punct	_	15	punct	_	_
+14	които	който	PRON	Pre-op	Case=Nom|Number=Plur|PronType=Rel	15	nsubj	_	_
+15	стърчат	стърча-(се)	VERB	Vpiif-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	12	acl:relcl	_	_
+16	край	край	ADP	R	_	18	case	_	_
+17	старата	стар	ADJ	Afsd	Definite=Def|Degree=Pos|Gender=Fem|Number=Sing	18	amod	_	_
+18	черквица	черквица	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	15	obl	_	SpaceAfter=No
+19	,	,	PUNCT	punct	_	20	punct	_	_
+20	печални	печален	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	9	amod	_	_
+21	и	и	CCONJ	Cp	_	22	cc	_	_
+22	тъжни	тъжен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	20	conj	_	_
+23	като	като	ADP	R	_	24	case	_	_
+24	вдовици	вдовица	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	20	obl	_	SpaceAfter=No
+25	.	.	PUNCT	punct	_	4	punct	_	_
+
+# sent_id = 3
+# text = Разградените стари гробища пред черквата са пълни с жени, които безразборно се щурат нагоре-надолу, печални и сериозни.
+1	Разградените	разградя-(се)	ADJ	Vpptcv--p-d	Aspect=Perf|Definite=Def|Degree=Pos|Number=Plur|VerbForm=Part|Voice=Pass	3	amod	_	_
+2	стари	стар	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	3	amod	_	_
+3	гробища	гробище	NOUN	Ncnpi	Definite=Ind|Gender=Neut|Number=Plur	7	nsubj	_	_
+4	пред	пред	ADP	R	_	5	case	_	_
+5	черквата	черква	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	3	nmod	_	_
+6	са	съм	AUX	Vxitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	7	cop	_	_
+7	пълни	пълен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	0	root	_	_
+8	с	с	ADP	R	_	9	case	_	_
+9	жени	жена	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	7	obl	_	SpaceAfter=No
+10	,	,	PUNCT	punct	_	14	punct	_	_
+11	които	който	PRON	Pre-op	Case=Nom|Number=Plur|PronType=Rel	14	nsubj	_	_
+12	безразборно	безразборно	ADV	Dm	Degree=Pos	14	advmod	_	_
+13	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	14	expl	_	_
+14	щурат	щурам-се	VERB	Vpiif-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	9	acl:relcl	_	_
+15	нагоре-надолу	нагоре-надолу	ADV	Dl	Degree=Pos	14	advmod	_	SpaceAfter=No
+16	,	,	PUNCT	punct	_	17	punct	_	_
+17	печални	печален	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	15	conj	_	_
+18	и	и	CCONJ	Cp	_	19	cc	_	_
+19	сериозни	сериозен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	15	conj	_	SpaceAfter=No
+20	.	.	PUNCT	punct	_	7	punct	_	_
+
+# sent_id = 4
+# text = Тоя ден е посветен на душите и всеки слива своята скръб в общата скръб за покойниците.
+1	Тоя	този	DET	Pde-os-m	Gender=Masc|Number=Sing|PronType=Dem	2	det	_	_
+2	ден	ден	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	4	nsubj:pass	_	_
+3	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	4	aux:pass	_	_
+4	посветен	посветя-(се)	VERB	Vpptcv--smi	Aspect=Perf|Definite=Ind|Gender=Masc|Number=Sing|VerbForm=Part|Voice=Pass	0	root	_	_
+5	на	на	ADP	R	_	6	case	_	_
+6	душите	душа	NOUN	Ncfpd	Definite=Def|Gender=Fem|Number=Plur	4	iobj	_	_
+7	и	и	CCONJ	Cp	_	9	cc	_	_
+8	всеки	всеки	PRON	Pce-os-m	Case=Nom|Gender=Masc|Number=Sing|PronType=Tot	9	nsubj	_	_
+9	слива	сливам-(се)	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	4	conj	_	_
+10	своята	свой	DET	Psxlos-fd	Definite=Def|Gender=Fem|Number=Sing|Poss=Yes|PronType=Prs|Reflex=Yes	11	det	_	_
+11	скръб	скръб	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	9	obj	_	_
+12	в	в	ADP	R	_	14	case	_	_
+13	общата	общ	ADJ	Afsd	Definite=Def|Degree=Pos|Gender=Fem|Number=Sing	14	amod	_	_
+14	скръб	скръб	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	9	iobj	_	_
+15	за	за	ADP	R	_	16	case	_	_
+16	покойниците	покойник	NOUN	Ncmpd	Definite=Def|Gender=Masc|Number=Plur	14	nmod	_	SpaceAfter=No
+17	.	.	PUNCT	punct	_	4	punct	_	_
+
+# sent_id = 5
+# text = Старите изкривени и зеленясали каменни кръстове са украсени с китки от сухи есенни цветя.
+1	Старите	стар	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	6	amod	_	_
+2	изкривени	изкривя-(се)	ADJ	Vpptcv--p-i	Aspect=Perf|Definite=Ind|Degree=Pos|Number=Plur|VerbForm=Part|Voice=Pass	6	amod	_	_
+3	и	и	CCONJ	Cp	_	4	cc	_	_
+4	зеленясали	зеленясам	ADJ	Vpiicar-p-i	Aspect=Imp|Definite=Ind|Degree=Pos|Number=Plur|Tense=Pres|VerbForm=Part|Voice=Act	2	conj	_	_
+5	каменни	каменен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	6	amod	_	_
+6	кръстове	кръст	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	8	nsubj:pass	_	_
+7	са	съм	AUX	Vxitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	8	aux:pass	_	_
+8	украсени	украся-(се)	VERB	Vpptcv--p-i	Aspect=Perf|Definite=Ind|Number=Plur|VerbForm=Part|Voice=Pass	0	root	_	_
+9	с	с	ADP	R	_	10	case	_	_
+10	китки	китка	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	8	iobj	_	_
+11	от	от	ADP	R	_	14	case	_	_
+12	сухи	сух	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	14	amod	_	_
+13	есенни	есенен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	14	amod	_	_
+14	цветя	цвете	NOUN	Ncnpi	Definite=Ind|Gender=Neut|Number=Plur	10	nmod	_	SpaceAfter=No
+15	.	.	PUNCT	punct	_	8	punct	_	_
+
+# sent_id = 6
+# text = По обезличените и буренясали гробове са сложени на пъстри месали хляб и колива.
+1	По	по	ADP	R	_	5	case	_	_
+2	обезличените	обезлича-(се)	ADJ	Vpptcv--p-d	Aspect=Perf|Definite=Def|Degree=Pos|Number=Plur|VerbForm=Part|Voice=Pass	5	amod	_	_
+3	и	и	CCONJ	Cp	_	4	cc	_	_
+4	буренясали	буренясал	ADJ	Vppicao-p-i	Definite=Ind|Degree=Pos|Number=Plur	2	conj	_	_
+5	гробове	гроб	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	7	obl	_	_
+6	са	съм	AUX	Vxitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	7	aux:pass	_	_
+7	сложени	сложа	VERB	Vpptcv--p-i	Aspect=Perf|Definite=Ind|Number=Plur|VerbForm=Part|Voice=Pass	0	root	_	_
+8	на	на	ADP	R	_	9	case	_	_
+9	пъстри	пъстър	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	7	iobj	_	_
+10	месали	месал	ADJ	Vpitcam-p-i	Aspect=Imp|Definite=Ind|Number=Plur|Tense=Past|VerbForm=Part|Voice=Act	11	amod	_	_
+11	хляб	хляб	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	7	nsubj:pass	_	_
+12	и	и	CCONJ	Cp	_	13	cc	_	_
+13	колива	колива	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	11	conj	_	SpaceAfter=No
+14	.	.	PUNCT	punct	_	7	punct	_	SpacesAfter=\n
+
+# sent_id = 7
+# text = Побелелият поп Серафим с кадилница в ръка бърза от гроб на гроб, чете молитви и поменици и сърдито се кара на жените.
+1	Побелелият	побелея	ADJ	Vppicao-smh	Aspect=Perf|Definite=Def|Degree=Pos|Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part|Voice=Act	2	amod	_	_
+2	поп	поп	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	8	nsubj	_	_
+3	Серафим	серафим	PROPN	Npmsi	Definite=Ind|Gender=Masc|Number=Sing	2	nmod	_	_
+4	с	с	ADP	R	_	5	case	_	_
+5	кадилница	кадилница	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	8	obl	_	_
+6	в	в	ADP	R	_	7	case	_	_
+7	ръка	ръка	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	5	nmod	_	_
+8	бърза	бързам	VERB	Vpiif-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+9	от	от	ADP	R	_	10	case	_	_
+10	гроб	гроб	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	8	obl	_	_
+11	на	на	ADP	R	_	12	case	_	_
+12	гроб	гроб	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	10	nmod	_	SpaceAfter=No
+13	,	,	PUNCT	punct	_	14	punct	_	_
+14	чете	чета	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	8	conj	_	_
+15	молитви	молитва	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	14	obj	_	_
+16	и	и	CCONJ	Cp	_	17	cc	_	_
+17	поменици	поменик	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	15	conj	_	_
+18	и	и	CCONJ	Cp	_	21	cc	_	_
+19	сърдито	сърдито	ADV	Dm	Degree=Pos	21	advmod	_	_
+20	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	21	expl	_	_
+21	кара	карам-се	VERB	Vpiif-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	14	conj	_	_
+22	на	на	ADP	R	_	23	case	_	_
+23	жените	жена	NOUN	Ncfpd	Definite=Def|Gender=Fem|Number=Plur	21	iobj	_	SpaceAfter=No
+24	.	.	PUNCT	punct	_	8	punct	_	_
+
+# sent_id = 8
+# text = След него двамата му малки близнаци носят чувал, който бае Тодор клисарят усърдно пълни с порязаници.
+1	След	след	ADP	R	_	2	case	_	_
+2	него	аз	PRON	Ppelas3m	Case=Acc|Gender=Masc|Number=Sing|Person=3|PronType=Prs	7	obl	_	_
+3	двамата	двама	NUM	Mc-pd	Definite=Def|Number=Plur|NumType=Card	6	nummod	_	_
+4	му	мой	PRON	Psot--3--m	Person=3|Poss=Yes|PronType=Prs	3	det	_	_
+5	малки	малък	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	6	amod	_	_
+6	близнаци	близнак	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	7	nsubj	_	_
+7	носят	нося-(се)	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+8	чувал	чувал	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	7	obj	_	SpaceAfter=No
+9	,	,	PUNCT	punct	_	13	punct	_	_
+10	който	който	PRON	Pre-os-m	Case=Nom|Gender=Masc|Number=Sing|PronType=Rel	13	nsubj	_	_
+11	бае	бае	AUX	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	13	nsubj	_	_
+12	Тодор	тодор	PROPN	Npmsi	Definite=Ind|Gender=Masc|Number=Sing	11	nmod	_	_
+13	клисарят	клисаря-(се)	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	8	acl:relcl	_	_
+14	усърдно	усърдно	ADV	Dm	Degree=Pos	15	advmod	_	_
+15	пълни	пълня-(се)	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	13	obj	_	_
+16	с	с	ADP	R	_	17	case	_	_
+17	порязаници	порязаник	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	15	obl	_	SpaceAfter=No
+18	.	.	PUNCT	punct	_	7	punct	_	SpacesAfter=\n
+
+# sent_id = 9
+# text = Под схлупения сайвант на черквата са наредени учениците.
+1	Под	под	ADP	R	_	3	case	_	_
+2	схлупения	схлупен	ADJ	Vpptcv--smh	Aspect=Perf|Definite=Def|Degree=Pos|Gender=Masc|Number=Sing|VerbForm=Part|Voice=Pass	3	amod	_	_
+3	сайвант	сайвант	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	7	obl	_	_
+4	на	на	ADP	R	_	5	case	_	_
+5	черквата	черква	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	3	nmod	_	_
+6	са	съм	AUX	Vxitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	7	aux:pass	_	_
+7	наредени	наредя-(се)	VERB	Vpptcv--p-i	Aspect=Perf|Definite=Ind|Number=Plur|VerbForm=Part|Voice=Pass	0	root	_	_
+8	учениците	ученик	NOUN	Ncmpd	Definite=Def|Gender=Masc|Number=Plur	7	nsubj:pass	_	SpaceAfter=No
+9	.	.	PUNCT	punct	_	7	punct	_	_
+
+# sent_id = 10
+# text = Пред тях стои префуняла от студ учителка – тънка, дълга и суха мома – и сърдито кряска на немирниците.
+1	Пред	пред	ADP	R	_	2	case	_	_
+2	тях	аз	PRON	Ppelap3	Case=Acc|Number=Plur|Person=3|PronType=Prs	3	obl	_	_
+3	стои	стоя	VERB	Vpiif-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+4	префуняла	префуня	ADJ	Vppicao-sfi	Aspect=Perf|Definite=Ind|Gender=Fem|Number=Sing|Tense=Past|VerbForm=Part|Voice=Act	7	amod	_	_
+5	от	от	ADP	R	_	6	case	_	_
+6	студ	студ	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	4	obl	_	_
+7	учителка	учителка	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	3	nsubj	_	_
+8	–	–	PUNCT	punct	_	14	punct	_	_
+9	тънка	тънък	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	14	amod	_	SpaceAfter=No
+10	,	,	PUNCT	punct	_	11	punct	_	_
+11	дълга	дълъг	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	9	conj	_	_
+12	и	и	CCONJ	Cp	_	13	cc	_	_
+13	суха	сух	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	9	conj	_	_
+14	мома	мома	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	7	conj	_	_
+15	–	–	PRON	punct	_	14	amod	_	_
+16	и	и	CCONJ	Cp	_	18	cc	_	_
+17	сърдито	сърд	ADJ	Ansd	Definite=Def|Degree=Pos|Gender=Neut|Number=Sing	18	amod	_	_
+18	кряска	кряска	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	3	conj	_	_
+19	на	на	ADP	R	_	20	case	_	_
+20	немирниците	немирник	NOUN	Ncmpd	Definite=Def|Gender=Masc|Number=Plur	18	nmod	_	SpaceAfter=No
+21	.	.	PUNCT	punct	_	3	punct	_	SpacesAfter=\n
+
+# sent_id = 11
+# text = Жените разнасят жито с писани божигробски лъжици и току викат:
+1	Жените	жена	NOUN	Ncfpd	Definite=Def|Gender=Fem|Number=Plur	2	nsubj	_	_
+2	разнасят	разнасям-(се)	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+3	жито	жито	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	2	obj	_	_
+4	с	с	ADP	R	_	7	case	_	_
+5	писани	пиша	ADJ	Vpitcv--p-i	Aspect=Perf|Definite=Ind|Degree=Pos|Number=Plur|VerbForm=Part|Voice=Pass	7	amod	_	_
+6	божигробски	божигробски	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	7	amod	_	_
+7	лъжици	лъжица	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	2	obl	_	_
+8	и	и	CCONJ	Cp	_	10	cc	_	_
+9	току	току	ADV	Dd	Degree=Pos	10	advmod	_	_
+10	викат	викам	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	2	conj	_	SpaceAfter=No
+11	:	:	PUNCT	punct	_	2	punct	_	SpacesAfter=\n
+
+# sent_id = 12
+# text = – На – па кажете бог да прости!
+1	–	–	INTJ	I	_	5	discourse	_	_
+2	На	на	ADP	R	_	3	case	_	_
+3	–	–	INTJ	I	_	5	obl	_	_
+4	па	па	PART	Cc	_	5	discourse	_	_
+5	кажете	кажа	VERB	Vpptz--2p	Aspect=Perf|Mood=Imp|Number=Plur|Person=2|VerbForm=Fin	0	root	_	_
+6	бог	бог	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	8	nsubj	_	_
+7	да	да	AUX	Tx	_	8	aux	_	_
+8	прости	простя-(се)	VERB	Vpptf-r3s	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	5	ccomp	_	SpaceAfter=No
+9	!	!	PUNCT	punct	_	5	punct	_	SpacesAfter=\n
+
+# sent_id = 13
+# text = Децата подсмърчат, протягат ръце едно през друго и едно през друго викат:
+1	Децата	дете	NOUN	Ncnpd	Definite=Def|Gender=Neut|Number=Plur	2	nsubj	_	_
+2	подсмърчат	подсмърча	VERB	Vpiif-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	SpaceAfter=No
+3	,	,	PUNCT	punct	_	4	punct	_	_
+4	протягат	протягам	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	2	conj	_	_
+5	ръце	ръка	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	4	obj	_	_
+6	едно	един	NUM	Mcnsi	Definite=Ind|Gender=Neut|Number=Sing|NumType=Card	4	obj	_	_
+7	през	през	ADP	R	_	8	case	_	_
+8	друго	друг	ADJ	Ansi	Definite=Ind|Degree=Pos|Gender=Neut|Number=Sing	4	obl	_	_
+9	и	и	CCONJ	Cp	_	13	cc	_	_
+10	едно	един	NUM	Mcnsi	Definite=Ind|Gender=Neut|Number=Sing|NumType=Card	13	obj	_	_
+11	през	през	ADP	R	_	12	case	_	_
+12	друго	друг	ADJ	Ansi	Definite=Ind|Degree=Pos|Gender=Neut|Number=Sing	10	nmod	_	_
+13	викат	викам	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	2	conj	_	SpaceAfter=No
+14	:	:	PUNCT	punct	_	2	punct	_	SpacesAfter=\n
+
+# sent_id = 14
+# text = – Бог да прости!
+1	–	–	CCONJ	Cc	_	4	discourse	_	_
+2	Бог	бог	PROPN	Npmsi	Definite=Ind|Gender=Masc|Number=Sing	4	nsubj	_	_
+3	да	да	AUX	Tx	_	4	aux	_	_
+4	прости	простя-(се)	VERB	Vpptf-r3s	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	SpaceAfter=No
+5	!	!	PUNCT	punct	_	4	punct	_	_
+
+# sent_id = 15
+# text = Бог да прости!
+1	Бог	бог	PRON	Npmsi	Definite=Ind|Gender=Masc|Number=Sing	3	nsubj	_	_
+2	да	да	AUX	Tx	_	3	aux	_	_
+3	прости	простя-(се)	VERB	Vpptf-r3s	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	SpaceAfter=No
+4	!	!	PUNCT	punct	_	3	punct	_	SpacesAfter=\n
+
+# sent_id = 16
+# text = До зидовете на черквата, зад само капчуците, седят, клекнали като кошарища върху босите си крака, бедни сирачета, облечени в широки стари дрехи, простират ръце и с нажалени очи чакат подаяние.
+1	До	до	ADP	R	_	2	case	_	_
+2	зидовете	зид	NOUN	Ncmpd	Definite=Def|Gender=Masc|Number=Plur	10	obl	_	_
+3	на	на	ADP	R	_	4	case	_	_
+4	черквата	черква	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	2	nmod	_	SpaceAfter=No
+5	,	,	PUNCT	punct	_	8	punct	_	_
+6	зад	зад	ADP	R	_	8	case	_	_
+7	само	само	ADV	Dd	Degree=Pos	8	advmod	_	_
+8	капчуците	капчуц	NOUN	Ncmpd	Definite=Def|Gender=Masc|Number=Plur	2	nmod	_	SpaceAfter=No
+9	,	,	PUNCT	punct	_	8	punct	_	_
+10	седят	седя	VERB	Vpiif-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	SpaceAfter=No
+11	,	,	PUNCT	punct	_	12	punct	_	_
+12	клекнали	клекна	ADJ	Vppicao-p-i	Aspect=Perf|Definite=Ind|Number=Plur|Tense=Past|VerbForm=Part|Voice=Act	10	conj	_	_
+13	като	като	ADP	R	_	14	case	_	_
+14	кошарища	кошарище	NOUN	Ncnpi	Definite=Ind|Gender=Neut|Number=Plur	12	obl	_	_
+15	върху	върху	ADP	R	_	16	case	_	_
+16	босите	бос	NOUN	Ncfpd	Definite=Def|Gender=Fem|Number=Plur	12	obl	_	_
+17	си	свой	PRON	Psxto	Case=Nom|Poss=Yes|PronType=Prs|Reflex=Yes	16	det	_	_
+18	крака	крак	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	12	obl	_	SpaceAfter=No
+19	,	,	PUNCT	punct	_	21	punct	_	_
+20	бедни	беден	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	21	amod	_	_
+21	сирачета	сираче	NOUN	Ncnpi	Definite=Ind|Gender=Neut|Number=Plur	10	nsubj	_	SpaceAfter=No
+22	,	,	PUNCT	punct	_	23	punct	_	_
+23	облечени	облека	ADJ	Vpptcv--p-i	Aspect=Perf|Definite=Ind|Degree=Pos|Number=Plur|VerbForm=Part|Voice=Pass	21	amod	_	_
+24	в	в	ADP	R	_	27	case	_	_
+25	широки	широк	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	27	amod	_	_
+26	стари	стар	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	27	amod	_	_
+27	дрехи	дреха	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	23	obl	_	SpaceAfter=No
+28	,	,	PUNCT	punct	_	23	punct	_	_
+29	простират	простирам	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	10	conj	_	_
+30	ръце	ръка	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	29	obj	_	_
+31	и	и	CCONJ	Cp	_	35	cc	_	_
+32	с	с	ADP	R	_	34	case	_	_
+33	нажалени	нажаля-(се)	ADJ	Vpptcv--p-i	Aspect=Perf|Definite=Ind|Degree=Pos|Number=Plur|VerbForm=Part|Voice=Pass	34	amod	_	_
+34	очи	око	NOUN	Ncnpi	Definite=Ind|Gender=Neut|Number=Plur	35	obl	_	_
+35	чакат	чакам	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	10	conj	_	_
+36	подаяние	подаяние	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	35	obj	_	SpaceAfter=No
+37	.	.	PUNCT	punct	_	10	punct	_	_
+
+# sent_id = 17
+# text = До тях гузно стои луд
+1	До	до	ADP	R	_	2	case	_	_
+2	тях	аз	PRON	Ppelap3	Case=Acc|Number=Plur|Person=3|PronType=Prs	4	obl	_	_
+3	гузно	гузно	ADV	Dm	Degree=Pos	4	advmod	_	_
+4	стои	стоя	VERB	Vpiif-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+5	луд	луд	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	4	nsubj	_	_
+
+# sent_id = 18
+# text = Христо и постоянно прибира скъсаните поли на широкото си палто, из което прозират посинелите му от студ меса.
+1	Христо	христо	PROPN	Npmsi	Definite=Ind|Gender=Masc|Number=Sing	4	nsubj	_	_
+2	и	и	CCONJ	Cp	_	4	cc	_	_
+3	постоянно	постоянно	ADV	Dm	Degree=Pos	4	advmod	_	_
+4	прибира	прибирам-(се)	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+5	скъсаните	скъсам-(се)	ADJ	Vpptcv--p-d	Aspect=Perf|Definite=Def|Degree=Pos|Number=Plur|VerbForm=Part|Voice=Pass	6	amod	_	_
+6	поли	пола	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	4	obj	_	_
+7	на	на	ADP	R	_	10	case	_	_
+8	широкото	широк	ADJ	Ansd	Definite=Def|Degree=Pos|Gender=Neut|Number=Sing	10	amod	_	_
+9	си	свой	PRON	Psxto	Case=Nom|Poss=Yes|PronType=Prs|Reflex=Yes	8	det	_	_
+10	палто	палто	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	4	obl	_	SpaceAfter=No
+11	,	,	PUNCT	punct	_	14	punct	_	_
+12	из	из	ADP	R	_	13	case	_	_
+13	което	който	PRON	Pre-os-n	Case=Nom|Gender=Neut|Number=Sing|PronType=Rel	14	obl	_	_
+14	прозират	прозирам	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	10	acl:relcl	_	_
+15	посинелите	посинел	ADJ	Vppicao-p-d	Aspect=Perf|Definite=Def|Degree=Pos|Number=Plur|Tense=Past|VerbForm=Part|Voice=Act	19	amod	_	_
+16	му	мой	PRON	Psot--3--m	Person=3|Poss=Yes|PronType=Prs	15	det	_	_
+17	от	от	ADP	R	_	18	case	_	_
+18	студ	студ	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	15	obl	_	_
+19	меса	месо	NOUN	Ncnpi	Definite=Ind|Gender=Neut|Number=Plur	14	obj	_	SpaceAfter=No
+20	.	.	PUNCT	punct	_	4	punct	_	SpacesAfter=\n
+
+# sent_id = 19
+# text = По-нататък жално пее сляп просяк.
+1	По-нататък	там	ADV	Pdl	PronType=Dem	3	advmod	_	_
+2	жално	жално	ADV	Dm	Degree=Pos	3	advmod	_	_
+3	пее	пея	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+4	сляп	сляп	ADJ	Amsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	5	amod	_	_
+5	просяк	просяк	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	3	nsubj	_	SpaceAfter=No
+6	.	.	PUNCT	punct	_	3	punct	_	SpacesAfter=\n
+
+# sent_id = 20
+# text = И над цялата тая печална картина, потънала във влажен и мъглив въздух, пропит с тънка миризма на восък и тамян, се носи неразбран и суетен шум, сред който ясно и монотонно се чува дебелият глас на свещеника.
+1	И	и	CCONJ	Cp	_	25	cc	_	_
+2	над	над	ADP	R	_	6	case	_	_
+3	цялата	цял	ADJ	Afsd	Definite=Def|Degree=Pos|Gender=Fem|Number=Sing	6	amod	_	_
+4	тая	този	DET	Pde-os-f	Case=Nom|Gender=Fem|Number=Sing|PronType=Dem	6	det	_	_
+5	печална	печален	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	6	amod	_	_
+6	картина	картина	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	25	obl	_	SpaceAfter=No
+7	,	,	PUNCT	punct	_	8	punct	_	_
+8	потънала	потъна	ADJ	Vppicao-sfi	Aspect=Perf|Definite=Ind|Gender=Fem|Number=Sing|Tense=Past|VerbForm=Part|Voice=Act	6	amod	_	_
+9	във	във	ADP	R	_	13	case	_	_
+10	влажен	влажен	ADJ	Amsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	13	amod	_	_
+11	и	и	CCONJ	Cp	_	12	cc	_	_
+12	мъглив	мъглив	ADJ	Amsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	10	conj	_	_
+13	въздух	въздух	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	8	obl	_	SpaceAfter=No
+14	,	,	PUNCT	punct	_	15	punct	_	_
+15	пропит	пропит	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	6	conj	_	_
+16	с	с	ADP	R	_	18	case	_	_
+17	тънка	тънък	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	18	amod	_	_
+18	миризма	миризма	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	15	nmod	_	_
+19	на	на	ADP	R	_	20	case	_	_
+20	восък	восък	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	18	nmod	_	_
+21	и	и	CCONJ	Cp	_	22	cc	_	_
+22	тамян	тамян	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	20	conj	_	SpaceAfter=No
+23	,	,	PUNCT	punct	_	8	punct	_	_
+24	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	25	expl	_	_
+25	носи	нося-(се)	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+26	неразбран	неразбран	ADJ	Amsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	29	amod	_	_
+27	и	и	CCONJ	Cp	_	28	cc	_	_
+28	суетен	суетен	ADJ	Amsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	26	conj	_	_
+29	шум	шум	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	25	nsubj	_	SpaceAfter=No
+30	,	,	PUNCT	punct	_	37	punct	_	_
+31	сред	сред	ADP	R	_	32	case	_	_
+32	който	който	PRON	Pre-os-m	Case=Nom|Gender=Masc|Number=Sing|PronType=Rel	37	obl	_	_
+33	ясно	ясно	ADV	Dm	Degree=Pos	37	advmod	_	_
+34	и	и	CCONJ	Cp	_	35	cc	_	_
+35	монотонно	монотонно	ADV	Dm	Degree=Pos	33	conj	_	_
+36	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	37	expl	_	_
+37	чува	чувам-(се)	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	29	acl:relcl	_	_
+38	дебелият	дебел	ADJ	Amsf	Definite=Def|Degree=Pos|Gender=Masc|Number=Sing	39	amod	_	_
+39	глас	глас	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	37	nsubj	_	_
+40	на	на	ADP	R	_	41	case	_	_
+41	свещеника	свещеник	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	39	nmod	_	SpaceAfter=No
+42	.	.	PUNCT	punct	_	25	punct	_	SpaceAfter=No
+

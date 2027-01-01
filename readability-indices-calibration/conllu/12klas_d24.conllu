@@ -1,0 +1,376 @@
+# newdoc id = 12klas_d24
+# grade = 12
+# level = 10
+# type = informational
+# source_set = supplementary
+# generator = UDPipe 2, https://lindat.mff.cuni.cz/services/udpipe
+# udpipe_model = bulgarian-btb-ud-2.17-251125
+# udpipe_model_licence = CC BY-NC-SA
+# newdoc
+# newpar
+# sent_id = 1
+# text = Еделвайс ът е многогодишно тревисто растение.
+1	Еделвайс	еделвайс	PROPN	Npmsi	Definite=Ind|Gender=Masc|Number=Sing	6	nsubj	_	_
+2	ът	ът	PROPN	Hmsi	Definite=Ind|Gender=Masc|Number=Sing	1	flat	_	_
+3	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	6	cop	_	_
+4	многогодишно	многогодишен	ADJ	Ansi	Definite=Ind|Degree=Pos|Gender=Neut|Number=Sing	6	amod	_	_
+5	тревисто	тревист	ADJ	Ansi	Definite=Ind|Degree=Pos|Gender=Neut|Number=Sing	6	amod	_	_
+6	растение	растение	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	0	root	_	SpaceAfter=No
+7	.	.	PUNCT	punct	_	6	punct	_	_
+
+# sent_id = 2
+# text = Стъблото му е високо до 20 сантиметра.
+1	Стъблото	стъбло	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	4	nsubj	_	_
+2	му	мой	PRON	Psot--3--m	Person=3|Poss=Yes|PronType=Prs	1	det	_	_
+3	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	4	cop	_	_
+4	високо	висок	ADJ	Ansi	Definite=Ind|Degree=Pos|Gender=Neut|Number=Sing	0	root	_	_
+5	до	до	ADP	R	_	7	case	_	_
+6	20	двадесет	NUM	Mc-pi	Definite=Ind|Number=Plur|NumType=Card	7	nummod	_	_
+7	сантиметра	сантиметър	NOUN	Ncmt	Gender=Masc|Number=Count	4	obl	_	SpaceAfter=No
+8	.	.	PUNCT	punct	_	4	punct	_	_
+
+# sent_id = 3
+# text = Листата са силно стеснени, прикрепени са към стъблото без дръжки и са покрити с бели копринени власинки.
+1	Листата	листа	NOUN	Ncnpd	Definite=Def|Gender=Neut|Number=Plur	4	nsubj:pass	_	_
+2	са	съм	AUX	Vxitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	4	aux:pass	_	_
+3	силно	силно	ADV	Dm	Degree=Pos	4	advmod	_	_
+4	стеснени	стесня-(се)	ADJ	Vpptcv--p-i	Aspect=Perf|Definite=Ind|Degree=Pos|Number=Plur|VerbForm=Part|Voice=Pass	0	root	_	SpaceAfter=No
+5	,	,	PUNCT	punct	_	6	punct	_	_
+6	прикрепени	прикрепя	VERB	Vpptcv--p-i	Aspect=Perf|Definite=Ind|Number=Plur|VerbForm=Part|Voice=Pass	4	conj	_	_
+7	са	съм	AUX	Vxitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	6	aux:pass	_	_
+8	към	към	ADP	R	_	9	case	_	_
+9	стъблото	стъбло	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	6	iobj	_	_
+10	без	без	ADP	R	_	11	case	_	_
+11	дръжки	дръжка	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	9	nmod	_	_
+12	и	и	CCONJ	Cp	_	14	cc	_	_
+13	са	съм	AUX	Vxitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	14	aux:pass	_	_
+14	покрити	покрия-(се)	VERB	Vpptcv--p-i	Aspect=Perf|Definite=Ind|Number=Plur|VerbForm=Part|Voice=Pass	4	conj	_	_
+15	с	с	ADP	R	_	18	case	_	_
+16	бели	бял	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	18	amod	_	_
+17	копринени	копринен	ADJ	Vpptcv--p-i	Aspect=Perf|Definite=Ind|Degree=Pos|Number=Plur|VerbForm=Part|Voice=Pass	18	amod	_	_
+18	власинки	власинка	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	14	iobj	_	SpaceAfter=No
+19	.	.	PUNCT	punct	_	4	punct	_	_
+
+# sent_id = 4
+# text = Долните листа са по-големи, а нагоре постепенно намаляват.
+1	Долните	долен	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	2	amod	_	_
+2	листа	листа	NOUN	Ncnpi	Definite=Ind|Gender=Neut|Number=Plur	4	nsubj	_	_
+3	са	съм	AUX	Vxitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	4	cop	_	_
+4	по-големи	голям	ADJ	A-pi	Definite=Ind|Degree=Cmp|Number=Plur	0	root	_	SpaceAfter=No
+5	,	,	PUNCT	punct	_	6	punct	_	_
+6	а	а	CCONJ	Cp	_	9	cc	_	_
+7	нагоре	нагоре	ADV	Dl	Degree=Pos	9	advmod	_	_
+8	постепенно	постепенно	ADV	Dm	Degree=Pos	9	advmod	_	_
+9	намаляват	намалявам	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	4	conj	_	SpaceAfter=No
+10	.	.	PUNCT	punct	_	4	punct	_	_
+
+# sent_id = 5
+# text = Еделвайсът цъфти от юни до август.
+1	Еделвайсът	еделвайс	NOUN	Ncmsf	Definite=Def|Gender=Masc|Number=Sing	2	nsubj	_	_
+2	цъфти	цъфтя-(се)	VERB	Vpiif-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+3	от	от	ADP	R	_	4	case	_	_
+4	юни	юни	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	2	obl	_	_
+5	до	до	ADP	R	_	6	case	_	_
+6	август	август	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	4	nmod	_	SpaceAfter=No
+7	.	.	PUNCT	punct	_	2	punct	_	_
+
+# sent_id = 6
+# text = Цветовете му имат звездовидна форма.
+1	Цветовете	цвет	NOUN	Ncmpd	Definite=Def|Gender=Masc|Number=Plur	3	nsubj	_	_
+2	му	мой	PRON	Psot--3--m	Person=3|Poss=Yes|PronType=Prs	1	det	_	_
+3	имат	имам	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+4	звездовидна	звездовиден	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	5	amod	_	_
+5	форма	форма	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	3	obj	_	SpaceAfter=No
+6	.	.	PUNCT	punct	_	3	punct	_	SpacesAfter=\n
+
+# sent_id = 7
+# text = Състоят се от 10-12 листенца, разположени в кръ г.
+1	Състоят	състоя-се	VERB	Vpiif-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+2	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	1	expl	_	_
+3	от	от	ADP	R	_	5	case	_	_
+4	10-12	10-12	NUM	Mc-pi	Definite=Ind|Number=Plur|NumType=Card	5	nummod	_	_
+5	листенца	листенц	NOUN	Ncmt	Gender=Masc|Number=Count	1	iobj	_	SpaceAfter=No
+6	,	,	PUNCT	punct	_	7	punct	_	_
+7	разположени	разположа-(се)	ADJ	Vpptcv--p-i	Aspect=Perf|Definite=Ind|Degree=Pos|Number=Plur|VerbForm=Part|Voice=Pass	5	amod	_	_
+8	в	в	ADP	R	_	9	case	_	_
+9	кръ	кръ	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	7	obl	_	_
+10	г.	година	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	9	nmod	_	_
+
+# sent_id = 8
+# text = Ако се разгледат под микроскоп или под лупа, ще се забележи, че са покрити със сребристи власинки, които са така усукани и сплетени, че маскират зеления цвят на листата.
+1	Ако	ако	SCONJ	Cs	_	3	mark	_	_
+2	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	3	expl	_	_
+3	разгледат	разгледам	VERB	Vpptf-r3p	Aspect=Perf|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	12	advcl	_	_
+4	под	под	ADP	R	_	5	case	_	_
+5	микроскоп	микроскоп	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	3	obl	_	_
+6	или	или	CCONJ	Cp	_	8	cc	_	_
+7	под	под	ADP	R	_	8	case	_	_
+8	лупа	лупа	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	5	conj	_	SpaceAfter=No
+9	,	,	PUNCT	punct	_	3	punct	_	_
+10	ще	ще	AUX	Tx	_	12	aux	_	_
+11	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	12	expl	_	_
+12	забележи	забележа-(се)	VERB	Vpptf-r3s	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	SpaceAfter=No
+13	,	,	PUNCT	punct	_	16	punct	_	_
+14	че	че	SCONJ	Cs	_	16	mark	_	_
+15	са	съм	AUX	Vxitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	16	aux:pass	_	_
+16	покрити	покрия-(се)	VERB	Vpptcv--p-i	Aspect=Perf|Definite=Ind|Number=Plur|VerbForm=Part|Voice=Pass	12	csubj:pass	_	_
+17	със	със	ADP	R	_	19	case	_	_
+18	сребристи	сребрист	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	19	amod	_	_
+19	власинки	власинка	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	16	iobj	_	SpaceAfter=No
+20	,	,	PUNCT	punct	_	24	punct	_	_
+21	които	който	PRON	Pre-op	Case=Nom|Number=Plur|PronType=Rel	24	nsubj:pass	_	_
+22	са	съм	AUX	Vxitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	24	aux:pass	_	_
+23	така	така	ADV	Pdm	PronType=Dem	24	advmod	_	_
+24	усукани	усукам-(се)	ADJ	Vpptcv--p-i	Aspect=Perf|Definite=Ind|Degree=Pos|Number=Plur|VerbForm=Part|Voice=Pass	19	acl:relcl	_	_
+25	и	и	CCONJ	Cp	_	26	cc	_	_
+26	сплетени	сплета-(се)	ADJ	Vpptcv--p-i	Aspect=Perf|Definite=Ind|Degree=Pos|Number=Plur|VerbForm=Part|Voice=Pass	24	conj	_	SpaceAfter=No
+27	,	,	PUNCT	punct	_	29	punct	_	_
+28	че	че	SCONJ	Cs	_	29	mark	_	_
+29	маскират	маскирам	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	24	advcl	_	_
+30	зеления	зелен	ADJ	Amsh	Definite=Def|Degree=Pos|Gender=Masc|Number=Sing	31	amod	_	_
+31	цвят	цвят	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	29	obj	_	_
+32	на	на	ADP	R	_	33	case	_	_
+33	листата	листа	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	31	nmod	_	SpaceAfter=No
+34	.	.	PUNCT	punct	_	12	punct	_	_
+
+# sent_id = 9
+# text = Тези власинки са мъртви клетки с въздушни клетъчни празнини.
+1	Тези	този	DET	Pde-op	Number=Plur|PronType=Dem	2	det	_	_
+2	власинки	власинка	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	5	nsubj	_	_
+3	са	съм	AUX	Vxitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	5	cop	_	_
+4	мъртви	мъртъв	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	5	amod	_	_
+5	клетки	клетка	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	0	root	_	_
+6	с	с	ADP	R	_	9	case	_	_
+7	въздушни	въздушен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	9	amod	_	_
+8	клетъчни	клетъчен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	9	amod	_	_
+9	празнини	празнина	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	5	nmod	_	SpaceAfter=No
+10	.	.	PUNCT	punct	_	5	punct	_	_
+
+# sent_id = 10
+# text = Когато светлината се отразява от тях, те изглеждат сребристобели.
+1	Когато	когато	ADV	Prt	PronType=Rel	4	advmod	_	_
+2	светлината	светлина	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	4	nsubj	_	_
+3	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	4	expl	_	_
+4	отразява	отразявам-(се)	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	9	advcl	_	_
+5	от	от	ADP	R	_	6	case	_	_
+6	тях	аз	PRON	Ppelap3	Case=Acc|Number=Plur|Person=3|PronType=Prs	4	iobj	_	SpaceAfter=No
+7	,	,	PUNCT	punct	_	4	punct	_	_
+8	те	аз	PRON	Ppe-op3	Case=Nom|Number=Plur|Person=3|PronType=Prs	9	nsubj	_	_
+9	изглеждат	изглеждам	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+10	сребристобели	сребристобел	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	9	obj	_	SpaceAfter=No
+11	.	.	PUNCT	punct	_	9	punct	_	_
+
+# sent_id = 11
+# text = Задържат въздух, наситен с водни пари, и така намаляват изпарението от листата.
+1	Задържат	задържа-(се)	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+2	въздух	въздух	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	1	obj	_	SpaceAfter=No
+3	,	,	PUNCT	punct	_	4	punct	_	_
+4	наситен	наситя-(се)	ADJ	Vpptcv--smi	Aspect=Perf|Definite=Ind|Gender=Masc|Number=Sing|VerbForm=Part|Voice=Pass	2	amod	_	_
+5	с	с	ADP	R	_	7	case	_	_
+6	водни	воден	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	7	amod	_	_
+7	пари	пара	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	4	obl	_	SpaceAfter=No
+8	,	,	PUNCT	punct	_	4	punct	_	_
+9	и	и	CCONJ	Cp	_	11	cc	_	_
+10	така	така	ADV	Pdm	PronType=Dem	11	advmod	_	_
+11	намаляват	намалявам	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	1	conj	_	_
+12	изпарението	изпарение	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	11	obj	_	_
+13	от	от	ADP	R	_	14	case	_	_
+14	листата	листа	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	12	nmod	_	SpaceAfter=No
+15	.	.	PUNCT	punct	_	1	punct	_	_
+
+# sent_id = 12
+# text = От друга страна, власинковата покривка намалява поглъщането на слънчевата топлина.
+1	От	от	ADP	R	_	3	case	_	_
+2	друга	друг	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	3	amod	_	_
+3	страна	страна	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	7	obl	_	SpaceAfter=No
+4	,	,	PUNCT	punct	_	3	punct	_	_
+5	власинковата	власинков	ADJ	Afsd	Definite=Def|Degree=Pos|Gender=Fem|Number=Sing	6	amod	_	_
+6	покривка	покривка	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	7	nsubj	_	_
+7	намалява	намалявам	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+8	поглъщането	поглъщане	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	7	obj	_	_
+9	на	на	ADP	R	_	11	case	_	_
+10	слънчевата	слънчев	ADJ	Afsd	Definite=Def|Degree=Pos|Gender=Fem|Number=Sing	11	amod	_	_
+11	топлина	топлина	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	8	nmod	_	SpaceAfter=No
+12	.	.	PUNCT	punct	_	7	punct	_	SpacesAfter=\n
+
+# sent_id = 13
+# text = Еделвайсът вирее в Европа и в Югозападна Азия.
+1	Еделвайсът	еделвайс	NOUN	Ncmsf	Definite=Def|Gender=Masc|Number=Sing	2	nsubj	_	_
+2	вирее	вирея	VERB	Vpiif-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+3	в	в	ADP	R	_	4	case	_	_
+4	Европа	европа	PROPN	Npfsi	Definite=Ind|Gender=Fem|Number=Sing	2	iobj	_	_
+5	и	и	CCONJ	Cp	_	8	cc	_	_
+6	в	в	ADP	R	_	8	case	_	_
+7	Югозападна	югозападен	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	8	amod	_	_
+8	Азия	азия	PROPN	Npfsi	Definite=Ind|Gender=Fem|Number=Sing	4	conj	_	SpaceAfter=No
+9	.	.	PUNCT	punct	_	2	punct	_	_
+
+# sent_id = 14
+# text = П о света има повече от двадесет вида еделвайс, като в Европа се срещат само два.
+1	П	п	ADP	R	_	3	case	_	_
+2	о	о	ADP	R	_	3	case	_	_
+3	света	свят	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	4	obl	_	_
+4	има	има	VERB	Vnitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+5	повече	повече	ADV	Md-pi	Definite=Ind|Degree=Pos|Number=Plur|NumType=Card	4	obj	_	_
+6	от	от	ADP	R	_	8	case	_	_
+7	двадесет	двадесет	NUM	Mc-pi	Definite=Ind|Number=Plur|NumType=Card	8	nummod	_	_
+8	вида	вид	NOUN	Ncmt	Gender=Masc|Number=Count	5	obl	_	_
+9	еделвайс	еделвайс	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	8	nmod	_	SpaceAfter=No
+10	,	,	PUNCT	punct	_	15	punct	_	_
+11	като	като	SCONJ	Cs	_	15	mark	_	_
+12	в	в	ADP	R	_	13	case	_	_
+13	Европа	европа	PROPN	Npfsi	Definite=Ind|Gender=Fem|Number=Sing	15	obl	_	_
+14	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	15	expl	_	_
+15	срещат	срещам-(се)	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	4	advcl	_	_
+16	само	само	ADV	Dd	Degree=Pos	17	advmod	_	_
+17	два	два	NUM	Mcmpi	Definite=Ind|Gender=Masc|Number=Plur|NumType=Card	15	nsubj	_	SpaceAfter=No
+18	.	.	PUNCT	punct	_	4	punct	_	_
+
+# sent_id = 15
+# text = В България еделвайсът е разпространен във варовиковите части на Пирин, в Стара планина и в Рила.
+1	В	в	ADP	R	_	2	case	_	_
+2	България	българия	PROPN	Npfsi	Definite=Ind|Gender=Fem|Number=Sing	5	obl	_	_
+3	еделвайсът	еделвайс	NOUN	Ncmsf	Definite=Def|Gender=Masc|Number=Sing	5	nsubj:pass	_	_
+4	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	5	aux:pass	_	_
+5	разпространен	разпространя-(се)	VERB	Vpptcv--smi	Aspect=Perf|Definite=Ind|Gender=Masc|Number=Sing|VerbForm=Part|Voice=Pass	0	root	_	_
+6	във	във	ADP	R	_	8	case	_	_
+7	варовиковите	варовиков	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	8	amod	_	_
+8	части	част	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	5	iobj	_	_
+9	на	на	ADP	R	_	10	case	_	_
+10	Пирин	пирин	PROPN	Npmsi	Definite=Ind|Gender=Masc|Number=Sing	8	nmod	_	SpaceAfter=No
+11	,	,	PUNCT	punct	_	13	punct	_	_
+12	в	в	ADP	R	_	13	case	_	_
+13	Стара	стар	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	8	amod	_	_
+14	планина	планина	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	13	flat	_	_
+15	и	и	CCONJ	Cp	_	17	cc	_	_
+16	в	в	ADP	R	_	17	case	_	_
+17	Рила	рила	PROPN	Npfsi	Definite=Ind|Gender=Fem|Number=Sing	8	conj	_	SpaceAfter=No
+18	.	.	PUNCT	punct	_	5	punct	_	_
+
+# sent_id = 16
+# text = Има опасност еделвайсът да изчезне от нашите планини, поради което късането му е забранено със закон и растението е включено в „Червената книга на България“. B Стара планина специално за опазването му е създаден резерватът „Козя стена“.
+1	Има	имам	VERB	Vnitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+2	опасност	опасност	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	1	obj	_	_
+3	еделвайсът	еделвайс	NOUN	Ncmsf	Definite=Def|Gender=Masc|Number=Sing	5	nsubj	_	_
+4	да	да	AUX	Tx	_	5	aux	_	_
+5	изчезне	изчезна	VERB	Vppif-r3s	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	2	acl	_	_
+6	от	от	ADP	R	_	8	case	_	_
+7	нашите	наш	DET	Pszl-p1-d	Definite=Def|Number=Plur|Person=1|Poss=Yes|PronType=Prs	8	det	_	_
+8	планини	планина	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	5	iobj	_	SpaceAfter=No
+9	,	,	PUNCT	punct	_	15	punct	_	_
+10	поради	поради	ADP	R	_	11	case	_	_
+11	което	който	PRON	Pre-os-n	Case=Nom|Gender=Neut|Number=Sing|PronType=Rel	15	obl	_	_
+12	късането	късане	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	15	nsubj:pass	_	_
+13	му	мой	PRON	Psot--3--m	Person=3|Poss=Yes|PronType=Prs	12	det	_	_
+14	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	15	aux:pass	_	_
+15	забранено	забраня	VERB	Vpptcv--sni	Aspect=Perf|Definite=Ind|Gender=Neut|Number=Sing|VerbForm=Part|Voice=Pass	1	advcl	_	_
+16	със	със	ADP	R	_	17	case	_	_
+17	закон	закон	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	15	obl	_	_
+18	и	и	CCONJ	Cp	_	21	cc	_	_
+19	растението	растение	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	21	nsubj:pass	_	_
+20	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	21	aux:pass	_	_
+21	включено	включа-(се)	VERB	Vpptcv--sni	Aspect=Perf|Definite=Ind|Gender=Neut|Number=Sing|VerbForm=Part|Voice=Pass	15	conj	_	_
+22	в	в	ADP	R	_	25	case	_	_
+23	„	„	PUNCT	punct	_	25	punct	_	SpaceAfter=No
+24	Червената	червен	ADJ	Afsd	Definite=Def|Degree=Pos|Gender=Fem|Number=Sing	25	amod	_	_
+25	книга	книга	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	21	iobj	_	_
+26	на	на	ADP	R	_	27	case	_	_
+27	България“.	българия“.	PROPN	Npfsi	Definite=Ind|Gender=Fem|Number=Sing	25	nmod	_	_
+28	B	b	ADP	R	_	29	case	_	_
+29	Стара	стар	PROPN	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	25	nmod	_	_
+30	планина	планина	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	29	flat	_	_
+31	специално	специално	ADV	Dm	Degree=Pos	36	advmod	_	_
+32	за	за	ADP	R	_	33	case	_	_
+33	опазването	опазване	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	36	obl	_	_
+34	му	мой	PRON	Psot--3--m	Person=3|Poss=Yes|PronType=Prs	33	det	_	_
+35	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	36	aux:pass	_	_
+36	създаден	създам	VERB	Vpptcv--smi	Aspect=Perf|Definite=Ind|Gender=Masc|Number=Sing|VerbForm=Part|Voice=Pass	1	conj	_	_
+37	резерватът	резерват	NOUN	Ncmsf	Definite=Def|Gender=Masc|Number=Sing	36	nsubj:pass	_	_
+38	„	„	PUNCT	punct	_	39	punct	_	SpaceAfter=No
+39	Козя	козя	PROPN	Npfsi	Definite=Ind|Gender=Fem|Number=Sing	37	nmod	_	_
+40	стена“	стена“	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	39	flat	_	SpaceAfter=No
+41	.	.	PUNCT	punct	_	1	punct	_	SpacesAfter=\n
+
+# sent_id = 17
+# text = Изображението на растението е емблема на Българския туристически съюз.
+1	Изображението	изображение	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	5	nsubj	_	_
+2	на	на	ADP	R	_	3	case	_	_
+3	растението	растение	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	1	nmod	_	_
+4	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	5	cop	_	_
+5	емблема	емблема	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	0	root	_	_
+6	на	на	ADP	R	_	9	case	_	_
+7	Българския	български	ADJ	Amsh	Definite=Def|Degree=Pos|Gender=Masc|Number=Sing	9	amod	_	_
+8	туристически	туристически	ADJ	Amsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	9	amod	_	_
+9	съюз	съюз	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	5	nmod	_	SpaceAfter=No
+10	.	.	PUNCT	punct	_	5	punct	_	SpacesAfter=\n
+
+# sent_id = 18
+# text = Еделвайсът се използва за у краса, тъй като запазва красотата си дълго време, след като се изсуши.
+1	Еделвайсът	еделвайс	NOUN	Ncmsf	Definite=Def|Gender=Masc|Number=Sing	3	nsubj:pass	_	_
+2	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	3	expl	_	_
+3	използва	използвам	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+4	за	за	ADP	R	_	6	case	_	_
+5	у	у	ADP	R	_	6	case	_	_
+6	краса	крас	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	3	obl	_	SpaceAfter=No
+7	,	,	PUNCT	punct	_	10	punct	_	_
+8	тъй	така	ADV	Pdm	ExtPos=SCONJ|PronType=Dem	10	mark	_	_
+9	като	като	SCONJ	Cs	_	8	fixed	_	_
+10	запазва	запазвам-(се)	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	3	advcl	_	_
+11	красотата	красота	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	10	obj	_	_
+12	си	свой	PRON	Psxto	Case=Nom|Poss=Yes|PronType=Prs|Reflex=Yes	11	det	_	_
+13	дълго	дълъг	ADJ	Ansi	Definite=Ind|Degree=Pos|Gender=Neut|Number=Sing	14	amod	_	_
+14	време	време	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	10	obl	_	SpaceAfter=No
+15	,	,	PUNCT	punct	_	19	punct	_	_
+16	след	след	ADP	R	ExtPos=SCONJ	19	mark	_	_
+17	като	като	ADP	R	_	16	fixed	_	_
+18	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	19	expl	_	_
+19	изсуши	изсуша-(се)	VERB	Vpptf-r3s	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	10	advcl	_	SpaceAfter=No
+20	.	.	PUNCT	punct	_	3	punct	_	_
+
+# sent_id = 19
+# text = Пчелите обичат това растение заради медоносните му цветове, макар че го намират рядко.
+1	Пчелите	пчела	NOUN	Ncfpd	Definite=Def|Gender=Fem|Number=Plur	2	nsubj	_	_
+2	обичат	обичам	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+3	това	този	DET	Pde-os-n	Case=Nom|Gender=Neut|Number=Sing|PronType=Dem	4	det	_	_
+4	растение	растение	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	2	obj	_	_
+5	заради	заради	ADP	R	_	8	case	_	_
+6	медоносните	медоносен	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	8	amod	_	_
+7	му	мой	PRON	Psot--3--m	Person=3|Poss=Yes|PronType=Prs	6	det	_	_
+8	цветове	цвят	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	2	obl	_	SpaceAfter=No
+9	,	,	PUNCT	punct	_	13	punct	_	_
+10	макар	макар	ADP	R	_	13	case	_	_
+11	че	че	SCONJ	Cs	_	13	mark	_	_
+12	го	аз	PRON	Ppetas3m	Case=Acc|Gender=Masc|Number=Sing|Person=3|PronType=Prs	13	obj	_	_
+13	намират	намирам-(се)	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	2	advcl	_	_
+14	рядко	рядко	ADV	Dm	Degree=Pos	13	advmod	_	SpaceAfter=No
+15	.	.	PUNCT	punct	_	2	punct	_	_
+
+# sent_id = 20
+# text = Цветовете на еделвайса се използват в медицината за приготвяне на лекарства, използвани при лечени ето на болести на белите дробове, на сърцето и др.
+1	Цветовете	цвет	NOUN	Ncmpd	Definite=Def|Gender=Masc|Number=Plur	5	nsubj:pass	_	_
+2	на	на	ADP	R	_	3	case	_	_
+3	еделвайса	еделвайса	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	1	nmod	_	_
+4	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	5	expl	_	_
+5	използват	използвам	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+6	в	в	ADP	R	_	7	case	_	_
+7	медицината	медицина	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	5	iobj	_	_
+8	за	за	ADP	R	_	9	case	_	_
+9	приготвяне	приготвяне	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	5	obl	_	_
+10	на	на	ADP	R	_	11	case	_	_
+11	лекарства	лекарство	NOUN	Ncnpi	Definite=Ind|Gender=Neut|Number=Plur	9	nmod	_	SpaceAfter=No
+12	,	,	PUNCT	punct	_	13	punct	_	_
+13	използвани	използвам	ADJ	Vpitcv--p-i	Aspect=Imp|Definite=Ind|Number=Plur|VerbForm=Part|Voice=Pass	11	amod	_	_
+14	при	при	ADP	R	_	16	case	_	_
+15	лечени	лека	ADJ	Vpptcv--p-i	Aspect=Perf|Definite=Ind|Degree=Pos|Number=Plur|VerbForm=Part|Voice=Pass	16	amod	_	_
+16	ето	ето	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	13	obl	_	_
+17	на	на	ADP	R	_	18	case	_	_
+18	болести	болест	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	16	nmod	_	_
+19	на	на	ADP	R	_	21	case	_	_
+20	белите	бял	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	21	amod	_	_
+21	дробове	дроб	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	18	nmod	_	SpaceAfter=No
+22	,	,	PUNCT	punct	_	24	punct	_	_
+23	на	на	ADP	R	_	24	case	_	_
+24	сърцето	сърце	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	21	conj	_	_
+25	и	и	CCONJ	Cp	_	26	cc	_	_
+26	др.	друг	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	21	conj	_	SpaceAfter=No
+

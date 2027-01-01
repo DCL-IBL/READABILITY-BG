@@ -1,0 +1,480 @@
+# newdoc id = 12klas_d30
+# grade = 12
+# level = 10
+# type = informational
+# source_set = supplementary
+# generator = UDPipe 2, https://lindat.mff.cuni.cz/services/udpipe
+# udpipe_model = bulgarian-btb-ud-2.17-251125
+# udpipe_model_licence = CC BY-NC-SA
+# newdoc
+# newpar
+# sent_id = 1
+# text = – Откъде идва йогата?
+1	–	–	CCONJ	Cc	_	3	cc	_	_
+2	Откъде	къде	ADV	Pil	PronType=Int	3	obj	_	_
+3	идва	идвам	VERB	Vpiif-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+4	йогата	йога	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	3	nsubj	_	SpaceAfter=No
+5	?	?	PUNCT	punct	_	3	punct	_	SpacesAfter=\n
+
+# sent_id = 2
+# text = – Следите ù са обвити в загадки от мъглите на времето.
+1	–	–	CCONJ	Cc	_	5	cc	_	_
+2	Следите	следа	NOUN	Ncfpd	Definite=Def|Gender=Fem|Number=Plur	5	nsubj:pass	_	_
+3	ù	ù	PRON	Mc-pi	Person=3|Poss=Yes|PronType=Prs	2	det	_	_
+4	са	съм	AUX	Vxitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	5	aux:pass	_	_
+5	обвити	обвия	VERB	Vpptcv--p-i	Aspect=Perf|Definite=Ind|Number=Plur|VerbForm=Part|Voice=Pass	0	root	_	_
+6	в	в	ADP	R	_	7	case	_	_
+7	загадки	загадка	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	5	iobj	_	_
+8	от	от	ADP	R	_	9	case	_	_
+9	мъглите	мъгъл	NOUN	Ncfpd	Definite=Def|Gender=Fem|Number=Plur	7	nmod	_	_
+10	на	на	ADP	R	_	11	case	_	_
+11	времето	време	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	9	nmod	_	SpaceAfter=No
+12	.	.	PUNCT	punct	_	5	punct	_	_
+
+# sent_id = 3
+# text = Не мога да кажа откъде идва, но йогата е вселенска, универсална.
+1	Не	не	PART	Tn	Polarity=Neg	2	advmod	_	_
+2	мога	мога	VERB	Vpiif-r1s	Aspect=Imp|Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+3	да	да	AUX	Tx	_	4	aux	_	_
+4	кажа	кажа	VERB	Vpptf-r1s	Aspect=Perf|Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin|Voice=Act	2	xcomp	_	_
+5	откъде	къде	ADV	Pil	PronType=Int	6	obj	_	_
+6	идва	идвам	VERB	Vpiif-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	4	ccomp	_	SpaceAfter=No
+7	,	,	PUNCT	punct	_	8	punct	_	_
+8	но	но	CCONJ	Cc	_	11	cc	_	_
+9	йогата	йога	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	11	nsubj	_	_
+10	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	11	cop	_	_
+11	вселенска	вселенски	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	2	conj	_	SpaceAfter=No
+12	,	,	PUNCT	punct	_	13	punct	_	_
+13	универсална	универсален	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	11	conj	_	SpaceAfter=No
+14	.	.	PUNCT	punct	_	2	punct	_	_
+
+# sent_id = 4
+# text = В Сан Аугустин в Южна Америка открихме статуи, които са на повече от 3000 години, които представят пози от йогата.
+1	В	в	ADP	R	_	2	case	_	_
+2	Сан	сан	PROPN	Npmsi	Definite=Ind|Gender=Masc|Number=Sing	7	obl	_	_
+3	Аугустин	аугустин	PROPN	Npmsi	Definite=Ind|Gender=Masc|Number=Sing	2	flat	_	_
+4	в	в	ADP	R	_	6	case	_	_
+5	Южна	южен	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	6	amod	_	_
+6	Америка	америка	PROPN	Npfsi	Definite=Ind|Gender=Fem|Number=Sing	2	nmod	_	_
+7	открихме	откря-(се)	VERB	Vpptf-o1p	Aspect=Perf|Mood=Ind|Number=Plur|Person=1|Tense=Past|VerbForm=Fin|Voice=Act	0	root	_	_
+8	статуи	статуа	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	7	obj	_	SpaceAfter=No
+9	,	,	PUNCT	punct	_	13	punct	_	_
+10	които	който	PRON	Pre-op	Case=Nom|Number=Plur|PronType=Rel	13	nsubj	_	_
+11	са	съм	AUX	Vxitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	13	cop	_	_
+12	на	на	ADP	R	_	13	case	_	_
+13	повече	повече	ADV	Md-pi	Definite=Ind|Degree=Pos|Number=Plur|NumType=Card	8	acl:relcl	_	_
+14	от	от	ADP	R	_	16	case	_	_
+15	3000	3000	NUM	Mc-pi	Definite=Ind|Number=Plur|NumType=Card	16	nummod	_	_
+16	години	година	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	13	obl	_	SpaceAfter=No
+17	,	,	PUNCT	punct	_	19	punct	_	_
+18	които	който	PRON	Pre-op	Case=Nom|Number=Plur|PronType=Rel	19	nsubj	_	_
+19	представят	представя-(се)	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	8	acl:relcl	_	_
+20	пози	поза	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	19	obj	_	_
+21	от	от	ADP	R	_	22	case	_	_
+22	йогата	йога	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	20	nmod	_	SpaceAfter=No
+23	.	.	PUNCT	punct	_	7	punct	_	_
+
+# sent_id = 5
+# text = Със сигурност йогата е съществувала там като част от културата.
+1	Със	със	ADP	R	_	2	case	_	_
+2	сигурност	сигурност	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	5	obl	_	_
+3	йогата	йога	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	5	nsubj	_	_
+4	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	5	aux	_	_
+5	съществувала	съществувам	VERB	Vpiicao-sfi	Aspect=Imp|Definite=Ind|Gender=Fem|Number=Sing|Tense=Past|VerbForm=Part|Voice=Act	0	root	_	_
+6	там	там	ADV	Pdl	PronType=Dem	5	advmod	_	_
+7	като	като	ADP	R	_	8	case	_	_
+8	част	част	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	5	obl	_	_
+9	от	от	ADP	R	_	10	case	_	_
+10	културата	култура	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	8	nmod	_	SpaceAfter=No
+11	.	.	PUNCT	punct	_	5	punct	_	SpacesAfter=\n
+
+# sent_id = 6
+# text = – Чувал съм изказвания, че йогата е мистична дисциплина, което я прави достъпна само за избрани.
+1	–	–	CCONJ	Te	_	2	cc	_	_
+2	Чувал	чувам-(се)	VERB	Vpitcao-smi	Aspect=Imp|Definite=Ind|Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part|Voice=Act	0	root	_	_
+3	съм	съм	AUX	Vxitf-r1s	Aspect=Imp|Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin|Voice=Act	2	aux	_	_
+4	изказвания	изказване	NOUN	Ncnpi	Definite=Ind|Gender=Neut|Number=Plur	2	obj	_	SpaceAfter=No
+5	,	,	PUNCT	punct	_	10	punct	_	_
+6	че	че	SCONJ	Cs	_	10	mark	_	_
+7	йогата	йога	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	10	nsubj	_	_
+8	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	10	cop	_	_
+9	мистична	мистичен	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	10	amod	_	_
+10	дисциплина	дисциплина	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	4	acl	_	SpaceAfter=No
+11	,	,	PUNCT	punct	_	14	punct	_	_
+12	което	който	PRON	Pre-os-n	Case=Nom|Gender=Neut|Number=Sing|PronType=Rel	14	nsubj	_	_
+13	я	аз	PRON	Ppetas3f	Case=Acc|Gender=Fem|Number=Sing|Person=3|PronType=Prs	14	obj	_	_
+14	прави	правя-(се)	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	10	acl:relcl	_	_
+15	достъпна	достъпен	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	14	obj	_	_
+16	само	само	ADV	Dd	Degree=Pos	18	advmod	_	_
+17	за	за	ADP	R	_	18	case	_	_
+18	избрани	избера	ADJ	Vpptcv--p-i	Aspect=Perf|Definite=Ind|Degree=Pos|Number=Plur|VerbForm=Part|Voice=Pass	15	obl	_	SpaceAfter=No
+19	.	.	PUNCT	punct	_	2	punct	_	SpacesAfter=\n
+
+# sent_id = 7
+# text = – Това са старомодни разбирания.
+1	–	–	CCONJ	Cc	_	5	cc	_	_
+2	Това	този	PRON	Pde-os-n	Case=Nom|Gender=Neut|Number=Sing|PronType=Dem	5	nsubj	_	_
+3	са	съм	AUX	Vxitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	5	cop	_	_
+4	старомодни	старомоден	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	5	amod	_	_
+5	разбирания	разбиране	NOUN	Ncnpi	Definite=Ind|Gender=Neut|Number=Plur	0	root	_	SpaceAfter=No
+6	.	.	PUNCT	punct	_	5	punct	_	_
+
+# sent_id = 8
+# text = В наши дни йогата се пренася от пещерите в научните лаборатории.
+1	В	в	ADP	R	_	3	case	_	_
+2	наши	наш	DET	Pszl-p1-i	Definite=Ind|Number=Plur|Person=1|Poss=Yes|PronType=Prs	3	det	_	_
+3	дни	ден	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	6	obl	_	_
+4	йогата	йога	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	6	nsubj:pass	_	_
+5	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	6	expl	_	_
+6	пренася	пренасям-(се)	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+7	от	от	ADP	R	_	8	case	_	_
+8	пещерите	пещер	NOUN	Ncmpd	Definite=Def|Gender=Masc|Number=Plur	6	iobj	_	_
+9	в	в	ADP	R	_	11	case	_	_
+10	научните	научен	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	11	amod	_	_
+11	лаборатории	лаборатория	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	8	nmod	_	SpaceAfter=No
+12	.	.	PUNCT	punct	_	6	punct	_	_
+
+# sent_id = 9
+# text = Йогата е за всички; тя подобрява качеството ни на живот независимо от възрастта и от социалното положение.
+1	Йогата	йога	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	4	nsubj	_	_
+2	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	4	cop	_	_
+3	за	за	ADP	R	_	4	case	_	_
+4	всички	всеки	PRON	Pce-op	Case=Nom|Number=Plur|PronType=Tot	0	root	_	SpaceAfter=No
+5	;	;	PUNCT	punct	_	7	punct	_	_
+6	тя	аз	PRON	Ppe-os3f	Case=Nom|Gender=Fem|Number=Sing|Person=3|PronType=Prs	7	nsubj	_	_
+7	подобрява	подобрявам	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	4	conj	_	_
+8	качеството	качество	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	7	obj	_	_
+9	ни	наш	PRON	Pszt--1	Person=1|Poss=Yes|PronType=Prs	8	det	_	_
+10	на	на	ADP	R	_	11	case	_	_
+11	живот	живот	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	8	nmod	_	_
+12	независимо	независимо	ADV	Dm	Degree=Pos	7	advmod	_	_
+13	от	от	ADP	R	_	14	case	_	_
+14	възрастта	възраст	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	12	obl	_	_
+15	и	и	CCONJ	Cp	_	18	cc	_	_
+16	от	от	ADP	R	_	18	case	_	_
+17	социалното	социален	ADJ	Ansd	Definite=Def|Degree=Pos|Gender=Neut|Number=Sing	18	amod	_	_
+18	положение	положение	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	14	conj	_	SpaceAfter=No
+19	.	.	PUNCT	punct	_	4	punct	_	_
+
+# sent_id = 10
+# text = Самата аз идвам от Австралия – едно много материалистично общество.
+1	Самата	сам	ADJ	Afsd	Definite=Def|Degree=Pos|Gender=Fem|Number=Sing	2	amod	_	_
+2	аз	аз	PRON	Ppe-os1	Case=Nom|Number=Sing|Person=1|PronType=Prs	3	nsubj	_	_
+3	идвам	идвам	VERB	Vpiif-r1s	Aspect=Imp|Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+4	от	от	ADP	R	_	5	case	_	_
+5	Австралия	австралия	PROPN	Npfsi	Definite=Ind|Gender=Fem|Number=Sing	3	iobj	_	_
+6	–	–	ADV	Dm	_	10	advmod	_	_
+7	едно	един	DET	Pfe-os-ni	Case=Nom|Definite=Ind|Gender=Neut|Number=Sing|PronType=Ind	10	det	_	_
+8	много	много	ADV	Md-pi	Definite=Ind|Degree=Pos|Number=Plur|NumType=Card	9	advmod	_	_
+9	материалистично	материалистичен	ADJ	Ansi	Definite=Ind|Degree=Pos|Gender=Neut|Number=Sing	10	amod	_	_
+10	общество	общество	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	3	obj	_	SpaceAfter=No
+11	.	.	PUNCT	punct	_	3	punct	_	_
+
+# sent_id = 11
+# text = Но то не ми беше достатъчно.
+1	Но	но	CCONJ	Cc	_	6	cc	_	_
+2	то	аз	PRON	Ppe-os3n	Case=Nom|Gender=Neut|Number=Sing|Person=3|PronType=Prs	6	nsubj	_	_
+3	не	не	PART	Tn	Polarity=Neg	6	advmod	_	_
+4	ми	аз	PRON	Ppetds1	Case=Dat|Number=Sing|Person=1|PronType=Prs	6	iobj	_	_
+5	беше	съм	AUX	Vxitf-t3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	6	cop	_	_
+6	достатъчно	достатъчен	ADJ	Ansi	Definite=Ind|Degree=Pos|Gender=Neut|Number=Sing	0	root	_	SpaceAfter=No
+7	.	.	PUNCT	punct	_	6	punct	_	_
+
+# sent_id = 12
+# text = Не бях доволна от стандартния житейски път – да сключиш брак, да спечелиш пари.
+1	Не	не	PART	Tn	Polarity=Neg	3	advmod	_	_
+2	бях	съм	AUX	Vxitf-t1s	Aspect=Imp|Mood=Ind|Number=Sing|Person=1|Tense=Past|VerbForm=Fin|Voice=Act	3	cop	_	_
+3	доволна	доволен	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	0	root	_	_
+4	от	от	ADP	R	_	7	case	_	_
+5	стандартния	стандартен	ADJ	Amsh	Definite=Def|Degree=Pos|Gender=Masc|Number=Sing	7	amod	_	_
+6	житейски	житейски	ADJ	Amsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	7	amod	_	_
+7	път	път	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	3	obl	_	_
+8	–	–	PRON	Npmsi	Definite=Ind|Gender=Masc|Number=Sing	10	nsubj	_	_
+9	да	да	AUX	Tx	_	10	aux	_	_
+10	сключиш	сключа	VERB	Vpptf-r2s	Aspect=Perf|Mood=Ind|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin|Voice=Act	3	advcl	_	_
+11	брак	брак	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	10	obj	_	SpaceAfter=No
+12	,	,	PUNCT	punct	_	14	punct	_	_
+13	да	да	AUX	Tx	_	14	aux	_	_
+14	спечелиш	спечеля	VERB	Vpptf-r2s	Aspect=Perf|Mood=Ind|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin|Voice=Act	10	conj	_	_
+15	пари	пара	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	14	obj	_	SpaceAfter=No
+16	.	.	PUNCT	punct	_	3	punct	_	_
+
+# sent_id = 13
+# text = Започнах да търся нещо, което да ме научи на повече.
+1	Започнах	започна	VERB	Vpptf-o1s	Aspect=Perf|Mood=Ind|Number=Sing|Person=1|Tense=Past|VerbForm=Fin|Voice=Act	0	root	_	_
+2	да	да	AUX	Tx	_	3	aux	_	_
+3	търся	търся	VERB	Vpitf-r1s	Aspect=Imp|Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin|Voice=Act	1	xcomp	_	_
+4	нещо	някой	DET	Pfe-os-ni	Case=Nom|Definite=Ind|Gender=Neut|Number=Sing|PronType=Ind	3	obj	_	SpaceAfter=No
+5	,	,	PUNCT	punct	_	9	punct	_	_
+6	което	който	PRON	Pre-os-n	Case=Nom|Gender=Neut|Number=Sing|PronType=Rel	9	nsubj	_	_
+7	да	да	AUX	Tx	_	9	aux	_	_
+8	ме	аз	PRON	Ppetas1	Case=Acc|Number=Sing|Person=1|PronType=Prs	9	obj	_	_
+9	научи	науча-(се)	VERB	Vpptf-r3s	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	4	acl:relcl	_	_
+10	на	на	ADP	R	_	11	case	_	_
+11	повече	повече	ADV	Md-pi	Definite=Ind|Degree=Pos|Number=Plur|NumType=Card	9	advmod	_	SpaceAfter=No
+12	.	.	PUNCT	punct	_	1	punct	_	_
+
+# sent_id = 14
+# text = Така станах последовател на йогата.
+1	Така	така	ADV	Pdm	PronType=Dem	2	advmod	_	_
+2	станах	стана	VERB	Vppif-o1s	Aspect=Perf|Mood=Ind|Number=Sing|Person=1|Tense=Past|VerbForm=Fin|Voice=Act	0	root	_	_
+3	последовател	последовател	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	2	obj	_	_
+4	на	на	ADP	R	_	5	case	_	_
+5	йогата	йога	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	3	nmod	_	SpaceAfter=No
+6	.	.	PUNCT	punct	_	2	punct	_	SpacesAfter=\n
+
+# sent_id = 15
+# text = – Какво всъщност е да си последовател на йогата?
+1	–	–	CCONJ	Cc	_	2	cc	_	_
+2	Какво	какъв	DET	Pia--s-n	Gender=Neut|Number=Sing|PronType=Int	0	root	_	_
+3	всъщност	всъщност	ADV	Dd	Degree=Pos	2	advmod	_	_
+4	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	2	cop	_	_
+5	да	да	AUX	Tx	_	7	aux	_	_
+6	си	съм	AUX	Vxitf-r2s	Aspect=Imp|Mood=Ind|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin|Voice=Act	7	cop	_	_
+7	последовател	последовател	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	2	csubj	_	_
+8	на	на	ADP	R	_	9	case	_	_
+9	йогата	йога	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	7	nmod	_	SpaceAfter=No
+10	?	?	PUNCT	punct	_	2	punct	_	SpacesAfter=\n
+
+# sent_id = 16
+# text = – Зависи от нивото.
+1	–	–	PROPN	Npmsi	_	2	nsubj	_	_
+2	Зависи	завися	VERB	Vpiif-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+3	от	от	ADP	R	_	4	case	_	_
+4	нивото	ниво	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	2	iobj	_	SpaceAfter=No
+5	.	.	PUNCT	punct	_	2	punct	_	_
+
+# sent_id = 17
+# text = Първото ниво е да практикувате това, което чувствате, че е добре за вас – упражнения за гърба, за храносмилателната система, за намаляване на стреса.
+1	Първото	пръв	ADJ	Monsd	Definite=Def|Degree=Pos|Gender=Neut|Number=Sing|NumType=Ord	2	amod	_	_
+2	ниво	ниво	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	3	nsubj	_	_
+3	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+4	да	да	AUX	Tx	_	5	aux	_	_
+5	практикувате	практикувам	VERB	Vpitf-r2p	Aspect=Imp|Mood=Ind|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin|Voice=Act	3	ccomp	_	_
+6	това	този	DET	Pde-os-n	Case=Nom|Gender=Neut|Number=Sing|PronType=Dem	5	obj	_	SpaceAfter=No
+7	,	,	PUNCT	punct	_	9	punct	_	_
+8	което	който	PRON	Pre-os-n	Case=Nom|Gender=Neut|Number=Sing|PronType=Rel	9	obj	_	_
+9	чувствате	чувствам-(се)	VERB	Vpitf-r2p	Aspect=Imp|Mood=Ind|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin|Voice=Act	6	acl:relcl	_	SpaceAfter=No
+10	,	,	PUNCT	punct	_	13	punct	_	_
+11	че	че	SCONJ	Cs	_	13	mark	_	_
+12	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	13	cop	_	_
+13	добре	добре	ADV	Dm	Degree=Pos	9	ccomp	_	_
+14	за	за	ADP	R	_	15	case	_	_
+15	вас	аз	PRON	Ppelap2	Case=Acc|Number=Plur|Person=2|PronType=Prs	13	obl	_	_
+16	–	–	ADP	R	_	17	cc	_	_
+17	упражнения	упражнение	NOUN	Ncnpi	Definite=Ind|Gender=Neut|Number=Plur	13	nsubj	_	_
+18	за	за	ADP	R	_	19	case	_	_
+19	гърба	гръб	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	17	nmod	_	SpaceAfter=No
+20	,	,	PUNCT	punct	_	23	punct	_	_
+21	за	за	ADP	R	_	23	case	_	_
+22	храносмилателната	храносмилателен	ADJ	Afsd	Definite=Def|Degree=Pos|Gender=Fem|Number=Sing	23	amod	_	_
+23	система	система	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	17	conj	_	SpaceAfter=No
+24	,	,	PUNCT	punct	_	26	punct	_	_
+25	за	за	ADP	R	_	26	case	_	_
+26	намаляване	намаляване	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	17	conj	_	_
+27	на	на	ADP	R	_	28	case	_	_
+28	стреса	стрес	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	26	nmod	_	SpaceAfter=No
+29	.	.	PUNCT	punct	_	3	punct	_	SpacesAfter=\n
+
+# sent_id = 18
+# text = Второто ниво означава да следвате традициите и древните техники, да практикувате не това, което искате, а това, което е добре за ума и за емоциите.
+1	Второто	втори	ADJ	Monsd	Definite=Def|Degree=Pos|Gender=Neut|Number=Sing|NumType=Ord	2	amod	_	_
+2	ниво	ниво	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	3	nsubj	_	_
+3	означава	означавам	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+4	да	да	AUX	Tx	_	5	aux	_	_
+5	следвате	следвам	VERB	Vpitf-r2p	Aspect=Imp|Mood=Ind|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin|Voice=Act	3	ccomp	_	_
+6	традициите	традиция	NOUN	Ncfpd	Definite=Def|Gender=Fem|Number=Plur	5	obj	_	_
+7	и	и	CCONJ	Cp	_	9	cc	_	_
+8	древните	древен	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	9	amod	_	_
+9	техники	техника	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	6	conj	_	SpaceAfter=No
+10	,	,	PUNCT	punct	_	12	punct	_	_
+11	да	да	AUX	Tx	_	12	aux	_	_
+12	практикувате	практикувам	VERB	Vpitf-r2p	Aspect=Imp|Mood=Ind|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin|Voice=Act	5	conj	_	_
+13	не	не	PART	Tn	Polarity=Neg	14	advmod	_	_
+14	това	този	DET	Pde-os-n	Case=Nom|Gender=Neut|Number=Sing|PronType=Dem	12	obj	_	SpaceAfter=No
+15	,	,	PUNCT	punct	_	17	punct	_	_
+16	което	който	PRON	Pre-os-n	Case=Nom|Gender=Neut|Number=Sing|PronType=Rel	17	obj	_	_
+17	искате	искам	VERB	Vpitf-r2p	Aspect=Imp|Mood=Ind|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin|Voice=Act	14	acl:relcl	_	SpaceAfter=No
+18	,	,	PUNCT	punct	_	19	punct	_	_
+19	а	а	CCONJ	Cp	_	20	cc	_	_
+20	това	този	DET	Pde-os-n	Case=Nom|Gender=Neut|Number=Sing|PronType=Dem	14	conj	_	SpaceAfter=No
+21	,	,	PUNCT	punct	_	24	punct	_	_
+22	което	който	PRON	Pre-os-n	Case=Nom|Gender=Neut|Number=Sing|PronType=Rel	24	nsubj	_	_
+23	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	24	cop	_	_
+24	добре	добре	ADV	Ansi	Degree=Pos	20	acl:relcl	_	_
+25	за	за	ADP	R	_	26	case	_	_
+26	ума	ум	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	24	obl	_	_
+27	и	и	CCONJ	Cp	_	29	cc	_	_
+28	за	за	ADP	R	_	29	case	_	_
+29	емоциите	емоция	NOUN	Ncfpd	Definite=Def|Gender=Fem|Number=Plur	26	conj	_	SpaceAfter=No
+30	.	.	PUNCT	punct	_	3	punct	_	_
+
+# sent_id = 19
+# text = На третото ниво практикуването на йога се отразява на всички аспекти от живота – на часа на ставане и на лягане, на походката, на думите, на храната.
+1	На	на	ADP	R	_	3	case	_	_
+2	третото	трети	ADJ	Monsd	Definite=Def|Degree=Pos|Gender=Neut|Number=Sing|NumType=Ord	3	amod	_	_
+3	ниво	ниво	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	8	obl	_	_
+4	практикуването	практикуване	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	8	nsubj	_	_
+5	на	на	ADP	R	_	6	case	_	_
+6	йога	йога	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	4	nmod	_	_
+7	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	8	expl	_	_
+8	отразява	отразявам-(се)	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+9	на	на	ADP	R	_	11	case	_	_
+10	всички	всеки	DET	Pce-op	Case=Nom|Number=Plur|PronType=Tot	11	det	_	_
+11	аспекти	аспект	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	8	iobj	_	_
+12	от	от	ADP	R	_	13	case	_	_
+13	живота	живот	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	11	nmod	_	_
+14	–	–	CCONJ	Cp	_	16	cc	_	_
+15	на	на	ADP	R	_	16	case	_	_
+16	часа	час	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	11	conj	_	_
+17	на	на	ADP	R	_	18	case	_	_
+18	ставане	ставане	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	16	nmod	_	_
+19	и	и	CCONJ	Cp	_	21	cc	_	_
+20	на	на	ADP	R	_	21	case	_	_
+21	лягане	лягане	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	18	conj	_	SpaceAfter=No
+22	,	,	PUNCT	punct	_	24	punct	_	_
+23	на	на	ADP	R	_	24	case	_	_
+24	походката	походка	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	16	conj	_	SpaceAfter=No
+25	,	,	PUNCT	punct	_	27	punct	_	_
+26	на	на	ADP	R	_	27	case	_	_
+27	думите	дума	NOUN	Ncfpd	Definite=Def|Gender=Fem|Number=Plur	24	conj	_	SpaceAfter=No
+28	,	,	PUNCT	punct	_	30	punct	_	_
+29	на	на	ADP	R	_	30	case	_	_
+30	храната	храна	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	11	conj	_	SpaceAfter=No
+31	.	.	PUNCT	punct	_	8	punct	_	SpacesAfter=\n
+
+# sent_id = 20
+# text = – Как да се освободим от стреса, който се натрупва след дълги часове на работа в офиса?
+1	–	–	CCONJ	Cc	_	5	cc	_	_
+2	Как	как	ADV	Pim	PronType=Int	5	advmod	_	_
+3	да	да	AUX	Tx	_	5	aux	_	_
+4	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	5	expl	_	_
+5	освободим	освободя-(се)	VERB	Vpptf-r1p	Aspect=Perf|Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+6	от	от	ADP	R	_	7	case	_	_
+7	стреса	стрес	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	5	iobj	_	SpaceAfter=No
+8	,	,	PUNCT	punct	_	11	punct	_	_
+9	който	който	PRON	Pre-os-m	Case=Nom|Gender=Masc|Number=Sing|PronType=Rel	11	nsubj	_	_
+10	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	11	expl	_	_
+11	натрупва	натрупвам-(се)	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	7	acl:relcl	_	_
+12	след	след	ADP	R	_	14	case	_	_
+13	дълги	дълъг	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	14	amod	_	_
+14	часове	час	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	11	obl	_	_
+15	на	на	ADP	R	_	16	case	_	_
+16	работа	работа	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	14	nmod	_	_
+17	в	в	ADP	R	_	18	case	_	_
+18	офиса	офис	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	16	nmod	_	SpaceAfter=No
+19	?	?	PUNCT	punct	_	5	punct	_	SpacesAfter=\n
+
+# sent_id = 21
+# text = – Достатъчно е от време на време да се изключиш, да затвориш очи и да практикуваш техниката за осъзнаване на дишането.
+1	–	–	CCONJ	Cc	_	2	advmod	_	_
+2	Достатъчно	достатъчно	ADV	Dq	Degree=Pos	0	root	_	_
+3	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	2	cop	_	_
+4	от	от	ADP	R	ExtPos=ADP	5	case	_	_
+5	време	време	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	2	obl	_	_
+6	на	на	ADP	R	_	7	case	_	_
+7	време	време	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	5	nmod	_	_
+8	да	да	AUX	Tx	_	10	aux	_	_
+9	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	10	expl	_	_
+10	изключиш	изключа-(се)	VERB	Vpptf-r2s	Aspect=Perf|Mood=Ind|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin|Voice=Act	2	csubj	_	SpaceAfter=No
+11	,	,	PUNCT	punct	_	13	punct	_	_
+12	да	да	AUX	Tx	_	13	aux	_	_
+13	затвориш	затворя-(се)	VERB	Vpptf-r2s	Aspect=Perf|Mood=Ind|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin|Voice=Act	10	conj	_	_
+14	очи	око	NOUN	Ncnpi	Definite=Ind|Gender=Neut|Number=Plur	13	obj	_	_
+15	и	и	CCONJ	Cp	_	17	cc	_	_
+16	да	да	AUX	Tx	_	17	aux	_	_
+17	практикуваш	практикувам	VERB	Vpitf-r2s	Aspect=Imp|Mood=Ind|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin|Voice=Act	10	conj	_	_
+18	техниката	техника	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	17	obj	_	_
+19	за	за	ADP	R	_	20	case	_	_
+20	осъзнаване	осъзнаване	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	18	nmod	_	_
+21	на	на	ADP	R	_	22	case	_	_
+22	дишането	дишане	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	20	nmod	_	SpaceAfter=No
+23	.	.	PUNCT	punct	_	2	punct	_	_
+
+# sent_id = 22
+# text = Когато дишаме бавно и ритмично, това успокоява ума много бързо.
+1	Когато	когато	ADV	Prt	PronType=Rel	2	advmod	_	_
+2	дишаме	дишам	VERB	Vpitf-r1p	Aspect=Imp|Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin|Voice=Act	8	advcl	_	_
+3	бавно	бавно	ADV	Dm	Degree=Pos	2	advmod	_	_
+4	и	и	CCONJ	Cp	_	5	cc	_	_
+5	ритмично	ритмично	ADV	Dm	Degree=Pos	3	conj	_	SpaceAfter=No
+6	,	,	PUNCT	punct	_	2	punct	_	_
+7	това	този	PRON	Pde-os-n	Case=Nom|Gender=Neut|Number=Sing|PronType=Dem	8	nsubj	_	_
+8	успокоява	успокоявам-(се)	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+9	ума	ум	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	8	obj	_	_
+10	много	много	ADV	Md-pi	Definite=Ind|Degree=Pos|Number=Plur|NumType=Card	11	advmod	_	_
+11	бързо	бързо	ADV	Dm	Degree=Pos	8	advmod	_	SpaceAfter=No
+12	.	.	PUNCT	punct	_	8	punct	_	SpacesAfter=\n
+
+# sent_id = 23
+# text = – Какво е отношението на йогата към парите?
+1	–	–	CCONJ	Cc	_	2	cc	_	_
+2	Какво	какъв	DET	Pia--s-n	Gender=Neut|Number=Sing|PronType=Int	0	root	_	_
+3	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	2	cop	_	_
+4	отношението	отношение	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	2	nsubj	_	_
+5	на	на	ADP	R	_	6	case	_	_
+6	йогата	йога	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	4	nmod	_	_
+7	към	към	ADP	R	_	8	case	_	_
+8	парите	пара	NOUN	Ncfpd	Definite=Def|Gender=Fem|Number=Plur	4	nmod	_	SpaceAfter=No
+9	?	?	PUNCT	punct	_	2	punct	_	SpacesAfter=\n
+
+# sent_id = 24
+# text = – Като към нещо необходимо.
+1	–	–	CCONJ	Cc	_	5	cc	_	_
+2	Като	като	ADP	R	_	4	case	_	_
+3	към	към	ADP	R	_	4	case	_	_
+4	нещо	някой	PRON	Pfe-os-ni	Case=Nom|Definite=Ind|Gender=Neut|Number=Sing|PronType=Ind	5	obl	_	_
+5	необходимо	необходим	ADJ	Ansi	Definite=Ind|Degree=Pos|Gender=Neut|Number=Sing	0	root	_	SpaceAfter=No
+6	.	.	PUNCT	punct	_	5	punct	_	_
+
+# sent_id = 25
+# text = В този смисъл човек трябва да следва нуждите си, но не и желанията си.
+1	В	в	ADP	R	_	3	case	_	_
+2	този	този	DET	Pde-os-m	Gender=Masc|Number=Sing|PronType=Dem	3	det	_	_
+3	смисъл	смисъл	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	5	obl	_	_
+4	човек	човек	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	7	nsubj	_	_
+5	трябва	трябва	VERB	Vniif-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+6	да	да	AUX	Tx	_	7	aux	_	_
+7	следва	следвам	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	5	ccomp	_	_
+8	нуждите	нужда	NOUN	Ncfpd	Definite=Def|Gender=Fem|Number=Plur	7	obj	_	_
+9	си	свой	PRON	Psxto	Case=Nom|Poss=Yes|PronType=Prs|Reflex=Yes	8	det	_	SpaceAfter=No
+10	,	,	PUNCT	punct	_	11	punct	_	_
+11	но	но	CCONJ	Cc	_	14	cc	_	_
+12	не	не	PART	Tn	Polarity=Neg	14	advmod	_	_
+13	и	и	CCONJ	Cp	_	14	cc	_	_
+14	желанията	желание	NOUN	Ncnpd	Definite=Def|Gender=Neut|Number=Plur	7	conj	_	_
+15	си	свой	PRON	Psxto	Case=Nom|Poss=Yes|PronType=Prs|Reflex=Yes	14	det	_	SpaceAfter=No
+16	.	.	PUNCT	punct	_	5	punct	_	_
+
+# sent_id = 26
+# text = Границата е тънка.
+1	Границата	граница	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	3	nsubj	_	_
+2	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	3	cop	_	_
+3	тънка	тънка	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	0	root	_	SpaceAfter=No
+4	.	.	PUNCT	punct	_	3	punct	_	_
+
+# sent_id = 27
+# text = Нуждаем се от това, без което не можем да съществуваме.
+1	Нуждаем	нуждая-се	VERB	Vpiif-r1p	Aspect=Imp|Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+2	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	1	expl	_	_
+3	от	от	ADP	R	_	4	case	_	_
+4	това	този	DET	Pde-os-n	Case=Nom|Gender=Neut|Number=Sing|PronType=Dem	1	iobj	_	SpaceAfter=No
+5	,	,	PUNCT	punct	_	9	punct	_	_
+6	без	без	ADP	R	_	7	case	_	_
+7	което	който	PRON	Pre-os-n	Case=Nom|Gender=Neut|Number=Sing|PronType=Rel	9	obl	_	_
+8	не	не	PART	Tn	Polarity=Neg	9	advmod	_	_
+9	можем	мога	VERB	Vpiif-r1p	Aspect=Imp|Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin|Voice=Act	4	acl:relcl	_	_
+10	да	да	AUX	Tx	_	11	aux	_	_
+11	съществуваме	съществувам	VERB	Vpiif-r1p	Aspect=Imp|Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin|Voice=Act	9	xcomp	_	SpaceAfter=No
+12	.	.	PUNCT	punct	_	1	punct	_	_
+
+# sent_id = 28
+# text = Желаем неща, без които можем.
+1	Желаем	желая	VERB	Vpitf-r1p	Aspect=Imp|Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+2	неща	някой	DET	Pfe-op--i	Definite=Ind|Number=Plur|PronType=Ind	1	obj	_	SpaceAfter=No
+3	,	,	PUNCT	punct	_	6	punct	_	_
+4	без	без	ADP	R	_	5	case	_	_
+5	които	който	PRON	Pre-op	Case=Nom|Number=Plur|PronType=Rel	6	obl	_	_
+6	можем	мога	VERB	Vpiif-r1p	Aspect=Imp|Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin|Voice=Act	2	acl:relcl	_	SpaceAfter=No
+7	.	.	PUNCT	punct	_	1	punct	_	SpaceAfter=No
+

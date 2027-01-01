@@ -1,0 +1,395 @@
+# newdoc id = 12klas_d42
+# grade = 12
+# level = 10
+# type = informational
+# source_set = supplementary
+# generator = UDPipe 2, https://lindat.mff.cuni.cz/services/udpipe
+# udpipe_model = bulgarian-btb-ud-2.17-251125
+# udpipe_model_licence = CC BY-NC-SA
+# newdoc
+# newpar
+# sent_id = 1
+# text = От икономическа гледна точка парите служат като общоприето средство за разплащане между хората в дадено общество или държава.
+1	От	от	ADP	R	_	4	case	_	_
+2	икономическа	икономически	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	4	amod	_	_
+3	гледна	гледен	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	4	amod	_	_
+4	точка	точка	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	6	obl	_	_
+5	парите	пара	NOUN	Ncfpd	Definite=Def|Gender=Fem|Number=Plur	6	nsubj	_	_
+6	служат	служа	VERB	Vpiif-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+7	като	като	ADP	R	_	9	case	_	_
+8	общоприето	общоприе	ADJ	Ansd	Definite=Def|Degree=Pos|Gender=Neut|Number=Sing	9	amod	_	_
+9	средство	средство	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	6	iobj	_	_
+10	за	за	ADP	R	_	11	case	_	_
+11	разплащане	разплащане	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	9	nmod	_	_
+12	между	между	ADP	R	_	13	case	_	_
+13	хората	хора	NOUN	Nc-ld	Definite=Def|Number=Ptan	11	nmod	_	_
+14	в	в	ADP	R	_	16	case	_	_
+15	дадено	даден	ADJ	Ansi	Definite=Ind|Degree=Pos|Gender=Neut|Number=Sing	16	amod	_	_
+16	общество	общество	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	13	nmod	_	_
+17	или	или	CCONJ	Cp	_	18	cc	_	_
+18	държава	държава	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	16	conj	_	SpaceAfter=No
+19	.	.	PUNCT	punct	_	6	punct	_	_
+
+# sent_id = 2
+# text = Те се дават и приемат, като с това се цели осъществяване на определен вид плащане за получаване на конкретна стока, за извършена услуга, за разплащане по дълг в дадена страна или в даден обществено-икономически контекст.
+1	Те	аз	PRON	Ppe-op3	Case=Nom|Number=Plur|Person=3|PronType=Prs	3	nsubj:pass	_	_
+2	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	3	expl	_	_
+3	дават	давам-(се)	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+4	и	и	CCONJ	Cp	_	5	cc	_	_
+5	приемат	приемам	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	3	conj	_	SpaceAfter=No
+6	,	,	PUNCT	punct	_	11	punct	_	_
+7	като	като	SCONJ	Cs	_	11	mark	_	_
+8	с	с	ADP	R	_	9	case	_	_
+9	това	този	PRON	Pde-os-n	Case=Nom|Gender=Neut|Number=Sing|PronType=Dem	11	obl	_	_
+10	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	11	expl	_	_
+11	цели	целя-(се)	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	3	advcl	_	_
+12	осъществяване	осъществяване	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	11	nsubj:pass	_	_
+13	на	на	ADP	R	_	15	case	_	_
+14	определен	определя-(се)	ADJ	Vpptcv--smi	Aspect=Perf|Definite=Ind|Gender=Masc|Number=Sing|VerbForm=Part|Voice=Pass	15	amod	_	_
+15	вид	вид	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	12	nmod	_	_
+16	плащане	плащане	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	15	nmod	_	_
+17	за	за	ADP	R	_	18	case	_	_
+18	получаване	получаване	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	15	nmod	_	_
+19	на	на	ADP	R	_	21	case	_	_
+20	конкретна	конкретен	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	21	amod	_	_
+21	стока	стока	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	18	nmod	_	SpaceAfter=No
+22	,	,	PUNCT	punct	_	25	punct	_	_
+23	за	за	ADP	R	_	25	case	_	_
+24	извършена	извърша	ADJ	Vpptcv--sfi	Aspect=Perf|Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing|VerbForm=Part|Voice=Pass	25	amod	_	_
+25	услуга	услуга	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	15	conj	_	SpaceAfter=No
+26	,	,	PUNCT	punct	_	28	punct	_	_
+27	за	за	ADP	R	_	28	case	_	_
+28	разплащане	разплащане	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	15	conj	_	_
+29	по	по	ADP	R	_	30	case	_	_
+30	дълг	дълг	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	28	nmod	_	_
+31	в	в	ADP	R	_	33	case	_	_
+32	дадена	даден	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	33	amod	_	_
+33	страна	страна	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	28	nmod	_	_
+34	или	или	CCONJ	Cp	_	38	cc	_	_
+35	в	в	ADP	R	_	38	case	_	_
+36	даден	даден	ADJ	Amsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	38	amod	_	_
+37	обществено-икономически	обществено-икономически	ADJ	Amsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	38	amod	_	_
+38	контекст	контекст	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	33	conj	_	SpaceAfter=No
+39	.	.	PUNCT	punct	_	3	punct	_	SpacesAfter=\n
+
+# sent_id = 3
+# text = Появата на парите не зависи от наличието на държавна власт, то е естествено пазарно явление.
+1	Появата	поява	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	5	nsubj	_	_
+2	на	на	ADP	R	_	3	case	_	_
+3	парите	пара	NOUN	Ncfpd	Definite=Def|Gender=Fem|Number=Plur	1	nmod	_	_
+4	не	не	PART	Tn	Polarity=Neg	5	advmod	_	_
+5	зависи	завися	VERB	Vpiif-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+6	от	от	ADP	R	_	7	case	_	_
+7	наличието	наличие	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	5	iobj	_	_
+8	на	на	ADP	R	_	10	case	_	_
+9	държавна	държавен	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	10	amod	_	_
+10	власт	власт	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	7	nmod	_	SpaceAfter=No
+11	,	,	PUNCT	punct	_	16	punct	_	_
+12	то	аз	PRON	Ppe-os3n	Case=Nom|Gender=Neut|Number=Sing|Person=3|PronType=Prs	16	nsubj	_	_
+13	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	16	cop	_	_
+14	естествено	естествен	ADJ	Ansi	Definite=Ind|Degree=Pos|Gender=Neut|Number=Sing	16	amod	_	_
+15	пазарно	пазарен	ADJ	Ansi	Definite=Ind|Degree=Pos|Gender=Neut|Number=Sing	16	amod	_	_
+16	явление	явление	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	5	conj	_	SpaceAfter=No
+17	.	.	PUNCT	punct	_	5	punct	_	SpacesAfter=\n
+
+# sent_id = 4
+# text = Въпреки това държавата често налага монопол върху паричните средства и използването на алтернативни (фалшиви, такива, които не са официални за съответната държавна власт) пари се преследва от закона.
+1	Въпреки	въпреки	ADP	R	_	2	case	_	_
+2	това	този	PRON	Pde-os-n	Case=Nom|Gender=Neut|Number=Sing|PronType=Dem	5	obl	_	_
+3	държавата	държава	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	5	nsubj	_	_
+4	често	често	ADV	Dm	Degree=Pos	5	advmod	_	_
+5	налага	налагам-(се)	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+6	монопол	монопол	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	5	obj	_	_
+7	върху	върху	ADP	R	_	9	case	_	_
+8	паричните	паричен	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	9	amod	_	_
+9	средства	средство	NOUN	Ncnpi	Definite=Ind|Gender=Neut|Number=Plur	6	nmod	_	_
+10	и	и	CCONJ	Cp	_	30	cc	_	_
+11	използването	използване	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	30	nsubj:pass	_	_
+12	на	на	ADP	R	_	13	case	_	_
+13	алтернативни	алтернативен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	11	nmod	_	_
+14	(	(	PUNCT	punct	_	15	punct	_	SpaceAfter=No
+15	фалшиви	фалшив	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	13	discourse	_	SpaceAfter=No
+16	,	,	PUNCT	punct	_	17	punct	_	_
+17	такива	такъв	DET	Pda--p	Number=Plur|PronType=Dem	11	conj	_	SpaceAfter=No
+18	,	,	PUNCT	punct	_	22	punct	_	_
+19	които	който	PRON	Pre-op	Case=Nom|Number=Plur|PronType=Rel	22	nsubj	_	_
+20	не	не	PART	Tn	Polarity=Neg	22	advmod	_	_
+21	са	съм	AUX	Vxitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	22	cop	_	_
+22	официални	официален	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	17	acl:relcl	_	_
+23	за	за	ADP	R	_	26	case	_	_
+24	съответната	съответен	ADJ	Afsd	Definite=Def|Degree=Pos|Gender=Fem|Number=Sing	26	amod	_	_
+25	държавна	държавен	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	26	amod	_	_
+26	власт	власт	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	22	obl	_	SpaceAfter=No
+27	)	)	PUNCT	punct	_	22	punct	_	_
+28	пари	пара	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	30	nsubj:pass	_	_
+29	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	30	expl	_	_
+30	преследва	преследвам	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	5	conj	_	_
+31	от	от	ADP	R	_	32	case	_	_
+32	закона	закон	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	30	iobj	_	SpaceAfter=No
+33	.	.	PUNCT	punct	_	5	punct	_	SpacesAfter=\n
+
+# sent_id = 5
+# text = Паричното предлагане в дадена страна включва банкнотите и монетите на съответната парична единица, както и депозитите на поискване, които често представляват по-голямата част от общото парично предлагане.
+1	Паричното	паричен	ADJ	Ansd	Definite=Def|Degree=Pos|Gender=Neut|Number=Sing	2	amod	_	_
+2	предлагане	предлагане	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	6	nsubj	_	_
+3	в	в	ADP	R	_	5	case	_	_
+4	дадена	даден	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	5	amod	_	_
+5	страна	страна	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	2	nmod	_	_
+6	включва	включвам-(се)	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+7	банкнотите	банкнота	NOUN	Ncfpd	Definite=Def|Gender=Fem|Number=Plur	6	obj	_	_
+8	и	и	CCONJ	Cp	_	9	cc	_	_
+9	монетите	монет	NOUN	Ncmpd	Definite=Def|Gender=Masc|Number=Plur	7	conj	_	_
+10	на	на	ADP	R	_	13	case	_	_
+11	съответната	съответен	ADJ	Afsd	Definite=Def|Degree=Pos|Gender=Fem|Number=Sing	13	amod	_	_
+12	парична	паричен	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	13	amod	_	_
+13	единица	единица	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	7	nmod	_	SpaceAfter=No
+14	,	,	PUNCT	punct	_	15	punct	_	_
+15	както	както	ADV	Prm	ExtPos=SCONJ|PronType=Rel	17	cc	_	_
+16	и	и	CCONJ	Cp	_	15	fixed	_	_
+17	депозитите	депозит	NOUN	Ncmpd	Definite=Def|Gender=Masc|Number=Plur	7	conj	_	_
+18	на	на	ADP	R	_	19	case	_	_
+19	поискване	поискване	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	17	nmod	_	SpaceAfter=No
+20	,	,	PUNCT	punct	_	23	punct	_	_
+21	които	който	PRON	Pre-op	Case=Nom|Number=Plur|PronType=Rel	23	nsubj	_	_
+22	често	често	ADV	Dm	Degree=Pos	23	advmod	_	_
+23	представляват	представлявам	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	17	acl:relcl	_	_
+24	по-голямата	голям	ADJ	Afsd	Definite=Def|Degree=Cmp|Gender=Fem|Number=Sing	25	amod	_	_
+25	част	част	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	23	obj	_	_
+26	от	от	ADP	R	_	29	case	_	_
+27	общото	общ	ADJ	Ansd	Definite=Def|Degree=Pos|Gender=Neut|Number=Sing	29	amod	_	_
+28	парично	паричен	ADJ	Ansi	Definite=Ind|Degree=Pos|Gender=Neut|Number=Sing	29	amod	_	_
+29	предлагане	предлагане	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	25	nmod	_	SpaceAfter=No
+30	.	.	PUNCT	punct	_	6	punct	_	_
+
+# sent_id = 6
+# text = Тези депозити представляват влогове в банките, т.е. парични средства на фирми и граждани по текущи сметки в дадена банка, които могат да се теглят в брой или да се превеждат по другите сметки без специално предварително известие.
+1	Тези	този	DET	Pde-op	Number=Plur|PronType=Dem	2	det	_	_
+2	депозити	депозит	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	3	nsubj	_	_
+3	представляват	представлявам	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+4	влогове	влог	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	3	obj	_	_
+5	в	в	ADP	R	_	6	case	_	_
+6	банките	банка	NOUN	Ncfpd	Definite=Def|Gender=Fem|Number=Plur	4	nmod	_	SpaceAfter=No
+7	,	,	PUNCT	punct	_	10	punct	_	_
+8	т.е.	т.е.	ADV	Cc	Degree=Pos	10	cc	_	_
+9	парични	паричен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	10	amod	_	_
+10	средства	средство	NOUN	Ncnpi	Definite=Ind|Gender=Neut|Number=Plur	4	conj	_	_
+11	на	на	ADP	R	_	12	case	_	_
+12	фирми	фирма	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	10	nmod	_	_
+13	и	и	CCONJ	Cp	_	14	cc	_	_
+14	граждани	гражданин	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	12	conj	_	_
+15	по	по	ADP	R	_	17	case	_	_
+16	текущи	текущ	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	17	amod	_	_
+17	сметки	сметка	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	10	nmod	_	_
+18	в	в	ADP	R	_	20	case	_	_
+19	дадена	даден	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	20	amod	_	_
+20	банка	банка	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	17	nmod	_	SpaceAfter=No
+21	,	,	PUNCT	punct	_	23	punct	_	_
+22	които	който	PRON	Pre-op	Case=Nom|Number=Plur|PronType=Rel	23	nsubj	_	_
+23	могат	мога	VERB	Vpiif-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	12	acl:relcl	_	_
+24	да	да	AUX	Tx	_	26	aux	_	_
+25	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	26	expl	_	_
+26	теглят	тегля-(се)	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	23	xcomp	_	_
+27	в	в	ADP	R	_	28	case	_	_
+28	брой	брой	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	26	obl	_	_
+29	или	или	CCONJ	Cp	_	32	cc	_	_
+30	да	да	AUX	Tx	_	32	aux	_	_
+31	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	32	expl	_	_
+32	превеждат	превеждам	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	26	conj	_	_
+33	по	по	ADP	R	_	35	case	_	_
+34	другите	друг	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	35	amod	_	_
+35	сметки	сметка	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	32	obl	_	_
+36	без	без	ADP	R	_	39	case	_	_
+37	специално	специален	ADJ	Ansi	Definite=Ind|Degree=Pos|Gender=Neut|Number=Sing	39	amod	_	_
+38	предварително	предварителен	ADJ	Ansi	Definite=Ind|Degree=Pos|Gender=Neut|Number=Sing	39	amod	_	_
+39	известие	известие	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	32	obl	_	SpaceAfter=No
+40	.	.	PUNCT	punct	_	3	punct	_	SpacesAfter=\n
+
+# sent_id = 7
+# text = Банкнотите са книжни парични знаци, имащи определена стойност.
+1	Банкнотите	банкнота	NOUN	Ncfpd	Definite=Def|Gender=Fem|Number=Plur	5	nsubj	_	_
+2	са	съм	AUX	Vxitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	5	cop	_	_
+3	книжни	книжен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	5	amod	_	_
+4	парични	паричен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	5	amod	_	_
+5	знаци	знак	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	0	root	_	SpaceAfter=No
+6	,	,	PUNCT	punct	_	7	punct	_	_
+7	имащи	имам	ADJ	Vpitcar-p-i	Aspect=Imp|Definite=Ind|Degree=Pos|Number=Plur|Tense=Pres|VerbForm=Part|Voice=Act	5	amod	_	_
+8	определена	определя-(се)	ADJ	Vpptcv--sfi	Aspect=Perf|Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing|VerbForm=Part|Voice=Pass	9	amod	_	_
+9	стойност	стойност	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	7	obj	_	SpaceAfter=No
+10	.	.	PUNCT	punct	_	5	punct	_	_
+
+# sent_id = 8
+# text = Известно е, че за пръв път те са използвани в Китай през VII век, а в Европа – през XVII век.
+1	Известно	известно	ADV	Dm	Degree=Pos	0	root	_	_
+2	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	1	cop	_	SpaceAfter=No
+3	,	,	PUNCT	punct	_	10	punct	_	_
+4	че	че	SCONJ	Cs	_	10	mark	_	_
+5	за	за	ADP	R	_	7	case	_	_
+6	пръв	пръв	ADJ	Momsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing|NumType=Ord	7	amod	_	_
+7	път	път	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	10	obl	_	_
+8	те	аз	PRON	Ppe-op3	Case=Nom|Number=Plur|Person=3|PronType=Prs	10	nsubj:pass	_	_
+9	са	съм	AUX	Vxitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	10	aux:pass	_	_
+10	използвани	използвам	VERB	Vpitcv--p-i	Aspect=Imp|Definite=Ind|Number=Plur|VerbForm=Part|Voice=Pass	1	csubj	_	_
+11	в	в	ADP	R	_	12	case	_	_
+12	Китай	китай	PROPN	Npmsi	Definite=Ind|Gender=Masc|Number=Sing	10	obl	_	_
+13	през	през	ADP	R	_	15	case	_	_
+14	VII	шести	ADJ	Momsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing|NumType=Ord	15	amod	_	_
+15	век	век	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	10	obl	_	SpaceAfter=No
+16	,	,	PUNCT	punct	_	17	punct	_	_
+17	а	а	CCONJ	Cp	_	23	cc	_	_
+18	в	в	ADP	R	_	19	case	_	_
+19	Европа	европа	PROPN	Npfsi	Definite=Ind|Gender=Fem|Number=Sing	10	obl	_	_
+20	–	–	ADV	Dm	Degree=Pos	23	advmod	_	_
+21	през	през	ADP	R	_	23	case	_	_
+22	XVII	xvii	ADJ	Momsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing|NumType=Ord	23	amod	_	_
+23	век	век	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	10	obl	_	SpaceAfter=No
+24	.	.	PUNCT	punct	_	1	punct	_	_
+
+# sent_id = 9
+# text = Употребата на установени парични стойности и печатани банкноти става популярна едва през XVIII век.
+1	Употребата	употреба	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	9	nsubj	_	_
+2	на	на	ADP	R	_	5	case	_	_
+3	установени	установя-(се)	ADJ	Vpptcv--p-i	Aspect=Perf|Definite=Ind|Degree=Pos|Number=Plur|VerbForm=Part|Voice=Pass	5	amod	_	_
+4	парични	паричен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	5	amod	_	_
+5	стойности	стойност	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	1	nmod	_	_
+6	и	и	CCONJ	Cp	_	8	cc	_	_
+7	печатани	печатам-(се)	ADJ	Vpitcv--p-i	Aspect=Imp|Definite=Ind|Number=Plur|VerbForm=Part|Voice=Pass	8	amod	_	_
+8	банкноти	банкнота	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	5	conj	_	_
+9	става	ставам	VERB	Vpiif-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+10	популярна	популярен	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	9	obj	_	_
+11	едва	едва	ADV	Dq	Degree=Pos	14	advmod	_	_
+12	през	през	ADP	R	_	14	case	_	_
+13	XVIII	осемнадесети	ADJ	Momsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing|NumType=Ord	14	amod	_	_
+14	век	век	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	9	obl	_	SpaceAfter=No
+15	.	.	PUNCT	punct	_	9	punct	_	SpacesAfter=\n
+
+# sent_id = 10
+# text = Повечето банкноти са се изработвали от специален вид хартия, а понякога и от лен, от памук или от други текстилни тъкани.
+1	Повечето	повече	ADV	Md-pd	Definite=Def|Degree=Pos|Number=Plur|NumType=Card	2	advmod	_	_
+2	банкноти	банкнота	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	5	nsubj	_	_
+3	са	съм	AUX	Vxitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	5	aux	_	_
+4	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	5	expl	_	_
+5	изработвали	изработвам-(се)	VERB	Vpitcao-p-i	Aspect=Imp|Definite=Ind|Number=Plur|Tense=Past|VerbForm=Part|Voice=Act	0	root	_	_
+6	от	от	ADP	R	_	8	case	_	_
+7	специален	специален	ADJ	Amsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	8	amod	_	_
+8	вид	вид	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	5	iobj	_	_
+9	хартия	хартия	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	8	nmod	_	SpaceAfter=No
+10	,	,	PUNCT	punct	_	11	punct	_	_
+11	а	а	CCONJ	Cp	_	15	cc	_	_
+12	понякога	някога	ADV	Pft	PronType=Ind	15	advmod	_	_
+13	и	и	CCONJ	Cp	_	15	cc	_	_
+14	от	от	ADP	R	_	15	case	_	_
+15	лен	лен	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	8	conj	_	SpaceAfter=No
+16	,	,	PUNCT	punct	_	18	punct	_	_
+17	от	от	ADP	R	_	18	case	_	_
+18	памук	памук	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	15	conj	_	_
+19	или	или	CCONJ	Cp	_	23	cc	_	_
+20	от	от	ADP	R	_	23	case	_	_
+21	други	друг	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	23	amod	_	_
+22	текстилни	текстилен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	23	amod	_	_
+23	тъкани	тъкан	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	15	conj	_	SpaceAfter=No
+24	.	.	PUNCT	punct	_	5	punct	_	SpacesAfter=\n
+
+# sent_id = 11
+# text = Монетата е паричен знак, изработен от метал.
+1	Монетата	монета	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	4	nsubj	_	_
+2	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	4	cop	_	_
+3	паричен	паричен	ADJ	Amsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	4	amod	_	_
+4	знак	знак	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	0	root	_	SpaceAfter=No
+5	,	,	PUNCT	punct	_	6	punct	_	_
+6	изработен	изработя	ADJ	Vpptcv--smi	Aspect=Perf|Definite=Ind|Gender=Masc|Number=Sing|VerbForm=Part|Voice=Pass	4	amod	_	_
+7	от	от	ADP	R	_	8	case	_	_
+8	метал	метал	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	6	obl	_	SpaceAfter=No
+9	.	.	PUNCT	punct	_	4	punct	_	_
+
+# sent_id = 12
+# text = Тя най-често е плоска и притежава кръгла форма.
+1	Тя	аз	PRON	Ppe-os3f	Case=Nom|Gender=Fem|Number=Sing|Person=3|PronType=Prs	4	nsubj	_	_
+2	най-често	често	ADV	Dm	Degree=Sup	4	advmod	_	_
+3	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	4	cop	_	_
+4	плоска	плоски	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	0	root	_	_
+5	и	и	CCONJ	Cp	_	6	cc	_	_
+6	притежава	притежавам	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	4	conj	_	_
+7	кръгла	кръгъл	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	8	amod	_	_
+8	форма	форма	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	6	obj	_	SpaceAfter=No
+9	.	.	PUNCT	punct	_	4	punct	_	_
+
+# sent_id = 13
+# text = Върху едната страна (лицевата, наречена аверс ) се поставя символът на суверена (владетеля), държавата или държавната институция, имащи право да секат монети, а върху другата (задната, наречена реверс ) обикновено се отбелязва каква стойност притежава монетата.
+1	Върху	върху	ADP	R	_	3	case	_	_
+2	едната	един	DET	Pfe-os-fd	Case=Nom|Definite=Def|Gender=Fem|Number=Sing|PronType=Ind	3	det	_	_
+3	страна	страна	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	11	obl	_	_
+4	(	(	PUNCT	punct	_	8	punct	_	SpaceAfter=No
+5	лицевата	лицев	ADJ	Afsd	Definite=Def|Degree=Pos|Gender=Fem|Number=Sing	8	amod	_	SpaceAfter=No
+6	,	,	PUNCT	punct	_	8	punct	_	_
+7	наречена	нарека	ADJ	Vpptcv--sfi	Aspect=Perf|Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing|VerbForm=Part|Voice=Pass	8	amod	_	_
+8	аверс	аверс	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	3	nmod	_	_
+9	)	)	PUNCT	punct	_	8	punct	_	_
+10	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	11	expl	_	_
+11	поставя	поставям-(се)	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+12	символът	символ	NOUN	Ncmsf	Definite=Def|Gender=Masc|Number=Sing	11	nsubj	_	_
+13	на	на	ADP	R	_	14	case	_	_
+14	суверена	суверен	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	12	nmod	_	SpacesAfter=\n
+15	(	(	PUNCT	punct	_	16	punct	_	SpaceAfter=No
+16	владетеля	владетел	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	14	appos	_	SpaceAfter=No
+17	)	)	PUNCT	punct	_	16	punct	_	SpaceAfter=No
+18	,	,	PUNCT	punct	_	19	punct	_	_
+19	държавата	държава	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	14	conj	_	_
+20	или	или	CCONJ	Cp	_	22	cc	_	_
+21	държавната	държавен	ADJ	Afsd	Definite=Def|Degree=Pos|Gender=Fem|Number=Sing	22	amod	_	_
+22	институция	институция	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	14	conj	_	SpaceAfter=No
+23	,	,	PUNCT	punct	_	25	punct	_	_
+24	имащи	имам	ADJ	Vpitcar-p-i	Aspect=Imp|Definite=Ind|Degree=Pos|Number=Plur|Tense=Pres|VerbForm=Part|Voice=Act	25	amod	_	_
+25	право	право	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	14	conj	_	_
+26	да	да	AUX	Tx	_	27	aux	_	_
+27	секат	сека	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	25	acl	_	_
+28	монети	монет	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	27	obj	_	SpaceAfter=No
+29	,	,	PUNCT	punct	_	30	punct	_	_
+30	а	а	CCONJ	Cp	_	41	cc	_	_
+31	върху	върху	ADP	R	_	32	case	_	_
+32	другата	друг	ADJ	Afsd	Definite=Def|Degree=Pos|Gender=Fem|Number=Sing	41	iobj	_	_
+33	(	(	PUNCT	punct	_	37	punct	_	SpaceAfter=No
+34	задната	заден	ADJ	Afsd	Definite=Def|Degree=Pos|Gender=Fem|Number=Sing	37	amod	_	SpaceAfter=No
+35	,	,	PUNCT	punct	_	36	punct	_	_
+36	наречена	нарека	ADJ	Vpptcv--sfi	Aspect=Perf|Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing|VerbForm=Part|Voice=Pass	34	conj	_	_
+37	реверс	реверс	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	44	obl	_	_
+38	)	)	PUNCT	punct	_	37	punct	_	_
+39	обикновено	обикновено	ADV	Dd	Degree=Pos	41	advmod	_	_
+40	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	41	expl	_	_
+41	отбелязва	отбелязвам	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	11	conj	_	_
+42	каква	какъв	DET	Pia--s-f	Gender=Fem|Number=Sing|PronType=Int	43	det	_	_
+43	стойност	стойност	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	44	obj	_	_
+44	притежава	притежавам	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	41	csubj	_	_
+45	монетата	монета	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	44	nsubj	_	SpaceAfter=No
+46	.	.	PUNCT	punct	_	11	punct	_	SpacesAfter=\n
+
+# sent_id = 14
+# text = Монетите се използват като разплащателно средство по-дълго във времето, отколкото банкнотите.
+1	Монетите	монет	NOUN	Ncmpd	Definite=Def|Gender=Masc|Number=Plur	3	nsubj:pass	_	_
+2	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	3	expl	_	_
+3	използват	използвам	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+4	като	като	ADP	R	_	6	case	_	_
+5	разплащателно	разплащателен	ADJ	Ansi	Definite=Ind|Degree=Pos|Gender=Neut|Number=Sing	6	amod	_	_
+6	средство	средство	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	3	obl	_	_
+7	по-дълго	дълъг	ADV	Dm	Degree=Cmp	3	advmod	_	_
+8	във	във	ADP	R	_	9	case	_	_
+9	времето	време	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	7	obl	_	SpaceAfter=No
+10	,	,	PUNCT	punct	_	12	punct	_	_
+11	отколкото	колкото	ADV	Prq	NumType=Card|PronType=Rel	12	advmod	_	_
+12	банкнотите	банкнота	NOUN	Ncfpd	Definite=Def|Gender=Fem|Number=Plur	3	nsubj:pass	_	SpaceAfter=No
+13	.	.	PUNCT	punct	_	3	punct	_	_
+
+# sent_id = 15
+# text = Причина за това е тяхната голяма устойчивост на външни неблагоприятни влияния.
+1	Причина	причина	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	0	root	_	_
+2	за	за	ADP	R	_	3	case	_	_
+3	това	този	PRON	Pde-os-n	Case=Nom|Gender=Neut|Number=Sing|PronType=Dem	1	nmod	_	_
+4	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	1	cop	_	_
+5	тяхната	наш	DET	Pszl-s3fd	Definite=Def|Gender=Fem|Number=Sing|Person=3|Poss=Yes|PronType=Prs	7	det	_	_
+6	голяма	голям	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	7	amod	_	_
+7	устойчивост	устойчивост	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	1	nsubj	_	_
+8	на	на	ADP	R	_	11	case	_	_
+9	външни	външен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	11	amod	_	_
+10	неблагоприятни	неблагоприятен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	11	amod	_	_
+11	влияния	влияние	NOUN	Ncnpi	Definite=Ind|Gender=Neut|Number=Plur	7	nmod	_	SpaceAfter=No
+12	.	.	PUNCT	punct	_	1	punct	_	SpaceAfter=No
+

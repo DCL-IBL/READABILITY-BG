@@ -1,0 +1,515 @@
+# newdoc id = 12klas_d13
+# grade = 12
+# level = 10
+# type = informational
+# source_set = supplementary
+# generator = UDPipe 2, https://lindat.mff.cuni.cz/services/udpipe
+# udpipe_model = bulgarian-btb-ud-2.17-251125
+# udpipe_model_licence = CC BY-NC-SA
+# newdoc
+# newpar
+# sent_id = 1
+# text = Известен дизайнер споделя в ефир, че начинът, по който избираме, комбинираме и носим дрехи, отразява, независимо дали сме наясно, или не, чертите на нашата личност и начина ни на живот.
+1	Известен	известен	ADJ	Amsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	2	amod	_	_
+2	дизайнер	дизайнер	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	3	nsubj	_	_
+3	споделя	споделям	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+4	в	в	ADP	R	_	5	case	_	_
+5	ефир	ефир	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	3	obl	_	SpaceAfter=No
+6	,	,	PUNCT	punct	_	19	punct	_	_
+7	че	че	SCONJ	Cs	_	19	mark	_	_
+8	начинът	начин	NOUN	Ncmsf	Definite=Def|Gender=Masc|Number=Sing	19	nsubj	_	SpaceAfter=No
+9	,	,	PUNCT	punct	_	12	punct	_	_
+10	по	по	ADP	R	_	11	case	_	_
+11	който	който	PRON	Pre-os-m	Case=Nom|Gender=Masc|Number=Sing|PronType=Rel	12	obl	_	_
+12	избираме	избирам	VERB	Vpitf-r1p	Aspect=Imp|Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin|Voice=Act	8	acl:relcl	_	SpaceAfter=No
+13	,	,	PUNCT	punct	_	14	punct	_	_
+14	комбинираме	комбинирам	VERB	Vpitf-r1p	Aspect=Imp|Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin|Voice=Act	12	conj	_	_
+15	и	и	CCONJ	Cp	_	16	cc	_	_
+16	носим	нося-(се)	VERB	Vpitf-r1p	Aspect=Imp|Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin|Voice=Act	12	conj	_	_
+17	дрехи	дреха	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	16	obj	_	SpaceAfter=No
+18	,	,	PUNCT	punct	_	12	punct	_	_
+19	отразява	отразявам-(се)	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	3	ccomp	_	SpaceAfter=No
+20	,	,	PUNCT	punct	_	21	punct	_	_
+21	независимо	независимо	ADV	Dm	Degree=Pos	19	advmod	_	_
+22	дали	дали	PART	Ti	_	24	discourse	_	_
+23	сме	съм	AUX	Vxitf-r1p	Aspect=Imp|Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin|Voice=Act	24	cop	_	_
+24	наясно	наясно	ADV	Dm	Degree=Pos	19	ccomp	_	SpaceAfter=No
+25	,	,	PUNCT	punct	_	26	punct	_	_
+26	или	или	CCONJ	Cp	_	34	cc	_	_
+27	не	не	PART	Tn	Polarity=Neg	24	advmod	_	SpaceAfter=No
+28	,	,	PUNCT	punct	_	24	punct	_	_
+29	чертите	черта	NOUN	Ncfpd	Definite=Def|Gender=Fem|Number=Plur	24	conj	_	_
+30	на	на	ADP	R	_	32	case	_	_
+31	нашата	наш	DET	Pszl-s1fd	Definite=Def|Gender=Fem|Number=Sing|Person=1|Poss=Yes|PronType=Prs	32	det	_	_
+32	личност	личност	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	29	nmod	_	_
+33	и	и	CCONJ	Cp	_	34	cc	_	_
+34	начина	начин	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	32	conj	_	_
+35	ни	наш	PRON	Pszt--1	Person=1|Poss=Yes|PronType=Prs	34	det	_	_
+36	на	на	ADP	R	_	37	case	_	_
+37	живот	живот	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	34	nmod	_	SpaceAfter=No
+38	.	.	PUNCT	punct	_	3	punct	_	_
+
+# sent_id = 2
+# text = Нещо повече – дрехите говорят много за нас, преди още да имаме възможността да се изразим с думи.
+1	Нещо	някой	DET	Pfe-os-ni	Case=Nom|Definite=Ind|Gender=Neut|Number=Sing|PronType=Ind	5	nsubj	_	_
+2	повече	повече	ADV	Md-pi	Definite=Ind|Degree=Pos|Number=Plur|NumType=Card	5	advmod	_	_
+3	–	–	INTJ	punct	_	5	discourse	_	_
+4	дрехите	дреха	NOUN	Ncfpd	Definite=Def|Gender=Fem|Number=Plur	5	nsubj	_	_
+5	говорят	говоря	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+6	много	много	ADV	Md-pi	Definite=Ind|Degree=Pos|Number=Plur|NumType=Card	5	advmod	_	_
+7	за	за	ADP	R	_	8	case	_	_
+8	нас	аз	PRON	Ppelap1	Case=Acc|Number=Plur|Person=1|PronType=Prs	5	obl	_	SpaceAfter=No
+9	,	,	PUNCT	punct	_	13	punct	_	_
+10	преди	преди	ADP	R	_	13	case	_	_
+11	още	още	ADV	Dq	Degree=Pos	13	advmod	_	_
+12	да	да	AUX	Tx	_	13	aux	_	_
+13	имаме	имам	VERB	Vpitf-r1p	Aspect=Imp|Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin|Voice=Act	5	advcl	_	_
+14	възможността	възможност	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	13	obj	_	_
+15	да	да	AUX	Tx	_	17	aux	_	_
+16	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	17	expl	_	_
+17	изразим	изразя-(се)	VERB	Vpptf-r1p	Aspect=Perf|Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin|Voice=Act	14	acl	_	_
+18	с	с	ADP	R	_	19	case	_	_
+19	думи	дума	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	17	obl	_	SpaceAfter=No
+20	.	.	PUNCT	punct	_	5	punct	_	_
+
+# sent_id = 3
+# text = Тук обаче не става въпрос за работна или за военна униформа, а за всекидневно и за официално облекло.
+1	Тук	там	ADV	Pdl	PronType=Dem	4	advmod	_	_
+2	обаче	обаче	ADV	Dd	Degree=Pos	4	advmod	_	_
+3	не	не	PART	Tn	Polarity=Neg	4	advmod	_	_
+4	става	става	VERB	Vniif-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+5	въпрос	въпрос	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	4	obj	_	_
+6	за	за	ADP	R	_	7	case	_	_
+7	работна	работен	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	5	amod	_	_
+8	или	или	CCONJ	Cp	_	11	cc	_	_
+9	за	за	ADP	R	_	11	case	_	_
+10	военна	военен	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	11	amod	_	_
+11	униформа	униформа	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	7	conj	_	SpaceAfter=No
+12	,	,	PUNCT	punct	_	13	punct	_	_
+13	а	а	CCONJ	Cp	_	19	cc	_	_
+14	за	за	ADP	R	_	15	case	_	_
+15	всекидневно	всекидневен	ADJ	Ansi	Definite=Ind|Degree=Pos|Gender=Neut|Number=Sing	7	conj	_	_
+16	и	и	CCONJ	Cp	_	19	cc	_	_
+17	за	за	ADP	R	_	19	case	_	_
+18	официално	официален	ADJ	Ansi	Definite=Ind|Degree=Pos|Gender=Neut|Number=Sing	19	amod	_	_
+19	облекло	облекло	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	15	conj	_	SpaceAfter=No
+20	.	.	PUNCT	punct	_	4	punct	_	_
+
+# sent_id = 4
+# text = Всеки стил на обличане има своите особености.
+1	Всеки	всеки	DET	Pce-os-m	Case=Nom|Gender=Masc|Number=Sing|PronType=Tot	2	det	_	_
+2	стил	стил	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	5	nsubj	_	_
+3	на	на	ADP	R	_	4	case	_	_
+4	обличане	обличане	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	2	nmod	_	_
+5	има	имам	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+6	своите	свой	DET	Psxlop--d	Definite=Def|Number=Plur|Poss=Yes|PronType=Prs|Reflex=Yes	7	det	_	_
+7	особености	особеност	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	5	obj	_	SpaceAfter=No
+8	.	.	PUNCT	punct	_	5	punct	_	_
+
+# sent_id = 5
+# text = Ако ги познаваме, няма да имаме съмнение, че сме неподходящо облечени в конкретна ситуация.
+1	Ако	ако	SCONJ	Cs	_	3	mark	_	_
+2	ги	аз	PRON	Ppetap3	Case=Acc|Number=Plur|Person=3|PronType=Prs	3	obj	_	_
+3	познаваме	познавам	VERB	Vpitf-r1p	Aspect=Imp|Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin|Voice=Act	5	advcl	_	SpaceAfter=No
+4	,	,	PUNCT	punct	_	3	punct	_	_
+5	няма	нямам	VERB	Vnitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+6	да	да	AUX	Tx	_	7	aux	_	_
+7	имаме	имам	VERB	Vpitf-r1p	Aspect=Imp|Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin|Voice=Act	5	ccomp	_	_
+8	съмнение	съмнение	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	7	obj	_	SpaceAfter=No
+9	,	,	PUNCT	punct	_	13	punct	_	_
+10	че	че	SCONJ	Cs	_	13	mark	_	_
+11	сме	съм	AUX	Vxitf-r1p	Aspect=Imp|Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin|Voice=Act	13	aux:pass	_	_
+12	неподходящо	неподходящо	ADV	Dm	Degree=Pos	13	advmod	_	_
+13	облечени	облека	ADJ	Vpptcv--p-i	Aspect=Perf|Definite=Ind|Degree=Pos|Number=Plur|VerbForm=Part|Voice=Pass	8	acl	_	_
+14	в	в	ADP	R	_	16	case	_	_
+15	конкретна	конкретен	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	16	amod	_	_
+16	ситуация	ситуация	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	13	obl	_	SpaceAfter=No
+17	.	.	PUNCT	punct	_	5	punct	_	_
+
+# sent_id = 6
+# text = Независимо обаче кой стил ще изберем, дрехите – като модели и цветове – трябва да отговарят и на възрастта, и на фигурата ни.
+1	Независимо	независимо	ADV	Dm	Degree=Pos	6	advmod	_	_
+2	обаче	обаче	ADV	Dd	Degree=Pos	6	advmod	_	_
+3	кой	кой	DET	Pie-os-m	Case=Nom|Gender=Masc|Number=Sing|PronType=Int	4	det	_	_
+4	стил	стил	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	6	nsubj	_	_
+5	ще	ще	AUX	Tx	_	6	aux	_	_
+6	изберем	избера	VERB	Vpptf-r1p	Aspect=Perf|Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	SpaceAfter=No
+7	,	,	PUNCT	punct	_	15	punct	_	_
+8	дрехите	дреха	NOUN	Ncfpd	Definite=Def|Gender=Fem|Number=Plur	17	nsubj	_	_
+9	–	–	PROPN	Mc-pi	Definite=Ind|Gender=Neut|Number=Sing	8	det	_	_
+10	като	като	ADP	R	_	11	case	_	_
+11	модели	модел	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	8	nmod	_	_
+12	и	и	CCONJ	Cp	_	13	cc	_	_
+13	цветове	цвят	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	11	conj	_	_
+14	–	–	PRON	Mc-pi	_	13	nmod	_	_
+15	трябва	трябва	VERB	Vniif-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	6	conj	_	_
+16	да	да	AUX	Tx	_	17	aux	_	_
+17	отговарят	отговарям	VERB	Vpiif-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	15	ccomp	_	_
+18	и	и	CCONJ	Cp	_	20	cc	_	_
+19	на	на	ADP	R	_	20	case	_	_
+20	възрастта	възраст	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	17	iobj	_	SpaceAfter=No
+21	,	,	PUNCT	punct	_	22	punct	_	_
+22	и	и	CCONJ	Cp	_	24	cc	_	_
+23	на	на	ADP	R	_	24	case	_	_
+24	фигурата	фигура	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	20	conj	_	_
+25	ни	наш	PRON	Pszt--1	Person=1|Poss=Yes|PronType=Prs	24	det	_	SpaceAfter=No
+26	.	.	PUNCT	punct	_	6	punct	_	SpacesAfter=\n
+
+# sent_id = 7
+# text = Начинът, по който се обличаме, зависи както от нас самите, от нашите предпочитания и възможности, така и от мястото и събитието, на което ще се появим.
+1	Начинът	начин	NOUN	Ncmsf	Definite=Def|Gender=Masc|Number=Sing	8	nsubj	_	SpaceAfter=No
+2	,	,	PUNCT	punct	_	6	punct	_	_
+3	по	по	ADP	R	_	4	case	_	_
+4	който	който	PRON	Pre-os-m	Case=Nom|Gender=Masc|Number=Sing|PronType=Rel	6	obl	_	_
+5	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	6	expl	_	_
+6	обличаме	обличам	VERB	Vpitf-r1p	Aspect=Imp|Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin|Voice=Act	1	acl:relcl	_	SpaceAfter=No
+7	,	,	PUNCT	punct	_	6	punct	_	_
+8	зависи	завися	VERB	Vpiif-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+9	както	както	ADV	Prm	PronType=Rel	11	cc	_	_
+10	от	от	ADP	R	_	11	case	_	_
+11	нас	аз	PRON	Ppelap1	Case=Acc|Number=Plur|Person=1|PronType=Prs	8	iobj	_	_
+12	самите	сам	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	8	obj	_	SpaceAfter=No
+13	,	,	PUNCT	punct	_	16	punct	_	_
+14	от	от	ADP	R	_	16	case	_	_
+15	нашите	наш	DET	Pszl-p1-d	Definite=Def|Number=Plur|Person=1|Poss=Yes|PronType=Prs	16	det	_	_
+16	предпочитания	предпочитание	NOUN	Ncnpi	Definite=Ind|Gender=Neut|Number=Plur	12	conj	_	_
+17	и	и	CCONJ	Cp	_	18	cc	_	_
+18	възможности	възможност	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	16	conj	_	SpaceAfter=No
+19	,	,	PUNCT	punct	_	20	punct	_	_
+20	така	така	ADV	Pdm	ExtPos=SCONJ|PronType=Dem	23	cc	_	_
+21	и	и	CCONJ	Cp	_	20	fixed	_	_
+22	от	от	ADP	R	_	23	case	_	_
+23	мястото	място	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	12	conj	_	_
+24	и	и	CCONJ	Cp	_	25	cc	_	_
+25	събитието	събитие	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	23	conj	_	SpaceAfter=No
+26	,	,	PUNCT	punct	_	31	punct	_	_
+27	на	на	ADP	R	_	28	case	_	_
+28	което	който	PRON	Pre-os-n	Case=Nom|Gender=Neut|Number=Sing|PronType=Rel	31	iobj	_	_
+29	ще	ще	AUX	Tx	_	31	aux	_	_
+30	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	31	expl	_	_
+31	появим	появя	VERB	Vppif-r1p	Aspect=Perf|Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin|Voice=Act	23	acl:relcl	_	SpaceAfter=No
+32	.	.	PUNCT	punct	_	8	punct	_	SpacesAfter=\n
+
+# sent_id = 8
+# text = Важното е облеклото ни да не издава безвкусица или неуместност.
+1	Важното	важен	ADJ	Ansd	Definite=Def|Degree=Pos|Gender=Neut|Number=Sing	2	nsubj	_	_
+2	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+3	облеклото	облекло	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	7	nsubj	_	_
+4	ни	наш	PRON	Pszt--1	Person=1|Poss=Yes|PronType=Prs	3	det	_	_
+5	да	да	AUX	Tx	_	7	aux	_	_
+6	не	не	PART	Tn	Polarity=Neg	7	advmod	_	_
+7	издава	издавам-(се)	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	2	ccomp	_	_
+8	безвкусица	безвкусица	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	7	obj	_	_
+9	или	или	CCONJ	Cp	_	10	cc	_	_
+10	неуместност	неуместност	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	8	conj	_	SpaceAfter=No
+11	.	.	PUNCT	punct	_	2	punct	_	_
+
+# sent_id = 9
+# text = Облеклото може да варира от обикновено до официално, от просто до екстравагантно, от елегантно до грубо и съответно да принадлежи към даден стил.
+1	Облеклото	облекло	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	2	nsubj	_	_
+2	може	мога	VERB	Vpiif-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+3	да	да	AUX	Tx	_	4	aux	_	_
+4	варира	варирам	VERB	Vpiif-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	2	xcomp	_	_
+5	от	от	ADP	R	_	8	case	_	_
+6	обикновено	обикновено	ADV	Dd	Degree=Pos	4	advmod	_	_
+7	до	до	ADP	R	_	8	case	_	_
+8	официално	официално	ADV	Dm	Degree=Pos	4	advmod	_	SpaceAfter=No
+9	,	,	PUNCT	punct	_	13	punct	_	_
+10	от	от	ADP	R	_	13	case	_	_
+11	просто	просто	ADV	Dd	Degree=Pos	8	advmod	_	_
+12	до	до	ADP	R	_	13	case	_	_
+13	екстравагантно	екстравагантно	NOUN	Dm	Definite=Ind|Gender=Neut|Number=Sing	8	conj	_	SpaceAfter=No
+14	,	,	PUNCT	punct	_	16	punct	_	_
+15	от	от	ADP	R	_	16	case	_	_
+16	елегантно	елегантно	ADV	Dm	Degree=Pos	8	conj	_	_
+17	до	до	ADP	R	_	18	case	_	_
+18	грубо	грубо	ADJ	Ansi	Definite=Ind|Degree=Pos|Gender=Neut|Number=Sing	16	obl	_	_
+19	и	и	CCONJ	Cp	_	22	cc	_	_
+20	съответно	съответно	ADV	Dd	Degree=Pos	22	advmod	_	_
+21	да	да	AUX	Tx	_	22	aux	_	_
+22	принадлежи	принадлежа	VERB	Vpiif-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	4	conj	_	_
+23	към	към	ADP	R	_	25	case	_	_
+24	даден	даден	ADJ	Amsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	25	amod	_	_
+25	стил	стил	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	22	iobj	_	SpaceAfter=No
+26	.	.	PUNCT	punct	_	2	punct	_	_
+
+# sent_id = 10
+# text = Представяме ви най-често срещаните стилове: спортен, небрежен, делови.
+1	Представяме	представям-(се)	VERB	Vpitf-r1p	Aspect=Imp|Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+2	ви	аз	PRON	Pphtas2	Case=Acc|Number=Sing|Person=2|PronType=Prs	1	iobj	_	_
+3	най-често	често	ADV	Dm	Degree=Sup	4	advmod	_	_
+4	срещаните	срещам-(се)	ADJ	Vpitcv--p-d	Aspect=Imp|Definite=Def|Degree=Pos|Number=Plur|VerbForm=Part|Voice=Pass	5	amod	_	_
+5	стилове	стил	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	1	obj	_	SpaceAfter=No
+6	:	:	PUNCT	punct	_	7	punct	_	_
+7	спортен	спортен	ADJ	Amsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	5	amod	_	SpaceAfter=No
+8	,	,	PUNCT	punct	_	9	punct	_	_
+9	небрежен	небрежен	ADJ	Amsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	7	conj	_	SpaceAfter=No
+10	,	,	PUNCT	punct	_	11	punct	_	_
+11	делови	делов	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	7	conj	_	SpaceAfter=No
+12	.	.	PUNCT	punct	_	1	punct	_	SpacesAfter=\n
+
+# sent_id = 11
+# text = Ако смятате, че имате нужда от хронометър, за да се справите с натоварения си дневен график, изберете спортния стил.
+1	Ако	ако	SCONJ	Cs	_	2	mark	_	_
+2	смятате	смятам	VERB	Vpitf-r2p	Aspect=Imp|Mood=Ind|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin|Voice=Act	20	advcl	_	SpaceAfter=No
+3	,	,	PUNCT	punct	_	5	punct	_	_
+4	че	че	SCONJ	Cs	_	5	mark	_	_
+5	имате	имам	VERB	Vpitf-r2p	Aspect=Imp|Mood=Ind|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin|Voice=Act	2	ccomp	_	_
+6	нужда	нужда	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	5	obj	_	_
+7	от	от	ADP	R	_	8	case	_	_
+8	хронометър	хронометър	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	6	nmod	_	SpaceAfter=No
+9	,	,	PUNCT	punct	_	13	punct	_	_
+10	за	за	ADP	R	ExtPos=SCONJ	13	mark	_	_
+11	да	да	AUX	Tx	_	10	fixed	_	_
+12	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	13	expl	_	_
+13	справите	справя-(се)	VERB	Vpptf-r2p	Aspect=Perf|Mood=Ind|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin|Voice=Act	5	advcl	_	_
+14	с	с	ADP	R	_	18	case	_	_
+15	натоварения	натоваря-(се)	ADJ	Vpptcv--smh	Aspect=Perf|Definite=Def|Degree=Pos|Gender=Masc|Number=Sing|VerbForm=Part|Voice=Pass	18	amod	_	_
+16	си	свой	PRON	Psxto	Case=Nom|Poss=Yes|PronType=Prs|Reflex=Yes	15	det	_	_
+17	дневен	дневен	ADJ	Amsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	18	amod	_	_
+18	график	график	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	13	iobj	_	SpaceAfter=No
+19	,	,	PUNCT	punct	_	13	punct	_	_
+20	изберете	избера	VERB	Vpptz--2p	Aspect=Perf|Mood=Imp|Number=Plur|Person=2|VerbForm=Fin	0	root	_	_
+21	спортния	спортен	ADJ	Amsh	Definite=Def|Degree=Pos|Gender=Masc|Number=Sing	22	amod	_	_
+22	стил	стил	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	20	obj	_	SpaceAfter=No
+23	.	.	PUNCT	punct	_	20	punct	_	_
+
+# sent_id = 12
+# text = Той е за предпочитане и заради удобството на кройките и материите, които предлагат подобни дрехи.
+1	Той	аз	PRON	Ppe-os3m	Case=Nom|Gender=Masc|Number=Sing|Person=3|PronType=Prs	4	nsubj	_	_
+2	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	4	cop	_	_
+3	за	за	ADP	R	_	4	case	_	_
+4	предпочитане	предпочитане	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	0	root	_	_
+5	и	и	CCONJ	Cp	_	7	cc	_	_
+6	заради	заради	ADP	R	_	7	case	_	_
+7	удобството	удобство	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	4	nmod	_	_
+8	на	на	ADP	R	_	9	case	_	_
+9	кройките	кройка	NOUN	Ncfpd	Definite=Def|Gender=Fem|Number=Plur	7	nmod	_	_
+10	и	и	CCONJ	Cp	_	11	cc	_	_
+11	материите	материя	NOUN	Ncfpd	Definite=Def|Gender=Fem|Number=Plur	9	conj	_	SpaceAfter=No
+12	,	,	PUNCT	punct	_	14	punct	_	_
+13	които	който	PRON	Pre-op	Case=Nom|Number=Plur|PronType=Rel	14	nsubj	_	_
+14	предлагат	предлагам	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	9	acl:relcl	_	_
+15	подобни	подобен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	16	amod	_	_
+16	дрехи	дреха	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	14	obj	_	SpaceAfter=No
+17	.	.	PUNCT	punct	_	4	punct	_	_
+
+# sent_id = 13
+# text = Възможните облекла са широките тениски, потниците, анцузите, шортите, а за жените също роклите и полите с прави линии.
+1	Възможните	възможен	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	2	amod	_	_
+2	облекла	облекло	NOUN	Ncnpi	Definite=Ind|Gender=Neut|Number=Plur	0	root	_	_
+3	са	съм	AUX	Vxitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	2	cop	_	_
+4	широките	широк	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	5	amod	_	_
+5	тениски	тениска	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	2	nsubj	_	SpaceAfter=No
+6	,	,	PUNCT	punct	_	7	punct	_	_
+7	потниците	потник	NOUN	Ncmpd	Definite=Def|Gender=Masc|Number=Plur	5	conj	_	SpaceAfter=No
+8	,	,	PUNCT	punct	_	9	punct	_	_
+9	анцузите	анцузин	NOUN	Ncmpd	Definite=Def|Gender=Masc|Number=Plur	5	conj	_	SpaceAfter=No
+10	,	,	PUNCT	punct	_	11	punct	_	_
+11	шортите	шорт	NOUN	Ncmpd	Definite=Def|Gender=Masc|Number=Plur	5	conj	_	SpaceAfter=No
+12	,	,	PUNCT	punct	_	13	punct	_	_
+13	а	а	CCONJ	Cp	_	17	cc	_	_
+14	за	за	ADP	R	_	15	case	_	_
+15	жените	жена	NOUN	Ncfpd	Definite=Def|Gender=Fem|Number=Plur	5	conj	_	_
+16	също	също	ADV	Dm	Degree=Pos	17	advmod	_	_
+17	роклите	рокла	NOUN	Ncfpd	Definite=Def|Gender=Fem|Number=Plur	5	conj	_	_
+18	и	и	CCONJ	Cp	_	19	cc	_	_
+19	полите	пола	NOUN	Ncfpd	Definite=Def|Gender=Fem|Number=Plur	17	conj	_	_
+20	с	с	ADP	R	_	22	case	_	_
+21	прави	прав	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	22	amod	_	_
+22	линии	линия	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	17	nmod	_	SpaceAfter=No
+23	.	.	PUNCT	punct	_	2	punct	_	_
+
+# sent_id = 14
+# text = Обувките са кецове или маратонки.
+1	Обувките	обувка	NOUN	Ncfpd	Definite=Def|Gender=Fem|Number=Plur	3	nsubj	_	_
+2	са	съм	AUX	Vxitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	3	cop	_	_
+3	кецове	кец	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	0	root	_	_
+4	или	или	CCONJ	Cp	_	5	cc	_	_
+5	маратонки	маратонка	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	3	conj	_	SpaceAfter=No
+6	.	.	PUNCT	punct	_	3	punct	_	SpacesAfter=\n
+
+# sent_id = 15
+# text = Близък до спортния стил е небрежният, наричан още свободен.
+1	Близък	близък	ADJ	Amsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	0	root	_	_
+2	до	до	ADP	R	_	4	case	_	_
+3	спортния	спортен	ADJ	Amsh	Definite=Def|Degree=Pos|Gender=Masc|Number=Sing	4	amod	_	_
+4	стил	стил	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	1	obl	_	_
+5	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	1	cop	_	_
+6	небрежният	небрежен	ADJ	Amsf	Definite=Def|Degree=Pos|Gender=Masc|Number=Sing	1	nsubj	_	SpaceAfter=No
+7	,	,	PUNCT	punct	_	8	punct	_	_
+8	наричан	наричам-(се)	ADJ	Vpitcv--smi	Aspect=Imp|Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing|VerbForm=Part|Voice=Pass	6	amod	_	_
+9	още	още	ADV	Dq	Degree=Pos	10	advmod	_	_
+10	свободен	свободен	ADJ	Amsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	8	obj	_	SpaceAfter=No
+11	.	.	PUNCT	punct	_	1	punct	_	_
+
+# sent_id = 16
+# text = Той включва разнообразни облекла и е подходящ не само за неформални срещи, но и за офиса.
+1	Той	аз	PRON	Ppe-os3m	Case=Nom|Gender=Masc|Number=Sing|Person=3|PronType=Prs	2	nsubj	_	_
+2	включва	включвам-(се)	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+3	разнообразни	разнообразен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	4	amod	_	_
+4	облекла	облекло	NOUN	Ncnpi	Definite=Ind|Gender=Neut|Number=Plur	2	obj	_	_
+5	и	и	CCONJ	Cp	_	7	cc	_	_
+6	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	7	cop	_	_
+7	подходящ	подходящ	ADJ	Amsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	2	conj	_	_
+8	не	не	PART	Tn	Polarity=Neg	9	advmod	_	_
+9	само	само	ADV	Dd	Degree=Pos	12	advmod	_	_
+10	за	за	ADP	R	_	12	case	_	_
+11	неформални	неформален	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	12	amod	_	_
+12	срещи	среща	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	7	obl	_	SpaceAfter=No
+13	,	,	PUNCT	punct	_	14	punct	_	_
+14	но	но	CCONJ	Cc	_	17	cc	_	_
+15	и	и	CCONJ	Cp	_	17	cc	_	_
+16	за	за	ADP	R	_	17	case	_	_
+17	офиса	офис	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	12	conj	_	SpaceAfter=No
+18	.	.	PUNCT	punct	_	2	punct	_	SpacesAfter=\n
+
+# sent_id = 17
+# text = Можете да бъдете с джинси, дънки, ризи, сака, пуловери или блузи и да сте със спортни обувки.
+1	Можете	мога	VERB	Vpiif-r2p	Aspect=Imp|Mood=Ind|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+2	да	да	AUX	Tx	_	5	aux	_	_
+3	бъдете	бъда	AUX	Vyptf-r2p	Aspect=Perf|Mood=Ind|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin|Voice=Act	5	cop	_	_
+4	с	с	ADP	R	_	5	case	_	_
+5	джинси	джинса	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	1	xcomp	_	SpaceAfter=No
+6	,	,	PUNCT	punct	_	7	punct	_	_
+7	дънки	дънка	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	5	conj	_	SpaceAfter=No
+8	,	,	PUNCT	punct	_	9	punct	_	_
+9	ризи	риза	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	5	conj	_	SpaceAfter=No
+10	,	,	PUNCT	punct	_	11	punct	_	_
+11	сака	сак	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	5	conj	_	SpaceAfter=No
+12	,	,	PUNCT	punct	_	13	punct	_	_
+13	пуловери	пуловер	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	5	conj	_	_
+14	или	или	CCONJ	Cp	_	15	cc	_	_
+15	блузи	блуза	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	5	conj	_	_
+16	и	и	CCONJ	Cp	_	21	cc	_	_
+17	да	да	AUX	Tx	_	21	aux	_	_
+18	сте	съм	AUX	Vxitf-r2p	Aspect=Imp|Mood=Ind|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin|Voice=Act	21	cop	_	_
+19	със	със	ADP	R	_	21	case	_	_
+20	спортни	спортен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	21	amod	_	_
+21	обувки	обувка	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	5	conj	_	SpaceAfter=No
+22	.	.	PUNCT	punct	_	1	punct	_	_
+
+# sent_id = 18
+# text = Ако жената реши да е по-елегантна, вместо дънки може да облече панталон или пола с изчистена кройка и подходяща дължина, а също и да бъде с по-официални обувки.
+1	Ако	ако	SCONJ	Cs	_	3	mark	_	_
+2	жената	жена	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	3	nsubj	_	_
+3	реши	реша	VERB	Vpptf-r3s	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	10	advcl	_	_
+4	да	да	AUX	Tx	_	6	aux	_	_
+5	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	6	cop	_	_
+6	по-елегантна	елегантен	ADJ	Afsi	Definite=Ind|Degree=Cmp|Gender=Fem|Number=Sing	3	ccomp	_	SpaceAfter=No
+7	,	,	PUNCT	punct	_	3	punct	_	_
+8	вместо	вместо	ADP	R	_	9	case	_	_
+9	дънки	дънка	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	10	obl	_	_
+10	може	мога	VERB	Vniif-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+11	да	да	AUX	Tx	_	12	aux	_	_
+12	облече	облека-(се)	VERB	Vpptf-r3s	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	10	xcomp	_	_
+13	панталон	панталон	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	12	obj	_	_
+14	или	или	CCONJ	Cp	_	15	cc	_	_
+15	пола	пола	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	13	conj	_	_
+16	с	с	ADP	R	_	18	case	_	_
+17	изчистена	изчистя	ADJ	Vpptcv--sfi	Aspect=Perf|Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing|VerbForm=Part|Voice=Pass	18	amod	_	_
+18	кройка	кройка	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	13	nmod	_	_
+19	и	и	CCONJ	Cp	_	21	cc	_	_
+20	подходяща	подходящ	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	21	amod	_	_
+21	дължина	дължина	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	18	conj	_	SpaceAfter=No
+22	,	,	PUNCT	punct	_	23	punct	_	_
+23	а	а	CCONJ	Cp	_	30	cc	_	_
+24	също	също	ADV	Dm	Degree=Pos	30	advmod	_	_
+25	и	и	CCONJ	Cp	_	30	cc	_	_
+26	да	да	AUX	Tx	_	30	aux	_	_
+27	бъде	бъда	AUX	Vyptf-r3s	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	30	cop	_	_
+28	с	с	ADP	R	_	30	case	_	_
+29	по-официални	официален	ADJ	A-pi	Definite=Ind|Degree=Cmp|Number=Plur	30	amod	_	_
+30	обувки	обувка	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	12	conj	_	SpaceAfter=No
+31	.	.	PUNCT	punct	_	10	punct	_	SpacesAfter=\n
+
+# sent_id = 19
+# text = Костюмите, обикновено в черно, тъмносиньо или сиво, както и белите ризи са „запазена марка“ на деловия стил.
+1	Костюмите	костюм	NOUN	Ncmpd	Definite=Def|Gender=Masc|Number=Plur	18	nsubj	_	SpaceAfter=No
+2	,	,	PUNCT	punct	_	5	punct	_	_
+3	обикновено	обикновено	ADV	Dd	Degree=Pos	5	advmod	_	_
+4	в	в	ADP	R	_	5	case	_	_
+5	черно	черен	ADJ	Ansi	Definite=Ind|Degree=Pos|Gender=Neut|Number=Sing	1	amod	_	SpaceAfter=No
+6	,	,	PUNCT	punct	_	7	punct	_	_
+7	тъмносиньо	тъмносинь	ADJ	Ansi	Definite=Ind|Degree=Pos|Gender=Neut|Number=Sing	5	conj	_	_
+8	или	или	CCONJ	Cp	_	9	cc	_	_
+9	сиво	сив	ADJ	Ansi	Definite=Ind|Degree=Pos|Gender=Neut|Number=Sing	5	conj	_	SpaceAfter=No
+10	,	,	PUNCT	punct	_	11	punct	_	_
+11	както	както	ADV	Prm	ExtPos=SCONJ|PronType=Rel	14	cc	_	_
+12	и	и	CCONJ	Cp	_	11	fixed	_	_
+13	белите	бял	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	14	amod	_	_
+14	ризи	риза	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	1	conj	_	_
+15	са	съм	AUX	Vxitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	18	cop	_	SpacesAfter=\n
+16	„	„	PUNCT	punct	_	18	punct	_	SpaceAfter=No
+17	запазена	запазя-(се)	ADJ	Vpptcv--sfi	Aspect=Perf|Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing|VerbForm=Part|Voice=Pass	18	amod	_	_
+18	марка“	марка“	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	0	root	_	_
+19	на	на	ADP	R	_	21	case	_	_
+20	деловия	делов	ADJ	Amsh	Definite=Def|Degree=Pos|Gender=Masc|Number=Sing	21	amod	_	_
+21	стил	стил	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	18	nmod	_	SpaceAfter=No
+22	.	.	PUNCT	punct	_	18	punct	_	_
+
+# sent_id = 20
+# text = Класическите сака, панталоните, ризите, полите – всички в неярки цветове, в съчетание с вратовръзки, елегантни колани и други аксесоари, както и официалните обувки допълват този стил на обличане, който е подходящ за бизнес, научни и други официални срещи и форуми или за работа в учреждение, фирма, офис, банка и под.
+1	Класическите	класически	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	2	amod	_	_
+2	сака	сак	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	30	nsubj	_	SpaceAfter=No
+3	,	,	PUNCT	punct	_	4	punct	_	_
+4	панталоните	панталон	NOUN	Ncmpd	Definite=Def|Gender=Masc|Number=Plur	2	conj	_	SpaceAfter=No
+5	,	,	PUNCT	punct	_	6	punct	_	_
+6	ризите	риза	NOUN	Ncfpd	Definite=Def|Gender=Fem|Number=Plur	2	conj	_	SpaceAfter=No
+7	,	,	PUNCT	punct	_	8	punct	_	_
+8	полите	пола	NOUN	Ncfpd	Definite=Def|Gender=Fem|Number=Plur	2	conj	_	_
+9	–	–	ADP	R	_	8	punct	_	_
+10	всички	всеки	DET	Pce-op	Case=Nom|Number=Plur|PronType=Tot	2	det	_	_
+11	в	в	ADP	R	_	13	case	_	_
+12	неярки	неярък	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	13	amod	_	_
+13	цветове	цвят	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	2	nmod	_	SpaceAfter=No
+14	,	,	PUNCT	punct	_	16	punct	_	_
+15	в	в	ADP	R	_	16	case	_	_
+16	съчетание	съчетание	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	13	conj	_	_
+17	с	с	ADP	R	_	18	case	_	_
+18	вратовръзки	вратовръзка	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	16	nmod	_	SpaceAfter=No
+19	,	,	PUNCT	punct	_	21	punct	_	_
+20	елегантни	елегантен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	21	amod	_	_
+21	колани	колан	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	18	conj	_	_
+22	и	и	CCONJ	Cp	_	24	cc	_	_
+23	други	друг	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	24	amod	_	_
+24	аксесоари	аксесоара	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	18	conj	_	SpaceAfter=No
+25	,	,	PUNCT	punct	_	26	punct	_	_
+26	както	както	ADV	Prm	ExtPos=SCONJ|PronType=Rel	29	cc	_	_
+27	и	и	CCONJ	Cp	_	26	fixed	_	_
+28	официалните	официален	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	29	amod	_	_
+29	обувки	обувка	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	2	conj	_	_
+30	допълват	допълвам	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+31	този	този	DET	Pde-os-m	Gender=Masc|Number=Sing|PronType=Dem	32	det	_	_
+32	стил	стил	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	30	obj	_	_
+33	на	на	ADP	R	_	34	case	_	_
+34	обличане	обличане	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	32	nmod	_	SpaceAfter=No
+35	,	,	PUNCT	punct	_	38	punct	_	_
+36	който	който	PRON	Pre-os-m	Case=Nom|Gender=Masc|Number=Sing|PronType=Rel	38	nsubj	_	_
+37	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	38	cop	_	_
+38	подходящ	подходящ	ADJ	Amsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	32	acl:relcl	_	_
+39	за	за	ADP	R	_	40	case	_	_
+40	бизнес	бизнес	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	38	obl	_	SpaceAfter=No
+41	,	,	PUNCT	punct	_	46	punct	_	_
+42	научни	научен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	46	amod	_	_
+43	и	и	CCONJ	Cp	_	44	cc	_	_
+44	други	друг	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	42	conj	_	_
+45	официални	официален	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	46	amod	_	_
+46	срещи	среща	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	40	conj	_	_
+47	и	и	CCONJ	Cp	_	48	cc	_	_
+48	форуми	форум	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	40	conj	_	_
+49	или	или	CCONJ	Cp	_	51	cc	_	_
+50	за	за	ADP	R	_	51	case	_	_
+51	работа	работа	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	40	conj	_	_
+52	в	в	ADP	R	_	53	case	_	_
+53	учреждение	учреждение	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	51	nmod	_	SpaceAfter=No
+54	,	,	PUNCT	punct	_	55	punct	_	_
+55	фирма	фирма	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	53	conj	_	SpaceAfter=No
+56	,	,	PUNCT	punct	_	57	punct	_	_
+57	офис	офис	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	53	conj	_	SpaceAfter=No
+58	,	,	PUNCT	punct	_	59	punct	_	_
+59	банка	банка	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	53	conj	_	_
+60	и	и	CCONJ	Cp	_	61	cc	_	_
+61	под	под	ADP	R	_	2	conj	_	SpaceAfter=No
+62	.	.	PUNCT	punct	_	30	punct	_	SpaceAfter=No
+

@@ -1,0 +1,335 @@
+# newdoc id = 12klas_d50
+# grade = 12
+# level = 10
+# type = informational
+# source_set = supplementary
+# generator = UDPipe 2, https://lindat.mff.cuni.cz/services/udpipe
+# udpipe_model = bulgarian-btb-ud-2.17-251125
+# udpipe_model_licence = CC BY-NC-SA
+# newdoc
+# newpar
+# sent_id = 1
+# text = Най-значителното произведение на Сервантес, една от вечните книги на западноевропейската литература, е романът „ Хитроумният идалго Дон Кихот де Ла Манча ”.
+1	Най-значителното	значителен	ADJ	Ansd	Definite=Def|Degree=Sup|Gender=Neut|Number=Sing	2	amod	_	_
+2	произведение	произведение	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	15	nsubj	_	_
+3	на	на	ADP	R	_	4	case	_	_
+4	Сервантес	сервантес	PROPN	Hmsi	Definite=Ind|Gender=Masc|Number=Sing	2	nmod	_	SpaceAfter=No
+5	,	,	PUNCT	punct	_	6	punct	_	_
+6	една	един	NUM	Mcfsi	Definite=Ind|Gender=Fem|Number=Sing|NumType=Card	2	nummod	_	_
+7	от	от	ADP	R	_	9	case	_	_
+8	вечните	вечен	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	9	amod	_	_
+9	книги	книга	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	6	nmod	_	_
+10	на	на	ADP	R	_	12	case	_	_
+11	западноевропейската	западноевропейски	ADJ	Afsd	Definite=Def|Degree=Pos|Gender=Fem|Number=Sing	12	amod	_	_
+12	литература	литература	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	9	nmod	_	SpaceAfter=No
+13	,	,	PUNCT	punct	_	6	punct	_	_
+14	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	15	cop	_	_
+15	романът	роман	NOUN	Ncmsf	Definite=Def|Gender=Masc|Number=Sing	0	root	_	_
+16	„	„	PUNCT	punct	_	18	punct	_	_
+17	Хитроумният	хитроумен	ADJ	Amsf	Definite=Def|Degree=Pos|Gender=Masc|Number=Sing	18	amod	_	_
+18	идалго	идалго	PROPN	Npmsi	Definite=Ind|Gender=Masc|Number=Sing	15	nmod	_	_
+19	Дон	дон	PROPN	Npmsi	Definite=Ind|Gender=Masc|Number=Sing	18	nmod	_	_
+20	Кихот	кихот	PROPN	Npmsi	Definite=Ind|Gender=Masc|Number=Sing	19	flat	_	_
+21	де	де	PROPN	Tt	_	19	flat	_	_
+22	Ла	ла	PROPN	Tt	_	19	flat	_	SpacesAfter=\n
+23	Манча	манча	PROPN	Hmsi	Definite=Ind|Gender=Masc|Number=Sing	19	flat	_	_
+24	”	”	PUNCT	punct	_	19	punct	_	SpaceAfter=No
+25	.	.	PUNCT	punct	_	15	punct	_	_
+
+# sent_id = 2
+# text = Книгата има интересна творческа история.
+1	Книгата	книга	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	2	nsubj	_	_
+2	има	имам	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+3	интересна	интересен	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	5	amod	_	_
+4	творческа	творчески	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	5	amod	_	_
+5	история	история	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	2	obj	_	SpaceAfter=No
+6	.	.	PUNCT	punct	_	2	punct	_	_
+
+# sent_id = 3
+# text = Първият й том излиза през 1605 г.
+1	Първият	пръв	ADJ	Momsf	Definite=Def|Degree=Pos|Gender=Masc|Number=Sing|NumType=Ord	3	amod	_	_
+2	й	неин	PRON	Psot--3--f	Person=3|Poss=Yes|PronType=Prs	1	det	_	_
+3	том	том	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	4	nsubj	_	_
+4	излиза	излизам	VERB	Vpiif-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+5	през	през	ADP	R	_	7	case	_	_
+6	1605	1605	ADJ	Mofsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing|NumType=Ord	7	amod	_	_
+7	г.	година	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	4	obl	_	SpacesAfter=\n
+
+# sent_id = 4
+# text = Почти десет години писателят не издава продължение на романа, докато през 1615 г. се появява апокрифна втора част.
+1	Почти	почти	ADV	Dq	Degree=Pos	3	advmod	_	_
+2	десет	десет	NUM	Mc-pi	Definite=Ind|Number=Plur|NumType=Card	3	nummod	_	_
+3	години	година	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	6	obl	_	_
+4	писателят	писател	NOUN	Ncmsf	Definite=Def|Gender=Masc|Number=Sing	6	nsubj	_	_
+5	не	не	PART	Tn	Polarity=Neg	6	advmod	_	_
+6	издава	издавам-(се)	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+7	продължение	продължение	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	6	obj	_	_
+8	на	на	ADP	R	_	9	case	_	_
+9	романа	роман	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	7	nmod	_	SpaceAfter=No
+10	,	,	PUNCT	punct	_	16	punct	_	_
+11	докато	докато	SCONJ	Cs	_	16	mark	_	_
+12	през	през	ADP	R	_	14	case	_	_
+13	1615	1615	ADJ	Mofsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing|NumType=Ord	14	amod	_	_
+14	г.	година	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	16	obl	_	_
+15	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	16	expl	_	_
+16	появява	появявам-се	VERB	Vpiif-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	6	advcl	_	_
+17	апокрифна	апокрифен	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	19	amod	_	_
+18	втора	втори	ADJ	Mofsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing|NumType=Ord	19	amod	_	_
+19	част	част	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	16	nsubj	_	SpaceAfter=No
+20	.	.	PUNCT	punct	_	6	punct	_	_
+
+# sent_id = 5
+# text = Анонимният автор грубо изопачава смисъла на романа и отправя подигравки към Сервантес.
+1	Анонимният	анонимен	ADJ	Amsf	Definite=Def|Degree=Pos|Gender=Masc|Number=Sing	2	amod	_	_
+2	автор	автор	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	4	nsubj	_	_
+3	грубо	грубо	ADV	Dm	Degree=Pos	4	advmod	_	_
+4	изопачава	изопачавам	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+5	смисъла	смисъл	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	4	obj	_	_
+6	на	на	ADP	R	_	7	case	_	_
+7	романа	роман	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	5	nmod	_	_
+8	и	и	CCONJ	Cp	_	9	cc	_	_
+9	отправя	отправям-(се)	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	4	conj	_	_
+10	подигравки	подигравка	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	9	obj	_	_
+11	към	към	ADP	R	_	12	case	_	_
+12	Сервантес	сервантес	PROPN	Hmsi	Definite=Ind|Gender=Masc|Number=Sing	10	nmod	_	SpaceAfter=No
+13	.	.	PUNCT	punct	_	4	punct	_	_
+
+# sent_id = 6
+# text = Мобилизиран от предизвикателството, писателят довежда докрай замисъла си и публикува втория том на своя роман същата година.
+1	Мобилизиран	мобилизирам	ADJ	Vpptcv--smi	Aspect=Perf|Definite=Ind|Gender=Masc|Number=Sing|VerbForm=Part|Voice=Pass	5	amod	_	_
+2	от	от	ADP	R	_	3	case	_	_
+3	предизвикателството	предизвикателство	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	1	obl	_	SpaceAfter=No
+4	,	,	PUNCT	punct	_	1	punct	_	_
+5	писателят	писател	NOUN	Ncmsf	Definite=Def|Gender=Masc|Number=Sing	6	nsubj	_	_
+6	довежда	довеждам	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+7	докрай	докрай	ADP	R	_	8	case	_	_
+8	замисъла	замисъл	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	6	iobj	_	_
+9	си	свой	PRON	Psxto	Case=Nom|Poss=Yes|PronType=Prs|Reflex=Yes	8	det	_	_
+10	и	и	CCONJ	Cp	_	11	cc	_	_
+11	публикува	публикувам	VERB	Vpptf-o3s	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	6	conj	_	_
+12	втория	втори	ADJ	Momsh	Definite=Def|Degree=Pos|Gender=Masc|Number=Sing|NumType=Ord	13	amod	_	_
+13	том	том	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	11	obj	_	_
+14	на	на	ADP	R	_	16	case	_	_
+15	своя	свой	DET	Psxlos-mh	Definite=Def|Gender=Masc|Number=Sing|Poss=Yes|PronType=Prs|Reflex=Yes	16	det	_	_
+16	роман	роман	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	13	nmod	_	_
+17	същата	същ	ADJ	Afsd	Definite=Def|Degree=Pos|Gender=Fem|Number=Sing	18	amod	_	_
+18	година	година	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	11	obl	_	SpaceAfter=No
+19	.	.	PUNCT	punct	_	6	punct	_	SpacesAfter=\n
+
+# sent_id = 7
+# text = Първоначалният замисъл на Сервантес е бил да представи чрез творбата си пародия на рицарските романи.
+1	Първоначалният	първоначален	ADJ	Amsf	Definite=Def|Degree=Pos|Gender=Masc|Number=Sing	2	amod	_	_
+2	замисъл	замисъл	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	6	nsubj	_	_
+3	на	на	ADP	R	_	4	case	_	_
+4	Сервантес	сервантес	PROPN	Hmsi	Definite=Ind|Gender=Masc|Number=Sing	2	nmod	_	_
+5	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	6	aux	_	_
+6	бил	съм	AUX	Vxitcat-smi	Aspect=Imp|Definite=Ind|Gender=Masc|Mood=Ind|Number=Sing|VerbForm=Part|Voice=Act	0	root	_	_
+7	да	да	AUX	Tx	_	8	aux	_	_
+8	представи	представя-(се)	VERB	Vpptf-r3s	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	6	ccomp	_	_
+9	чрез	чрез	ADP	R	_	10	case	_	_
+10	творбата	творба	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	8	obl	_	_
+11	си	свой	PRON	Psxto	Case=Nom|Poss=Yes|PronType=Prs|Reflex=Yes	10	det	_	_
+12	пародия	пародия	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	8	obj	_	_
+13	на	на	ADP	R	_	15	case	_	_
+14	рицарските	рицарски	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	15	amod	_	_
+15	романи	роман	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	12	nmod	_	SpaceAfter=No
+16	.	.	PUNCT	punct	_	6	punct	_	_
+
+# sent_id = 8
+# text = Ето защо той организира сюжета около историята на един идалго, който се побърква от четене на рицарски романи и започва да мисли себе се за рицар.
+1	Ето	ето	PART	Tv	ExtPos=SCONJ	4	mark	_	_
+2	защо	защо	PRON	Pic	PronType=Int	1	fixed	_	_
+3	той	аз	PRON	Ppe-os3m	Case=Nom|Gender=Masc|Number=Sing|Person=3|PronType=Prs	4	nsubj	_	_
+4	организира	организирам	VERB	Vpitf-r3s	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+5	сюжета	сюжет	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	4	obj	_	_
+6	около	около	ADP	R	_	7	case	_	_
+7	историята	история	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	5	nmod	_	_
+8	на	на	ADP	R	_	10	case	_	_
+9	един	един	DET	Pfe-os-mi	Case=Nom|Definite=Ind|Gender=Masc|Number=Sing|PronType=Ind	10	det	_	_
+10	идалго	идалго	PROPN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	7	nmod	_	SpaceAfter=No
+11	,	,	PUNCT	punct	_	14	punct	_	_
+12	който	който	PRON	Pre-os-m	Case=Nom|Gender=Masc|Number=Sing|PronType=Rel	14	nsubj	_	_
+13	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	14	expl	_	_
+14	побърква	побърквам-(се)	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	10	acl:relcl	_	_
+15	от	от	ADP	R	_	16	case	_	_
+16	четене	четене	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	14	iobj	_	_
+17	на	на	ADP	R	_	19	case	_	_
+18	рицарски	рицарски	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	19	amod	_	_
+19	романи	роман	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	16	nmod	_	_
+20	и	и	CCONJ	Cp	_	21	cc	_	_
+21	започва	започвам-(се)	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	14	conj	_	_
+22	да	да	AUX	Tx	_	23	aux	_	_
+23	мисли	мисля	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	21	xcomp	_	_
+24	себе	себе	PRON	Ppxla	Case=Acc|ExtPos=PRON|PronType=Prs|Reflex=Yes	23	obj	_	_
+25	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	24	fixed	_	_
+26	за	за	ADP	R	_	27	case	_	_
+27	рицар	рицар	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	23	iobj	_	SpaceAfter=No
+28	.	.	PUNCT	punct	_	4	punct	_	_
+
+# sent_id = 9
+# text = Ала o тношението на Сервантес към рицарските романи е нееднозначно.
+1	Ала	ала	CCONJ	Cc	_	10	cc	_	_
+2	o	o	PART	Te	_	10	discourse	_	_
+3	тношението	тношение	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	10	nsubj	_	_
+4	на	на	ADP	R	_	5	case	_	_
+5	Сервантес	сервантес	PROPN	Hmsi	Definite=Ind|Gender=Masc|Number=Sing	3	nmod	_	_
+6	към	към	ADP	R	_	8	case	_	_
+7	рицарските	рицарски	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	8	amod	_	_
+8	романи	роман	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	3	nmod	_	_
+9	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	10	cop	_	_
+10	нееднозначно	нееднозначен	ADJ	Ansi	Definite=Ind|Degree=Pos|Gender=Neut|Number=Sing	0	root	_	SpaceAfter=No
+11	.	.	PUNCT	punct	_	10	punct	_	_
+
+# sent_id = 10
+# text = В литературната история е обичайно да се твърди, че след „ Дон Кихот ” вече никой не е публикувал рицарски романи.
+1	В	в	ADP	R	_	3	case	_	_
+2	литературната	литературен	ADJ	Afsd	Definite=Def|Degree=Pos|Gender=Fem|Number=Sing	3	amod	_	_
+3	история	история	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	5	obl	_	_
+4	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	5	cop	_	_
+5	обичайно	обичайно	ADV	Dm	Degree=Pos	0	root	_	_
+6	да	да	AUX	Tx	_	8	aux	_	_
+7	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	8	expl	_	_
+8	твърди	твърдя	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	5	csubj	_	SpaceAfter=No
+9	,	,	PUNCT	punct	_	20	punct	_	_
+10	че	че	SCONJ	Cs	_	20	mark	_	_
+11	след	след	ADP	R	_	13	case	_	_
+12	„	„	PUNCT	punct	_	13	punct	_	_
+13	Дон	дон	PROPN	Npmsi	Definite=Ind|Gender=Masc|Number=Sing	20	obl	_	SpacesAfter=\n
+14	Кихот	кихот	PROPN	Npmsi	Definite=Ind|Gender=Masc|Number=Sing	13	flat	_	_
+15	”	”	PUNCT	punct	_	13	punct	_	_
+16	вече	вече	ADV	Dt	Degree=Pos	20	advmod	_	_
+17	никой	никой	PRON	Pne-os-m	Case=Nom|Gender=Masc|Number=Sing|PronType=Neg	20	nsubj	_	_
+18	не	не	PART	Tn	Polarity=Neg	20	advmod	_	_
+19	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	20	aux	_	_
+20	публикувал	публикувам	VERB	Vpitcao-smi	Aspect=Imp|Definite=Ind|Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part|Voice=Act	8	csubj:pass	_	_
+21	рицарски	рицарски	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	22	amod	_	_
+22	романи	роман	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	20	obj	_	SpaceAfter=No
+23	.	.	PUNCT	punct	_	5	punct	_	_
+
+# sent_id = 11
+# text = Също така е вярно, че тъкмо благодарение на „ Дон Кихот
+1	Също	също	ADV	Dm	Degree=Pos	2	advmod	_	_
+2	така	така	ADV	Pdm	PronType=Dem	4	advmod	_	_
+3	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	4	cop	_	_
+4	вярно	вярно	ADV	Dm	Degree=Pos	0	root	_	SpaceAfter=No
+5	,	,	PUNCT	punct	_	8	punct	_	_
+6	че	че	SCONJ	Cs	_	8	mark	_	_
+7	тъкмо	тъкмо	ADV	Dd	Degree=Pos	8	advmod	_	_
+8	благодарение	благодарение	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	4	obl	_	_
+9	на	на	ADP	R	_	11	case	_	_
+10	„	„	PUNCT	punct	_	11	punct	_	_
+11	Дон	дон	PROPN	Npmsi	Definite=Ind|Gender=Masc|Number=Sing	8	nmod	_	_
+12	Кихот	кихот	PROPN	Hmsi	Definite=Ind|Gender=Masc|Number=Sing	11	flat	_	_
+
+# sent_id = 12
+# text = ” идеята за рицарството и моделът на рицарските романи съществуват и до днес.
+1	”	”	CCONJ	Cc	_	10	cc	_	_
+2	идеята	идея	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	10	nsubj	_	_
+3	за	за	ADP	R	_	4	case	_	_
+4	рицарството	рицарство	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	2	nmod	_	_
+5	и	и	CCONJ	Cp	_	6	cc	_	_
+6	моделът	модел	NOUN	Ncmsf	Definite=Def|Gender=Masc|Number=Sing	2	conj	_	_
+7	на	на	ADP	R	_	9	case	_	_
+8	рицарските	рицарски	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	9	amod	_	_
+9	романи	роман	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	6	nmod	_	_
+10	съществуват	съществувам	VERB	Vpiif-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+11	и	и	CCONJ	Cp	_	13	cc	_	_
+12	до	до	ADP	R	_	10	obl	_	_
+13	днес	днес	ADV	Dt	Degree=Pos	12	advmod	_	SpaceAfter=No
+14	.	.	PUNCT	punct	_	10	punct	_	SpacesAfter=\n
+
+# sent_id = 13
+# text = Самата идея за рицарството също е носител на различни значения.
+1	Самата	сам	ADJ	Afsd	Definite=Def|Degree=Pos|Gender=Fem|Number=Sing	2	amod	_	_
+2	идея	идея	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	7	nsubj	_	_
+3	за	за	ADP	R	_	4	case	_	_
+4	рицарството	рицарство	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	2	nmod	_	_
+5	също	също	ADV	Dm	Degree=Pos	7	advmod	_	_
+6	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	7	cop	_	_
+7	носител	носител	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	0	root	_	_
+8	на	на	ADP	R	_	10	case	_	_
+9	различни	различен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	10	amod	_	_
+10	значения	значение	NOUN	Ncnpi	Definite=Ind|Gender=Neut|Number=Plur	7	nmod	_	SpaceAfter=No
+11	.	.	PUNCT	punct	_	7	punct	_	_
+
+# sent_id = 14
+# text = От една страна, тя присъства буквално.
+1	От	от	ADP	R	_	3	case	_	_
+2	една	един	DET	Pfe-os-fi	Definite=Ind|Gender=Fem|Number=Sing|PronType=Ind	3	det	_	_
+3	страна	страна	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	6	obl	_	SpaceAfter=No
+4	,	,	PUNCT	punct	_	3	punct	_	_
+5	тя	аз	PRON	Ppe-os3f	Case=Nom|Gender=Fem|Number=Sing|Person=3|PronType=Prs	6	nsubj	_	_
+6	присъства	присъствам	VERB	Vpiif-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+7	буквално	буквално	ADV	Dm	Degree=Pos	6	advmod	_	SpaceAfter=No
+8	.	.	PUNCT	punct	_	6	punct	_	_
+
+# sent_id = 15
+# text = Важно е да се разбере, че в този буквален смисъл рицарството се показва не като конкретното историческо явление, характерно за средновековното общество, а като литературния му образ от рицарските романи.
+1	Важно	важно	ADV	Dm	Degree=Pos	0	root	_	_
+2	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	1	cop	_	_
+3	да	да	AUX	Tx	_	5	aux	_	_
+4	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	5	expl	_	_
+5	разбере	разбера-(се)	VERB	Vpptf-r3s	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	1	csubj	_	SpaceAfter=No
+6	,	,	PUNCT	punct	_	14	punct	_	_
+7	че	че	SCONJ	Cs	_	14	mark	_	_
+8	в	в	ADP	R	_	11	case	_	_
+9	този	този	DET	Pde-os-m	Gender=Masc|Number=Sing|PronType=Dem	11	det	_	_
+10	буквален	буквален	ADJ	Amsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	11	amod	_	_
+11	смисъл	смисъл	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	14	obl	_	_
+12	рицарството	рицарство	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	14	nsubj:pass	_	_
+13	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	14	expl	_	_
+14	показва	показвам-(се)	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	5	csubj:pass	_	_
+15	не	не	PART	Tn	Polarity=Neg	19	advmod	_	_
+16	като	като	ADP	R	_	19	case	_	_
+17	конкретното	конкретен	ADJ	Ansd	Definite=Def|Degree=Pos|Gender=Neut|Number=Sing	19	amod	_	_
+18	историческо	исторически	ADJ	Ansi	Definite=Ind|Degree=Pos|Gender=Neut|Number=Sing	19	amod	_	_
+19	явление	явление	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	14	iobj	_	SpaceAfter=No
+20	,	,	PUNCT	punct	_	21	punct	_	_
+21	характерно	характерен	ADJ	Ansi	Definite=Ind|Degree=Pos|Gender=Neut|Number=Sing	19	amod	_	_
+22	за	за	ADP	R	_	24	case	_	_
+23	средновековното	средновековен	ADJ	Ansd	Definite=Def|Degree=Pos|Gender=Neut|Number=Sing	24	amod	_	_
+24	общество	общество	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	21	obl	_	SpaceAfter=No
+25	,	,	PUNCT	punct	_	26	punct	_	_
+26	а	а	CCONJ	Cp	_	30	cc	_	_
+27	като	като	ADP	R	_	30	case	_	_
+28	литературния	литературен	ADJ	Amsh	Definite=Def|Degree=Pos|Gender=Masc|Number=Sing	30	amod	_	_
+29	му	мой	PRON	Psot--3--m	Person=3|Poss=Yes|PronType=Prs	28	det	_	_
+30	образ	образ	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	19	conj	_	_
+31	от	от	ADP	R	_	33	case	_	_
+32	рицарските	рицарски	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	33	amod	_	_
+33	романи	роман	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	30	nmod	_	SpaceAfter=No
+34	.	.	PUNCT	punct	_	1	punct	_	SpacesAfter=\n
+
+# sent_id = 16
+# text = Оттам рицарството се разбира като тип отношение към действителността, като отказ да се живее с реалностите и като бягство от отговорностите на живота към илюзиите и към мечтите.
+1	Оттам	там	ADV	Pdl	PronType=Dem	4	advmod	_	_
+2	рицарството	рицарство	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	4	nsubj:pass	_	_
+3	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	4	expl	_	_
+4	разбира	разбирам-(се)	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+5	като	като	ADP	R	_	6	case	_	_
+6	тип	тип	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	4	obl	_	_
+7	отношение	отношение	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	6	nmod	_	_
+8	към	към	ADP	R	_	9	case	_	_
+9	действителността	действителност	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	7	nmod	_	SpaceAfter=No
+10	,	,	PUNCT	punct	_	12	punct	_	_
+11	като	като	ADP	R	_	12	case	_	_
+12	отказ	отказ	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	6	conj	_	_
+13	да	да	AUX	Tx	_	15	aux	_	_
+14	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	15	expl	_	_
+15	живее	живея	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	12	acl	_	_
+16	с	с	ADP	R	_	17	case	_	_
+17	реалностите	реалност	NOUN	Ncfpd	Definite=Def|Gender=Fem|Number=Plur	15	obl	_	_
+18	и	и	CCONJ	Cp	_	20	cc	_	_
+19	като	като	ADP	R	_	20	case	_	_
+20	бягство	бягство	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	6	conj	_	_
+21	от	от	ADP	R	_	22	case	_	_
+22	отговорностите	отговорност	NOUN	Ncfpd	Definite=Def|Gender=Fem|Number=Plur	20	nmod	_	_
+23	на	на	ADP	R	_	24	case	_	_
+24	живота	живот	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	22	nmod	_	_
+25	към	към	ADP	R	_	26	case	_	_
+26	илюзиите	илюзия	NOUN	Ncfpd	Definite=Def|Gender=Fem|Number=Plur	22	nmod	_	_
+27	и	и	CCONJ	Cp	_	29	cc	_	_
+28	към	към	ADP	R	_	29	case	_	_
+29	мечтите	мечта	NOUN	Ncfpd	Definite=Def|Gender=Fem|Number=Plur	26	conj	_	SpaceAfter=No
+30	.	.	PUNCT	punct	_	4	punct	_	SpaceAfter=No
+

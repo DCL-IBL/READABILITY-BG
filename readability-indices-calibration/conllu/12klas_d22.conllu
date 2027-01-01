@@ -1,0 +1,374 @@
+# newdoc id = 12klas_d22
+# grade = 12
+# level = 10
+# type = informational
+# source_set = supplementary
+# generator = UDPipe 2, https://lindat.mff.cuni.cz/services/udpipe
+# udpipe_model = bulgarian-btb-ud-2.17-251125
+# udpipe_model_licence = CC BY-NC-SA
+# newdoc
+# newpar
+# sent_id = 1
+# text = Сериозен е проблемът със зачестилите нападения от вълци върху домашни животни.
+1	Сериозен	сериозен	ADJ	Amsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	0	root	_	_
+2	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	1	cop	_	_
+3	проблемът	проблем	NOUN	Ncmsf	Definite=Def|Gender=Masc|Number=Sing	1	nsubj	_	_
+4	със	със	ADP	R	_	6	case	_	_
+5	зачестилите	зачестя	ADJ	Vppicao-p-d	Aspect=Perf|Definite=Def|Degree=Pos|Number=Plur|Tense=Past|VerbForm=Part|Voice=Act	6	amod	_	_
+6	нападения	нападение	NOUN	Ncnpi	Definite=Ind|Gender=Neut|Number=Plur	3	nmod	_	_
+7	от	от	ADP	R	_	8	case	_	_
+8	вълци	вълк	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	6	nmod	_	_
+9	върху	върху	ADP	R	_	11	case	_	_
+10	домашни	домашен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	11	amod	_	_
+11	животни	животно	NOUN	Ncnpi	Definite=Ind|Gender=Neut|Number=Plur	6	nmod	_	SpaceAfter=No
+12	.	.	PUNCT	punct	_	1	punct	_	_
+
+# sent_id = 2
+# text = Това каза за Информационна агенция „Фокус“ Елена Цингарска, представител на Сдружението за дива природа „Балкани“ и експерт, изучаващ едрите хищници и вълците в България.
+1	Това	този	PRON	Pde-os-n	Case=Nom|Gender=Neut|Number=Sing|PronType=Dem	2	obj	_	_
+2	каза	кажа	VERB	Vpptf-o3s	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	0	root	_	_
+3	за	за	ADP	R	_	5	case	_	_
+4	Информационна	информационен	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	5	amod	_	_
+5	агенция	агенция	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	2	obl	_	_
+6	„	„	PUNCT	punct	_	7	punct	_	SpaceAfter=No
+7	Фокус“	фокус“	PROPN	Npmsi	Definite=Ind|Gender=Masc|Number=Sing	5	nmod	_	_
+8	Елена	елена	PROPN	Npfsi	Definite=Ind|Gender=Fem|Number=Sing	7	nmod	_	_
+9	Цингарска	цингарска	PROPN	Hfsi	Definite=Ind|Gender=Fem|Number=Sing	7	flat	_	SpaceAfter=No
+10	,	,	PUNCT	punct	_	11	punct	_	_
+11	представител	представител	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	5	nmod	_	_
+12	на	на	ADP	R	_	13	case	_	_
+13	Сдружението	сдружение	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	11	nmod	_	_
+14	за	за	ADP	R	_	16	case	_	_
+15	дива	див	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	16	amod	_	_
+16	природа	природа	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	13	nmod	_	_
+17	„	„	PUNCT	punct	_	18	punct	_	SpaceAfter=No
+18	Балкани“	балкани“	PROPN	Npmsi	Definite=Ind|Gender=Masc|Number=Sing	13	nmod	_	_
+19	и	и	CCONJ	Cp	_	20	cc	_	_
+20	експерт	експерт	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	5	conj	_	SpaceAfter=No
+21	,	,	PUNCT	punct	_	22	punct	_	_
+22	изучаващ	изучавам-(се)	ADJ	Vpitcar-smi	Aspect=Imp|Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing|Tense=Pres|VerbForm=Part|Voice=Act	20	amod	_	_
+23	едрите	едри	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	24	amod	_	_
+24	хищници	хищница	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	22	obj	_	_
+25	и	и	CCONJ	Cp	_	26	cc	_	_
+26	вълците	вълец	NOUN	Ncmpd	Definite=Def|Gender=Masc|Number=Plur	24	conj	_	_
+27	в	в	ADP	R	_	28	case	_	_
+28	България	българия	PROPN	Npfsi	Definite=Ind|Gender=Fem|Number=Sing	24	nmod	_	SpaceAfter=No
+29	.	.	PUNCT	punct	_	2	punct	_	_
+
+# sent_id = 3
+# text = Цингарска заяви:
+1	Цингарска	цингарски	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	2	amod	_	_
+2	заяви	заяви	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	0	root	_	SpaceAfter=No
+3	:	:	PUNCT	punct	_	2	punct	_	_
+
+# sent_id = 4
+# text = „Броят на вълците в страната в никакъв случай не е с прекомерна численост.
+1	„	„	PUNCT	punct	_	14	punct	_	SpaceAfter=No
+2	Броят	брой	NOUN	Ncmsf	Definite=Def|Gender=Masc|Number=Sing	14	nsubj	_	_
+3	на	на	ADP	R	_	4	case	_	_
+4	вълците	вълец	NOUN	Ncmpd	Definite=Def|Gender=Masc|Number=Plur	2	nmod	_	_
+5	в	в	ADP	R	_	6	case	_	_
+6	страната	страна	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	4	nmod	_	_
+7	в	в	ADP	R	_	9	case	_	_
+8	никакъв	никакъв	DET	Pna--s-m	Gender=Masc|Number=Sing|PronType=Neg	9	det	_	_
+9	случай	случай	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	14	nmod	_	_
+10	не	не	PART	Tn	Polarity=Neg	14	advmod	_	_
+11	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	14	cop	_	_
+12	с	с	ADP	R	_	14	case	_	_
+13	прекомерна	прекомерен	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	14	amod	_	_
+14	численост	численост	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	0	root	_	SpaceAfter=No
+15	.	.	PUNCT	punct	_	14	punct	_	_
+
+# sent_id = 5
+# text = Не можем да говорим и за проблем с копитните диви животни, защото това е естествената храна на вълка.
+1	Не	не	PART	Tn	Polarity=Neg	2	advmod	_	_
+2	можем	мога	VERB	Vpiif-r1p	Aspect=Imp|Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+3	да	да	AUX	Tx	_	4	aux	_	_
+4	говорим	говоря	VERB	Vpitf-r1p	Aspect=Imp|Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin|Voice=Act	2	xcomp	_	_
+5	и	и	CCONJ	Cp	_	7	cc	_	_
+6	за	за	ADP	R	_	7	case	_	_
+7	проблем	проблем	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	4	obj	_	_
+8	с	с	ADP	R	_	11	case	_	_
+9	копитните	копитен	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	11	amod	_	_
+10	диви	див	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	11	amod	_	_
+11	животни	животно	NOUN	Ncnpi	Definite=Ind|Gender=Neut|Number=Plur	7	nmod	_	SpaceAfter=No
+12	,	,	PUNCT	punct	_	17	punct	_	_
+13	защото	защото	ADV	Prc	_	17	advmod	_	_
+14	това	този	PRON	Pde-os-n	Case=Nom|Gender=Neut|Number=Sing|PronType=Dem	17	nsubj	_	_
+15	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	17	cop	_	_
+16	естествената	естествен	ADJ	Afsd	Definite=Def|Degree=Pos|Gender=Fem|Number=Sing	17	amod	_	_
+17	храна	храна	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	2	advcl	_	_
+18	на	на	ADP	R	_	19	case	_	_
+19	вълка	вълка	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	17	nmod	_	SpaceAfter=No
+20	.	.	PUNCT	punct	_	2	punct	_	_
+
+# sent_id = 6
+# text = Там, където вълкът се храни с копитните диви животни, които са естествените му жертви, той поддържа популациите им.
+1	Там	там	ADV	Pdl	PronType=Dem	19	advmod	_	SpaceAfter=No
+2	,	,	PUNCT	punct	_	6	punct	_	_
+3	където	където	ADV	Prl	PronType=Rel	6	advmod	_	_
+4	вълкът	вълк	NOUN	Ncmsf	Definite=Def|Gender=Masc|Number=Sing	6	nsubj	_	_
+5	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	6	expl	_	_
+6	храни	храня-(се)	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	1	acl:relcl	_	_
+7	с	с	ADP	R	_	10	case	_	_
+8	копитните	копитен	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	10	amod	_	_
+9	диви	див	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	10	amod	_	_
+10	животни	животно	NOUN	Ncnpi	Definite=Ind|Gender=Neut|Number=Plur	6	iobj	_	SpaceAfter=No
+11	,	,	PUNCT	punct	_	16	punct	_	_
+12	които	който	PRON	Pre-op	Case=Nom|Number=Plur|PronType=Rel	16	nsubj	_	_
+13	са	съм	AUX	Vxitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	16	cop	_	_
+14	естествените	естествен	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	16	amod	_	_
+15	му	мой	PRON	Psot--3--m	Person=3|Poss=Yes|PronType=Prs	14	det	_	_
+16	жертви	жертва	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	10	acl:relcl	_	SpaceAfter=No
+17	,	,	PUNCT	punct	_	16	punct	_	_
+18	той	аз	PRON	Ppe-os3m	Case=Nom|Gender=Masc|Number=Sing|Person=3|PronType=Prs	19	nsubj	_	_
+19	поддържа	поддържам	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+20	популациите	популация	NOUN	Ncfpd	Definite=Def|Gender=Fem|Number=Plur	19	obj	_	_
+21	им	техен	PRON	Pszt--3	Person=3|Poss=Yes|PronType=Prs	20	det	_	SpaceAfter=No
+22	.	.	PUNCT	punct	_	19	punct	_	_
+
+# sent_id = 7
+# text = Проблемът е с домашните животни, които биват нападани, тъй като навлизат в местообитанието на дивите животни.
+1	Проблемът	проблем	NOUN	Ncmsf	Definite=Def|Gender=Masc|Number=Sing	5	nsubj	_	_
+2	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	5	cop	_	_
+3	с	с	ADP	R	_	5	case	_	_
+4	домашните	домашен	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	5	amod	_	_
+5	животни	животно	NOUN	Ncnpi	Definite=Ind|Gender=Neut|Number=Plur	0	root	_	SpaceAfter=No
+6	,	,	PUNCT	punct	_	9	punct	_	_
+7	които	който	PRON	Pre-op	Case=Nom|Number=Plur|PronType=Rel	9	nsubj:pass	_	_
+8	биват	бивам	AUX	Vxitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	9	aux:pass	_	_
+9	нападани	нападам-(се)	VERB	Vpptcv--p-i	Aspect=Perf|Definite=Ind|Number=Plur|VerbForm=Part|Voice=Pass	5	acl:relcl	_	SpaceAfter=No
+10	,	,	PUNCT	punct	_	13	punct	_	_
+11	тъй	така	ADV	Pdm	ExtPos=SCONJ|PronType=Dem	13	mark	_	_
+12	като	като	SCONJ	Cs	_	11	fixed	_	_
+13	навлизат	навлизам	VERB	Vpiif-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	5	advcl	_	_
+14	в	в	ADP	R	_	15	case	_	_
+15	местообитанието	местообитание	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	13	iobj	_	_
+16	на	на	ADP	R	_	18	case	_	_
+17	дивите	див	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	18	amod	_	_
+18	животни	животно	NOUN	Ncnpi	Definite=Ind|Gender=Neut|Number=Plur	15	nmod	_	SpaceAfter=No
+19	.	.	PUNCT	punct	_	5	punct	_	_
+
+# sent_id = 8
+# text = Домашните животни не се охраняват адекватно и стопаните търпят загуби“.
+1	Домашните	домашен	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	2	amod	_	_
+2	животни	животно	NOUN	Ncnpi	Definite=Ind|Gender=Neut|Number=Plur	5	nsubj:pass	_	_
+3	не	не	PART	Tn	Polarity=Neg	5	advmod	_	_
+4	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	5	expl	_	_
+5	охраняват	охранявам	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+6	адекватно	адекватно	ADV	Dm	Degree=Pos	5	advmod	_	_
+7	и	и	CCONJ	Cp	_	9	cc	_	_
+8	стопаните	стопанин	NOUN	Ncmpd	Definite=Def|Gender=Masc|Number=Plur	9	nsubj	_	_
+9	търпят	търпя	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	5	conj	_	_
+10	загуби“	загуби“	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	9	obj	_	SpaceAfter=No
+11	.	.	PUNCT	punct	_	5	punct	_	SpacesAfter=\n
+
+# sent_id = 9
+# text = От Сдружение „Балкани“ разказват: „В световен мащаб изключително рядко има доказани случаи на нападения от вълци над хора.
+1	От	от	ADP	R	_	2	case	_	_
+2	Сдружение	сдружение	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	5	obl	_	_
+3	„	„	PUNCT	punct	_	4	punct	_	SpaceAfter=No
+4	Балкани“	балкани“	PROPN	Npmsi	Definite=Ind|Gender=Masc|Number=Sing	2	nmod	_	_
+5	разказват	разказвам	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	SpaceAfter=No
+6	:	:	PUNCT	punct	_	13	punct	_	_
+7	„	„	PUNCT	punct	_	13	punct	_	SpaceAfter=No
+8	В	в	ADP	R	_	10	case	_	_
+9	световен	световен	ADJ	Amsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	10	amod	_	_
+10	мащаб	мащаб	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	13	obl	_	_
+11	изключително	изключително	ADV	Dq	Degree=Pos	12	advmod	_	_
+12	рядко	рядко	ADV	Dm	Degree=Pos	13	advmod	_	_
+13	има	има	VERB	Vnitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	5	ccomp	_	_
+14	доказани	докажа	ADJ	Vpptcv--p-i	Aspect=Perf|Definite=Ind|Degree=Pos|Number=Plur|VerbForm=Part|Voice=Pass	15	amod	_	_
+15	случаи	случай	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	13	obj	_	_
+16	на	на	ADP	R	_	17	case	_	_
+17	нападения	нападение	NOUN	Ncnpi	Definite=Ind|Gender=Neut|Number=Plur	15	nmod	_	_
+18	от	от	ADP	R	_	19	case	_	_
+19	вълци	вълк	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	17	nmod	_	_
+20	над	над	ADP	R	_	21	case	_	_
+21	хора	хора	NOUN	Nc-li	Definite=Ind|Number=Ptan	17	nmod	_	SpaceAfter=No
+22	.	.	PUNCT	punct	_	5	punct	_	_
+
+# sent_id = 10
+# text = За България няма нито един доказан случай, тъй като вълкът има вроден страх от човека, породен от хилядолетия преследване.
+1	За	за	ADP	R	_	2	case	_	_
+2	България	българия	PROPN	Npfsi	Definite=Ind|Gender=Fem|Number=Sing	3	obl	_	_
+3	няма	нямам	VERB	Vnitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+4	нито	нито	PART	Tn	Polarity=Neg	5	advmod	_	_
+5	един	един	NUM	Mcmsi	Definite=Ind|Gender=Masc|Number=Sing|NumType=Card	7	nummod	_	_
+6	доказан	докажа	ADJ	Vpptcv--smi	Aspect=Perf|Definite=Ind|Gender=Masc|Number=Sing|VerbForm=Part|Voice=Pass	7	amod	_	_
+7	случай	случай	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	3	obj	_	SpaceAfter=No
+8	,	,	PUNCT	punct	_	12	punct	_	_
+9	тъй	така	ADV	Pdm	ExtPos=SCONJ|PronType=Dem	12	mark	_	_
+10	като	като	SCONJ	Cs	_	9	fixed	_	_
+11	вълкът	вълк	NOUN	Ncmsf	Definite=Def|Gender=Masc|Number=Sing	12	nsubj	_	_
+12	има	имам	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	3	advcl	_	_
+13	вроден	вроден	ADJ	Amsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	14	amod	_	_
+14	страх	страх	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	12	obj	_	_
+15	от	от	ADP	R	_	16	case	_	_
+16	човека	човек	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	14	nmod	_	SpaceAfter=No
+17	,	,	PUNCT	punct	_	18	punct	_	_
+18	породен	породя-(се)	ADJ	Vpptcv--smi	Aspect=Perf|Definite=Ind|Gender=Masc|Number=Sing|VerbForm=Part|Voice=Pass	16	amod	_	_
+19	от	от	ADP	R	_	21	case	_	_
+20	хилядолетия	хилядолетие	ADJ	Ncnpi	Definite=Ind|Gender=Neut|Number=Plur	21	amod	_	_
+21	преследване	преследване	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	18	obl	_	SpaceAfter=No
+22	.	.	PUNCT	punct	_	3	punct	_	_
+
+# sent_id = 11
+# text = Увеличаването на щетите от вълци в даден район не означава задължително, че числеността на вида е нараснала.
+1	Увеличаването	увеличаване	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	10	nsubj	_	_
+2	на	на	ADP	R	_	3	case	_	_
+3	щетите	щета	NOUN	Ncfpd	Definite=Def|Gender=Fem|Number=Plur	1	nmod	_	_
+4	от	от	ADP	R	_	5	case	_	_
+5	вълци	вълк	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	3	nmod	_	_
+6	в	в	ADP	R	_	8	case	_	_
+7	даден	даден	ADJ	Amsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	8	amod	_	_
+8	район	район	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	3	nmod	_	_
+9	не	не	PART	Tn	Polarity=Neg	10	advmod	_	_
+10	означава	означавам	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+11	задължително	задължително	ADV	Dm	Degree=Pos	10	advmod	_	SpaceAfter=No
+12	,	,	PUNCT	punct	_	18	punct	_	_
+13	че	че	SCONJ	Cs	_	18	mark	_	_
+14	числеността	численост	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	18	nsubj	_	_
+15	на	на	ADP	R	_	16	case	_	_
+16	вида	вид	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	14	nmod	_	_
+17	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	18	aux	_	_
+18	нараснала	нарасна	VERB	Vppicao-sfi	Aspect=Perf|Definite=Ind|Gender=Fem|Number=Sing|Tense=Past|VerbForm=Part|Voice=Act	10	ccomp	_	SpaceAfter=No
+19	.	.	PUNCT	punct	_	10	punct	_	_
+
+# sent_id = 12
+# text = Зачестяване на нападения върху домашни животни могат да се наблюдават и при разбита структура на семейните групи на вълците.
+1	Зачестяване	зачестяване	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	7	nsubj	_	_
+2	на	на	ADP	R	_	3	case	_	_
+3	нападения	нападение	NOUN	Ncnpi	Definite=Ind|Gender=Neut|Number=Plur	1	nmod	_	_
+4	върху	върху	ADP	R	_	6	case	_	_
+5	домашни	домашен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	6	amod	_	_
+6	животни	животно	NOUN	Ncnpi	Definite=Ind|Gender=Neut|Number=Plur	3	nmod	_	_
+7	могат	мога	VERB	Vpiif-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+8	да	да	AUX	Tx	_	10	aux	_	_
+9	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	10	expl	_	_
+10	наблюдават	наблюдавам	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	7	xcomp	_	_
+11	и	и	CCONJ	Cp	_	14	cc	_	_
+12	при	при	ADP	R	_	14	case	_	_
+13	разбита	разбия-(се)	ADJ	Vpptcv--sfi	Aspect=Perf|Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing|VerbForm=Part|Voice=Pass	14	amod	_	_
+14	структура	структура	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	10	obl	_	_
+15	на	на	ADP	R	_	17	case	_	_
+16	семейните	семеен	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	17	amod	_	_
+17	групи	група	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	14	nmod	_	_
+18	на	на	ADP	R	_	19	case	_	_
+19	вълците	вълец	NOUN	Ncmpd	Definite=Def|Gender=Masc|Number=Plur	17	nmod	_	SpaceAfter=No
+20	.	.	PUNCT	punct	_	7	punct	_	_
+
+# sent_id = 13
+# text = Често в такива случаи, когато възрастните вълци са убити, младите се разделят и се придвижват самостоятелно, като ловуват по-дребни или по-лесни за улавяне животни – домашните“.
+1	Често	често	ADV	Dm	Degree=Pos	14	advmod	_	_
+2	в	в	ADP	R	_	4	case	_	_
+3	такива	такъв	DET	Pda--p	Number=Plur|PronType=Dem	4	det	_	_
+4	случаи	случай	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	14	obl	_	SpaceAfter=No
+5	,	,	PUNCT	punct	_	10	punct	_	_
+6	когато	когато	ADV	Prt	PronType=Rel	10	advmod	_	_
+7	възрастните	възрастен	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	8	amod	_	_
+8	вълци	вълк	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	10	nsubj	_	_
+9	са	съм	AUX	Vxitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	10	aux:pass	_	_
+10	убити	убия	VERB	Vpptcv--p-i	Aspect=Perf|Definite=Ind|Number=Plur|VerbForm=Part|Voice=Pass	4	acl:relcl	_	SpaceAfter=No
+11	,	,	PUNCT	punct	_	10	punct	_	_
+12	младите	млад	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	14	nsubj	_	_
+13	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	14	expl	_	_
+14	разделят	разделям-(се)	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+15	и	и	CCONJ	Cp	_	17	cc	_	_
+16	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	17	expl	_	_
+17	придвижват	придвижвам	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	14	conj	_	_
+18	самостоятелно	самостоятелно	ADV	Dm	Degree=Pos	17	advmod	_	SpaceAfter=No
+19	,	,	PUNCT	punct	_	21	punct	_	_
+20	като	като	SCONJ	Cs	_	21	mark	_	_
+21	ловуват	ловувам	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	14	advcl	_	_
+22	по-дребни	дребен	ADJ	A-pi	Definite=Ind|Degree=Cmp|Number=Plur	27	amod	_	_
+23	или	или	CCONJ	Cp	_	24	cc	_	_
+24	по-лесни	лесен	ADJ	A-pi	Definite=Ind|Degree=Cmp|Number=Plur	22	conj	_	_
+25	за	за	ADP	R	_	26	case	_	_
+26	улавяне	улавяне	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	24	obl	_	_
+27	животни	животно	NOUN	Ncnpi	Definite=Ind|Gender=Neut|Number=Plur	21	obj	_	_
+28	–	–	CCONJ	R	_	29	case	_	_
+29	домашните“	домашните“	ADJ	Amsi	Definite=Ind|Degree=Pos|Number=Plur	27	nmod	_	SpaceAfter=No
+30	.	.	PUNCT	punct	_	14	punct	_	SpacesAfter=\n
+
+# sent_id = 14
+# text = Относно въпроса за изработването на национален план за действие от Сдружение „Балкани“ поясниха, че това е международно задължение на страната ни, като този документ трябва да описва състоянието на вида, да формулира принципите за управление на популациите му, както и редица приоритетни дейности за реализиране на това управление.
+1	Относно	относно	ADP	R	_	2	case	_	_
+2	въпроса	въпрос	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	14	obl	_	_
+3	за	за	ADP	R	_	4	case	_	_
+4	изработването	изработване	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	2	nmod	_	_
+5	на	на	ADP	R	_	7	case	_	_
+6	национален	национален	ADJ	Amsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	7	amod	_	_
+7	план	план	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	4	nmod	_	_
+8	за	за	ADP	R	_	9	case	_	_
+9	действие	действие	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	7	nmod	_	_
+10	от	от	ADP	R	_	11	case	_	SpacesAfter=\n
+11	Сдружение	сдружение	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	7	nmod	_	_
+12	„	„	PUNCT	punct	_	13	punct	_	SpaceAfter=No
+13	Балкани“	балкани“	PROPN	Npmsi	Definite=Ind|Gender=Masc|Number=Sing	11	nmod	_	_
+14	поясниха	поясня	VERB	Vpptf-o3p	Aspect=Perf|Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	0	root	_	SpaceAfter=No
+15	,	,	PUNCT	punct	_	20	punct	_	_
+16	че	че	SCONJ	Cs	_	20	mark	_	_
+17	това	този	PRON	Pde-os-n	Case=Nom|Gender=Neut|Number=Sing|PronType=Dem	20	nsubj	_	_
+18	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	20	cop	_	_
+19	международно	международен	ADJ	Ansi	Definite=Ind|Degree=Pos|Gender=Neut|Number=Sing	20	amod	_	_
+20	задължение	задължение	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	14	ccomp	_	_
+21	на	на	ADP	R	_	22	case	_	_
+22	страната	страна	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	20	nmod	_	_
+23	ни	наш	PRON	Pszt--1	Person=1|Poss=Yes|PronType=Prs	22	det	_	SpaceAfter=No
+24	,	,	PUNCT	punct	_	28	punct	_	_
+25	като	като	SCONJ	Cs	_	28	mark	_	_
+26	този	този	DET	Pde-os-m	Gender=Masc|Number=Sing|PronType=Dem	27	det	_	_
+27	документ	документ	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	30	nsubj	_	_
+28	трябва	трябва	VERB	Vniif-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	20	advcl	_	_
+29	да	да	AUX	Tx	_	30	aux	_	_
+30	описва	описвам	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	28	ccomp	_	_
+31	състоянието	състояние	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	30	obj	_	_
+32	на	на	ADP	R	_	33	case	_	_
+33	вида	вид	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	31	nmod	_	SpaceAfter=No
+34	,	,	PUNCT	punct	_	36	punct	_	_
+35	да	да	AUX	Tx	_	36	aux	_	_
+36	формулира	формулирам	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	30	conj	_	_
+37	принципите	принцип	NOUN	Ncmpd	Definite=Def|Gender=Masc|Number=Plur	36	obj	_	_
+38	за	за	ADP	R	_	39	case	_	_
+39	управление	управление	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	37	nmod	_	_
+40	на	на	ADP	R	_	41	case	_	_
+41	популациите	популация	NOUN	Ncfpd	Definite=Def|Gender=Fem|Number=Plur	39	nmod	_	_
+42	му	мой	PRON	Psot--3--m	Person=3|Poss=Yes|PronType=Prs	41	det	_	SpaceAfter=No
+43	,	,	PUNCT	punct	_	44	punct	_	_
+44	както	както	ADV	Prm	ExtPos=SCONJ|PronType=Rel	46	cc	_	_
+45	и	и	CCONJ	Cp	_	44	fixed	_	_
+46	редица	редица	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	31	conj	_	_
+47	приоритетни	приоритетен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	48	amod	_	_
+48	дейности	дейност	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	46	nmod	_	_
+49	за	за	ADP	R	_	50	case	_	_
+50	реализиране	реализиране	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	48	nmod	_	_
+51	на	на	ADP	R	_	53	case	_	_
+52	това	този	DET	Pde-os-n	Case=Nom|Gender=Neut|Number=Sing|PronType=Dem	53	det	_	_
+53	управление	управление	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	50	nmod	_	SpaceAfter=No
+54	.	.	PUNCT	punct	_	14	punct	_	_
+
+# sent_id = 15
+# text = В плана за действие трябва да се включат мерки и механизми за намаляване или за избягване на конфликта с човека.
+1	В	в	ADP	R	_	2	case	_	_
+2	плана	план	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	5	iobj	_	_
+3	за	за	ADP	R	_	4	case	_	_
+4	действие	действие	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	2	nmod	_	_
+5	трябва	трябва	VERB	Vniif-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+6	да	да	AUX	Tx	_	8	aux	_	_
+7	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	8	expl	_	_
+8	включат	включа-(се)	VERB	Vpptf-r3p	Aspect=Perf|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	5	ccomp	_	_
+9	мерки	мярка	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	8	nsubj:pass	_	_
+10	и	и	CCONJ	Cp	_	11	cc	_	_
+11	механизми	механизъм	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	9	conj	_	_
+12	за	за	ADP	R	_	13	case	_	_
+13	намаляване	намаляване	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	9	nmod	_	_
+14	или	или	CCONJ	Cp	_	16	cc	_	_
+15	за	за	ADP	R	_	16	case	_	_
+16	избягване	избягване	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	13	conj	_	_
+17	на	на	ADP	R	_	18	case	_	_
+18	конфликта	конфликт	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	16	nmod	_	_
+19	с	с	ADP	R	_	20	case	_	_
+20	човека	човек	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	18	nmod	_	SpaceAfter=No
+21	.	.	PUNCT	punct	_	5	punct	_	SpaceAfter=No
+

@@ -1,0 +1,251 @@
+# newdoc id = 12klas_d19
+# grade = 12
+# level = 10
+# type = informational
+# source_set = supplementary
+# generator = UDPipe 2, https://lindat.mff.cuni.cz/services/udpipe
+# udpipe_model = bulgarian-btb-ud-2.17-251125
+# udpipe_model_licence = CC BY-NC-SA
+# newdoc
+# newpar
+# sent_id = 1
+# text = Чл. 4. (1)
+1	Чл.	чл.	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	0	root	_	_
+2	4.	4.	ADJ	Mofsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing|NumType=Ord	1	amod	_	_
+3	(	(	PUNCT	punct	_	4	punct	_	SpaceAfter=No
+4	1	първи	ADJ	Mofsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing|NumType=Ord	1	amod	_	SpaceAfter=No
+5	)	)	PUNCT	punct	_	4	punct	_	_
+
+# sent_id = 2
+# text = Наименованието млечни продукти се използва за преработените продукти в резултат от преработката на сурово мляко или на допълнителна преработка на такива преработени продукти.
+1	Наименованието	наименование	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	5	nsubj:pass	_	_
+2	млечни	млечен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	3	amod	_	_
+3	продукти	продукт	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	1	nmod	_	_
+4	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	5	expl	_	_
+5	използва	използвам	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+6	за	за	ADP	R	_	8	case	_	_
+7	преработените	преработя	ADJ	Vpptcv--p-d	Aspect=Perf|Definite=Def|Degree=Pos|Number=Plur|VerbForm=Part|Voice=Pass	8	amod	_	_
+8	продукти	продукт	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	5	iobj	_	_
+9	в	в	ADP	R	ExtPos=ADP	10	case	_	_
+10	резултат	резултат	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	5	obl	_	_
+11	от	от	ADP	R	_	12	case	_	_
+12	преработката	преработка	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	10	nmod	_	_
+13	на	на	ADP	R	_	15	case	_	_
+14	сурово	суров	ADJ	Ansi	Definite=Ind|Degree=Pos|Gender=Neut|Number=Sing	15	amod	_	_
+15	мляко	мляко	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	12	nmod	_	_
+16	или	или	CCONJ	Cp	_	19	cc	_	_
+17	на	на	ADP	R	_	19	case	_	_
+18	допълнителна	допълнителен	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	19	amod	_	_
+19	преработка	преработка	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	12	conj	_	_
+20	на	на	ADP	R	_	23	case	_	_
+21	такива	такъв	DET	Pda--p	Number=Plur|PronType=Dem	23	det	_	_
+22	преработени	преработя	ADJ	Vpptcv--p-i	Aspect=Perf|Definite=Ind|Degree=Pos|Number=Plur|VerbForm=Part|Voice=Pass	23	amod	_	_
+23	продукти	продукт	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	19	nmod	_	SpaceAfter=No
+24	.	.	PUNCT	punct	_	5	punct	_	SpacesAfter=\n
+
+# sent_id = 3
+# text = Чл. 24. (1)
+1	Чл.	чл.	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	0	root	_	_
+2	24.	24.	ADJ	Mofsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing|NumType=Ord	1	amod	_	_
+3	(	(	PUNCT	punct	_	4	punct	_	SpaceAfter=No
+4	1	първи	ADJ	Mofsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing|NumType=Ord	1	amod	_	SpaceAfter=No
+5	)	)	PUNCT	punct	_	4	punct	_	_
+
+# sent_id = 4
+# text = При производството на млечни продукти се използват: 1. сурово мляко, което отговаря на изискванията на Наредба № 4 от 2008 г. за специфичните изисквания при производството, съхранението и транспортирането на сурово краве мляко и изискванията за търговия и пускане на пазара на мляко и млечни продукти; 2. сурово мляко не по-малко от 80% от вложените суровини и до 20% добавено възстановено сухо мляко, концентрирано мляко, млечен протеин; 3. питейна вода; 4. стартерни млечнокисели култури; 5. подходящи за коагулация на млякото ензими; 6. калциеви соли; 7. млечна киселина и/или лимонена киселина; 8. сол за хранителни цели; 9. билки, подправки и други съставки, придаващи на продукта аромат или вкус, ако са характерни и технологично необходими за производството на определен вид млечен продукт; 10. захар. (2)
+1	При	при	ADP	R	_	2	case	_	_
+2	производството	производство	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	7	obl	_	_
+3	на	на	ADP	R	_	5	case	_	_
+4	млечни	млечен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	5	amod	_	_
+5	продукти	продукт	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	2	nmod	_	_
+6	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	7	expl	_	_
+7	използват	използвам	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	SpaceAfter=No
+8	:	:	PUNCT	punct	_	12	punct	_	_
+9	1	първи	ADJ	Monsi	Definite=Ind|Degree=Pos|Gender=Neut|Number=Sing|NumType=Ord	12	amod	_	SpaceAfter=No
+10	.	.	PUNCT	punct	_	12	punct	_	_
+11	сурово	суров	ADJ	Ansi	Definite=Ind|Degree=Pos|Gender=Neut|Number=Sing	12	amod	_	_
+12	мляко	мляко	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	7	nsubj:pass	_	SpaceAfter=No
+13	,	,	PUNCT	punct	_	15	punct	_	_
+14	което	който	PRON	Pre-os-n	Case=Nom|Gender=Neut|Number=Sing|PronType=Rel	15	nsubj	_	_
+15	отговаря	отговарям	VERB	Vpiif-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	12	acl:relcl	_	_
+16	на	на	ADP	R	_	17	case	_	_
+17	изискванията	изискване	NOUN	Ncnpd	Definite=Def|Gender=Neut|Number=Plur	15	iobj	_	_
+18	на	на	ADP	R	_	19	case	_	_
+19	Наредба	наредба	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	17	nmod	_	_
+20	№	№	NOUN	Ncmsi	_	19	nmod	_	_
+21	4	четири	NUM	Mc-pi	Definite=Ind|Number=Plur|NumType=Card	19	nmod	_	_
+22	от	от	ADP	R	_	24	case	_	_
+23	2008	2008	ADJ	Mofsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing|NumType=Ord	24	amod	_	_
+24	г.	година	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	19	nmod	_	_
+25	за	за	ADP	R	_	27	case	_	_
+26	специфичните	специфичен	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	27	amod	_	_
+27	изисквания	изискване	NOUN	Ncnpi	Definite=Ind|Gender=Neut|Number=Plur	17	nmod	_	_
+28	при	при	ADP	R	_	29	case	_	_
+29	производството	производство	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	27	nmod	_	SpaceAfter=No
+30	,	,	PUNCT	punct	_	31	punct	_	_
+31	съхранението	съхранение	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	29	conj	_	_
+32	и	и	CCONJ	Cp	_	33	cc	_	_
+33	транспортирането	транспортиране	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	29	conj	_	_
+34	на	на	ADP	R	_	36	case	_	_
+35	сурово	суров	ADJ	Ansi	Definite=Ind|Degree=Pos|Gender=Neut|Number=Sing	36	amod	_	_
+36	краве	краве	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	29	nmod	_	_
+37	мляко	мляко	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	36	nmod	_	_
+38	и	и	CCONJ	Cp	_	39	cc	_	_
+39	изискванията	изискване	NOUN	Ncnpd	Definite=Def|Gender=Neut|Number=Plur	12	conj	_	_
+40	за	за	ADP	R	_	41	case	_	_
+41	търговия	търговия	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	39	nmod	_	_
+42	и	и	CCONJ	Cp	_	43	cc	_	_
+43	пускане	пускане	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	29	conj	_	_
+44	на	на	ADP	R	_	45	case	_	_
+45	пазара	пазар	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	43	nmod	_	_
+46	на	на	ADP	R	_	47	case	_	_
+47	мляко	мляко	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	45	nmod	_	_
+48	и	и	CCONJ	Cp	_	50	cc	_	_
+49	млечни	млечен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	50	amod	_	_
+50	продукти	продукт	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	47	conj	_	SpaceAfter=No
+51	;	;	PUNCT	punct	_	102	punct	_	_
+52	2	втори	ADJ	Monsi	Definite=Ind|Degree=Pos|Gender=Neut|Number=Sing|NumType=Ord	120	amod	_	SpaceAfter=No
+53	.	.	PUNCT	punct	_	55	punct	_	_
+54	сурово	суров	ADJ	Ansi	Definite=Ind|Degree=Pos|Gender=Neut|Number=Sing	55	amod	_	_
+55	мляко	мляко	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	120	conj	_	_
+56	не	не	PART	Tn	Polarity=Neg	57	advmod	_	_
+57	по-малко	малко	ADV	Md-pi	Definite=Ind|Degree=Cmp|Number=Plur|NumType=Card	7	advmod	_	_
+58	от	от	ADP	R	_	60	case	_	_
+59	80	осемдесет	NUM	Mc-pi	Definite=Ind|Number=Plur|NumType=Card	60	nummod	_	SpaceAfter=No
+60	%	процент	NOUN	Ncmt	Gender=Masc|Number=Count	57	obl	_	_
+61	от	от	ADP	R	_	63	case	_	_
+62	вложените	вложа	ADJ	Vpptcv--p-d	Aspect=Perf|Definite=Def|Degree=Pos|Number=Plur|VerbForm=Part|Voice=Pass	63	amod	_	_
+63	суровини	суровина	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	60	nmod	_	_
+64	и	и	CCONJ	Cp	_	125	cc	_	_
+65	до	до	ADP	R	_	67	case	_	_
+66	20	двадесет	NUM	Mc-pi	Definite=Ind|Number=Plur|NumType=Card	67	nummod	_	SpaceAfter=No
+67	%	процент	NOUN	Ncmt	Gender=Masc|Number=Count	120	conj	_	_
+68	добавено	добавя	ADJ	Vpptcv--sni	Aspect=Perf|Definite=Ind|Gender=Neut|Number=Sing|VerbForm=Part|Voice=Pass	125	amod	_	_
+69	възстановено	възстановя-(се)	ADJ	Vpptcv--sni	Aspect=Perf|Definite=Ind|Gender=Neut|Number=Sing|VerbForm=Part|Voice=Pass	71	amod	_	_
+70	сухо	сух	ADJ	Ansi	Definite=Ind|Degree=Pos|Gender=Neut|Number=Sing	71	amod	_	_
+71	мляко	мляко	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	120	conj	_	SpaceAfter=No
+72	,	,	PUNCT	punct	_	74	punct	_	_
+73	концентрирано	концентрирам	ADJ	Vpptcv--sni	Aspect=Perf|Definite=Ind|Gender=Neut|Number=Sing|VerbForm=Part|Voice=Pass	74	amod	_	_
+74	мляко	мляко	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	29	conj	_	SpaceAfter=No
+75	,	,	PUNCT	punct	_	77	punct	_	_
+76	млечен	млечен	ADJ	Amsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	77	amod	_	_
+77	протеин	протеин	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	29	conj	_	SpaceAfter=No
+78	;	;	PUNCT	punct	_	136	punct	_	_
+79	3	три	ADJ	Mc-pi	Definite=Ind|Degree=Pos|Gender=Neut|Number=Sing|NumType=Ord	120	amod	_	SpaceAfter=No
+80	.	.	PUNCT	punct	_	82	punct	_	_
+81	питейна	питеен	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	82	amod	_	_
+82	вода	вода	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	120	conj	_	SpaceAfter=No
+83	;	;	PUNCT	punct	_	88	punct	_	_
+84	4	четири	NUM	Mc-pi	Definite=Ind|Number=Plur|NumType=Card	88	nummod	_	SpaceAfter=No
+85	.	.	PUNCT	punct	_	88	punct	_	_
+86	стартерни	стартерен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	88	amod	_	_
+87	млечнокисели	млечнокисел	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	88	amod	_	_
+88	култури	култура	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	120	conj	_	SpaceAfter=No
+89	;	;	PUNCT	punct	_	102	punct	_	_
+90	5	5	NUM	Mc-pi	Definite=Ind|Number=Plur|NumType=Card	120	nummod	_	SpaceAfter=No
+91	.	.	PUNCT	punct	_	127	punct	_	_
+92	подходящи	подходящ	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	120	amod	_	_
+93	за	за	ADP	R	_	94	case	_	_
+94	коагулация	коагулация	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	127	obl	_	_
+95	на	на	ADP	R	_	36	case	_	_
+96	млякото	мляко	ADJ	Ansd	Definite=Def|Degree=Pos|Gender=Neut|Number=Sing	36	amod	_	_
+97	ензими	ензим	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	94	nmod	_	SpaceAfter=No
+98	;	;	PUNCT	punct	_	102	punct	_	_
+99	6	шест	NUM	Mc-pi	Definite=Ind|Number=Plur|NumType=Card	120	nummod	_	SpaceAfter=No
+100	.	.	PUNCT	punct	_	102	punct	_	_
+101	калциеви	калциев	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	102	amod	_	_
+102	соли	сола	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	120	conj	_	SpaceAfter=No
+103	;	;	PUNCT	punct	_	107	punct	_	_
+104	7	седем	NUM	Mc-pi	Definite=Ind|Number=Plur|NumType=Card	120	nummod	_	SpaceAfter=No
+105	.	.	PUNCT	punct	_	107	punct	_	_
+106	млечна	млечен	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	107	amod	_	_
+107	киселина	киселина	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	120	conj	_	_
+108	и/или	и/или	CCONJ	Cp	_	110	cc	_	_
+109	лимонена	лимонен	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	110	amod	_	_
+110	киселина	киселина	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	107	conj	_	SpaceAfter=No
+111	;	;	PUNCT	punct	_	120	punct	_	_
+112	8	осем	NUM	Mc-pi	Definite=Ind|Number=Plur|NumType=Card	120	nummod	_	SpaceAfter=No
+113	.	.	PUNCT	punct	_	114	punct	_	_
+114	сол	сол	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	120	conj	_	_
+115	за	за	ADP	R	_	117	case	_	_
+116	хранителни	хранителен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	117	amod	_	_
+117	цели	цел	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	114	nmod	_	SpaceAfter=No
+118	;	;	PUNCT	punct	_	120	punct	_	_
+119	9.	9.	NUM	Mc-pi	Definite=Ind|Number=Plur|NumType=Card	120	nummod	_	_
+120	билки	билка	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	57	conj	_	SpaceAfter=No
+121	,	,	PUNCT	punct	_	122	punct	_	_
+122	подправки	подправка	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	120	conj	_	_
+123	и	и	CCONJ	Cp	_	125	cc	_	_
+124	други	друг	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	125	amod	_	_
+125	съставки	съставка	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	120	conj	_	SpaceAfter=No
+126	,	,	PUNCT	punct	_	127	punct	_	_
+127	придаващи	придавам	ADJ	Vpitcar-p-i	Aspect=Imp|Definite=Ind|Degree=Pos|Number=Plur|Tense=Pres|VerbForm=Part|Voice=Act	120	amod	_	_
+128	на	на	ADP	R	_	129	case	_	_
+129	продукта	продукт	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	127	obl	_	_
+130	аромат	аромат	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	127	obl	_	_
+131	или	или	CCONJ	Cp	_	132	cc	_	_
+132	вкус	вкус	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	130	conj	_	SpaceAfter=No
+133	,	,	PUNCT	punct	_	136	punct	_	_
+134	ако	ако	SCONJ	Cs	_	136	mark	_	_
+135	са	съм	AUX	Vxitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	136	cop	_	_
+136	характерни	характерен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	57	advcl	_	_
+137	и	и	CCONJ	Cp	_	139	cc	_	_
+138	технологично	технологично	ADV	Dm	Degree=Pos	139	advmod	_	_
+139	необходими	необходим	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	136	conj	_	_
+140	за	за	ADP	R	_	141	case	_	_
+141	производството	производство	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	139	obl	_	_
+142	на	на	ADP	R	_	144	case	_	_
+143	определен	определя-(се)	ADJ	Vpptcv--smi	Aspect=Perf|Definite=Ind|Gender=Masc|Number=Sing|VerbForm=Part|Voice=Pass	144	amod	_	_
+144	вид	вид	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	141	nmod	_	_
+145	млечен	млечен	ADJ	Amsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	146	amod	_	_
+146	продукт	продукт	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	144	nmod	_	SpaceAfter=No
+147	;	;	PUNCT	punct	_	150	punct	_	_
+148	10	10	NUM	Mc-pi	Definite=Ind|Number=Plur|NumType=Card	150	amod	_	SpaceAfter=No
+149	.	.	PUNCT	punct	_	150	punct	_	_
+150	захар.	захар.	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	57	obl	_	SpacesAfter=\n
+151	(	(	PUNCT	punct	_	152	punct	_	SpaceAfter=No
+152	2	два	NUM	Mc-pi	Definite=Ind|Number=Plur|NumType=Card	150	nummod	_	SpaceAfter=No
+153	)	)	PUNCT	punct	_	152	punct	_	_
+
+# sent_id = 5
+# text = Забранява се добавянето в млечни продукти на мазнини и протеини с немлечен произход с изключение на желатин, който може да се добавя с технологична цел в йогурт, в плодови и/или ароматизирани, и/или концентрирани млечнокисели продукти.
+1	Забранява	забранявам	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+2	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	1	expl	_	_
+3	добавянето	добавяне	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	1	nsubj:pass	_	_
+4	в	в	ADP	R	_	6	case	_	_
+5	млечни	млечен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	6	amod	_	_
+6	продукти	продукт	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	3	nmod	_	_
+7	на	на	ADP	R	_	8	case	_	_
+8	мазнини	мазнина	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	3	nmod	_	_
+9	и	и	CCONJ	Cp	_	10	cc	_	_
+10	протеини	протеина	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	8	conj	_	_
+11	с	с	ADP	R	_	13	case	_	_
+12	немлечен	немлечен	ADJ	Amsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	13	amod	_	_
+13	произход	произход	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	8	nmod	_	_
+14	с	с	ADP	R	_	15	case	_	_
+15	изключение	изключение	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	1	obl	_	_
+16	на	на	ADP	R	_	17	case	_	_
+17	желатин	желатин	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	15	nmod	_	SpaceAfter=No
+18	,	,	PUNCT	punct	_	20	punct	_	_
+19	който	който	PRON	Pre-os-m	Case=Nom|Gender=Masc|Number=Sing|PronType=Rel	20	nsubj	_	_
+20	може	мога	VERB	Vpiif-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	17	acl:relcl	_	_
+21	да	да	AUX	Tx	_	23	aux	_	_
+22	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	23	expl	_	_
+23	добавя	добавям	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	20	xcomp	_	_
+24	с	с	ADP	R	_	26	case	_	_
+25	технологична	технологичен	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	26	amod	_	_
+26	цел	цел	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	23	obl	_	_
+27	в	в	ADP	R	_	28	case	_	_
+28	йогурт	йогурт	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	23	iobj	_	SpaceAfter=No
+29	,	,	PUNCT	punct	_	38	punct	_	_
+30	в	в	ADP	R	_	38	case	_	_
+31	плодови	плодов	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	38	amod	_	_
+32	и/или	и/или	CCONJ	Cp	_	36	cc	_	_
+33	ароматизирани	ароматизирам	ADJ	Vpptcv--p-i	Aspect=Perf|Definite=Ind|Degree=Pos|Number=Plur|VerbForm=Part|Voice=Pass	31	conj	_	SpaceAfter=No
+34	,	,	PUNCT	punct	_	35	punct	_	_
+35	и/или	и/или	CCONJ	Cp	_	36	cc	_	_
+36	концентрирани	концентрирам	ADJ	Vpptcv--p-i	Aspect=Perf|Definite=Ind|Degree=Pos|Number=Plur|VerbForm=Part|Voice=Pass	31	conj	_	_
+37	млечнокисели	млечнокисел	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	38	amod	_	_
+38	продукти	продукт	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	28	conj	_	SpaceAfter=No
+39	.	.	PUNCT	punct	_	1	punct	_	SpaceAfter=No
+

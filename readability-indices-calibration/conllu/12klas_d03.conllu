@@ -1,0 +1,365 @@
+# newdoc id = 12klas_d03
+# grade = 12
+# level = 10
+# type = informational
+# source_set = supplementary
+# generator = UDPipe 2, https://lindat.mff.cuni.cz/services/udpipe
+# udpipe_model = bulgarian-btb-ud-2.17-251125
+# udpipe_model_licence = CC BY-NC-SA
+# newdoc
+# newpar
+# sent_id = 1
+# text = Водата, която още при добиването си съдържа минерали или други разтворими вещества (соли, серни съединения, газове), наричаме минерална вода.
+1	Водата	вода	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	23	nsubj	_	SpaceAfter=No
+2	,	,	PUNCT	punct	_	8	punct	_	_
+3	която	който	PRON	Pre-os-f	Case=Nom|Gender=Fem|Number=Sing|PronType=Rel	8	nsubj	_	_
+4	още	още	ADV	Dq	Degree=Pos	6	advmod	_	_
+5	при	при	ADP	R	_	6	case	_	_
+6	добиването	добиване	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	8	obl	_	_
+7	си	свой	PRON	Psxto	Case=Nom|Poss=Yes|PronType=Prs|Reflex=Yes	6	det	_	_
+8	съдържа	съдържам-(се)	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	1	acl:relcl	_	_
+9	минерали	минерал	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	8	obj	_	_
+10	или	или	CCONJ	Cp	_	13	cc	_	_
+11	други	друг	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	13	amod	_	_
+12	разтворими	разтворим	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	13	amod	_	_
+13	вещества	вещество	NOUN	Ncnpi	Definite=Ind|Gender=Neut|Number=Plur	9	conj	_	_
+14	(	(	PUNCT	punct	_	15	punct	_	SpaceAfter=No
+15	соли	сола	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	1	appos	_	SpaceAfter=No
+16	,	,	PUNCT	punct	_	18	punct	_	_
+17	серни	серен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	18	amod	_	_
+18	съединения	съединение	NOUN	Ncnpi	Definite=Ind|Gender=Neut|Number=Plur	15	conj	_	SpaceAfter=No
+19	,	,	PUNCT	punct	_	20	punct	_	_
+20	газове	газ	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	15	conj	_	SpaceAfter=No
+21	)	)	PUNCT	punct	_	15	punct	_	SpaceAfter=No
+22	,	,	PUNCT	punct	_	15	punct	_	_
+23	наричаме	наричам-(се)	VERB	Vpitf-r1p	Aspect=Imp|Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+24	минерална	минерален	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	25	amod	_	_
+25	вода	вода	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	23	obj	_	SpaceAfter=No
+26	.	.	PUNCT	punct	_	23	punct	_	_
+
+# sent_id = 2
+# text = Тези вещества променят нейния вкус и ѝ придават терапевтични свойства.
+1	Тези	този	DET	Pde-op	Number=Plur|PronType=Dem	2	det	_	_
+2	вещества	вещество	NOUN	Ncnpi	Definite=Ind|Gender=Neut|Number=Plur	3	nsubj	_	_
+3	променят	променям-(се)	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+4	нейния	мой	DET	Psol-s3mhf	Definite=Def|Gender=Masc|Number=Sing|Person=3|Poss=Yes|PronType=Prs	5	det	_	_
+5	вкус	вкус	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	3	obj	_	_
+6	и	и	CCONJ	Cp	_	8	cc	_	_
+7	ѝ	ѝ	CCONJ	Cp	_	8	cc	_	_
+8	придават	придавам	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	3	conj	_	_
+9	терапевтични	терапевтичен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	10	amod	_	_
+10	свойства	свойство	NOUN	Ncnpi	Definite=Ind|Gender=Neut|Number=Plur	8	obj	_	SpaceAfter=No
+11	.	.	PUNCT	punct	_	3	punct	_	_
+
+# sent_id = 3
+# text = В Южна България преобладават естествените н аходища на минерални извори, а в Северна България минералната вода се добива чрез сондаж.
+1	В	в	ADP	R	_	3	case	_	_
+2	Южна	южен	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	3	amod	_	_
+3	България	българия	PROPN	Npfsi	Definite=Ind|Gender=Fem|Number=Sing	4	obl	_	_
+4	преобладават	преобладавам	VERB	Vpiif-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+5	естествените	естествен	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	7	amod	_	_
+6	н	аш	PRON	Pszt--1	Person=1|Poss=Yes|PronType=Prs	5	det	_	_
+7	аходища	аходище	NOUN	Ncnpi	Definite=Ind|Gender=Neut|Number=Plur	4	nsubj	_	_
+8	на	на	ADP	R	_	10	case	_	_
+9	минерални	минерален	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	10	amod	_	_
+10	извори	извор	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	7	nmod	_	SpaceAfter=No
+11	,	,	PUNCT	punct	_	12	punct	_	_
+12	а	а	CCONJ	Cp	_	19	cc	_	_
+13	в	в	ADP	R	_	15	case	_	_
+14	Северна	северен	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	15	amod	_	_
+15	България	българия	PROPN	Npfsi	Definite=Ind|Gender=Fem|Number=Sing	19	obl	_	_
+16	минералната	минерален	ADJ	Afsd	Definite=Def|Degree=Pos|Gender=Fem|Number=Sing	17	amod	_	_
+17	вода	вода	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	19	nsubj:pass	_	_
+18	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	19	expl	_	_
+19	добива	добивам	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	4	conj	_	_
+20	чрез	чрез	ADP	R	_	21	case	_	_
+21	сондаж	сондаж	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	19	obl	_	SpaceAfter=No
+22	.	.	PUNCT	punct	_	4	punct	_	_
+
+# sent_id = 4
+# text = Според температурата си минералните води биват студени (до 37 градуса – температурата на човешкото тяло), топли (от 37 до 60 градуса) и горещи (над 60 градуса).
+1	Според	според	ADP	R	_	2	case	_	_
+2	температурата	температура	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	7	obl	_	_
+3	си	свой	PRON	Psxto	Case=Nom|Poss=Yes|PronType=Prs|Reflex=Yes	2	det	_	_
+4	минералните	минерален	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	5	amod	_	_
+5	води	вода	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	7	nsubj	_	_
+6	биват	бивам	AUX	Vxitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	7	cop	_	_
+7	студени	студен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	0	root	_	_
+8	(	(	PUNCT	punct	_	11	punct	_	SpaceAfter=No
+9	до	до	ADP	R	_	11	case	_	_
+10	37	37	NUM	Mc-pi	Definite=Ind|Number=Plur|NumType=Card	11	nummod	_	_
+11	градуса	градус	NOUN	Ncmt	Gender=Masc|Number=Count	7	obl	_	_
+12	–	–	CCONJ	R	_	13	cc	_	_
+13	температурата	температура	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	11	nmod	_	_
+14	на	на	ADP	R	_	16	case	_	_
+15	човешкото	човешки	ADJ	Ansd	Definite=Def|Degree=Pos|Gender=Neut|Number=Sing	16	amod	_	_
+16	тяло	тяло	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	13	nmod	_	SpaceAfter=No
+17	)	)	PUNCT	punct	_	11	punct	_	SpaceAfter=No
+18	,	,	PUNCT	punct	_	19	punct	_	_
+19	топли	топъл	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	7	conj	_	_
+20	(	(	PUNCT	punct	_	22	punct	_	SpaceAfter=No
+21	от	от	ADP	R	_	22	case	_	_
+22	37	37	NUM	Mc-pi	Definite=Ind|Number=Plur|NumType=Card	19	obl	_	_
+23	до	до	ADP	R	_	25	case	_	_
+24	60	шестдесет	NUM	Mc-pi	Definite=Ind|Number=Plur|NumType=Card	25	nummod	_	_
+25	градуса	градус	NOUN	Ncmt	Gender=Masc|Number=Count	22	nmod	_	SpaceAfter=No
+26	)	)	PUNCT	punct	_	22	punct	_	_
+27	и	и	CCONJ	Cp	_	28	cc	_	_
+28	горещи	горещ	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	7	conj	_	_
+29	(	(	PUNCT	punct	_	32	punct	_	SpaceAfter=No
+30	над	над	ADP	R	_	32	case	_	_
+31	60	шестдесет	NUM	Mc-pi	Definite=Ind|Number=Plur|NumType=Card	32	nmod	_	_
+32	градуса	градус	NOUN	Ncmt	Gender=Masc|Number=Count	28	obl	_	SpaceAfter=No
+33	)	)	PUNCT	punct	_	32	punct	_	SpaceAfter=No
+34	.	.	PUNCT	punct	_	7	punct	_	_
+
+# sent_id = 5
+# text = В Сев ерна България преобладават студените, а в Южна България – топлите и горещите (хипертермалните) води.
+1	В	в	ADP	R	_	4	case	_	_
+2	Сев	сев	ADJ	Afsi	Degree=Pos	4	amod	_	_
+3	ерна	ерен	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	4	amod	_	_
+4	България	българия	PROPN	Npfsi	Definite=Ind|Gender=Fem|Number=Sing	5	obl	_	_
+5	преобладават	преобладавам	VERB	Vpiif-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+6	студените	студен	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	5	nsubj	_	SpaceAfter=No
+7	,	,	PUNCT	punct	_	8	punct	_	_
+8	а	а	CCONJ	Cp	_	19	cc	_	_
+9	в	в	ADP	R	_	11	case	_	SpacesAfter=\n
+10	Южна	южен	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	11	amod	_	_
+11	България	българия	PROPN	Npfsi	Definite=Ind|Gender=Fem|Number=Sing	13	obl	_	_
+12	–	–	CCONJ	R	_	19	advmod	_	_
+13	топлите	топъл	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	19	amod	_	_
+14	и	и	CCONJ	Cp	_	15	cc	_	_
+15	горещите	горещ	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	13	conj	_	_
+16	(	(	PUNCT	punct	_	17	punct	_	SpaceAfter=No
+17	хипертермалните	хипертермален	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	19	amod	_	SpaceAfter=No
+18	)	)	PUNCT	punct	_	17	punct	_	_
+19	води	вода	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	5	nsubj	_	SpaceAfter=No
+20	.	.	PUNCT	punct	_	5	punct	_	SpacesAfter=\n
+
+# sent_id = 6
+# text = Лечебните качества на българските минерални води са били познати още в дълбока древност.
+1	Лечебните	лечебен	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	2	amod	_	_
+2	качества	качество	NOUN	Ncnpi	Definite=Ind|Gender=Neut|Number=Plur	9	nsubj:pass	_	_
+3	на	на	ADP	R	_	6	case	_	_
+4	българските	български	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	6	amod	_	_
+5	минерални	минерален	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	6	amod	_	_
+6	води	вода	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	2	nmod	_	_
+7	са	съм	AUX	Vxitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	9	aux:pass	_	_
+8	били	съм	AUX	Vxitcat-p-i	Aspect=Imp|Definite=Ind|Mood=Ind|Number=Plur|VerbForm=Part|Voice=Act	9	aux:pass	_	_
+9	познати	позная	VERB	Vpptcv--p-i	Aspect=Perf|Definite=Ind|Number=Plur|VerbForm=Part|Voice=Pass	0	root	_	_
+10	още	още	ADV	Dq	Degree=Pos	13	advmod	_	_
+11	в	в	ADP	R	_	13	case	_	_
+12	дълбока	дълбок	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	13	amod	_	_
+13	древност	древност	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	9	obl	_	SpaceAfter=No
+14	.	.	PUNCT	punct	_	9	punct	_	_
+
+# sent_id = 7
+# text = Българските минерални води са със слаба, със средна или със силна минерализация.
+1	Българските	български	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	3	amod	_	_
+2	минерални	минерален	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	3	amod	_	_
+3	води	вода	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	6	nsubj	_	_
+4	са	съм	AUX	Vxitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	6	cop	_	_
+5	със	със	ADP	R	_	6	case	_	_
+6	слаба	слаб	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	0	root	_	SpaceAfter=No
+7	,	,	PUNCT	punct	_	9	punct	_	_
+8	със	със	ADP	R	_	9	case	_	_
+9	средна	среден	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	6	conj	_	_
+10	или	или	CCONJ	Cp	_	13	cc	_	_
+11	със	със	ADP	R	_	13	case	_	_
+12	силна	силен	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	13	amod	_	_
+13	минерализация	минерализация	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	6	conj	_	SpaceAfter=No
+14	.	.	PUNCT	punct	_	6	punct	_	_
+
+# sent_id = 8
+# text = За питейно балнеолечение се прилагат при бъбречни, стомашни, чернодробни, ендокринни заболявания и при хронични интоксикации.
+1	За	за	ADP	R	_	3	case	_	_
+2	питейно	питеен	ADJ	Ansi	Definite=Ind|Degree=Pos|Gender=Neut|Number=Sing	3	amod	_	_
+3	балнеолечение	балнеолечение	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	5	obl	_	_
+4	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	5	expl	_	_
+5	прилагат	прилагам	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+6	при	при	ADP	R	_	14	case	_	_
+7	бъбречни	бъбречен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	14	amod	_	SpaceAfter=No
+8	,	,	PUNCT	punct	_	9	punct	_	_
+9	стомашни	стомашен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	7	conj	_	SpaceAfter=No
+10	,	,	PUNCT	punct	_	11	punct	_	_
+11	чернодробни	чернодробен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	7	conj	_	SpaceAfter=No
+12	,	,	PUNCT	punct	_	11	punct	_	_
+13	ендокринни	ендокринен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	7	conj	_	_
+14	заболявания	заболяване	NOUN	Ncnpi	Definite=Ind|Gender=Neut|Number=Plur	5	obl	_	_
+15	и	и	CCONJ	Cp	_	18	cc	_	_
+16	при	при	ADP	R	_	18	case	_	_
+17	хронични	хроничен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	18	amod	_	_
+18	интоксикации	интоксикация	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	14	conj	_	SpaceAfter=No
+19	.	.	PUNCT	punct	_	5	punct	_	_
+
+# sent_id = 9
+# text = Минералната вода е особено полезна за хората, които се занимават с активна физическа дейност.
+1	Минералната	минерален	ADJ	Afsd	Definite=Def|Degree=Pos|Gender=Fem|Number=Sing	2	amod	_	_
+2	вода	вода	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	5	nsubj	_	_
+3	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	5	cop	_	_
+4	особено	особено	ADV	Dd	Degree=Pos	5	advmod	_	_
+5	полезна	полезен	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	0	root	_	_
+6	за	за	ADP	R	_	7	case	_	_
+7	хората	хора	NOUN	Nc-ld	Definite=Def|Number=Ptan	5	obl	_	SpaceAfter=No
+8	,	,	PUNCT	punct	_	11	punct	_	_
+9	които	който	PRON	Pre-op	Case=Nom|Number=Plur|PronType=Rel	11	nsubj	_	_
+10	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	11	expl	_	_
+11	занимават	занимавам-(се)	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	7	acl:relcl	_	_
+12	с	с	ADP	R	_	15	case	_	_
+13	активна	активен	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	15	amod	_	_
+14	физическа	физически	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	15	amod	_	_
+15	дейност	дейност	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	11	iobj	_	SpaceAfter=No
+16	.	.	PUNCT	punct	_	5	punct	_	SpacesAfter=\n
+
+# sent_id = 10
+# text = Експерти препоръчват на всеки 15 минути спортуващите да отпиват по малко минерална вода.
+1	Експерти	експерт	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	2	nsubj	_	_
+2	препоръчват	препоръчвам-(се)	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+3	на	на	ADP	R	_	6	case	_	_
+4	всеки	всеки	DET	Pce-os-m	Case=Nom|Gender=Masc|Number=Sing|PronType=Tot	6	det	_	_
+5	15	15	NUM	Mc-pi	Definite=Ind|Number=Plur|NumType=Card	6	nummod	_	_
+6	минути	минута	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	2	obl	_	_
+7	спортуващите	спортувам	ADJ	Vpitcar-p-d	Aspect=Imp|Definite=Def|Degree=Pos|Number=Plur|Tense=Pres|VerbForm=Part|Voice=Act	9	nsubj	_	_
+8	да	да	AUX	Tx	_	9	aux	_	_
+9	отпиват	отпивам	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	2	ccomp	_	_
+10	по	по	ADP	R	_	13	case	_	_
+11	малко	малко	ADV	Md-pi	Definite=Ind|Degree=Pos|Number=Plur|NumType=Card	13	advmod	_	_
+12	минерална	минерален	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	13	amod	_	_
+13	вода	вода	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	9	iobj	_	SpaceAfter=No
+14	.	.	PUNCT	punct	_	2	punct	_	_
+
+# sent_id = 11
+# text = По този начин се компенсира загубата на витамини и минерални соли, която е вследствие на потенето, и се намаляват предпоставките за възникване на крампи.
+1	По	по	ADP	R	_	3	case	_	_
+2	този	този	DET	Pde-os-m	Gender=Masc|Number=Sing|PronType=Dem	3	det	_	_
+3	начин	начин	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	5	obl	_	_
+4	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	5	expl	_	_
+5	компенсира	компенсирам	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+6	загубата	загуба	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	5	nsubj:pass	_	_
+7	на	на	ADP	R	_	8	case	_	_
+8	витамини	витамина	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	6	nmod	_	_
+9	и	и	CCONJ	Cp	_	11	cc	_	_
+10	минерални	минерален	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	11	amod	_	_
+11	соли	сола	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	8	conj	_	SpaceAfter=No
+12	,	,	PUNCT	punct	_	15	punct	_	_
+13	която	който	PRON	Pre-os-f	Case=Nom|Gender=Fem|Number=Sing|PronType=Rel	15	nsubj	_	_
+14	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	15	cop	_	_
+15	вследствие	вследствие	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	8	acl:relcl	_	_
+16	на	на	ADP	R	_	17	case	_	_
+17	потенето	потене	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	15	nmod	_	SpaceAfter=No
+18	,	,	PUNCT	punct	_	15	punct	_	_
+19	и	и	CCONJ	Cp	_	21	cc	_	_
+20	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	21	expl	_	_
+21	намаляват	намалявам	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	5	conj	_	_
+22	предпоставките	предпоставка	NOUN	Ncfpd	Definite=Def|Gender=Fem|Number=Plur	21	nsubj:pass	_	_
+23	за	за	ADP	R	_	24	case	_	_
+24	възникване	възникване	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	22	nmod	_	_
+25	на	на	ADP	R	_	26	case	_	_
+26	крампи	крампа	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	24	nmod	_	SpaceAfter=No
+27	.	.	PUNCT	punct	_	5	punct	_	_
+
+# sent_id = 12
+# text = Температурата на водата е най-добр е да бъде в рамките на 10 – 15 градуса.
+1	Температурата	температура	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	5	nsubj	_	_
+2	на	на	ADP	R	_	3	case	_	_
+3	водата	вода	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	1	nmod	_	_
+4	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	5	cop	_	_
+5	най-добр	добр	ADJ	Amsi	Definite=Ind|Degree=Sup|Gender=Masc|Number=Sing	0	root	_	_
+6	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	5	cop	_	_
+7	да	да	AUX	Tx	_	10	aux	_	_
+8	бъде	бъда	AUX	Vyptf-r3s	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	10	cop	_	_
+9	в	в	ADP	R	_	10	case	_	_
+10	рамките	рамка	NOUN	Ncfpd	Definite=Def|Gender=Fem|Number=Plur	5	csubj	_	_
+11	на	на	ADP	R	_	15	case	_	_
+12	10	10	NUM	Mc-pi	Definite=Ind|Number=Plur|NumType=Card	15	nummod	_	_
+13	–	–	NOUN	Ncmt	_	12	flat	_	_
+14	15	15	NUM	Mc-pi	Definite=Ind|Number=Plur|NumType=Card	15	nummod	_	_
+15	градуса	градус	NOUN	Ncmt	Gender=Masc|Number=Count	10	nmod	_	SpaceAfter=No
+16	.	.	PUNCT	punct	_	5	punct	_	SpacesAfter=\n
+
+# sent_id = 13
+# text = Препоръчва се редуване на минералната вода с чешмяна вода, за да се балансира минерализацията в организма.
+1	Препоръчва	препоръчвам-(се)	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+2	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	1	expl	_	_
+3	редуване	редуване	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	1	nsubj:pass	_	_
+4	на	на	ADP	R	_	6	case	_	_
+5	минералната	минерален	ADJ	Afsd	Definite=Def|Degree=Pos|Gender=Fem|Number=Sing	6	amod	_	_
+6	вода	вода	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	3	nmod	_	_
+7	с	с	ADP	R	_	9	case	_	_
+8	чешмяна	чешмян	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	9	amod	_	_
+9	вода	вода	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	3	nmod	_	SpaceAfter=No
+10	,	,	PUNCT	punct	_	14	punct	_	_
+11	за	за	ADP	R	ExtPos=SCONJ	14	mark	_	_
+12	да	да	AUX	Tx	_	11	fixed	_	_
+13	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	14	expl	_	_
+14	балансира	балансирам	VERB	Vpptf-r3s	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	1	advcl	_	_
+15	минерализацията	минерализация	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	14	nsubj:pass	_	_
+16	в	в	ADP	R	_	17	case	_	_
+17	организма	организъм	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	15	nmod	_	SpaceAfter=No
+18	.	.	PUNCT	punct	_	1	punct	_	_
+
+# sent_id = 14
+# text = Най-добрият вариант си остава обаче консумацията на води със слаба минерализация да бъде по 1,5 – 2 литра все кидневно.
+1	Най-добрият	добър	ADJ	Amsf	Definite=Def|Degree=Sup|Gender=Masc|Number=Sing	2	amod	_	_
+2	вариант	вариант	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	4	nsubj	_	_
+3	си	се	PRON	Ppxtd	Case=Dat|PronType=Prs|Reflex=Yes	4	expl	_	_
+4	остава	оставам	VERB	Vpiif-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+5	обаче	обаче	ADV	Dd	Degree=Pos	4	advmod	_	_
+6	консумацията	консумация	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	4	nsubj	_	_
+7	на	на	ADP	R	_	8	case	_	_
+8	води	вода	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	6	nmod	_	_
+9	със	със	ADP	R	_	11	case	_	_
+10	слаба	слаб	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	11	amod	_	_
+11	минерализация	минерализация	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	8	nmod	_	_
+12	да	да	AUX	Tx	_	18	aux	_	_
+13	бъде	бъда	AUX	Vyptf-r3s	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	18	cop	_	_
+14	по	по	ADP	R	_	15	case	_	_
+15	1,5	1,5	NUM	Mc-pi	Definite=Ind|Number=Plur|NumType=Card	18	nmod	_	_
+16	–	–	ADP	R	_	18	case	_	_
+17	2	два	NUM	Mcmpi	Definite=Ind|Gender=Masc|Number=Plur|NumType=Card	15	conj	_	_
+18	литра	литър	NOUN	Ncmt	Gender=Masc|Number=Count	4	ccomp	_	_
+19	все	все	ADV	Dq	Degree=Pos	20	advmod	_	_
+20	кидневно	кидневно	ADV	Dt	Degree=Pos	18	advmod	_	SpaceAfter=No
+21	.	.	PUNCT	punct	_	4	punct	_	_
+
+# sent_id = 15
+# text = Българските води със слаба минерализация не съдържат минерални вещества, които да се натрупват в организма и да оказват токсично въздействие.
+1	Българските	български	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	2	amod	_	_
+2	води	вода	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	7	nsubj	_	_
+3	със	със	ADP	R	_	5	case	_	_
+4	слаба	слаб	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	5	amod	_	_
+5	минерализация	минерализация	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	2	nmod	_	_
+6	не	не	PART	Tn	Polarity=Neg	7	advmod	_	_
+7	съдържат	съдържам-(се)	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+8	минерални	минерален	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	9	amod	_	_
+9	вещества	вещество	NOUN	Ncnpi	Definite=Ind|Gender=Neut|Number=Plur	7	obj	_	SpaceAfter=No
+10	,	,	PUNCT	punct	_	14	punct	_	_
+11	които	който	PRON	Pre-op	Case=Nom|Number=Plur|PronType=Rel	14	nsubj	_	_
+12	да	да	AUX	Tx	_	14	aux	_	_
+13	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	14	expl	_	_
+14	натрупват	натрупвам	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	9	acl:relcl	_	_
+15	в	в	ADP	R	_	16	case	_	_
+16	организма	организъм	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	14	iobj	_	_
+17	и	и	CCONJ	Cp	_	19	cc	_	_
+18	да	да	AUX	Tx	_	19	aux	_	_
+19	оказват	оказвам-(се)	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	14	conj	_	_
+20	токсично	токсичен	ADJ	Ansi	Definite=Ind|Degree=Pos|Gender=Neut|Number=Sing	21	amod	_	_
+21	въздействие	въздействие	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	19	obj	_	SpaceAfter=No
+22	.	.	PUNCT	punct	_	7	punct	_	_
+
+# sent_id = 16
+# text = Поради това тези води могат да се употребяват без прекъсване и смяна.
+1	Поради	поради	ADP	R	_	2	case	_	_
+2	това	този	PRON	Pde-os-n	Case=Nom|Gender=Neut|Number=Sing|PronType=Dem	5	obl	_	_
+3	тези	този	DET	Pde-op	Number=Plur|PronType=Dem	4	det	_	_
+4	води	вода	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	5	nsubj	_	_
+5	могат	мога	VERB	Vpiif-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+6	да	да	AUX	Tx	_	8	aux	_	_
+7	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	8	expl	_	_
+8	употребяват	употребявам	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	5	xcomp	_	_
+9	без	без	ADP	R	_	10	case	_	_
+10	прекъсване	прекъсване	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	8	obl	_	_
+11	и	и	CCONJ	Cp	_	12	cc	_	_
+12	смяна	смяна	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	10	conj	_	SpaceAfter=No
+13	.	.	PUNCT	punct	_	5	punct	_	SpaceAfter=No
+

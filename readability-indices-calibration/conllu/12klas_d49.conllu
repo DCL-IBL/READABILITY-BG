@@ -1,0 +1,322 @@
+# newdoc id = 12klas_d49
+# grade = 12
+# level = 10
+# type = informational
+# source_set = supplementary
+# generator = UDPipe 2, https://lindat.mff.cuni.cz/services/udpipe
+# udpipe_model = bulgarian-btb-ud-2.17-251125
+# udpipe_model_licence = CC BY-NC-SA
+# newdoc
+# newpar
+# sent_id = 1
+# text = Въпросът за генномодифицираните организми се обсъжда напоследък активно в пресата.
+1	Въпросът	въпрос	NOUN	Ncmsf	Definite=Def|Gender=Masc|Number=Sing	6	nsubj:pass	_	_
+2	за	за	ADP	R	_	4	case	_	_
+3	генномодифицираните	генномодифицирам	ADJ	Vpptcv--p-d	Aspect=Perf|Definite=Def|Degree=Pos|Number=Plur|VerbForm=Part|Voice=Pass	4	amod	_	_
+4	организми	организъм	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	1	nmod	_	_
+5	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	6	expl	_	_
+6	обсъжда	обсъждам	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+7	напоследък	напоследък	ADV	Dt	Degree=Pos	6	advmod	_	_
+8	активно	активно	ADV	Dm	Degree=Pos	6	advmod	_	_
+9	в	в	ADP	R	_	10	case	_	_
+10	пресата	преса	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	6	obl	_	SpaceAfter=No
+11	.	.	PUNCT	punct	_	6	punct	_	_
+
+# sent_id = 2
+# text = Какво представляват те?
+1	Какво	какъв	DET	Pia--s-n	Gender=Neut|Number=Sing|PronType=Int	2	obj	_	_
+2	представляват	представлявам	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+3	те	аз	PRON	Ppe-op3	Case=Nom|Number=Plur|Person=3|PronType=Prs	2	nsubj	_	SpaceAfter=No
+4	?	?	PUNCT	punct	_	2	punct	_	_
+
+# sent_id = 3
+# text = Генномодифицираните организми ( ГМО ) са организми, чийто генетичен материал е изменен чрез техниките на генното инженерство.
+1	Генномодифицираните	генномодифицирам	ADJ	Vpptcv--p-d	Aspect=Perf|Definite=Def|Degree=Pos|Number=Plur|VerbForm=Part|Voice=Pass	2	amod	_	_
+2	организми	организъм	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	7	nsubj	_	SpacesAfter=\n
+3	(	(	PUNCT	punct	_	4	punct	_	_
+4	ГМО	гмо	PROPN	Npnsi	Definite=Ind|Gender=Neut|Number=Sing	2	discourse	_	_
+5	)	)	PUNCT	punct	_	4	punct	_	_
+6	са	съм	AUX	Vxitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	7	cop	_	_
+7	организми	организъм	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	0	root	_	SpaceAfter=No
+8	,	,	PUNCT	punct	_	13	punct	_	_
+9	чийто	чийто	DET	Prp--s-m	Gender=Masc|Number=Sing|PronType=Rel	11	det	_	_
+10	генетичен	генетичен	ADJ	Amsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	11	amod	_	_
+11	материал	материал	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	13	nsubj:pass	_	_
+12	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	13	aux:pass	_	_
+13	изменен	изменя	VERB	Vpptcv--smi	Aspect=Perf|Definite=Ind|Gender=Masc|Number=Sing|VerbForm=Part|Voice=Pass	7	acl:relcl	_	_
+14	чрез	чрез	ADP	R	_	15	case	_	_
+15	техниките	техника	NOUN	Ncfpd	Definite=Def|Gender=Fem|Number=Plur	13	obl	_	_
+16	на	на	ADP	R	_	18	case	_	_
+17	генното	генен	ADJ	Ansd	Definite=Def|Degree=Pos|Gender=Neut|Number=Sing	18	amod	_	_
+18	инженерство	инженерство	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	15	nmod	_	SpaceAfter=No
+19	.	.	PUNCT	punct	_	7	punct	_	_
+
+# sent_id = 4
+# text = ДНК молекули от различни източници се комбинират в една молекула, за да се създаде нов ген, който след това се прехвърля в дадения организъм и му придава нови свойства.
+1	ДНК	днк	NOUN	Npmsi	Definite=Ind|Gender=Masc|Number=Sing	7	nsubj:pass	_	_
+2	молекули	молекул	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	1	nmod	_	_
+3	от	от	ADP	R	_	5	case	_	_
+4	различни	различен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	5	amod	_	_
+5	източници	източник	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	1	nmod	_	_
+6	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	7	expl	_	_
+7	комбинират	комбинирам	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+8	в	в	ADP	R	_	10	case	_	_
+9	една	един	NUM	Mcfsi	Definite=Ind|Gender=Fem|Number=Sing|NumType=Card	10	nummod	_	_
+10	молекула	молекула	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	7	iobj	_	SpaceAfter=No
+11	,	,	PUNCT	punct	_	15	punct	_	_
+12	за	за	ADP	R	ExtPos=SCONJ	15	mark	_	_
+13	да	да	AUX	Tx	_	12	fixed	_	_
+14	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	15	expl	_	_
+15	създаде	създам	VERB	Vpptf-r3s	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	7	advcl	_	_
+16	нов	нов	ADJ	Amsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	17	amod	_	_
+17	ген	ген	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	15	nsubj:pass	_	SpaceAfter=No
+18	,	,	PUNCT	punct	_	23	punct	_	_
+19	който	който	PRON	Pre-os-m	Case=Nom|Gender=Masc|Number=Sing|PronType=Rel	23	nsubj	_	_
+20	след	след	ADP	R	_	21	case	_	_
+21	това	този	PRON	Pde-os-n	Case=Nom|Gender=Neut|Number=Sing|PronType=Dem	23	obl	_	_
+22	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	23	expl	_	_
+23	прехвърля	прехвърлям-(се)	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	17	acl:relcl	_	_
+24	в	в	ADP	R	_	26	case	_	_
+25	дадения	даден	ADJ	Amsh	Definite=Def|Degree=Pos|Gender=Masc|Number=Sing	26	amod	_	_
+26	организъм	организъм	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	23	iobj	_	_
+27	и	и	CCONJ	Cp	_	29	cc	_	_
+28	му	аз	PRON	Ppetds3m	Case=Dat|Gender=Masc|Number=Sing|Person=3|PronType=Prs	29	iobj	_	_
+29	придава	придавам	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	23	conj	_	_
+30	нови	нов	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	31	amod	_	_
+31	свойства	свойство	NOUN	Ncnpi	Definite=Ind|Gender=Neut|Number=Plur	29	obj	_	SpaceAfter=No
+32	.	.	PUNCT	punct	_	7	punct	_	_
+
+# sent_id = 5
+# text = По този начин например се създават картофи, които произвеждат отрова срещу колорадски бръмбари.
+1	По	по	ADP	R	_	3	case	_	_
+2	този	този	DET	Pde-os-m	Gender=Masc|Number=Sing|PronType=Dem	3	det	_	_
+3	начин	начин	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	6	obl	_	_
+4	например	например	ADV	Dd	Degree=Pos	6	advmod	_	_
+5	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	6	expl	_	_
+6	създават	създавам	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+7	картофи	картоф	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	6	nsubj:pass	_	SpaceAfter=No
+8	,	,	PUNCT	punct	_	10	punct	_	_
+9	които	който	PRON	Pre-op	Case=Nom|Number=Plur|PronType=Rel	10	nsubj	_	_
+10	произвеждат	произвеждам	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	7	acl:relcl	_	_
+11	отрова	отрова	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	10	obj	_	_
+12	срещу	срещу	ADP	R	_	14	case	_	_
+13	колорадски	колорадски	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	14	amod	_	_
+14	бръмбари	бръмбар	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	11	nmod	_	SpaceAfter=No
+15	.	.	PUNCT	punct	_	6	punct	_	SpacesAfter=\n
+
+# sent_id = 6
+# text = Рисковете за човешкото здраве при употреба на генетично модифицирани продукти обаче са големи.
+1	Рисковете	риск	NOUN	Ncmpd	Definite=Def|Gender=Masc|Number=Plur	13	nsubj	_	_
+2	за	за	ADP	R	_	4	case	_	_
+3	човешкото	човешки	ADJ	Ansd	Definite=Def|Degree=Pos|Gender=Neut|Number=Sing	4	amod	_	_
+4	здраве	здраве	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	1	nmod	_	_
+5	при	при	ADP	R	_	6	case	_	_
+6	употреба	употреба	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	1	nmod	_	_
+7	на	на	ADP	R	_	10	case	_	_
+8	генетично	генетично	ADV	Dm	Degree=Pos	9	advmod	_	_
+9	модифицирани	модифицирам	ADJ	Vpptcv--p-i	Aspect=Perf|Definite=Ind|Degree=Pos|Number=Plur|VerbForm=Part|Voice=Pass	10	amod	_	_
+10	продукти	продукт	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	6	nmod	_	_
+11	обаче	обаче	ADV	Dd	Degree=Pos	13	advmod	_	_
+12	са	съм	AUX	Vxitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	13	cop	_	_
+13	големи	голям	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	0	root	_	SpaceAfter=No
+14	.	.	PUNCT	punct	_	13	punct	_	_
+
+# sent_id = 7
+# text = Тези продукти съдържат нови протеини, които досега не сме консумирали.
+1	Тези	този	DET	Pde-op	Number=Plur|PronType=Dem	2	det	_	_
+2	продукти	продукт	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	3	nsubj	_	_
+3	съдържат	съдържам-(се)	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+4	нови	нов	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	5	amod	_	_
+5	протеини	протеина	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	3	obj	_	SpaceAfter=No
+6	,	,	PUNCT	punct	_	11	punct	_	_
+7	които	който	PRON	Pre-op	Case=Nom|Number=Plur|PronType=Rel	11	obj	_	_
+8	досега	досега	ADV	Dt	Degree=Pos	11	advmod	_	_
+9	не	не	PART	Tn	Polarity=Neg	11	advmod	_	_
+10	сме	съм	AUX	Vxitf-r1p	Aspect=Imp|Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin|Voice=Act	11	aux	_	_
+11	консумирали	консумирам	VERB	Vpitcao-p-i	Aspect=Imp|Definite=Ind|Number=Plur|Tense=Past|VerbForm=Part|Voice=Act	5	acl:relcl	_	SpaceAfter=No
+12	.	.	PUNCT	punct	_	3	punct	_	_
+
+# sent_id = 8
+# text = Така например в модифицираната царевица има протеини на бактерии, в картофите – протеини на вируси, а в доматите – рибни протеини.
+1	Така	така	ADV	Pdm	PronType=Dem	6	advmod	_	_
+2	например	например	ADV	Dd	Degree=Pos	6	advmod	_	_
+3	в	в	ADP	R	_	5	case	_	_
+4	модифицираната	модифицирам	ADJ	Vpptcv--sfd	Aspect=Perf|Definite=Def|Degree=Pos|Gender=Fem|Number=Sing|VerbForm=Part|Voice=Pass	5	amod	_	_
+5	царевица	царевица	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	6	obl	_	_
+6	има	има	VERB	Vnitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+7	протеини	протеина	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	6	obj	_	_
+8	на	на	ADP	R	_	9	case	_	_
+9	бактерии	бактерия	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	7	nmod	_	SpaceAfter=No
+10	,	,	PUNCT	punct	_	12	punct	_	_
+11	в	в	ADP	R	_	12	case	_	_
+12	картофите	картоф	NOUN	Ncmpd	Definite=Def|Gender=Masc|Number=Plur	9	conj	_	_
+13	–	–	CCONJ	Mc-pi	_	14	cc	_	_
+14	протеини	протеина	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	12	conj	_	_
+15	на	на	ADP	R	_	16	case	_	_
+16	вируси	вирус	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	14	nmod	_	SpaceAfter=No
+17	,	,	PUNCT	punct	_	18	punct	_	_
+18	а	а	CCONJ	Cp	_	23	cc	_	_
+19	в	в	ADP	R	_	23	case	_	_
+20	доматите	домат	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	23	amod	_	_
+21	–	–	PRON	Mc-pi	_	23	det	_	_
+22	рибни	рибен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	23	amod	_	_
+23	протеини	протеина	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	14	conj	_	SpaceAfter=No
+24	.	.	PUNCT	punct	_	6	punct	_	_
+
+# sent_id = 9
+# text = Все още няма достатъчно изследвания относно реакциите, които генномодифицираните храни ( ГМХ ) биха могли да предизвикат в човешкия организъм за по-дълъг период от време.
+1	Все	все	ADV	Dq	Degree=Pos	2	advmod	_	_
+2	още	още	ADV	Dq	Degree=Pos	3	advmod	_	_
+3	няма	нямам	VERB	Vnitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+4	достатъчно	достатъчно	ADV	Dq	Degree=Pos	5	advmod	_	_
+5	изследвания	изследване	NOUN	Ncnpi	Definite=Ind|Gender=Neut|Number=Plur	3	obj	_	_
+6	относно	относно	ADP	R	_	7	case	_	_
+7	реакциите	реакция	NOUN	Ncfpd	Definite=Def|Gender=Fem|Number=Plur	5	nmod	_	SpaceAfter=No
+8	,	,	PUNCT	punct	_	16	punct	_	_
+9	които	който	PRON	Pre-op	Case=Nom|Number=Plur|PronType=Rel	18	obj	_	_
+10	генномодифицираните	генномодифицирам	ADJ	Vpptcv--p-d	Aspect=Perf|Definite=Def|Degree=Pos|Number=Plur|VerbForm=Part|Voice=Pass	11	amod	_	_
+11	храни	храна	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	16	nsubj	_	_
+12	(	(	PUNCT	punct	_	13	punct	_	_
+13	ГМХ	гмх	PROPN	Npnsi	Definite=Ind|Gender=Neut|Number=Sing	11	discourse	_	_
+14	)	)	PUNCT	punct	_	13	punct	_	_
+15	биха	съм	AUX	Vxitu-o3p	Aspect=Imp|Mood=Cnd|Number=Plur|Person=3|VerbForm=Fin	16	aux	_	_
+16	могли	мога	VERB	Vpiicao-p-i	Aspect=Imp|Definite=Ind|Number=Plur|Tense=Past|VerbForm=Part|Voice=Act	7	acl:relcl	_	_
+17	да	да	AUX	Tx	_	18	aux	_	_
+18	предизвикат	предизвикам	VERB	Vpptf-r3p	Aspect=Perf|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	16	xcomp	_	_
+19	в	в	ADP	R	_	21	case	_	_
+20	човешкия	човешки	ADJ	Amsh	Definite=Def|Degree=Pos|Gender=Masc|Number=Sing	21	amod	_	_
+21	организъм	организъм	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	18	obl	_	_
+22	за	за	ADP	R	_	24	case	_	_
+23	по-дълъг	дълъг	ADJ	Amsi	Definite=Ind|Degree=Cmp|Gender=Masc|Number=Sing	24	amod	_	_
+24	период	период	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	18	obl	_	_
+25	от	от	ADP	R	_	26	case	_	_
+26	време	време	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	24	nmod	_	SpaceAfter=No
+27	.	.	PUNCT	punct	_	3	punct	_	_
+
+# sent_id = 10
+# text = Скорошно изследване на Лондонския университет доказа, че консумацията на генетично модифицирана соя и нейни производни продукти увеличава случаите на алергия към фъстъци.
+1	Скорошно	скорошен	ADJ	Ansi	Definite=Ind|Degree=Pos|Gender=Neut|Number=Sing	2	amod	_	_
+2	изследване	изследване	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	6	nsubj	_	_
+3	на	на	ADP	R	_	5	case	_	_
+4	Лондонския	лондонски	ADJ	Amsh	Definite=Def|Degree=Pos|Gender=Masc|Number=Sing	5	amod	_	_
+5	университет	университет	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	2	nmod	_	_
+6	доказа	докажа	VERB	Vpptf-o3s	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	0	root	_	SpaceAfter=No
+7	,	,	PUNCT	punct	_	18	punct	_	_
+8	че	че	SCONJ	Cs	_	18	mark	_	_
+9	консумацията	консумация	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	18	nsubj	_	_
+10	на	на	ADP	R	_	13	case	_	_
+11	генетично	генетично	ADV	Dm	Degree=Pos	12	advmod	_	_
+12	модифицирана	модифицирам	ADJ	Vpptcv--sfi	Aspect=Perf|Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing|VerbForm=Part|Voice=Pass	13	amod	_	_
+13	соя	соя	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	9	nmod	_	_
+14	и	и	CCONJ	Cp	_	17	cc	_	_
+15	нейни	мой	DET	Psol-p3-if	Definite=Ind|Number=Plur|Person=3|Poss=Yes|PronType=Prs	17	det	_	_
+16	производни	производен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	17	amod	_	_
+17	продукти	продукт	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	13	conj	_	_
+18	увеличава	увеличавам-(се)	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	6	ccomp	_	_
+19	случаите	случай	NOUN	Ncmpd	Definite=Def|Gender=Masc|Number=Plur	18	obj	_	_
+20	на	на	ADP	R	_	21	case	_	_
+21	алергия	алергия	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	19	nmod	_	_
+22	към	към	ADP	R	_	23	case	_	_
+23	фъстъци	фъстък	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	21	nmod	_	SpaceAfter=No
+24	.	.	PUNCT	punct	_	6	punct	_	SpacesAfter=\n
+
+# sent_id = 11
+# text = Европа упорито се противопоставя на отглеждането на ГМХ.
+1	Европа	европа	PROPN	Npfsi	Definite=Ind|Gender=Fem|Number=Sing	4	nsubj	_	_
+2	упорито	упорито	ADV	Dm	Degree=Pos	4	advmod	_	_
+3	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	4	expl	_	_
+4	противопоставя	противопоставям-(се)	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+5	на	на	ADP	R	_	6	case	_	_
+6	отглеждането	отглеждане	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	4	iobj	_	_
+7	на	на	ADP	R	_	8	case	_	_
+8	ГМХ	гмх	PROPN	Npmsi	Definite=Ind|Gender=Masc|Number=Sing	6	nmod	_	SpaceAfter=No
+9	.	.	PUNCT	punct	_	4	punct	_	_
+
+# sent_id = 12
+# text = Европейският комисар за околната среда предложи да не се допускат за култивация в Европейския съюз два нови сорта модифицирана царевица.
+1	Европейският	европейски	ADJ	Amsf	Definite=Def|Degree=Pos|Gender=Masc|Number=Sing	2	amod	_	_
+2	комисар	комисар	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	6	nsubj	_	_
+3	за	за	ADP	R	_	5	case	_	_
+4	околната	околен	ADJ	Afsd	Definite=Def|Degree=Pos|Gender=Fem|Number=Sing	5	amod	_	_
+5	среда	среда	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	2	nmod	_	_
+6	предложи	предложа	VERB	Vpptf-o3s	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	0	root	_	_
+7	да	да	AUX	Tx	_	10	aux	_	_
+8	не	не	PART	Tn	Polarity=Neg	10	advmod	_	_
+9	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	10	expl	_	_
+10	допускат	допускам	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	6	ccomp	_	_
+11	за	за	ADP	R	_	12	case	_	_
+12	култивация	култивация	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	10	obl	_	_
+13	в	в	ADP	R	_	15	case	_	_
+14	Европейския	европейски	ADJ	Amsh	Definite=Def|Degree=Pos|Gender=Masc|Number=Sing	15	amod	_	_
+15	съюз	съюз	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	12	nmod	_	_
+16	два	два	NUM	Mcmpi	Definite=Ind|Gender=Masc|Number=Plur|NumType=Card	18	nummod	_	_
+17	нови	нов	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	18	amod	_	_
+18	сорта	сорт	NOUN	Ncmt	Gender=Masc|Number=Count	10	nsubj:pass	_	_
+19	модифицирана	модифицирам	ADJ	Vpptcv--sfi	Aspect=Perf|Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing|VerbForm=Part|Voice=Pass	20	amod	_	_
+20	царевица	царевица	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	18	nmod	_	SpaceAfter=No
+21	.	.	PUNCT	punct	_	6	punct	_	_
+
+# sent_id = 13
+# text = Франция, Румъния, Австрия, Унгария, Гърция, Германия, Полша и Люксембург ( в това число и България ) наложиха забрана за отглеждане на генномодифицирани култури в страните си.
+1	Франция	франция	PROPN	Npfsi	Definite=Ind|Gender=Fem|Number=Sing	23	nsubj	_	SpaceAfter=No
+2	,	,	PUNCT	punct	_	3	punct	_	_
+3	Румъния	румъния	PROPN	Npfsi	Definite=Ind|Gender=Fem|Number=Sing	1	conj	_	SpaceAfter=No
+4	,	,	PUNCT	punct	_	5	punct	_	_
+5	Австрия	австрия	PROPN	Npfsi	Definite=Ind|Gender=Fem|Number=Sing	1	conj	_	SpaceAfter=No
+6	,	,	PUNCT	punct	_	7	punct	_	_
+7	Унгария	унгария	PROPN	Npfsi	Definite=Ind|Gender=Fem|Number=Sing	1	conj	_	SpaceAfter=No
+8	,	,	PUNCT	punct	_	9	punct	_	SpacesAfter=\n
+9	Гърция	гърция	PROPN	Npfsi	Definite=Ind|Gender=Fem|Number=Sing	1	conj	_	SpaceAfter=No
+10	,	,	PUNCT	punct	_	11	punct	_	_
+11	Германия	германия	PROPN	Npfsi	Definite=Ind|Gender=Fem|Number=Sing	1	conj	_	SpaceAfter=No
+12	,	,	PUNCT	punct	_	13	punct	_	_
+13	Полша	полша	PROPN	Npfsi	Definite=Ind|Gender=Fem|Number=Sing	1	conj	_	_
+14	и	и	CCONJ	Cp	_	15	cc	_	_
+15	Люксембург	люксембург	PROPN	Npmsi	Definite=Ind|Gender=Masc|Number=Sing	1	conj	_	_
+16	(	(	PUNCT	punct	_	19	punct	_	_
+17	в	в	ADP	R	_	19	case	_	_
+18	това	този	DET	Pde-os-n	Case=Nom|Gender=Neut|Number=Sing|PronType=Dem	19	det	_	_
+19	число	число	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	15	nmod	_	_
+20	и	и	CCONJ	Cp	_	21	cc	_	_
+21	България	българия	PROPN	Npfsi	Definite=Ind|Gender=Fem|Number=Sing	1	conj	_	_
+22	)	)	PUNCT	punct	_	19	punct	_	_
+23	наложиха	наложа-(се)	VERB	Vpptf-o3p	Aspect=Perf|Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	0	root	_	_
+24	забрана	забрана	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	23	obj	_	_
+25	за	за	ADP	R	_	26	case	_	_
+26	отглеждане	отглеждане	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	24	nmod	_	_
+27	на	на	ADP	R	_	29	case	_	_
+28	генномодифицирани	генномодифицирам	ADJ	Vpptcv--p-i	Aspect=Perf|Definite=Ind|Degree=Pos|Number=Plur|VerbForm=Part|Voice=Pass	29	amod	_	_
+29	култури	култура	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	26	nmod	_	_
+30	в	в	ADP	R	_	31	case	_	_
+31	страните	страна	NOUN	Ncfpd	Definite=Def|Gender=Fem|Number=Plur	26	nmod	_	_
+32	си	свой	PRON	Psxto	Case=Nom|Poss=Yes|PronType=Prs|Reflex=Yes	31	det	_	SpaceAfter=No
+33	.	.	PUNCT	punct	_	23	punct	_	_
+
+# sent_id = 14
+# text = Според наредбите на Вариант 2 6 Европейския съюз е задължително на етикетите на ГМХ да бъде изписано: „ Този продукт съдържа ГМО ”.
+1	Според	според	ADP	R	_	2	case	_	_
+2	наредбите	наредба	NOUN	Ncfpd	Definite=Def|Gender=Fem|Number=Plur	10	obl	_	_
+3	на	на	ADP	R	_	4	case	_	SpacesAfter=\n
+4	Вариант	вариант	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	2	nmod	_	_
+5	2	два	NUM	Mc-pi	Definite=Ind|Number=Plur|NumType=Card	4	nummod	_	_
+6	6	шест	NUM	Mc-pi	Definite=Ind|Number=Plur|NumType=Card	4	nummod	_	SpacesAfter=\n
+7	Европейския	европейски	ADJ	Amsh	Definite=Def|Degree=Pos|Gender=Masc|Number=Sing	8	amod	_	_
+8	съюз	съюз	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	10	nsubj	_	_
+9	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	10	cop	_	_
+10	задължително	задължително	ADV	Dm	Degree=Pos	0	root	_	_
+11	на	на	ADP	R	_	12	case	_	_
+12	етикетите	етикет	NOUN	Ncmpd	Definite=Def|Gender=Masc|Number=Plur	17	iobj	_	_
+13	на	на	ADP	R	_	14	case	_	_
+14	ГМХ	гмх	PROPN	Npmsi	Definite=Ind|Gender=Masc|Number=Sing	12	nmod	_	_
+15	да	да	AUX	Tx	_	17	aux	_	_
+16	бъде	бъда	AUX	Vyptf-r3s	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	17	aux:pass	_	_
+17	изписано	изпиша	VERB	Vpptcv--sni	Aspect=Perf|Definite=Ind|Gender=Neut|Number=Sing|VerbForm=Part|Voice=Pass	10	csubj	_	SpaceAfter=No
+18	:	:	PUNCT	punct	_	22	punct	_	_
+19	„	„	PUNCT	punct	_	22	punct	_	_
+20	Този	този	DET	Pde-os-m	Gender=Masc|Number=Sing|PronType=Dem	21	det	_	_
+21	продукт	продукт	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	22	nsubj	_	_
+22	съдържа	съдържам-(се)	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	17	csubj:pass	_	_
+23	ГМО	гмо	PROPN	Npmsi	Definite=Ind|Gender=Neut|Number=Sing	22	obj	_	_
+24	”	”	PROPN	Npnsi	Definite=Ind|Gender=Neut|Number=Sing	23	flat	_	SpaceAfter=No
+25	.	.	PUNCT	punct	_	10	punct	_	SpaceAfter=No
+

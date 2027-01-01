@@ -1,0 +1,285 @@
+# newdoc id = 12klas_d36
+# grade = 12
+# level = 10
+# type = informational
+# source_set = supplementary
+# generator = UDPipe 2, https://lindat.mff.cuni.cz/services/udpipe
+# udpipe_model = bulgarian-btb-ud-2.17-251125
+# udpipe_model_licence = CC BY-NC-SA
+# newdoc
+# newpar
+# sent_id = 1
+# text = Не е случайно, че тази година
+1	Не	не	PART	Tn	Polarity=Neg	3	advmod	_	_
+2	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	3	cop	_	_
+3	случайно	случайно	ADV	Dm	Degree=Pos	0	root	_	SpaceAfter=No
+4	,	,	PUNCT	punct	_	7	punct	_	_
+5	че	че	SCONJ	Cs	_	7	mark	_	_
+6	тази	този	DET	Pde-os-f	Case=Nom|Gender=Fem|Number=Sing|PronType=Dem	7	det	_	_
+7	година	година	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	3	obl	_	_
+
+# sent_id = 2
+# text = Световната здравна организация (СЗО) посвети 7 април на въздействието на урбанизацията върху колективното и индивидуалното здраве на хората, живеещи в големите градове.
+1	Световната	световен	ADJ	Afsd	Definite=Def|Degree=Pos|Gender=Fem|Number=Sing	3	amod	_	_
+2	здравна	здравен	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	3	amod	_	_
+3	организация	организация	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	7	nsubj	_	_
+4	(	(	PUNCT	punct	_	5	punct	_	SpaceAfter=No
+5	СЗО	сзо	PROPN	Npfsi	Definite=Ind|Gender=Fem|Number=Sing	3	discourse	_	SpaceAfter=No
+6	)	)	PUNCT	punct	_	5	punct	_	_
+7	посвети	посветя	VERB	Vpptf-o3s	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	0	root	_	_
+8	7	седми	ADJ	Momsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing|NumType=Ord	9	amod	_	_
+9	април	април	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	7	obj	_	_
+10	на	на	ADP	R	_	11	case	_	_
+11	въздействието	въздействие	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	7	iobj	_	_
+12	на	на	ADP	R	_	13	case	_	_
+13	урбанизацията	урбанизация	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	11	nmod	_	_
+14	върху	върху	ADP	R	_	18	case	_	_
+15	колективното	колективен	ADJ	Ansd	Definite=Def|Degree=Pos|Gender=Neut|Number=Sing	18	amod	_	_
+16	и	и	CCONJ	Cp	_	17	cc	_	_
+17	индивидуалното	индивидуален	ADJ	Ansd	Definite=Def|Degree=Pos|Gender=Neut|Number=Sing	15	conj	_	_
+18	здраве	здраве	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	13	nmod	_	_
+19	на	на	ADP	R	_	20	case	_	_
+20	хората	хора	NOUN	Nc-ld	Definite=Def|Number=Ptan	18	nmod	_	SpaceAfter=No
+21	,	,	PUNCT	punct	_	22	punct	_	_
+22	живеещи	живея	ADJ	Vpitcar-p-i	Aspect=Imp|Definite=Ind|Degree=Pos|Number=Plur|Tense=Pres|VerbForm=Part|Voice=Act	20	amod	_	_
+23	в	в	ADP	R	_	25	case	_	_
+24	големите	голям	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	25	amod	_	_
+25	градове	град	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	22	obl	_	SpaceAfter=No
+26	.	.	PUNCT	punct	_	7	punct	_	_
+
+# sent_id = 3
+# text = Това бе съобщено на пресконференция, която имаше за цел да изнесе най-новите данни, свързани с пренаселването на големите градове.
+1	Това	този	PRON	Pde-os-n	Case=Nom|Gender=Neut|Number=Sing|PronType=Dem	3	nsubj:pass	_	_
+2	бе	съм	AUX	Vxitf-t3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	3	aux:pass	_	_
+3	съобщено	съобщя	VERB	Vpptcv--sni	Aspect=Perf|Definite=Ind|Gender=Neut|Number=Sing|VerbForm=Part|Voice=Pass	0	root	_	_
+4	на	на	ADP	R	_	5	case	_	_
+5	пресконференция	пресконференция	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	3	obl	_	SpaceAfter=No
+6	,	,	PUNCT	punct	_	8	punct	_	_
+7	която	който	PRON	Pre-os-f	Case=Nom|Gender=Fem|Number=Sing|PronType=Rel	8	nsubj	_	_
+8	имаше	имам	VERB	Vpitf-m3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin|Voice=Act	5	acl:relcl	_	_
+9	за	за	ADP	R	_	10	case	_	_
+10	цел	цел	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	8	iobj	_	_
+11	да	да	AUX	Tx	_	12	aux	_	_
+12	изнесе	изнеса-(се)	VERB	Vpptf-r3s	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	10	acl	_	_
+13	най-новите	нов	ADJ	A-pd	Definite=Def|Degree=Sup|Number=Plur	14	amod	_	_
+14	данни	данна	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	12	obj	_	SpaceAfter=No
+15	,	,	PUNCT	punct	_	16	punct	_	_
+16	свързани	свържа	ADJ	Vpptcv--p-i	Aspect=Perf|Definite=Ind|Degree=Pos|Number=Plur|VerbForm=Part|Voice=Pass	14	amod	_	_
+17	с	с	ADP	R	_	18	case	_	_
+18	пренаселването	пренаселване	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	16	obl	_	_
+19	на	на	ADP	R	_	21	case	_	_
+20	големите	голям	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	21	amod	_	_
+21	градове	град	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	18	nmod	_	SpaceAfter=No
+22	.	.	PUNCT	punct	_	3	punct	_	_
+
+# sent_id = 4
+# text = Беше отбелязано, че за първи път в историята на човечеството се случва повече от 50% от световното население да живее в градовете.
+1	Беше	съм	AUX	Vxitf-t3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	2	aux:pass	_	_
+2	отбелязано	отбележа	VERB	Vpptcv--sni	Aspect=Perf|Definite=Ind|Gender=Neut|Number=Sing|VerbForm=Part|Voice=Pass	0	root	_	SpaceAfter=No
+3	,	,	PUNCT	punct	_	13	punct	_	_
+4	че	че	SCONJ	Cs	_	13	mark	_	_
+5	за	за	ADP	R	_	7	case	_	_
+6	първи	първи	ADJ	Momsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing|NumType=Ord	7	amod	_	_
+7	път	път	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	13	obl	_	_
+8	в	в	ADP	R	_	9	case	_	_
+9	историята	история	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	7	nmod	_	_
+10	на	на	ADP	R	_	11	case	_	_
+11	човечеството	човечество	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	9	nmod	_	_
+12	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	13	expl	_	_
+13	случва	случвам-(се)	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	2	csubj:pass	_	_
+14	повече	повече	ADV	Md-pi	Definite=Ind|Degree=Pos|Number=Plur|NumType=Card	13	nsubj	_	_
+15	от	от	ADP	R	_	17	case	_	_
+16	50	петдесет	NUM	Mc-pi	Definite=Ind|Number=Plur|NumType=Card	17	nummod	_	SpaceAfter=No
+17	%	процент	NOUN	Ncmt	Gender=Masc|Number=Count	14	obl	_	_
+18	от	от	ADP	R	_	20	case	_	_
+19	световното	световен	ADJ	Ansd	Definite=Def|Degree=Pos|Gender=Neut|Number=Sing	20	amod	_	_
+20	население	население	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	17	nmod	_	_
+21	да	да	AUX	Tx	_	22	aux	_	_
+22	живее	живея	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	13	csubj	_	_
+23	в	в	ADP	R	_	24	case	_	_
+24	градовете	град	NOUN	Ncmpd	Definite=Def|Gender=Masc|Number=Plur	22	iobj	_	SpaceAfter=No
+25	.	.	PUNCT	punct	_	2	punct	_	_
+
+# sent_id = 5
+# text = Докато градският начин на живот продължава да предлага множество възможности, да предоставя достъп до по-качествена здравна помощ, селото се характеризира с известна доза спокоен живот със занижен брой рискови фактори и опасности.
+1	Докато	докато	SCONJ	Cs	_	6	mark	_	_
+2	градският	градски	ADJ	Amsf	Definite=Def|Degree=Pos|Gender=Masc|Number=Sing	3	amod	_	_
+3	начин	начин	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	6	nsubj	_	_
+4	на	на	ADP	R	_	5	case	_	_
+5	живот	живот	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	3	nmod	_	_
+6	продължава	продължавам	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	22	advcl	_	_
+7	да	да	AUX	Tx	_	8	aux	_	_
+8	предлага	предлагам	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	6	xcomp	_	_
+9	множество	множество	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	8	obj	_	_
+10	възможности	възможност	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	9	nmod	_	SpaceAfter=No
+11	,	,	PUNCT	punct	_	13	punct	_	_
+12	да	да	AUX	Tx	_	13	aux	_	_
+13	предоставя	предоставям	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	8	conj	_	_
+14	достъп	достъп	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	13	obj	_	_
+15	до	до	ADP	R	_	18	case	_	_
+16	по-качествена	качествен	ADJ	Afsi	Definite=Ind|Degree=Cmp|Gender=Fem|Number=Sing	18	amod	_	_
+17	здравна	здравен	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	18	amod	_	_
+18	помощ	помощ	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	14	nmod	_	SpaceAfter=No
+19	,	,	PUNCT	punct	_	6	punct	_	_
+20	селото	село	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	22	nsubj	_	_
+21	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	22	expl	_	_
+22	характеризира	характеризирам	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+23	с	с	ADP	R	_	25	case	_	_
+24	известна	известен	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	25	amod	_	_
+25	доза	доза	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	22	iobj	_	_
+26	спокоен	спокоен	ADJ	Amsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	27	amod	_	_
+27	живот	живот	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	25	nmod	_	_
+28	със	със	ADP	R	_	30	case	_	_
+29	занижен	занижен	ADJ	Amsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	30	amod	_	_
+30	брой	брой	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	22	obl	_	_
+31	рискови	рисков	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	32	amod	_	_
+32	фактори	фактор	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	30	nmod	_	_
+33	и	и	CCONJ	Cp	_	34	cc	_	_
+34	опасности	опасност	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	32	conj	_	SpaceAfter=No
+35	.	.	PUNCT	punct	_	22	punct	_	SpacesAfter=\n
+
+# sent_id = 6
+# text = Градовете предлагат много възможности, но и отнемат не по-малко.
+1	Градовете	град	NOUN	Ncmpd	Definite=Def|Gender=Masc|Number=Plur	2	nsubj	_	_
+2	предлагат	предлагам	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+3	много	много	ADV	Md-pi	Definite=Ind|Degree=Pos|Number=Plur|NumType=Card	4	advmod	_	_
+4	възможности	възможност	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	2	obj	_	SpaceAfter=No
+5	,	,	PUNCT	punct	_	6	punct	_	_
+6	но	но	CCONJ	Cc	_	8	cc	_	_
+7	и	и	CCONJ	Cp	_	8	cc	_	_
+8	отнемат	отнема	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	2	conj	_	_
+9	не	не	PART	Tn	Polarity=Neg	10	advmod	_	_
+10	по-малко	малко	ADV	Md-pi	Definite=Ind|Degree=Cmp|Number=Plur|NumType=Card	8	advmod	_	SpaceAfter=No
+11	.	.	PUNCT	punct	_	2	punct	_	_
+
+# sent_id = 7
+# text = Отначало за пришълеца може да е весело и приятно да е анонимен – никой да не го познава, никой да не му търси сметка как живее, какво прави.
+1	Отначало	отначало	ADV	Dt	Degree=Pos	4	advmod	_	_
+2	за	за	ADP	R	_	3	case	_	_
+3	пришълеца	пришълец	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	4	obl	_	_
+4	може	може	VERB	Vniif-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+5	да	да	AUX	Tx	_	7	aux	_	_
+6	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	7	cop	_	_
+7	весело	весело	ADV	Dm	Degree=Pos	4	ccomp	_	_
+8	и	и	CCONJ	Cp	_	9	cc	_	_
+9	приятно	приятно	ADV	Dm	Degree=Pos	7	conj	_	_
+10	да	да	AUX	Tx	_	12	aux	_	_
+11	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	12	cop	_	_
+12	анонимен	анонимен	ADJ	Amsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	4	ccomp	_	_
+13	–	–	CCONJ	Cc	_	18	cc	_	_
+14	никой	никой	PRON	Pne-os-m	Case=Nom|Gender=Masc|Number=Sing|PronType=Neg	18	nsubj	_	_
+15	да	да	AUX	Tx	_	18	aux	_	_
+16	не	не	PART	Tn	Polarity=Neg	18	advmod	_	_
+17	го	аз	PRON	Ppetas3m	Case=Acc|Gender=Masc|Number=Sing|Person=3|PronType=Prs	18	obj	_	_
+18	познава	познавам	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	12	conj	_	SpaceAfter=No
+19	,	,	PUNCT	punct	_	24	punct	_	_
+20	никой	никой	PRON	Pne-os-m	Case=Nom|Gender=Masc|Number=Sing|PronType=Neg	24	nsubj	_	_
+21	да	да	AUX	Tx	_	24	aux	_	_
+22	не	не	PART	Tn	Polarity=Neg	24	advmod	_	_
+23	му	аз	PRON	Ppetds3m	Case=Dat|Gender=Masc|Number=Sing|Person=3|PronType=Prs	24	iobj	_	_
+24	търси	търся	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	18	conj	_	_
+25	сметка	сметка	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	24	obj	_	_
+26	как	как	ADV	Pim	PronType=Int	27	advmod	_	_
+27	живее	живея	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	25	acl	_	SpaceAfter=No
+28	,	,	PUNCT	punct	_	30	punct	_	_
+29	какво	какъв	DET	Pia--s-n	Gender=Neut|Number=Sing|PronType=Int	30	obj	_	_
+30	прави	правя-(се)	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	27	conj	_	SpaceAfter=No
+31	.	.	PUNCT	punct	_	4	punct	_	_
+
+# sent_id = 8
+# text = Ако човек има какво да крие, може да се „гмурне“ и да „изчезне“ сред многото неизвестни като него.
+1	Ако	ако	SCONJ	Cs	_	3	mark	_	_
+2	човек	човек	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	3	nsubj	_	_
+3	има	имам	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	8	advcl	_	_
+4	какво	какъв	DET	Pia--s-n	Gender=Neut|Number=Sing|PronType=Int	6	obj	_	_
+5	да	да	AUX	Tx	_	6	aux	_	_
+6	крие	крия-(се)	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	3	ccomp	_	SpaceAfter=No
+7	,	,	PUNCT	punct	_	3	punct	_	_
+8	може	може	VERB	Vniif-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+9	да	да	AUX	Tx	_	12	aux	_	_
+10	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	12	expl	_	_
+11	„	„	PUNCT	punct	_	12	punct	_	SpaceAfter=No
+12	гмурне“	гмурня-(се)	VERB	Vpptf-r3s	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	8	ccomp	_	_
+13	и	и	CCONJ	Cp	_	16	cc	_	_
+14	да	да	AUX	Tx	_	16	aux	_	SpacesAfter=\n
+15	„	„	PUNCT	punct	_	16	punct	_	SpaceAfter=No
+16	изчезне“	изчезна	VERB	Vppif-r3s	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	12	conj	_	_
+17	сред	сред	ADP	R	_	19	case	_	_
+18	многото	много	ADV	Md-pd	Definite=Def|Degree=Pos|Number=Plur|NumType=Card	19	advmod	_	_
+19	неизвестни	неизвестен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	16	obl	_	_
+20	като	като	ADP	R	_	21	case	_	_
+21	него	аз	PRON	Ppelas3m	Case=Acc|Gender=Masc|Number=Sing|Person=3|PronType=Prs	19	obl	_	SpaceAfter=No
+22	.	.	PUNCT	punct	_	8	punct	_	_
+
+# sent_id = 9
+# text = За обикновените хора обаче тази анонимност постепенно разкрива и лошите си страни.
+1	За	за	ADP	R	_	3	case	_	_
+2	обикновените	обикновен	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	3	amod	_	_
+3	хора	хора	NOUN	Nc-li	Definite=Ind|Number=Ptan	8	obl	_	_
+4	обаче	обаче	ADV	Dd	Degree=Pos	8	advmod	_	_
+5	тази	този	DET	Pde-os-f	Case=Nom|Gender=Fem|Number=Sing|PronType=Dem	6	det	_	_
+6	анонимност	анонимност	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	8	nsubj	_	_
+7	постепенно	постепенно	ADV	Dm	Degree=Pos	8	advmod	_	_
+8	разкрива	разкривам-(се)	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+9	и	и	CCONJ	Cp	_	12	cc	_	_
+10	лошите	лош	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	12	amod	_	_
+11	си	свой	PRON	Psxto	Case=Nom|Poss=Yes|PronType=Prs|Reflex=Yes	10	det	_	_
+12	страни	страна	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	8	obj	_	SpaceAfter=No
+13	.	.	PUNCT	punct	_	8	punct	_	_
+
+# sent_id = 10
+# text = Тя води до отчужденост и самотност.
+1	Тя	аз	PRON	Ppe-os3f	Case=Nom|Gender=Fem|Number=Sing|Person=3|PronType=Prs	2	nsubj	_	_
+2	води	водя	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+3	до	до	ADP	R	_	4	case	_	_
+4	отчужденост	отчужденост	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	2	iobj	_	_
+5	и	и	CCONJ	Cp	_	6	cc	_	_
+6	самотност	самотност	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	4	conj	_	SpaceAfter=No
+7	.	.	PUNCT	punct	_	2	punct	_	_
+
+# sent_id = 11
+# text = Ако няма семейство и приятели, човек се чувства напълно изгубен в големия град, където не само че никой не се интересува от него, но дори е срамно и невъзпитано да заговори някого в автобуса или на опашката в магазина.
+1	Ако	ако	SCONJ	Cs	_	2	mark	_	_
+2	няма	нямам	VERB	Vnitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	9	advcl	_	_
+3	семейство	семейство	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	2	obj	_	_
+4	и	и	CCONJ	Cp	_	5	cc	_	_
+5	приятели	приятел	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	3	conj	_	SpaceAfter=No
+6	,	,	PUNCT	punct	_	2	punct	_	_
+7	човек	човек	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	9	nsubj	_	_
+8	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	9	expl	_	_
+9	чувства	чувствам-(се)	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+10	напълно	напълно	ADV	Dq	Degree=Pos	11	advmod	_	_
+11	изгубен	изгубен	ADJ	Amsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	9	obj	_	_
+12	в	в	ADP	R	_	14	case	_	_
+13	големия	голям	ADJ	Amsh	Definite=Def|Degree=Pos|Gender=Masc|Number=Sing	14	amod	_	_
+14	град	град	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	11	obl	_	SpaceAfter=No
+15	,	,	PUNCT	punct	_	23	punct	_	_
+16	където	където	ADV	Prl	PronType=Rel	23	advmod	_	_
+17	не	не	PART	Tn	Polarity=Neg	18	advmod	_	_
+18	само	само	ADV	Dd	Degree=Pos	23	advmod	_	_
+19	че	че	SCONJ	Cs	_	23	mark	_	_
+20	никой	никой	PRON	Pne-os-m	Case=Nom|Gender=Masc|Number=Sing|PronType=Neg	23	nsubj	_	_
+21	не	не	PART	Tn	Polarity=Neg	23	advmod	_	_
+22	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	23	expl	_	_
+23	интересува	интересувам-(се)	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	14	acl:relcl	_	_
+24	от	от	ADP	R	_	25	case	_	_
+25	него	аз	PRON	Ppelas3m	Case=Acc|Gender=Masc|Number=Sing|Person=3|PronType=Prs	23	iobj	_	SpaceAfter=No
+26	,	,	PUNCT	punct	_	27	punct	_	_
+27	но	но	CCONJ	Cc	_	30	cc	_	_
+28	дори	дори	PART	Te	_	30	discourse	_	_
+29	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	30	cop	_	_
+30	срамно	срамен	ADJ	Ansi	Definite=Ind|Degree=Pos|Gender=Neut|Number=Sing	9	conj	_	_
+31	и	и	CCONJ	Cp	_	32	cc	_	_
+32	невъзпитано	невъзпитано	ADV	Dm	Degree=Pos	30	conj	_	_
+33	да	да	AUX	Tx	_	34	aux	_	_
+34	заговори	заговоря-(се)	VERB	Vpptf-r3s	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	30	csubj	_	_
+35	някого	някой	PRON	Pfe-as-m	Animacy=Anim|Case=Acc|Gender=Masc|Number=Sing|PronType=Ind	34	obj	_	_
+36	в	в	ADP	R	_	37	case	_	_
+37	автобуса	автобус	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	34	obl	_	_
+38	или	или	CCONJ	Cp	_	40	cc	_	_
+39	на	на	ADP	R	_	40	case	_	_
+40	опашката	опашка	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	37	conj	_	_
+41	в	в	ADP	R	_	42	case	_	_
+42	магазина	магазин	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	40	nmod	_	SpaceAfter=No
+43	.	.	PUNCT	punct	_	9	punct	_	SpaceAfter=No
+

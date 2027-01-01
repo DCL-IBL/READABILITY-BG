@@ -1,0 +1,395 @@
+# newdoc id = 12klas_d31
+# grade = 12
+# level = 10
+# type = informational
+# source_set = supplementary
+# generator = UDPipe 2, https://lindat.mff.cuni.cz/services/udpipe
+# udpipe_model = bulgarian-btb-ud-2.17-251125
+# udpipe_model_licence = CC BY-NC-SA
+# newdoc
+# newpar
+# sent_id = 1
+# text = На извънредна пресконференция българските представители на Световната здравна организация съобщиха тревожния факт, че българските малчугани все по-бързо се нареждат по затлъстяване до връстниците си от Западна Европа и от САЩ.
+1	На	на	ADP	R	_	3	case	_	_
+2	извънредна	извънреден	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	3	amod	_	_
+3	пресконференция	пресконференция	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	10	obl	_	_
+4	българските	български	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	5	amod	_	_
+5	представители	представител	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	10	nsubj	_	_
+6	на	на	ADP	R	_	9	case	_	_
+7	Световната	световен	ADJ	Afsd	Definite=Def|Degree=Pos|Gender=Fem|Number=Sing	9	amod	_	_
+8	здравна	здравен	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	9	amod	_	_
+9	организация	организация	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	5	nmod	_	_
+10	съобщиха	съобщя	VERB	Vpptf-o3p	Aspect=Perf|Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	0	root	_	_
+11	тревожния	тревожен	ADJ	Amsh	Definite=Def|Degree=Pos|Gender=Masc|Number=Sing	12	amod	_	_
+12	факт	факт	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	10	obj	_	SpaceAfter=No
+13	,	,	PUNCT	punct	_	20	punct	_	_
+14	че	че	SCONJ	Cs	_	20	mark	_	_
+15	българските	български	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	16	amod	_	_
+16	малчугани	малчуган	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	20	nsubj	_	_
+17	все	все	ADV	Dq	Degree=Pos	18	advmod	_	_
+18	по-бързо	бързо	ADV	Dm	Degree=Cmp	20	advmod	_	_
+19	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	20	expl	_	_
+20	нареждат	нареждам-(се)	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	12	acl	_	_
+21	по	по	ADP	R	_	22	case	_	_
+22	затлъстяване	затлъстяване	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	20	obl	_	_
+23	до	до	ADP	R	_	24	case	_	_
+24	връстниците	връстник	NOUN	Ncmpd	Definite=Def|Gender=Masc|Number=Plur	22	nmod	_	_
+25	си	свой	PRON	Psxto	Case=Nom|Poss=Yes|PronType=Prs|Reflex=Yes	24	det	_	_
+26	от	от	ADP	R	_	28	case	_	_
+27	Западна	западен	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	28	amod	_	_
+28	Европа	европа	PROPN	Npfsi	Definite=Ind|Gender=Fem|Number=Sing	24	nmod	_	_
+29	и	и	CCONJ	Cp	_	31	cc	_	_
+30	от	от	ADP	R	_	31	case	_	_
+31	САЩ	сащ	PROPN	Npmpi	Definite=Ind|Gender=Masc|Number=Plur	28	conj	_	SpaceAfter=No
+32	.	.	PUNCT	punct	_	10	punct	_	_
+
+# sent_id = 2
+# text = Всеки пети ученик у нас е с наднормено тегло, а България е на второ място в света след САЩ по затлъстяване в тази възрастова група.
+1	Всеки	всеки	DET	Pce-os-m	Case=Nom|Gender=Masc|Number=Sing|PronType=Tot	3	det	_	_
+2	пети	пети	ADJ	Momsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing|NumType=Ord	3	amod	_	_
+3	ученик	ученик	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	9	nsubj	_	_
+4	у	у	ADP	R	_	5	case	_	_
+5	нас	аз	PRON	Ppelap1	Case=Acc|Number=Plur|Person=1|PronType=Prs	3	nmod	_	_
+6	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	9	cop	_	_
+7	с	с	ADP	R	_	9	case	_	_
+8	наднормено	наднормен	ADJ	Ansi	Definite=Ind|Degree=Pos|Gender=Neut|Number=Sing	9	amod	_	_
+9	тегло	тегло	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	0	root	_	SpaceAfter=No
+10	,	,	PUNCT	punct	_	11	punct	_	_
+11	а	а	CCONJ	Cp	_	16	cc	_	_
+12	България	българия	PROPN	Npfsi	Definite=Ind|Gender=Fem|Number=Sing	16	nsubj	_	_
+13	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	16	cop	_	_
+14	на	на	ADP	R	_	16	case	_	_
+15	второ	втори	ADJ	Monsi	Definite=Ind|Degree=Pos|Gender=Neut|Number=Sing|NumType=Ord	16	amod	_	_
+16	място	място	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	9	conj	_	_
+17	в	в	ADP	R	_	18	case	_	_
+18	света	свят	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	16	nmod	_	_
+19	след	след	ADP	R	_	20	case	_	_
+20	САЩ	сащ	PROPN	Npmpi	Definite=Ind|Gender=Masc|Number=Plur	16	nmod	_	_
+21	по	по	ADP	R	_	22	case	_	_
+22	затлъстяване	затлъстяване	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	16	nmod	_	_
+23	в	в	ADP	R	_	26	case	_	_
+24	тази	този	DET	Pde-os-f	Case=Nom|Gender=Fem|Number=Sing|PronType=Dem	26	det	_	_
+25	възрастова	възрастов	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	26	amod	_	_
+26	група	група	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	22	nmod	_	SpaceAfter=No
+27	.	.	PUNCT	punct	_	9	punct	_	_
+
+# sent_id = 3
+# text = Все по-динамичният начин на живот на родителите, и зобилието от консерванти и нездравословни храни на пазара, пренебрегването на двигателната култура и масовото навлизане на телевизията, компютрите и електронните игри, които заместиха спорта и игрите на вън, допринасят в най-голяма степен за тази плашеща те нденция.
+1	Все	все	ADV	Dq	Degree=Pos	3	advmod	_	_
+2	по-динамичният	динамичниен	ADJ	Amsf	Definite=Def|Degree=Cmp|Gender=Masc|Number=Sing	3	amod	_	_
+3	начин	начин	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	42	nsubj	_	_
+4	на	на	ADP	R	_	5	case	_	_
+5	живот	живот	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	3	nmod	_	_
+6	на	на	ADP	R	_	7	case	_	_
+7	родителите	родител	NOUN	Ncmpd	Definite=Def|Gender=Masc|Number=Plur	5	nmod	_	SpaceAfter=No
+8	,	,	PUNCT	punct	_	9	punct	_	_
+9	и	и	CCONJ	Cp	_	10	cc	_	_
+10	зобилието	зобилие	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	3	conj	_	_
+11	от	от	ADP	R	_	12	case	_	_
+12	консерванти	консервант	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	10	nmod	_	_
+13	и	и	CCONJ	Cp	_	15	cc	_	_
+14	нездравословни	нездравословен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	15	amod	_	_
+15	храни	храна	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	12	conj	_	_
+16	на	на	ADP	R	_	17	case	_	_
+17	пазара	пазар	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	12	nmod	_	SpaceAfter=No
+18	,	,	PUNCT	punct	_	19	punct	_	_
+19	пренебрегването	пренебрегване	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	3	conj	_	_
+20	на	на	ADP	R	_	22	case	_	_
+21	двигателната	двигателен	ADJ	Afsd	Definite=Def|Degree=Pos|Gender=Fem|Number=Sing	22	amod	_	_
+22	култура	култура	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	19	nmod	_	_
+23	и	и	CCONJ	Cp	_	25	cc	_	_
+24	масовото	масов	ADJ	Ansd	Definite=Def|Degree=Pos|Gender=Neut|Number=Sing	25	amod	_	_
+25	навлизане	навлизане	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	12	conj	_	_
+26	на	на	ADP	R	_	27	case	_	_
+27	телевизията	телевизия	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	25	nmod	_	SpaceAfter=No
+28	,	,	PUNCT	punct	_	29	punct	_	_
+29	компютрите	компютър	NOUN	Ncmpd	Definite=Def|Gender=Masc|Number=Plur	27	conj	_	_
+30	и	и	CCONJ	Cp	_	32	cc	_	_
+31	електронните	електронен	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	32	amod	_	_
+32	игри	игра	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	27	conj	_	SpaceAfter=No
+33	,	,	PUNCT	punct	_	35	punct	_	_
+34	които	който	PRON	Pre-op	Case=Nom|Number=Plur|PronType=Rel	35	nsubj	_	_
+35	заместиха	заместя-(се)	VERB	Vpptf-o3p	Aspect=Perf|Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	27	acl:relcl	_	_
+36	спорта	спорт	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	35	obj	_	_
+37	и	и	CCONJ	Cp	_	38	cc	_	_
+38	игрите	игра	NOUN	Ncfpd	Definite=Def|Gender=Fem|Number=Plur	36	conj	_	_
+39	на	на	ADP	R	_	40	case	_	_
+40	вън	вън	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	36	nmod	_	SpaceAfter=No
+41	,	,	PUNCT	punct	_	35	punct	_	_
+42	допринасят	допринасям	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+43	в	в	ADP	R	_	45	case	_	_
+44	най-голяма	голям	ADJ	Afsi	Definite=Ind|Degree=Sup|Gender=Fem|Number=Sing	45	amod	_	_
+45	степен	степен	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	42	obl	_	_
+46	за	за	ADP	R	_	50	case	_	_
+47	тази	този	DET	Pde-os-f	Case=Nom|Gender=Fem|Number=Sing|PronType=Dem	50	det	_	_
+48	плашеща	плаша-(се)	ADJ	Vpiicar-sfi	Aspect=Imp|Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing|Tense=Pres|VerbForm=Part|Voice=Act	50	amod	_	_
+49	те	аз	PRON	Ppetas2	Case=Acc|Number=Sing|Person=2|PronType=Prs	50	det	_	_
+50	нденция	нденция	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	42	iobj	_	SpaceAfter=No
+51	.	.	PUNCT	punct	_	42	punct	_	SpacesAfter=\n
+
+# sent_id = 4
+# text = Освен това у нас продължава да битува схващането, че щом едно дете е пълничко и си похапва добре, то е здраво.
+1	Освен	освен	ADP	R	_	2	case	_	_
+2	това	този	PRON	Pde-os-n	Case=Nom|Gender=Neut|Number=Sing|PronType=Dem	5	obl	_	_
+3	у	у	ADP	R	_	4	case	_	_
+4	нас	аз	PRON	Ppelap1	Case=Acc|Number=Plur|Person=1|PronType=Prs	5	obl	_	_
+5	продължава	продължавам	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+6	да	да	AUX	Tx	_	7	aux	_	_
+7	битува	битувам	VERB	Vpiif-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	5	csubj	_	_
+8	схващането	схващане	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	7	nsubj	_	SpaceAfter=No
+9	,	,	PUNCT	punct	_	23	punct	_	_
+10	че	че	SCONJ	Cs	_	23	mark	_	_
+11	щом	щом	SCONJ	Cs	_	15	mark	_	_
+12	едно	един	DET	Pfe-os-ni	Case=Nom|Definite=Ind|Gender=Neut|Number=Sing|PronType=Ind	13	det	_	_
+13	дете	дете	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	15	nsubj	_	_
+14	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	15	cop	_	_
+15	пълничко	пълничък	ADJ	Ansi	Definite=Ind|Degree=Pos|Gender=Neut|Number=Sing	23	advcl	_	_
+16	и	и	CCONJ	Cp	_	18	cc	_	_
+17	си	се	PRON	Ppxtd	Case=Dat|PronType=Prs|Reflex=Yes	18	expl	_	_
+18	похапва	похапвам	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	15	conj	_	_
+19	добре	добре	ADV	Dm	Degree=Pos	18	advmod	_	SpaceAfter=No
+20	,	,	PUNCT	punct	_	15	punct	_	_
+21	то	аз	PRON	Ppe-os3n	Case=Nom|Gender=Neut|Number=Sing|Person=3|PronType=Prs	23	nsubj	_	_
+22	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	23	cop	_	_
+23	здраво	здрав	ADJ	Ansi	Definite=Ind|Degree=Pos|Gender=Neut|Number=Sing	5	conj	_	SpaceAfter=No
+24	.	.	PUNCT	punct	_	5	punct	_	_
+
+# sent_id = 5
+# text = Съвременните медицински проучвания обаче показват, че наднорменото тегло води до ранна хипертония и диабет при децата.
+1	Съвременните	съвременен	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	3	amod	_	_
+2	медицински	медицински	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	3	amod	_	_
+3	проучвания	проучване	NOUN	Ncnpi	Definite=Ind|Gender=Neut|Number=Plur	5	nsubj	_	_
+4	обаче	обаче	ADV	Dd	Degree=Pos	5	advmod	_	_
+5	показват	показвам-(се)	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	SpaceAfter=No
+6	,	,	PUNCT	punct	_	10	punct	_	_
+7	че	че	SCONJ	Cs	_	10	mark	_	_
+8	наднорменото	наднормен	ADJ	Vpptcv--snd	Aspect=Perf|Definite=Def|Degree=Pos|Gender=Neut|Number=Sing|VerbForm=Part|Voice=Pass	9	amod	_	_
+9	тегло	тегло	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	10	nsubj	_	_
+10	води	водя	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	5	ccomp	_	_
+11	до	до	ADP	R	_	13	case	_	_
+12	ранна	ранен	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	13	amod	_	_
+13	хипертония	хипертония	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	10	iobj	_	_
+14	и	и	CCONJ	Cp	_	15	cc	_	_
+15	диабет	диабет	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	13	conj	_	_
+16	при	при	ADP	R	_	17	case	_	_
+17	децата	дете	NOUN	Ncnpd	Definite=Def|Gender=Neut|Number=Plur	10	obl	_	SpaceAfter=No
+18	.	.	PUNCT	punct	_	5	punct	_	_
+
+# sent_id = 6
+# text = Във връзка с тов а лекарите препоръчват да планирате какво ще сложите на трапезата си поне няколко дена по-рано.
+1	Във	във	ADP	R	ExtPos=ADP	4	case	_	_
+2	връзка	връзка	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	1	fixed	_	_
+3	с	с	ADP	R	_	1	fixed	_	_
+4	тов	тов	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	7	obl	_	_
+5	а	а	CCONJ	Cp	_	7	cc	_	_
+6	лекарите	лекар	NOUN	Ncmpd	Definite=Def|Gender=Masc|Number=Plur	7	nsubj	_	_
+7	препоръчват	препоръчвам-(се)	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+8	да	да	AUX	Tx	_	9	aux	_	_
+9	планирате	планирам	VERB	Vpitf-r2p	Aspect=Imp|Mood=Ind|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin|Voice=Act	7	ccomp	_	_
+10	какво	какъв	DET	Pia--s-n	Gender=Neut|Number=Sing|PronType=Int	12	obj	_	_
+11	ще	ще	AUX	Tx	_	12	aux	_	_
+12	сложите	сложа-(се)	VERB	Vpptf-r2p	Aspect=Perf|Mood=Ind|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin|Voice=Act	9	ccomp	_	_
+13	на	на	ADP	R	_	14	case	_	_
+14	трапезата	трапеза	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	12	iobj	_	_
+15	си	свой	PRON	Psxto	Case=Nom|Poss=Yes|PronType=Prs|Reflex=Yes	14	det	_	_
+16	поне	поне	ADV	Dd	Degree=Pos	18	advmod	_	_
+17	няколко	няколко	NUM	Md-pi	Definite=Ind|Gender=Masc|Number=Sing|NumType=Card	18	nummod	_	_
+18	дена	ден	NOUN	Ncmt	Gender=Masc|Number=Count	12	obl	_	_
+19	по-рано	рано	ADV	Dt	Degree=Cmp	18	advmod	_	SpaceAfter=No
+20	.	.	PUNCT	punct	_	7	punct	_	_
+
+# sent_id = 7
+# text = Това дава по-добра възможност да разнообразите храненето.
+1	Това	този	PRON	Pde-os-n	Case=Nom|Gender=Neut|Number=Sing|PronType=Dem	2	nsubj	_	_
+2	дава	давам-(се)	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+3	по-добра	добър	ADJ	Afsi	Definite=Ind|Degree=Cmp|Gender=Fem|Number=Sing	4	amod	_	_
+4	възможност	възможност	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	2	obj	_	_
+5	да	да	AUX	Tx	_	6	aux	_	_
+6	разнообразите	разнообразя-(се)	VERB	Vpptf-r2p	Aspect=Perf|Mood=Ind|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin|Voice=Act	4	acl	_	_
+7	храненето	хранене	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	6	obj	_	SpaceAfter=No
+8	.	.	PUNCT	punct	_	2	punct	_	_
+
+# sent_id = 8
+# text = Седмичното меню е здравословно, когато в него са включени основните групи храни.
+1	Седмичното	седмичен	ADJ	Ansd	Definite=Def|Degree=Pos|Gender=Neut|Number=Sing	2	amod	_	_
+2	меню	меню	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	4	nsubj	_	_
+3	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	4	cop	_	_
+4	здравословно	здравословен	ADJ	Ansi	Definite=Ind|Degree=Pos|Gender=Neut|Number=Sing	0	root	_	SpaceAfter=No
+5	,	,	PUNCT	punct	_	10	punct	_	_
+6	когато	когато	ADV	Prt	PronType=Rel	10	advmod	_	_
+7	в	в	ADP	R	_	8	case	_	_
+8	него	аз	PRON	Ppelas3n	Case=Acc|Gender=Neut|Number=Sing|Person=3|PronType=Prs	10	iobj	_	_
+9	са	съм	AUX	Vxitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	10	aux:pass	_	_
+10	включени	включа-(се)	VERB	Vpptcv--p-i	Aspect=Perf|Definite=Ind|Number=Plur|VerbForm=Part|Voice=Pass	4	advcl	_	_
+11	основните	основен	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	12	amod	_	_
+12	групи	група	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	10	nsubj:pass	_	_
+13	храни	храна	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	12	nmod	_	SpaceAfter=No
+14	.	.	PUNCT	punct	_	4	punct	_	_
+
+# sent_id = 9
+# text = В основата стоят зърн ените храни, картофите, зеленчуците и плодовете.
+1	В	в	ADP	R	_	2	case	_	_
+2	основата	основа	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	3	iobj	_	_
+3	стоят	стоя	VERB	Vpiif-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+4	зърн	зърн	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	3	nsubj	_	_
+5	ените	еен	DET	Ncmpd	Definite=Def|Gender=Masc|Number=Plur	6	det	_	_
+6	храни	храна	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	3	nsubj	_	SpaceAfter=No
+7	,	,	PUNCT	punct	_	8	punct	_	_
+8	картофите	картоф	NOUN	Ncmpd	Definite=Def|Gender=Masc|Number=Plur	6	conj	_	SpaceAfter=No
+9	,	,	PUNCT	punct	_	10	punct	_	_
+10	зеленчуците	зеленчук	NOUN	Ncmpd	Definite=Def|Gender=Masc|Number=Plur	6	conj	_	_
+11	и	и	CCONJ	Cp	_	12	cc	_	_
+12	плодовете	плод	NOUN	Ncmpd	Definite=Def|Gender=Masc|Number=Plur	6	conj	_	SpaceAfter=No
+13	.	.	PUNCT	punct	_	3	punct	_	SpacesAfter=\n
+
+# sent_id = 10
+# text = На тях трябва да се набляга, защото съдържат значителни количества растителен белтък, фибри, витамини и полезни микроелементи.
+1	На	на	ADP	R	_	2	case	_	_
+2	тях	аз	PRON	Ppelap3	Case=Acc|Number=Plur|Person=3|PronType=Prs	3	iobj	_	_
+3	трябва	трябва	VERB	Vniif-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+4	да	да	AUX	Tx	_	6	aux	_	_
+5	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	6	expl	_	_
+6	набляга	наблягам	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	3	ccomp	_	SpaceAfter=No
+7	,	,	PUNCT	punct	_	9	punct	_	_
+8	защото	защото	ADV	Prc	_	9	advmod	_	_
+9	съдържат	съдържам-(се)	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	3	advcl	_	_
+10	значителни	значителен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	11	amod	_	_
+11	количества	количество	NOUN	Ncnpi	Definite=Ind|Gender=Neut|Number=Plur	9	obj	_	_
+12	растителен	растителен	ADJ	Amsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	13	amod	_	_
+13	белтък	белтък	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	11	nmod	_	SpaceAfter=No
+14	,	,	PUNCT	punct	_	15	punct	_	_
+15	фибри	фибра	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	11	conj	_	SpaceAfter=No
+16	,	,	PUNCT	punct	_	17	punct	_	_
+17	витамини	витамина	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	13	conj	_	_
+18	и	и	CCONJ	Cp	_	20	cc	_	_
+19	полезни	полезен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	20	amod	_	_
+20	микроелементи	микроелемент	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	11	conj	_	SpaceAfter=No
+21	.	.	PUNCT	punct	_	3	punct	_	_
+
+# sent_id = 11
+# text = Други много важни храни са белтъчните – месо, риба, яйца, бобови растения, ядки, мляко и млечни продукти.
+1	Други	друг	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	4	amod	_	_
+2	много	много	ADV	Md-pi	Definite=Ind|Degree=Pos|Number=Plur|NumType=Card	3	advmod	_	_
+3	важни	важен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	4	amod	_	_
+4	храни	храна	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	0	root	_	_
+5	са	съм	AUX	Vxitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	4	cop	_	_
+6	белтъчните	белтъчен	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	8	amod	_	_
+7	–	вой	PRON	Psxto	Person=3|Poss=Yes|PronType=Prs	8	det	_	_
+8	месо	месо	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	4	nsubj	_	SpaceAfter=No
+9	,	,	PUNCT	punct	_	10	punct	_	_
+10	риба	риба	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	8	conj	_	SpaceAfter=No
+11	,	,	PUNCT	punct	_	12	punct	_	_
+12	яйца	яйце	NOUN	Ncnpi	Definite=Ind|Gender=Neut|Number=Plur	8	conj	_	SpaceAfter=No
+13	,	,	PUNCT	punct	_	15	punct	_	_
+14	бобови	бобов	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	15	amod	_	_
+15	растения	растение	NOUN	Ncnpi	Definite=Ind|Gender=Neut|Number=Plur	8	conj	_	SpaceAfter=No
+16	,	,	PUNCT	punct	_	17	punct	_	_
+17	ядки	ядка	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	8	conj	_	SpaceAfter=No
+18	,	,	PUNCT	punct	_	19	punct	_	_
+19	мляко	мляко	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	8	conj	_	_
+20	и	и	CCONJ	Cp	_	22	cc	_	_
+21	млечни	млечен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	22	amod	_	_
+22	продукти	продукт	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	8	conj	_	SpaceAfter=No
+23	.	.	PUNCT	punct	_	4	punct	_	_
+
+# sent_id = 12
+# text = Чрез тях подрастващият организъм си набавя т.нар. аминокиселини, калций и витамини.
+1	Чрез	чрез	ADP	R	_	2	case	_	_
+2	тях	аз	PRON	Ppelap3	Case=Acc|Number=Plur|Person=3|PronType=Prs	6	obl	_	_
+3	подрастващият	подраствам	ADJ	Vpitcar-smf	Aspect=Imp|Definite=Def|Degree=Pos|Gender=Masc|Number=Sing|Tense=Pres|VerbForm=Part|Voice=Act	4	amod	_	_
+4	организъм	организъм	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	6	nsubj	_	_
+5	си	се	PRON	Ppxtd	Case=Dat|PronType=Prs|Reflex=Yes	6	expl	_	_
+6	набавя	набавям	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+7	т.нар.	т.нар.	ADJ	A	Degree=Pos	8	amod	_	_
+8	аминокиселини	аминокиселина	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	6	obj	_	SpaceAfter=No
+9	,	,	PUNCT	punct	_	10	punct	_	_
+10	калций	калций	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	8	conj	_	_
+11	и	и	CCONJ	Cp	_	12	cc	_	_
+12	витамини	витамина	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	8	conj	_	SpaceAfter=No
+13	.	.	PUNCT	punct	_	6	punct	_	SpacesAfter=\n
+
+# sent_id = 13
+# text = Други храни, които трябва да се приемат, но с мярка, са висококалоричните мазнини.
+1	Други	друг	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	2	amod	_	_
+2	храни	храна	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	0	root	_	SpaceAfter=No
+3	,	,	PUNCT	punct	_	5	punct	_	_
+4	които	който	PRON	Pre-op	Case=Nom|Number=Plur|PronType=Rel	8	nsubj:pass	_	_
+5	трябва	трябва	VERB	Vniif-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	2	acl:relcl	_	_
+6	да	да	AUX	Tx	_	8	aux	_	_
+7	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	8	expl	_	_
+8	приемат	приемам	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	5	ccomp	_	SpaceAfter=No
+9	,	,	PUNCT	punct	_	10	punct	_	_
+10	но	но	CCONJ	Cc	_	12	cc	_	_
+11	с	с	ADP	R	_	12	case	_	_
+12	мярка	мярка	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	8	obl	_	SpaceAfter=No
+13	,	,	PUNCT	punct	_	5	punct	_	_
+14	са	съм	AUX	Vxitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	2	cop	_	_
+15	висококалоричните	висококалоричен	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	16	amod	_	_
+16	мазнини	мазнина	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	2	nsubj	_	SpaceAfter=No
+17	.	.	PUNCT	punct	_	2	punct	_	SpacesAfter=\n
+
+# sent_id = 14
+# text = От тях за предпочитане са зехтинът и царевичното олио, което е богато на алфа-линоленова киселина.
+1	От	от	ADP	R	_	2	case	_	_
+2	тях	аз	PRON	Ppelap3	Case=Acc|Number=Plur|Person=3|PronType=Prs	4	nmod	_	_
+3	за	за	ADP	R	_	4	case	_	_
+4	предпочитане	предпочитане	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	0	root	_	_
+5	са	съм	AUX	Vxitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	4	cop	_	_
+6	зехтинът	зехтин	NOUN	Ncmsf	Definite=Def|Gender=Masc|Number=Sing	4	nsubj	_	_
+7	и	и	CCONJ	Cp	_	9	cc	_	_
+8	царевичното	царевичен	ADJ	Ansd	Definite=Def|Degree=Pos|Gender=Neut|Number=Sing	9	amod	_	_
+9	олио	олио	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	6	conj	_	SpaceAfter=No
+10	,	,	PUNCT	punct	_	13	punct	_	_
+11	което	който	PRON	Pre-os-n	Case=Nom|Gender=Neut|Number=Sing|PronType=Rel	13	nsubj	_	_
+12	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	13	cop	_	_
+13	богато	богат	ADJ	Ansi	Definite=Ind|Degree=Pos|Gender=Neut|Number=Sing	6	acl:relcl	_	_
+14	на	на	ADP	R	_	16	case	_	_
+15	алфа-линоленова	алфа-линоленов	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	16	amod	_	_
+16	киселина	киселина	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	13	obl	_	SpaceAfter=No
+17	.	.	PUNCT	punct	_	4	punct	_	_
+
+# sent_id = 15
+# text = Захарта и сладките изделия също са висококалорични, но не съдържат необходимите за организма витамини и минерали.
+1	Захарта	захарта	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	7	nsubj	_	_
+2	и	и	CCONJ	Cp	_	4	cc	_	_
+3	сладките	сладък	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	4	amod	_	_
+4	изделия	изделие	NOUN	Ncnpi	Definite=Ind|Gender=Neut|Number=Plur	1	conj	_	_
+5	също	също	ADV	Dm	Degree=Pos	7	advmod	_	_
+6	са	съм	AUX	Vxitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	7	cop	_	_
+7	висококалорични	висококалоричен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	0	root	_	SpaceAfter=No
+8	,	,	PUNCT	punct	_	9	punct	_	_
+9	но	но	CCONJ	Cc	_	11	cc	_	_
+10	не	не	PART	Tn	Polarity=Neg	11	advmod	_	_
+11	съдържат	съдържам-(се)	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	7	conj	_	_
+12	необходимите	необходим	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	15	amod	_	_
+13	за	за	ADP	R	_	14	case	_	_
+14	организма	организъм	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	12	obl	_	_
+15	витамини	витамина	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	11	obj	_	_
+16	и	и	CCONJ	Cp	_	17	cc	_	_
+17	минерали	минерал	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	15	conj	_	SpaceAfter=No
+18	.	.	PUNCT	punct	_	7	punct	_	_
+
+# sent_id = 16
+# text = Освен това често точно тези изделия се предлагат в съчетание с вредни мазнини, което създава допълнителна опасност от напълняване.
+1	Освен	освен	ADP	R	_	2	case	_	_
+2	това	този	PRON	Pde-os-n	Case=Nom|Gender=Neut|Number=Sing|PronType=Dem	8	obl	_	_
+3	често	често	ADV	Dm	Degree=Pos	8	advmod	_	_
+4	точно	точно	ADV	Dd	Degree=Pos	6	advmod	_	_
+5	тези	този	DET	Pde-op	Number=Plur|PronType=Dem	6	det	_	_
+6	изделия	изделие	NOUN	Ncnpi	Definite=Ind|Gender=Neut|Number=Plur	8	nsubj:pass	_	_
+7	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	8	expl	_	_
+8	предлагат	предлагам	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+9	в	в	ADP	R	_	10	case	_	_
+10	съчетание	съчетание	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	8	obl	_	_
+11	с	с	ADP	R	_	13	case	_	_
+12	вредни	вреден	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	13	amod	_	_
+13	мазнини	мазнина	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	10	nmod	_	SpaceAfter=No
+14	,	,	PUNCT	punct	_	16	punct	_	_
+15	което	който	PRON	Pre-os-n	Case=Nom|Gender=Neut|Number=Sing|PronType=Rel	16	nsubj	_	_
+16	създава	създавам	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	8	advcl	_	_
+17	допълнителна	допълнителен	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	18	amod	_	_
+18	опасност	опасност	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	16	obj	_	_
+19	от	от	ADP	R	_	20	case	_	_
+20	напълняване	напълняване	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	18	nmod	_	SpaceAfter=No
+21	.	.	PUNCT	punct	_	8	punct	_	SpaceAfter=No
+

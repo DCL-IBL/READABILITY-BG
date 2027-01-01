@@ -1,0 +1,426 @@
+# newdoc id = 12klas_d26
+# grade = 12
+# level = 10
+# type = informational
+# source_set = supplementary
+# generator = UDPipe 2, https://lindat.mff.cuni.cz/services/udpipe
+# udpipe_model = bulgarian-btb-ud-2.17-251125
+# udpipe_model_licence = CC BY-NC-SA
+# newdoc
+# newpar
+# sent_id = 1
+# text = – Архитект Принс, всяка една сграда или къща, създадена от вас, неминуемо се запечатва в съзнанието, провокира силно въображението на човека, който я е видял.
+1	–	–	CCONJ	I	_	17	cc	_	_
+2	Архитект	архитект	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	17	vocative	_	_
+3	Принс	принс	PROPN	Npmsi	Definite=Ind|Gender=Masc|Number=Sing	2	nmod	_	SpaceAfter=No
+4	,	,	PUNCT	punct	_	2	punct	_	_
+5	всяка	всеки	DET	Pce-os-f	Gender=Fem|Number=Sing|PronType=Tot	7	det	_	_
+6	една	един	DET	Pfe-os-fi	Definite=Ind|Gender=Fem|Number=Sing|PronType=Ind	7	det	_	_
+7	сграда	сграда	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	17	nsubj	_	_
+8	или	или	CCONJ	Cp	_	9	cc	_	_
+9	къща	къща	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	7	conj	_	SpaceAfter=No
+10	,	,	PUNCT	punct	_	11	punct	_	_
+11	създадена	създам	ADJ	Vpptcv--sfi	Aspect=Perf|Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing|VerbForm=Part|Voice=Pass	7	amod	_	_
+12	от	от	ADP	R	_	13	case	_	_
+13	вас	аз	PRON	Ppelap2	Case=Acc|Number=Plur|Person=2|PronType=Prs	11	obl	_	SpaceAfter=No
+14	,	,	PUNCT	punct	_	11	punct	_	_
+15	неминуемо	неминуемо	ADV	Dm	Degree=Pos	17	advmod	_	_
+16	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	17	expl	_	_
+17	запечатва	запечатвам-(се)	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+18	в	в	ADP	R	_	19	case	_	_
+19	съзнанието	съзнание	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	17	iobj	_	SpaceAfter=No
+20	,	,	PUNCT	punct	_	21	punct	_	_
+21	провокира	провокирам	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	17	conj	_	_
+22	силно	силно	ADV	Dm	Degree=Pos	21	advmod	_	_
+23	въображението	въображение	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	21	obj	_	_
+24	на	на	ADP	R	_	25	case	_	_
+25	човека	човек	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	23	nmod	_	SpaceAfter=No
+26	,	,	PUNCT	punct	_	30	punct	_	_
+27	който	който	PRON	Pre-os-m	Case=Nom|Gender=Masc|Number=Sing|PronType=Rel	30	nsubj	_	_
+28	я	аз	PRON	Ppetas3f	Case=Acc|Gender=Fem|Number=Sing|Person=3|PronType=Prs	30	obj	_	_
+29	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	30	aux	_	_
+30	видял	видя-(се)	VERB	Vpptcao-smi	Aspect=Perf|Definite=Ind|Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part|Voice=Act	25	acl:relcl	_	SpaceAfter=No
+31	.	.	PUNCT	punct	_	17	punct	_	_
+
+# sent_id = 2
+# text = Необичайните форми на сградите пораждат множество въпроси.
+1	Необичайните	необичаен	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	2	amod	_	_
+2	форми	форма	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	5	nsubj	_	_
+3	на	на	ADP	R	_	4	case	_	_
+4	сградите	сграда	NOUN	Ncfpd	Definite=Def|Gender=Fem|Number=Plur	2	nmod	_	_
+5	пораждат	пораждам-(се)	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+6	множество	множество	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	5	obj	_	_
+7	въпроси	въпрос	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	6	nmod	_	SpaceAfter=No
+8	.	.	PUNCT	punct	_	5	punct	_	_
+
+# sent_id = 3
+# text = Кой би живял в тези сгради?
+1	Кой	кой	PRON	Pie-os-m	Case=Nom|Gender=Masc|Number=Sing|PronType=Int	3	nsubj	_	_
+2	би	съм	AUX	Vxitu-o3s	Aspect=Imp|Mood=Cnd|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	3	aux	_	_
+3	живял	живея	VERB	Vpitcao-smi	Aspect=Imp|Definite=Ind|Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part|Voice=Act	0	root	_	_
+4	в	в	ADP	R	_	6	case	_	_
+5	тези	този	DET	Pde-op	Number=Plur|PronType=Dem	6	det	_	_
+6	сгради	сграда	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	3	iobj	_	SpaceAfter=No
+7	?	?	PUNCT	punct	_	3	punct	_	SpacesAfter=\n
+
+# sent_id = 4
+# text = Въздействието на вашите архитектурни творения е комплексно, често и самата обстановка наоколо е необикновена.
+1	Въздействието	въздействие	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	7	nsubj	_	_
+2	на	на	ADP	R	_	5	case	_	_
+3	вашите	ваш	DET	Pshl-p2-d	Definite=Def|Number=Plur|Person=2|Poss=Yes|PronType=Prs	5	det	_	_
+4	архитектурни	архитектурен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	5	amod	_	_
+5	творения	творение	NOUN	Ncnpi	Definite=Ind|Gender=Neut|Number=Plur	1	nmod	_	_
+6	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	7	cop	_	_
+7	комплексно	комплексен	ADJ	Ansi	Definite=Ind|Degree=Pos|Gender=Neut|Number=Sing	0	root	_	SpaceAfter=No
+8	,	,	PUNCT	punct	_	15	punct	_	_
+9	често	често	ADV	Dm	Degree=Pos	15	advmod	_	_
+10	и	и	CCONJ	Cp	_	12	cc	_	_
+11	самата	сам	ADJ	Afsd	Definite=Def|Degree=Pos|Gender=Fem|Number=Sing	12	amod	_	_
+12	обстановка	обстановка	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	15	nsubj	_	_
+13	наоколо	наоколо	ADV	Dl	Degree=Pos	15	advmod	_	_
+14	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	15	cop	_	_
+15	необикновена	необикновен	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	7	conj	_	SpaceAfter=No
+16	.	.	PUNCT	punct	_	7	punct	_	_
+
+# sent_id = 5
+# text = Къде се крие причината за това?
+1	Къде	къде	ADV	Pil	PronType=Int	3	obj	_	_
+2	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	3	expl	_	_
+3	крие	крия-(се)	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+4	причината	причина	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	3	nsubj:pass	_	_
+5	за	за	ADP	R	_	6	case	_	_
+6	това	този	PRON	Pde-os-n	Case=Nom|Gender=Neut|Number=Sing|PronType=Dem	4	nmod	_	SpaceAfter=No
+7	?	?	PUNCT	punct	_	3	punct	_	_
+
+# sent_id = 6
+# text = Какви са вашите първи впечатления, когато се срещате с бъдещите си клиенти?
+1	Какви	какъв	DET	Pia--p	Number=Plur|PronType=Int	0	root	_	_
+2	са	съм	AUX	Vxitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	1	cop	_	_
+3	вашите	ваш	DET	Pshl-p2-d	Definite=Def|Number=Plur|Person=2|Poss=Yes|PronType=Prs	5	det	_	_
+4	първи	пръв	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	5	amod	_	_
+5	впечатления	впечатление	NOUN	Ncnpi	Definite=Ind|Gender=Neut|Number=Plur	1	nsubj	_	SpaceAfter=No
+6	,	,	PUNCT	punct	_	9	punct	_	_
+7	когато	когато	ADV	Prt	PronType=Rel	9	advmod	_	_
+8	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	9	expl	_	_
+9	срещате	срещам-(се)	VERB	Vpitf-r2p	Aspect=Imp|Mood=Ind|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin|Voice=Act	5	acl:relcl	_	_
+10	с	с	ADP	R	_	13	case	_	_
+11	бъдещите	бъдещ	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	13	amod	_	_
+12	си	свой	PRON	Psxto	Case=Nom|Poss=Yes|PronType=Prs|Reflex=Yes	11	det	_	_
+13	клиенти	клиент	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	9	iobj	_	SpaceAfter=No
+14	?	?	PUNCT	punct	_	1	punct	_	SpacesAfter=\n
+
+# sent_id = 7
+# text = – Когато избираш мястото, където да живееш, самото то не е ни най-малко необикновено за теб.
+1	–	–	CCONJ	Cc	_	16	cc	_	_
+2	Когато	когато	ADV	Prt	PronType=Rel	3	advmod	_	_
+3	избираш	избирам	VERB	Vpitf-r2s	Aspect=Imp|Mood=Ind|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin|Voice=Act	16	advcl	_	_
+4	мястото	място	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	3	obj	_	SpaceAfter=No
+5	,	,	PUNCT	punct	_	8	punct	_	_
+6	където	където	ADV	Prl	PronType=Rel	8	advmod	_	_
+7	да	да	AUX	Tx	_	8	aux	_	_
+8	живееш	живея	VERB	Vpitf-r2s	Aspect=Imp|Mood=Ind|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin|Voice=Act	4	acl:relcl	_	SpaceAfter=No
+9	,	,	PUNCT	punct	_	3	punct	_	_
+10	самото	сам	ADJ	Ansd	Definite=Def|Degree=Pos|Gender=Neut|Number=Sing	11	amod	_	_
+11	то	аз	PRON	Ppe-os3n	Case=Nom|Gender=Neut|Number=Sing|Person=3|PronType=Prs	16	nsubj	_	_
+12	не	не	PART	Tn	Polarity=Neg	16	advmod	_	_
+13	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	16	cop	_	_
+14	ни	аз	PRON	Ppetdp1	Case=Dat|Number=Plur|Person=1|PronType=Prs	16	iobj	_	_
+15	най-малко	малко	ADV	Md-pi	Definite=Ind|Degree=Sup|Number=Plur|NumType=Card	16	advmod	_	_
+16	необикновено	необикновен	ADJ	Ansi	Definite=Ind|Degree=Pos|Gender=Neut|Number=Sing	0	root	_	_
+17	за	за	ADP	R	_	18	case	_	_
+18	теб	аз	PRON	Ppelas2	Case=Acc|Number=Sing|Person=2|PronType=Prs	16	obl	_	SpaceAfter=No
+19	.	.	PUNCT	punct	_	16	punct	_	_
+
+# sent_id = 8
+# text = Това в повечето случаи са терените, които клиентите притежават и желаят да застроят.
+1	Това	този	PRON	Pde-os-n	Case=Nom|Gender=Neut|Number=Sing|PronType=Dem	5	nsubj	_	_
+2	в	в	ADP	R	_	4	case	_	_
+3	повечето	повече	ADV	Md-pd	Definite=Def|Degree=Pos|Number=Plur|NumType=Card	4	advmod	_	_
+4	случаи	случай	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	5	obl	_	_
+5	са	съм	AUX	Vxitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+6	терените	терен	NOUN	Ncmpd	Definite=Def|Gender=Masc|Number=Plur	5	obj	_	SpaceAfter=No
+7	,	,	PUNCT	punct	_	10	punct	_	_
+8	които	който	PRON	Pre-op	Case=Nom|Number=Plur|PronType=Rel	10	obj	_	_
+9	клиентите	клиент	NOUN	Ncmpd	Definite=Def|Gender=Masc|Number=Plur	10	nsubj	_	_
+10	притежават	притежавам	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	6	acl:relcl	_	_
+11	и	и	CCONJ	Cp	_	12	cc	_	_
+12	желаят	желая	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	10	conj	_	_
+13	да	да	AUX	Tx	_	14	aux	_	_
+14	застроят	застроя	VERB	Vpptf-r3p	Aspect=Perf|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	12	ccomp	_	SpaceAfter=No
+15	.	.	PUNCT	punct	_	5	punct	_	SpacesAfter=\n
+
+# sent_id = 9
+# text = Когато клиенти се обръщат към мен, те вече са закупили мястото и ме канят да разработя конкретния дизайн.
+1	Когато	когато	ADV	Prt	PronType=Rel	4	advmod	_	_
+2	клиенти	клиент	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	4	nsubj	_	_
+3	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	4	expl	_	_
+4	обръщат	обръщам-(се)	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	11	advcl	_	_
+5	към	към	ADP	R	_	6	case	_	_
+6	мен	аз	PRON	Ppelas1	Case=Acc|Number=Sing|Person=1|PronType=Prs	4	iobj	_	SpaceAfter=No
+7	,	,	PUNCT	punct	_	4	punct	_	_
+8	те	аз	PRON	Ppe-op3	Case=Nom|Number=Plur|Person=3|PronType=Prs	11	nsubj	_	_
+9	вече	вече	ADV	Dt	Degree=Pos	11	advmod	_	_
+10	са	съм	AUX	Vxitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	11	aux	_	_
+11	закупили	закупя	VERB	Vpptcao-p-i	Aspect=Perf|Definite=Ind|Number=Plur|Tense=Past|VerbForm=Part|Voice=Act	0	root	_	_
+12	мястото	място	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	11	obj	_	_
+13	и	и	CCONJ	Cp	_	15	cc	_	_
+14	ме	аз	PRON	Ppetas1	Case=Acc|Number=Sing|Person=1|PronType=Prs	15	obj	_	_
+15	канят	каня-(се)	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	11	conj	_	_
+16	да	да	AUX	Tx	_	17	aux	_	_
+17	разработя	разработя	VERB	Vpptf-r1s	Aspect=Perf|Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin|Voice=Act	15	ccomp	_	_
+18	конкретния	конкретен	ADJ	Amsh	Definite=Def|Degree=Pos|Gender=Masc|Number=Sing	19	amod	_	_
+19	дизайн	дизайн	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	17	obj	_	SpaceAfter=No
+20	.	.	PUNCT	punct	_	11	punct	_	_
+
+# sent_id = 10
+# text = Не става въпрос за моите лични предпочитания към естествените и открити пространства.
+1	Не	не	PART	Tn	Polarity=Neg	2	advmod	_	_
+2	става	става	VERB	Vniif-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+3	въпрос	въпрос	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	2	obj	_	_
+4	за	за	ADP	R	_	7	case	_	_
+5	моите	мой	DET	Psol-p1-d	Definite=Def|Number=Plur|Person=1|Poss=Yes|PronType=Prs	7	det	_	_
+6	лични	личен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	7	amod	_	_
+7	предпочитания	предпочитание	NOUN	Ncnpi	Definite=Ind|Gender=Neut|Number=Plur	3	nmod	_	_
+8	към	към	ADP	R	_	12	case	_	_
+9	естествените	естествен	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	12	amod	_	_
+10	и	и	CCONJ	Cp	_	11	cc	_	_
+11	открити	открит	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	9	conj	_	_
+12	пространства	пространство	NOUN	Ncnpi	Definite=Ind|Gender=Neut|Number=Plur	7	nmod	_	SpaceAfter=No
+13	.	.	PUNCT	punct	_	2	punct	_	_
+
+# sent_id = 11
+# text = По-скоро клиентите ми в повечето случаи избират терен, който е доста обичаен и е често срещан по тези места.
+1	По-скоро	скоро	ADV	Dt	Degree=Cmp	7	advmod	_	_
+2	клиентите	клиент	NOUN	Ncmpd	Definite=Def|Gender=Masc|Number=Plur	7	nsubj	_	_
+3	ми	мой	PRON	Psot--1	Person=1|Poss=Yes|PronType=Prs	2	det	_	_
+4	в	в	ADP	R	_	6	case	_	_
+5	повечето	повече	ADV	Md-pd	Definite=Def|Degree=Pos|Number=Plur|NumType=Card	6	advmod	_	_
+6	случаи	случай	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	7	obl	_	_
+7	избират	избирам	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+8	терен	терен	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	7	obj	_	SpaceAfter=No
+9	,	,	PUNCT	punct	_	13	punct	_	_
+10	който	който	PRON	Pre-os-m	Case=Nom|Gender=Masc|Number=Sing|PronType=Rel	13	nsubj	_	_
+11	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	13	cop	_	_
+12	доста	доста	ADV	Dq	Degree=Pos	13	advmod	_	_
+13	обичаен	обичаен	ADJ	Amsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	8	acl:relcl	_	_
+14	и	и	CCONJ	Cp	_	17	cc	_	_
+15	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	17	aux:pass	_	_
+16	често	често	ADV	Dm	Degree=Pos	17	advmod	_	_
+17	срещан	срещам-(се)	ADJ	Vpitcv--smi	Aspect=Imp|Definite=Ind|Gender=Masc|Number=Sing|VerbForm=Part|Voice=Pass	13	conj	_	_
+18	по	по	ADP	R	_	20	case	_	_
+19	тези	този	DET	Pde-op	Number=Plur|PronType=Dem	20	det	_	_
+20	места	място	NOUN	Ncnpi	Definite=Ind|Gender=Neut|Number=Plur	17	obl	_	SpaceAfter=No
+21	.	.	PUNCT	punct	_	7	punct	_	_
+
+# sent_id = 12
+# text = Първото ми впечатление, когато се срещам с бъдещите си клиенти, е важно.
+1	Първото	пръв	ADJ	Monsd	Definite=Def|Degree=Pos|Gender=Neut|Number=Sing|NumType=Ord	3	amod	_	_
+2	ми	мой	PRON	Psot--1	Person=1|Poss=Yes|PronType=Prs	1	det	_	_
+3	впечатление	впечатление	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	14	nsubj	_	SpaceAfter=No
+4	,	,	PUNCT	punct	_	7	punct	_	_
+5	когато	когато	ADV	Prt	PronType=Rel	7	advmod	_	_
+6	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	7	expl	_	_
+7	срещам	срещам-(се)	VERB	Vpitf-r1s	Aspect=Imp|Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin|Voice=Act	3	acl:relcl	_	_
+8	с	с	ADP	R	_	11	case	_	_
+9	бъдещите	бъдещ	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	11	amod	_	_
+10	си	свой	PRON	Psxto	Case=Nom|Poss=Yes|PronType=Prs|Reflex=Yes	9	det	_	_
+11	клиенти	клиент	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	7	iobj	_	SpaceAfter=No
+12	,	,	PUNCT	punct	_	7	punct	_	_
+13	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	14	cop	_	_
+14	важно	важен	ADJ	Ansi	Definite=Ind|Degree=Pos|Gender=Neut|Number=Sing	0	root	_	SpaceAfter=No
+15	.	.	PUNCT	punct	_	14	punct	_	_
+
+# sent_id = 13
+# text = Аз се опитвам да разбера защо те са избрали точно мен за свой архитект, да науча как те искат да живеят, когато става въпрос за къща, или какви са изискванията им относно сградата, когато става въпрос за друг тип сграда.
+1	Аз	аз	PRON	Ppe-os1	Case=Nom|Number=Sing|Person=1|PronType=Prs	3	nsubj	_	_
+2	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	3	expl	_	_
+3	опитвам	опитвам-(се)	VERB	Vpitf-r1s	Aspect=Imp|Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+4	да	да	AUX	Tx	_	5	aux	_	_
+5	разбера	разбера-(се)	VERB	Vpptf-r1s	Aspect=Perf|Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin|Voice=Act	3	xcomp	_	_
+6	защо	защо	PRON	Pic	PronType=Int	9	obj	_	_
+7	те	аз	PRON	Ppe-op3	Case=Nom|Number=Plur|Person=3|PronType=Prs	9	nsubj	_	_
+8	са	съм	AUX	Vxitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	9	aux	_	_
+9	избрали	избера-(се)	VERB	Vpptcao-p-i	Aspect=Perf|Definite=Ind|Number=Plur|Tense=Past|VerbForm=Part|Voice=Act	5	ccomp	_	_
+10	точно	точно	ADV	Dd	Degree=Pos	11	advmod	_	_
+11	мен	аз	PRON	Ppelas1	Case=Acc|Number=Sing|Person=1|PronType=Prs	9	obj	_	_
+12	за	за	ADP	R	_	14	case	_	_
+13	свой	свой	DET	Psxlos-mi	Definite=Ind|Gender=Masc|Number=Sing|Poss=Yes|PronType=Prs|Reflex=Yes	14	det	_	_
+14	архитект	архитект	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	9	iobj	_	SpaceAfter=No
+15	,	,	PUNCT	punct	_	17	punct	_	_
+16	да	да	AUX	Tx	_	17	aux	_	_
+17	науча	науча-(се)	VERB	Vpptf-r1s	Aspect=Perf|Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin|Voice=Act	9	conj	_	_
+18	как	как	ADV	Pim	PronType=Int	20	advmod	_	_
+19	те	аз	PRON	Ppe-op3	Case=Nom|Number=Plur|Person=3|PronType=Prs	20	nsubj	_	_
+20	искат	искам	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	17	ccomp	_	_
+21	да	да	AUX	Tx	_	22	aux	_	_
+22	живеят	живея	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	20	ccomp	_	SpaceAfter=No
+23	,	,	PUNCT	punct	_	25	punct	_	_
+24	когато	когато	ADV	Prt	PronType=Rel	25	advmod	_	_
+25	става	става	VERB	Vniif-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	20	advcl	_	_
+26	въпрос	въпрос	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	25	obj	_	_
+27	за	за	ADP	R	_	28	case	_	_
+28	къща	къща	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	26	nmod	_	SpaceAfter=No
+29	,	,	PUNCT	punct	_	30	punct	_	_
+30	или	или	CCONJ	Cp	_	31	cc	_	_
+31	какви	какъв	DET	Pia--p	Number=Plur|PronType=Int	20	conj	_	_
+32	са	съм	AUX	Vxitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	31	cop	_	_
+33	изискванията	изискване	NOUN	Ncnpd	Definite=Def|Gender=Neut|Number=Plur	32	nsubj	_	_
+34	им	техен	PRON	Pszt--3	Person=3|Poss=Yes|PronType=Prs	33	det	_	_
+35	относно	относно	ADP	R	_	36	case	_	_
+36	сградата	сграда	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	33	nmod	_	SpaceAfter=No
+37	,	,	PUNCT	punct	_	39	punct	_	_
+38	когато	когато	ADV	Prt	PronType=Rel	39	advmod	_	_
+39	става	става	VERB	Vniif-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	32	advcl	_	_
+40	въпрос	въпрос	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	39	obj	_	_
+41	за	за	ADP	R	_	43	case	_	_
+42	друг	друг	ADJ	Amsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	43	amod	_	_
+43	тип	тип	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	40	nmod	_	_
+44	сграда	сграда	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	43	nmod	_	SpaceAfter=No
+45	.	.	PUNCT	punct	_	3	punct	_	SpacesAfter=\n
+
+# sent_id = 14
+# text = – Когато разработвате проект за къща върху терен със специфични дадености, как вграждате тези характерни особености на средата в първоначалните си идеи?
+1	–	–	CCONJ	Cc	_	14	cc	_	_
+2	Когато	когато	ADV	Prt	PronType=Rel	3	advmod	_	_
+3	разработвате	разработвам-(се)	VERB	Vpitf-r2p	Aspect=Imp|Mood=Ind|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin|Voice=Act	14	advcl	_	_
+4	проект	проект	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	3	obj	_	_
+5	за	за	ADP	R	_	6	case	_	_
+6	къща	къща	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	4	nmod	_	_
+7	върху	върху	ADP	R	_	8	case	_	_
+8	терен	терен	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	6	nmod	_	_
+9	със	със	ADP	R	_	11	case	_	_
+10	специфични	специфичен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	11	amod	_	_
+11	дадености	даденост	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	6	nmod	_	SpaceAfter=No
+12	,	,	PUNCT	punct	_	3	punct	_	_
+13	как	как	ADV	Pim	PronType=Int	14	advmod	_	_
+14	вграждате	вграждам	VERB	Vpitf-r2p	Aspect=Imp|Mood=Ind|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+15	тези	този	DET	Pde-op	Number=Plur|PronType=Dem	17	det	_	_
+16	характерни	характерен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	17	amod	_	_
+17	особености	особеност	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	14	obj	_	_
+18	на	на	ADP	R	_	19	case	_	_
+19	средата	среда	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	17	nmod	_	_
+20	в	в	ADP	R	_	23	case	_	_
+21	първоначалните	първоначален	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	23	amod	_	_
+22	си	свой	PRON	Psxto	Case=Nom|Poss=Yes|PronType=Prs|Reflex=Yes	21	det	_	_
+23	идеи	идея	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	14	obl	_	SpaceAfter=No
+24	?	?	PUNCT	punct	_	14	punct	_	_
+
+# sent_id = 15
+# text = Кое се оказва важно и съществено и как всъщност се достига до идеята за формата?
+1	Кое	кой	PRON	Pie-os-n	Case=Nom|Gender=Neut|Number=Sing|PronType=Int	3	nsubj	_	_
+2	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	3	expl	_	_
+3	оказва	оказвам-(се)	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+4	важно	важно	ADV	Dm	Degree=Pos	3	obj	_	_
+5	и	и	CCONJ	Cp	_	6	cc	_	_
+6	съществено	съществено	ADV	Dm	Degree=Pos	4	conj	_	_
+7	и	и	CCONJ	Cp	_	11	cc	_	_
+8	как	как	ADV	Pim	PronType=Int	11	advmod	_	_
+9	всъщност	всъщност	ADV	Dd	Degree=Pos	11	advmod	_	_
+10	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	11	expl	_	_
+11	достига	достигам	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	3	conj	_	_
+12	до	до	ADP	R	_	13	case	_	_
+13	идеята	идея	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	11	iobj	_	_
+14	за	за	ADP	R	_	15	case	_	_
+15	формата	форма	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	13	nmod	_	SpaceAfter=No
+16	?	?	PUNCT	punct	_	3	punct	_	SpacesAfter=\n
+
+# sent_id = 16
+# text = – Всяко място си има своя уникален характер.
+1	–	–	CCONJ	Cc	_	5	cc	_	_
+2	Всяко	всеки	DET	Pce-os-n	Case=Nom|Gender=Neut|Number=Sing|PronType=Tot	3	det	_	_
+3	място	място	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	5	nsubj	_	_
+4	си	се	PRON	Ppxtd	Case=Dat|PronType=Prs|Reflex=Yes	5	expl	_	_
+5	има	имам	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+6	своя	свой	DET	Psxlos-mh	Definite=Def|Gender=Masc|Number=Sing|Poss=Yes|PronType=Prs|Reflex=Yes	8	det	_	_
+7	уникален	уникален	ADJ	Amsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	8	amod	_	_
+8	характер	характер	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	5	obj	_	SpaceAfter=No
+9	.	.	PUNCT	punct	_	5	punct	_	_
+
+# sent_id = 17
+# text = За мен винаги е било важно да прекарам определено време в конкретната обстановка и да разкрия за себе си индивидуалния характер на мястото.
+1	За	за	ADP	R	_	2	case	_	_
+2	мен	аз	PRON	Ppelas1	Case=Acc|Number=Sing|Person=1|PronType=Prs	6	obl	_	_
+3	винаги	винаги	ADV	Dt	Degree=Pos	6	advmod	_	_
+4	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	6	aux	_	_
+5	било	съм	AUX	Vxitcat-sni	Aspect=Imp|Definite=Ind|Gender=Neut|Mood=Ind|Number=Sing|VerbForm=Part|Voice=Act	6	cop	_	_
+6	важно	важно	ADV	Dm	Degree=Pos	0	root	_	_
+7	да	да	AUX	Tx	_	8	aux	_	_
+8	прекарам	прекарам-(се)	VERB	Vpptf-r1s	Aspect=Perf|Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin|Voice=Act	6	csubj	_	_
+9	определено	определя-(се)	ADJ	Vpptcv--sni	Aspect=Perf|Definite=Ind|Gender=Neut|Number=Sing|VerbForm=Part|Voice=Pass	10	amod	_	_
+10	време	време	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	8	obj	_	_
+11	в	в	ADP	R	_	13	case	_	_
+12	конкретната	конкретен	ADJ	Afsd	Definite=Def|Degree=Pos|Gender=Fem|Number=Sing	13	amod	_	_
+13	обстановка	обстановка	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	8	iobj	_	_
+14	и	и	CCONJ	Cp	_	16	cc	_	_
+15	да	да	AUX	Tx	_	16	aux	_	_
+16	разкрия	разкрия-(се)	VERB	Vpptf-r1s	Aspect=Perf|Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin|Voice=Act	8	conj	_	_
+17	за	за	ADP	R	_	18	case	_	_
+18	себе	себе	PRON	Ppxla	Case=Acc|ExtPos=PRON|PronType=Prs|Reflex=Yes	16	obl	_	_
+19	си	си	PART	T	_	18	fixed	_	_
+20	индивидуалния	индивидуален	ADJ	Amsh	Definite=Def|Degree=Pos|Gender=Masc|Number=Sing	21	amod	_	_
+21	характер	характер	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	16	obj	_	_
+22	на	на	ADP	R	_	23	case	_	_
+23	мястото	място	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	21	nmod	_	SpaceAfter=No
+24	.	.	PUNCT	punct	_	6	punct	_	_
+
+# sent_id = 18
+# text = Водещ е стремежът ми проектът да се превърне в част от средата, да се впише и да функционира добре в нея, да бъде в съзвучие с климата, с гледките, с особеностите на терена.
+1	Водещ	водя	ADJ	Vpitcar-smi	Aspect=Imp|Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing|Tense=Pres|VerbForm=Part|Voice=Act	0	root	_	_
+2	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	1	cop	_	_
+3	стремежът	стремеж	NOUN	Ncmsf	Definite=Def|Gender=Masc|Number=Sing	1	nsubj	_	_
+4	ми	мой	PRON	Psot--1	Person=1|Poss=Yes|PronType=Prs	3	det	_	_
+5	проектът	проект	NOUN	Ncmsf	Definite=Def|Gender=Masc|Number=Sing	8	nsubj	_	_
+6	да	да	AUX	Tx	_	8	aux	_	_
+7	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	8	expl	_	_
+8	превърне	превърна-(се)	VERB	Vpptf-r3s	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	3	acl	_	_
+9	в	в	ADP	R	_	10	case	_	_
+10	част	част	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	8	iobj	_	_
+11	от	от	ADP	R	_	12	case	_	_
+12	средата	среда	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	10	nmod	_	SpaceAfter=No
+13	,	,	PUNCT	punct	_	16	punct	_	_
+14	да	да	AUX	Tx	_	16	aux	_	_
+15	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	16	expl	_	_
+16	впише	впиша-(се)	VERB	Vpptf-r3s	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	8	conj	_	_
+17	и	и	CCONJ	Cp	_	19	cc	_	_
+18	да	да	AUX	Tx	_	19	aux	_	_
+19	функционира	функционирам	VERB	Vpiif-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	16	conj	_	_
+20	добре	добре	ADV	Dm	Degree=Pos	19	advmod	_	_
+21	в	в	ADP	R	_	22	case	_	_
+22	нея	аз	PRON	Ppelas3f	Case=Acc|Gender=Fem|Number=Sing|Person=3|PronType=Prs	19	iobj	_	SpaceAfter=No
+23	,	,	PUNCT	punct	_	27	punct	_	_
+24	да	да	AUX	Tx	_	27	aux	_	_
+25	бъде	бъда	AUX	Vyptf-r3s	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	27	cop	_	_
+26	в	в	ADP	R	_	27	case	_	_
+27	съзвучие	съзвучие	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	8	conj	_	_
+28	с	с	ADP	R	_	29	case	_	_
+29	климата	климат	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	27	nmod	_	SpaceAfter=No
+30	,	,	PUNCT	punct	_	32	punct	_	_
+31	с	с	ADP	R	_	32	case	_	_
+32	гледките	гледка	NOUN	Ncfpd	Definite=Def|Gender=Fem|Number=Plur	29	conj	_	SpaceAfter=No
+33	,	,	PUNCT	punct	_	35	punct	_	_
+34	с	с	ADP	R	_	35	case	_	_
+35	особеностите	особеност	NOUN	Ncfpd	Definite=Def|Gender=Fem|Number=Plur	29	conj	_	_
+36	на	на	ADP	R	_	37	case	_	_
+37	терена	терен	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	35	nmod	_	SpaceAfter=No
+38	.	.	PUNCT	punct	_	1	punct	_	_
+
+# sent_id = 19
+# text = Формите на проектите, които създавам, се превръщат в необикновени въз основа на функцията им.
+1	Формите	форма	NOUN	Ncfpd	Definite=Def|Gender=Fem|Number=Plur	9	nsubj	_	_
+2	на	на	ADP	R	_	3	case	_	_
+3	проектите	проект	NOUN	Ncmpd	Definite=Def|Gender=Masc|Number=Plur	1	nmod	_	SpaceAfter=No
+4	,	,	PUNCT	punct	_	6	punct	_	_
+5	които	който	PRON	Pre-op	Case=Nom|Number=Plur|PronType=Rel	6	obj	_	_
+6	създавам	създавам	VERB	Vpitf-r1s	Aspect=Imp|Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin|Voice=Act	3	acl:relcl	_	SpaceAfter=No
+7	,	,	PUNCT	punct	_	6	punct	_	_
+8	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	9	expl	_	_
+9	превръщат	превръщам-(се)	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+10	в	в	ADP	R	_	11	case	_	_
+11	необикновени	необикновен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	9	iobj	_	_
+12	въз	въз	ADP	R	ExtPos=ADP	15	case	_	_
+13	основа	основа	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	12	fixed	_	_
+14	на	на	ADP	R	_	12	fixed	_	_
+15	функцията	функция	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	9	obl	_	_
+16	им	техен	PRON	Pszt--3	Person=3|Poss=Yes|PronType=Prs	15	det	_	SpaceAfter=No
+17	.	.	PUNCT	punct	_	9	punct	_	SpaceAfter=No
+
