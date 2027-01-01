@@ -1,0 +1,216 @@
+# newdoc id = 7klas_001
+# grade = 7
+# level = 7
+# type = informational
+# source_set = exam
+# generator = UDPipe 2, https://lindat.mff.cuni.cz/services/udpipe
+# udpipe_model = bulgarian-btb-ud-2.17-251125
+# udpipe_model_licence = CC BY-NC-SA
+# newdoc
+# newpar
+# sent_id = 1
+# text = Според Световната здравна организация здравето е състояние на пълно физическо, психическо и социално благополучие, а не само отсъствие на болест.
+1	Според	според	ADP	R	_	4	case	_	_
+2	Световната	световен	ADJ	Afsd	Definite=Def|Degree=Pos|Gender=Fem|Number=Sing	4	amod	_	_
+3	здравна	здравен	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	4	amod	_	_
+4	организация	организация	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	7	nmod	_	_
+5	здравето	здраве	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	7	nsubj	_	_
+6	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	7	cop	_	_
+7	състояние	състояние	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	0	root	_	_
+8	на	на	ADP	R	_	15	case	_	_
+9	пълно	пълен	ADJ	Ansi	Definite=Ind|Degree=Pos|Gender=Neut|Number=Sing	15	amod	_	_
+10	физическо	физически	ADJ	Ansi	Definite=Ind|Degree=Pos|Gender=Neut|Number=Sing	15	amod	_	SpaceAfter=No
+11	,	,	PUNCT	punct	_	12	punct	_	_
+12	психическо	психически	ADJ	Ansi	Definite=Ind|Degree=Pos|Gender=Neut|Number=Sing	10	conj	_	_
+13	и	и	CCONJ	Cp	_	14	cc	_	_
+14	социално	социален	ADJ	Ansi	Definite=Ind|Degree=Pos|Gender=Neut|Number=Sing	10	conj	_	_
+15	благополучие	благополучие	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	7	nmod	_	SpaceAfter=No
+16	,	,	PUNCT	punct	_	17	punct	_	_
+17	а	а	CCONJ	Cp	_	20	cc	_	_
+18	не	не	PART	Tn	Polarity=Neg	20	advmod	_	_
+19	само	само	ADV	Dd	Degree=Pos	20	advmod	_	_
+20	отсъствие	отсъствие	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	7	conj	_	_
+21	на	на	ADP	R	_	22	case	_	_
+22	болест	болест	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	20	nmod	_	SpaceAfter=No
+23	.	.	PUNCT	punct	_	7	punct	_	SpacesAfter=\n
+
+# sent_id = 2
+# text = То е резултат от взаимодействието на редица фактори, които са свързани в система и действат на различни нива.
+1	То	аз	PRON	Ppe-os3n	Case=Nom|Gender=Neut|Number=Sing|Person=3|PronType=Prs	3	nsubj	_	_
+2	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	3	cop	_	_
+3	резултат	резултат	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	0	root	_	_
+4	от	от	ADP	R	_	5	case	_	_
+5	взаимодействието	взаимодействие	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	3	nmod	_	_
+6	на	на	ADP	R	_	7	case	_	_
+7	редица	редица	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	5	nmod	_	_
+8	фактори	фактор	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	7	nmod	_	SpaceAfter=No
+9	,	,	PUNCT	punct	_	12	punct	_	_
+10	които	който	PRON	Pre-op	Case=Nom|Number=Plur|PronType=Rel	12	nsubj:pass	_	_
+11	са	съм	AUX	Vxitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	12	aux:pass	_	_
+12	свързани	свържа	VERB	Vpptcv--p-i	Aspect=Perf|Definite=Ind|Number=Plur|VerbForm=Part|Voice=Pass	7	acl:relcl	_	_
+13	в	в	ADP	R	_	14	case	_	_
+14	система	система	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	12	obl	_	_
+15	и	и	CCONJ	Cp	_	16	cc	_	_
+16	действат	действам	VERB	Vpiif-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	12	conj	_	_
+17	на	на	ADP	R	_	19	case	_	_
+18	различни	различен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	19	amod	_	_
+19	нива	ниво	NOUN	Ncnpi	Definite=Ind|Gender=Neut|Number=Plur	16	iobj	_	SpaceAfter=No
+20	.	.	PUNCT	punct	_	3	punct	_	SpacesAfter=\n
+
+# sent_id = 3
+# text = В тази система на първо ниво е човекът със своите индивидуални физически особености, които обуславят здравословното му състояние.
+1	В	в	ADP	R	_	3	case	_	_
+2	тази	този	DET	Pde-os-f	Case=Nom|Gender=Fem|Number=Sing|PronType=Dem	3	det	_	_
+3	система	система	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	6	nmod	_	_
+4	на	на	ADP	R	_	6	case	_	_
+5	първо	пръв	ADJ	Monsi	Definite=Ind|Degree=Pos|Gender=Neut|Number=Sing|NumType=Ord	6	amod	_	_
+6	ниво	ниво	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	0	root	_	_
+7	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	6	cop	_	_
+8	човекът	човек	NOUN	Ncmsf	Definite=Def|Gender=Masc|Number=Sing	6	nsubj	_	_
+9	със	със	ADP	R	_	13	case	_	_
+10	своите	свой	DET	Psxlop--d	Definite=Def|Number=Plur|Poss=Yes|PronType=Prs|Reflex=Yes	13	det	_	_
+11	индивидуални	индивидуален	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	13	amod	_	_
+12	физически	физически	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	13	amod	_	_
+13	особености	особеност	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	8	nmod	_	SpaceAfter=No
+14	,	,	PUNCT	punct	_	16	punct	_	_
+15	които	който	PRON	Pre-op	Case=Nom|Number=Plur|PronType=Rel	16	nsubj	_	_
+16	обуславят	обуславям	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	13	acl:relcl	_	_
+17	здравословното	здравословен	ADJ	Ansd	Definite=Def|Degree=Pos|Gender=Neut|Number=Sing	19	amod	_	_
+18	му	мой	PRON	Psot--3--m	Person=3|Poss=Yes|PronType=Prs	17	det	_	_
+19	състояние	състояние	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	16	obj	_	SpaceAfter=No
+20	.	.	PUNCT	punct	_	6	punct	_	SpacesAfter=\n
+
+# sent_id = 4
+# text = Следващото ниво е начинът на живот.
+1	Следващото	следвам	ADJ	Vpitcar-snd	Aspect=Imp|Definite=Def|Degree=Pos|Gender=Neut|Number=Sing|Tense=Pres|VerbForm=Part|Voice=Act	2	amod	_	_
+2	ниво	ниво	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	0	root	_	_
+3	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	2	cop	_	_
+4	начинът	начин	NOUN	Ncmsf	Definite=Def|Gender=Masc|Number=Sing	2	nsubj	_	_
+5	на	на	ADP	R	_	6	case	_	_
+6	живот	живот	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	4	nmod	_	SpaceAfter=No
+7	.	.	PUNCT	punct	_	2	punct	_	SpacesAfter=\n
+
+# sent_id = 5
+# text = Влошени здравословни показатели се наблюдават при лицата с ясно изразени рискови фактори например недояждане, затлъстяване, тютюнопушене, недоспиване, употреба на алкохол и на наркотици.
+1	Влошени	влоша-(се)	ADJ	Vpptcv--p-i	Aspect=Perf|Definite=Ind|Degree=Pos|Number=Plur|VerbForm=Part|Voice=Pass	3	amod	_	_
+2	здравословни	здравословен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	3	amod	_	_
+3	показатели	показател	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	5	nsubj:pass	_	_
+4	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	5	expl	_	_
+5	наблюдават	наблюдавам	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+6	при	при	ADP	R	_	7	case	_	_
+7	лицата	лице	NOUN	Ncnpd	Definite=Def|Gender=Neut|Number=Plur	5	obl	_	_
+8	с	с	ADP	R	_	12	case	_	_
+9	ясно	ясно	ADV	Dm	Degree=Pos	10	advmod	_	_
+10	изразени	изразя-(се)	ADJ	Vpptcv--p-i	Aspect=Perf|Definite=Ind|Degree=Pos|Number=Plur|VerbForm=Part|Voice=Pass	12	amod	_	_
+11	рискови	рисков	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	12	amod	_	_
+12	фактори	фактор	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	7	nmod	_	_
+13	например	например	ADV	Dd	Degree=Pos	14	advmod	_	_
+14	недояждане	недояждане	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	12	nmod	_	SpaceAfter=No
+15	,	,	PUNCT	punct	_	16	punct	_	_
+16	затлъстяване	затлъстяване	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	14	conj	_	SpaceAfter=No
+17	,	,	PUNCT	punct	_	18	punct	_	_
+18	тютюнопушене	тютюнопушене	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	14	conj	_	SpaceAfter=No
+19	,	,	PUNCT	punct	_	20	punct	_	_
+20	недоспиване	недоспиване	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	14	conj	_	SpaceAfter=No
+21	,	,	PUNCT	punct	_	22	punct	_	_
+22	употреба	употреба	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	14	conj	_	_
+23	на	на	ADP	R	_	24	case	_	_
+24	алкохол	алкохол	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	22	nmod	_	_
+25	и	и	CCONJ	Cp	_	27	cc	_	_
+26	на	на	ADP	R	_	27	case	_	_
+27	наркотици	наркотик	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	14	conj	_	SpaceAfter=No
+28	.	.	PUNCT	punct	_	5	punct	_	SpacesAfter=\n
+
+# sent_id = 6
+# text = Индивидуалното поведение до голяма степен се определя от средата, в която човек расте и се развива, т.е. на трето ниво в системата се нарежда влиянието на семейната среда.
+1	Индивидуалното	индивидуален	ADJ	Ansd	Definite=Def|Degree=Pos|Gender=Neut|Number=Sing	2	amod	_	_
+2	поведение	поведение	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	7	nsubj:pass	_	_
+3	до	до	ADP	R	_	5	case	_	_
+4	голяма	голям	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	5	amod	_	_
+5	степен	степен	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	7	obl	_	_
+6	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	7	expl	_	_
+7	определя	определям-(се)	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+8	от	от	ADP	R	_	9	case	_	_
+9	средата	среда	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	7	iobj	_	SpaceAfter=No
+10	,	,	PUNCT	punct	_	14	punct	_	_
+11	в	в	ADP	R	_	12	case	_	_
+12	която	който	PRON	Pre-os-f	Case=Nom|Gender=Fem|Number=Sing|PronType=Rel	14	obl	_	_
+13	човек	човек	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	14	nsubj	_	_
+14	расте	раста	VERB	Vpiif-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	9	acl:relcl	_	_
+15	и	и	CCONJ	Cp	_	17	cc	_	_
+16	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	17	expl	_	_
+17	развива	развивам-(се)	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	14	conj	_	SpaceAfter=No
+18	,	,	PUNCT	punct	_	19	punct	_	_
+19	т.е.	т.е.	CCONJ	Cc	_	26	cc	_	_
+20	на	на	ADP	R	_	22	case	_	_
+21	трето	трети	ADJ	Monsi	Definite=Ind|Degree=Pos|Gender=Neut|Number=Sing|NumType=Ord	22	amod	_	_
+22	ниво	ниво	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	26	obl	_	_
+23	в	в	ADP	R	_	24	case	_	_
+24	системата	система	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	22	nmod	_	_
+25	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	26	expl	_	_
+26	нарежда	нареждам-(се)	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	7	conj	_	_
+27	влиянието	влияние	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	26	nsubj	_	_
+28	на	на	ADP	R	_	30	case	_	_
+29	семейната	семеен	ADJ	Afsd	Definite=Def|Degree=Pos|Gender=Fem|Number=Sing	30	amod	_	_
+30	среда	среда	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	27	nmod	_	SpaceAfter=No
+31	.	.	PUNCT	punct	_	7	punct	_	SpacesAfter=\n
+
+# sent_id = 7
+# text = Следват факторите, които произтичат от условията на живот и на работа – местоживеене, степен на образование, работно място, доходи.
+1	Следват	следвам	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+2	факторите	фактор	NOUN	Ncmpd	Definite=Def|Gender=Masc|Number=Plur	1	nsubj	_	SpaceAfter=No
+3	,	,	PUNCT	punct	_	5	punct	_	_
+4	които	който	PRON	Pre-op	Case=Nom|Number=Plur|PronType=Rel	5	nsubj	_	_
+5	произтичат	произтичам	VERB	Vpiif-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	2	acl:relcl	_	_
+6	от	от	ADP	R	_	7	case	_	_
+7	условията	условие	NOUN	Ncnpd	Definite=Def|Gender=Neut|Number=Plur	5	iobj	_	_
+8	на	на	ADP	R	_	9	case	_	_
+9	живот	живот	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	7	nmod	_	_
+10	и	и	CCONJ	Cp	_	12	cc	_	_
+11	на	на	ADP	R	_	12	case	_	_
+12	работа	работа	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	9	conj	_	_
+13	–	–	PUNCT	punct	_	14	case	_	_
+14	местоживеене	местоживеене	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	7	nmod	_	SpaceAfter=No
+15	,	,	PUNCT	punct	_	16	punct	_	_
+16	степен	степен	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	14	conj	_	_
+17	на	на	ADP	R	_	18	case	_	_
+18	образование	образование	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	16	nmod	_	SpaceAfter=No
+19	,	,	PUNCT	punct	_	21	punct	_	_
+20	работно	работен	ADJ	Ansi	Definite=Ind|Degree=Pos|Gender=Neut|Number=Sing	21	amod	_	_
+21	място	място	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	14	conj	_	SpaceAfter=No
+22	,	,	PUNCT	punct	_	23	punct	_	_
+23	доходи	доход	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	14	conj	_	SpaceAfter=No
+24	.	.	PUNCT	punct	_	1	punct	_	SpacesAfter=\n
+
+# sent_id = 8
+# text = Като определящи се извеждат и факторите, свързани с околната среда.
+1	Като	като	ADP	R	_	2	case	_	_
+2	определящи	определям	ADJ	Vpitcar-p-i	Aspect=Imp|Definite=Ind|Degree=Pos|Number=Plur|Tense=Pres|VerbForm=Part|Voice=Act	4	obl	_	_
+3	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	4	expl	_	_
+4	извеждат	извеждам	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+5	и	и	CCONJ	Cp	_	6	cc	_	_
+6	факторите	фактор	NOUN	Ncmpd	Definite=Def|Gender=Masc|Number=Plur	4	nsubj:pass	_	SpaceAfter=No
+7	,	,	PUNCT	punct	_	8	punct	_	_
+8	свързани	свържа	ADJ	Vpptcv--p-i	Aspect=Perf|Definite=Ind|Degree=Pos|Number=Plur|VerbForm=Part|Voice=Pass	6	amod	_	_
+9	с	с	ADP	R	_	11	case	_	_
+10	околната	околен	ADJ	Afsd	Definite=Def|Degree=Pos|Gender=Fem|Number=Sing	11	amod	_	_
+11	среда	среда	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	8	obl	_	SpaceAfter=No
+12	.	.	PUNCT	punct	_	4	punct	_	SpacesAfter=\n
+
+# sent_id = 9
+# text = Найголямо влияние върху здравето оказват вредните газове, отпадъците, пожарите, сушата.
+1	Найголямо	найголям	ADJ	Ansi	Definite=Ind|Degree=Pos|Gender=Neut|Number=Sing	2	amod	_	_
+2	влияние	влияние	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	5	obj	_	_
+3	върху	върху	ADP	R	_	4	case	_	_
+4	здравето	здраве	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	2	nmod	_	_
+5	оказват	оказвам-(се)	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+6	вредните	вреден	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	7	amod	_	_
+7	газове	газ	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	5	nsubj	_	SpaceAfter=No
+8	,	,	PUNCT	punct	_	9	punct	_	_
+9	отпадъците	отпадък	NOUN	Ncmpd	Definite=Def|Gender=Masc|Number=Plur	7	conj	_	SpaceAfter=No
+10	,	,	PUNCT	punct	_	11	punct	_	_
+11	пожарите	пожар	NOUN	Ncmpd	Definite=Def|Gender=Masc|Number=Plur	7	conj	_	SpaceAfter=No
+12	,	,	PUNCT	punct	_	13	punct	_	_
+13	сушата	суша	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	7	conj	_	SpaceAfter=No
+14	.	.	PUNCT	punct	_	5	punct	_	SpaceAfter=No
+

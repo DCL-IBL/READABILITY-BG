@@ -1,0 +1,483 @@
+# newdoc id = 4klas_011
+# grade = 4
+# level = 4
+# type = literary
+# source_set = exam
+# generator = UDPipe 2, https://lindat.mff.cuni.cz/services/udpipe
+# udpipe_model = bulgarian-btb-ud-2.17-251125
+# udpipe_model_licence = CC BY-NC-SA
+# newdoc
+# newpar
+# sent_id = 1
+# text = Някога врабчето и лисицата били големи приятели.
+1	Някога	някога	ADV	Pft	PronType=Ind	7	advmod	_	_
+2	врабчето	врабче	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	7	nsubj	_	_
+3	и	и	CCONJ	Cp	_	4	cc	_	_
+4	лисицата	лисица	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	2	conj	_	_
+5	били	съм	AUX	Vxitcat-p-i	Aspect=Imp|Definite=Ind|Mood=Ind|Number=Plur|VerbForm=Part|Voice=Act	7	cop	_	_
+6	големи	голям	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	7	amod	_	_
+7	приятели	приятел	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	0	root	_	SpaceAfter=No
+8	.	.	PUNCT	punct	_	7	punct	_	SpacesAfter=\n
+
+# sent_id = 2
+# text = Където тръгнела лисицата, врабчето подире ѝ.
+1	Където	където	ADV	Prl	PronType=Rel	2	advmod	_	_
+2	тръгнела	тръгна	VERB	Vppicao-sfi	Aspect=Perf|Definite=Ind|Gender=Fem|Number=Sing|Tense=Past|VerbForm=Part|Voice=Act	6	advcl	_	_
+3	лисицата	лисица	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	2	nsubj	_	SpaceAfter=No
+4	,	,	PUNCT	punct	_	2	punct	_	_
+5	врабчето	врабче	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	6	nsubj	_	_
+6	подире	подира-(се)	VERB	Vpptf-o3s	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	0	root	_	_
+7	ѝ	аз	PRON	Ppetds3f	Case=Dat|Gender=Fem|Number=Sing|Person=3|PronType=Prs	6	obj	_	SpaceAfter=No
+8	.	.	PUNCT	punct	_	6	punct	_	SpacesAfter=\n
+
+# sent_id = 3
+# text = – Врабченце, братче – рекла веднъж лисицата, – хайде да работим заедно.
+1	–	–	INTJ	I	_	6	discourse	_	_
+2	Врабченце	врабченце	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	6	nsubj	_	SpaceAfter=No
+3	,	,	PUNCT	punct	_	4	punct	_	_
+4	братче	братко	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	2	conj	_	_
+5	–	–	CCONJ	Tm	_	2	nmod	_	_
+6	рекла	река	VERB	Vpptcao-sfi	Aspect=Perf|Definite=Ind|Gender=Fem|Number=Sing|Tense=Past|VerbForm=Part|Voice=Act	0	root	_	_
+7	веднъж	веднъж	ADV	Dq	Degree=Pos	6	advmod	_	_
+8	лисицата	лисица	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	6	obj	_	SpaceAfter=No
+9	,	,	PUNCT	punct	_	10	punct	_	_
+10	–	–	CCONJ	Cc	_	11	cc	_	_
+11	хайде	хайде	PART	Tm	_	6	conj	_	_
+12	да	да	AUX	Tx	_	13	aux	_	_
+13	работим	работя	VERB	Vpitf-r1p	Aspect=Imp|Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin|Voice=Act	11	ccomp	_	_
+14	заедно	заедно	ADV	Dm	Degree=Pos	13	advmod	_	SpaceAfter=No
+15	.	.	PUNCT	punct	_	6	punct	_	SpacesAfter=\n
+
+# sent_id = 4
+# text = Ще посеем жито.
+1	Ще	ще	AUX	Tx	_	2	aux	_	_
+2	посеем	посеем	VERB	Vpptf-r1p	Aspect=Perf|Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+3	жито	жито	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	2	obj	_	SpaceAfter=No
+4	.	.	PUNCT	punct	_	2	punct	_	SpacesAfter=\n
+
+# sent_id = 5
+# text = Задружно ще го пожънем и ще си го разделим по братски.
+1	Задружно	задружно	ADV	Dm	Degree=Pos	4	advmod	_	_
+2	ще	ще	AUX	Tx	_	4	aux	_	_
+3	го	аз	PRON	Ppetas3m	Case=Acc|Gender=Masc|Number=Sing|Person=3|PronType=Prs	4	obj	_	_
+4	пожънем	пожъна	VERB	Vpptf-r1p	Aspect=Perf|Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+5	и	и	CCONJ	Cp	_	9	cc	_	_
+6	ще	ще	AUX	Tx	_	9	aux	_	_
+7	си	се	PRON	Ppxtd	Case=Dat|PronType=Prs|Reflex=Yes	9	expl	_	_
+8	го	аз	PRON	Ppetas3m	Case=Acc|Gender=Masc|Number=Sing|Person=3|PronType=Prs	9	obj	_	_
+9	разделим	разделя-(се)	VERB	Vpptf-r1p	Aspect=Perf|Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin|Voice=Act	4	conj	_	_
+10	по	по	ADP	R	_	11	case	_	_
+11	братски	братски	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	9	obl	_	SpaceAfter=No
+12	.	.	PUNCT	punct	_	4	punct	_	SpacesAfter=\n
+
+# sent_id = 6
+# text = Посeли жито.
+1	Посeли	посeля-(се)	VERB	Vpptf-o3s	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	0	root	_	_
+2	жито	жито	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	1	obj	_	SpaceAfter=No
+3	.	.	PUNCT	punct	_	1	punct	_	SpacesAfter=\n
+
+# sent_id = 7
+# text = То пораснало, вързало клас, узряло.
+1	То	аз	PRON	Ppe-os3n	Case=Nom|Gender=Neut|Number=Sing|Person=3|PronType=Prs	2	nsubj	_	_
+2	пораснало	порасна	VERB	Vppicao-sni	Aspect=Perf|Definite=Ind|Gender=Neut|Number=Sing|Tense=Past|VerbForm=Part|Voice=Act	0	root	_	SpaceAfter=No
+3	,	,	PUNCT	punct	_	4	punct	_	_
+4	вързало	вържа	VERB	Vppicao-sni	Aspect=Perf|Definite=Ind|Gender=Neut|Number=Sing|Tense=Past|VerbForm=Part|Voice=Act	2	conj	_	_
+5	клас	клас	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	4	obj	_	SpaceAfter=No
+6	,	,	PUNCT	punct	_	7	punct	_	_
+7	узряло	узрея	VERB	Vppicao-sni	Aspect=Perf|Definite=Ind|Gender=Neut|Number=Sing|Tense=Past|VerbForm=Part|Voice=Act	2	conj	_	SpaceAfter=No
+8	.	.	PUNCT	punct	_	2	punct	_	SpacesAfter=\n
+
+# sent_id = 8
+# text = Дошло време за жътва.
+1	Дошло	дойда	VERB	Vppicao-sni	Aspect=Perf|Definite=Ind|Gender=Neut|Number=Sing|Tense=Past|VerbForm=Part|Voice=Act	0	root	_	_
+2	време	време	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	1	nsubj	_	_
+3	за	за	ADP	R	_	4	case	_	_
+4	жътва	жътва	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	2	nmod	_	SpaceAfter=No
+5	.	.	PUNCT	punct	_	1	punct	_	SpacesAfter=\n
+
+# sent_id = 9
+# text = Една сутрин врабчето и лисицата отишли да жънат.
+1	Една	един	DET	Mcfsi	Definite=Ind|Gender=Fem|Number=Sing|PronType=Ind	2	det	_	_
+2	сутрин	сутрин	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	6	obl	_	_
+3	врабчето	врабче	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	6	nsubj	_	_
+4	и	и	CCONJ	Cp	_	5	cc	_	_
+5	лисицата	лисица	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	3	conj	_	_
+6	отишли	отида-(си)	VERB	Vppicao-p-i	Aspect=Perf|Definite=Ind|Number=Plur|Tense=Past|VerbForm=Part|Voice=Act	0	root	_	_
+7	да	да	AUX	Tx	_	8	aux	_	_
+8	жънат	жъна	VERB	Vpiif-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	6	xcomp	_	SpaceAfter=No
+9	.	.	PUNCT	punct	_	6	punct	_	SpacesAfter=\n
+
+# sent_id = 10
+# text = Но щом напекло слънцето, лисицата, която била много мързелива, почнала да хитрува:
+1	Но	но	CCONJ	Cc	_	13	cc	_	_
+2	щом	щом	SCONJ	Cs	_	3	mark	_	_
+3	напекло	напека	VERB	Vpptcao-smi	Aspect=Perf|Definite=Ind|Gender=Neut|Number=Sing|Tense=Past|VerbForm=Part|Voice=Act	13	advcl	_	_
+4	слънцето	слънце	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	3	obj	_	SpaceAfter=No
+5	,	,	PUNCT	punct	_	3	punct	_	_
+6	лисицата	лисица	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	13	nsubj	_	SpaceAfter=No
+7	,	,	PUNCT	punct	_	11	punct	_	_
+8	която	който	PRON	Pre-os-f	Case=Nom|Gender=Fem|Number=Sing|PronType=Rel	11	nsubj	_	_
+9	била	съм	AUX	Vxitcat-sfi	Aspect=Imp|Definite=Ind|Gender=Fem|Mood=Ind|Number=Sing|VerbForm=Part|Voice=Act	11	cop	_	_
+10	много	много	ADV	Md-pi	Definite=Ind|Degree=Pos|Number=Plur|NumType=Card	11	advmod	_	_
+11	мързелива	мързелив	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	6	acl:relcl	_	SpaceAfter=No
+12	,	,	PUNCT	punct	_	11	punct	_	_
+13	почнала	почна-(се)	VERB	Vpptcao-sfi	Aspect=Perf|Definite=Ind|Gender=Fem|Number=Sing|Tense=Past|VerbForm=Part|Voice=Act	0	root	_	_
+14	да	да	AUX	Tx	_	15	aux	_	_
+15	хитрува	хитрувам	VERB	Vpiif-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	13	xcomp	_	SpaceAfter=No
+16	:	:	PUNCT	punct	_	13	punct	_	SpacesAfter=\n
+
+# sent_id = 11
+# text = – Врабченце, братче, ти жъни, пък аз ще ида на оня хълм да подпирам облака да не падне, защото падне ли – отиде ни хубавото житце!
+1	–	–	INTJ	I	_	12	discourse	_	_
+2	Врабченце	врабченце	NOUN	Ncms-v	Gender=Masc|Number=Sing	12	vocative	_	SpaceAfter=No
+3	,	,	PUNCT	punct	_	4	punct	_	_
+4	братче	братко	NOUN	Ncms-v	Gender=Masc|Number=Sing	12	vocative	_	SpaceAfter=No
+5	,	,	PUNCT	punct	_	4	punct	_	_
+6	ти	ти	PRON	Ppe-os2	_	7	det	_	_
+7	жъни	жъна	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	12	vocative	_	SpaceAfter=No
+8	,	,	PUNCT	punct	_	4	punct	_	_
+9	пък	пък	PART	Te	_	12	discourse	_	_
+10	аз	аз	PRON	Ppe-os1	Case=Nom|Number=Sing|Person=1|PronType=Prs	12	nsubj	_	_
+11	ще	ще	AUX	Tx	_	12	aux	_	_
+12	ида	ида	VERB	Vppif-r1s	Aspect=Perf|Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+13	на	на	ADP	R	_	15	case	_	_
+14	оня	този	DET	Pde-os-m	Gender=Masc|Number=Sing|PronType=Dem	15	det	_	_
+15	хълм	хълм	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	12	iobj	_	_
+16	да	да	AUX	Tx	_	17	aux	_	_
+17	подпирам	подпирам	VERB	Vpitf-r1s	Aspect=Imp|Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin|Voice=Act	12	advcl	_	_
+18	облака	облака	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	21	obj	_	_
+19	да	да	AUX	Tx	_	21	aux	_	_
+20	не	не	PART	Tn	Polarity=Neg	21	advmod	_	_
+21	падне	падна-(се)	VERB	Vppif-r3s	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	17	ccomp	_	SpaceAfter=No
+22	,	,	PUNCT	punct	_	24	punct	_	_
+23	защото	защото	ADV	Prc	_	24	advmod	_	_
+24	падне	падна-(се)	VERB	Vppif-r3s	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	12	advcl	_	_
+25	ли	ли	PART	Ti	_	24	discourse	_	_
+26	–	–	PRON	punct	_	27	nsubj	_	_
+27	отиде	отида-(си)	VERB	Vppif-o3s	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	12	conj	_	_
+28	ни	аз	PRON	Ppetdp1	Case=Acc|Number=Plur|Person=1|PronType=Prs	27	expl	_	_
+29	хубавото	хубав	ADJ	Ansd	Definite=Def|Degree=Pos|Gender=Neut|Number=Sing	30	amod	_	_
+30	житце	житце	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	27	nsubj	_	SpaceAfter=No
+31	!	!	PUNCT	punct	_	12	punct	_	SpacesAfter=\n
+
+# sent_id = 12
+# text = – Иди, кумичке – рекло врабчето и се навело самó да жъне.
+1	–	–	PART	I	_	2	discourse	_	_
+2	Иди	ида	VERB	Vpptz--2s	Aspect=Perf|Mood=Imp|Number=Sing|Person=2|VerbForm=Fin	0	root	_	SpaceAfter=No
+3	,	,	PUNCT	punct	_	2	punct	_	_
+4	кумичке	кумичке	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	6	vocative	_	_
+5	–	–	CCONJ	punct	_	6	aux	_	_
+6	рекло	река	VERB	Vpptcao-sni	Aspect=Perf|Definite=Ind|Gender=Neut|Number=Sing|Tense=Past|VerbForm=Part|Voice=Act	2	conj	_	_
+7	врабчето	врабче	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	6	obj	_	_
+8	и	и	CCONJ	Cp	_	10	cc	_	_
+9	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	10	expl	_	_
+10	навело	наведа	VERB	Vpptcao-sni	Aspect=Perf|Definite=Ind|Gender=Neut|Number=Sing|Tense=Past|VerbForm=Part|Voice=Act	6	conj	_	_
+11	самó	самó	ADV	Dm	Degree=Pos	13	advmod	_	_
+12	да	да	AUX	Tx	_	13	aux	_	_
+13	жъне	жъна	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	10	ccomp	_	SpaceAfter=No
+14	.	.	PUNCT	punct	_	2	punct	_	SpacesAfter=\n
+
+# sent_id = 13
+# text = Лисицата се изкачила на хълма, клекнала да подпира облака, който тъкмо тогава се задал от планината.
+1	Лисицата	лисица	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	3	nsubj	_	_
+2	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	3	expl	_	_
+3	изкачила	изкача-(се)	VERB	Vpptcao-sfi	Aspect=Perf|Definite=Ind|Gender=Fem|Number=Sing|Tense=Past|VerbForm=Part|Voice=Act	0	root	_	_
+4	на	на	ADP	R	_	5	case	_	_
+5	хълма	хълм	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	3	iobj	_	SpaceAfter=No
+6	,	,	PUNCT	punct	_	7	punct	_	_
+7	клекнала	клекна	VERB	Vppicao-sfi	Aspect=Perf|Definite=Ind|Gender=Fem|Number=Sing|Tense=Past|VerbForm=Part|Voice=Act	3	conj	_	_
+8	да	да	AUX	Tx	_	9	aux	_	_
+9	подпира	подпирам	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	7	xcomp	_	_
+10	облака	облак	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	9	obj	_	SpaceAfter=No
+11	,	,	PUNCT	punct	_	16	punct	_	_
+12	който	който	PRON	Pre-os-m	Case=Nom|Gender=Masc|Number=Sing|PronType=Rel	16	nsubj	_	_
+13	тъкмо	тъкмо	ADV	Dd	Degree=Pos	14	advmod	_	_
+14	тогава	тогава	ADV	Pdt	PronType=Dem	16	advmod	_	_
+15	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	16	expl	_	_
+16	задал	задам-(се)	VERB	Vpptcao-smi	Aspect=Perf|Definite=Ind|Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part|Voice=Act	10	acl:relcl	_	_
+17	от	от	ADP	R	_	18	case	_	_
+18	планината	планина	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	16	iobj	_	SpaceAfter=No
+19	.	.	PUNCT	punct	_	3	punct	_	SpacesAfter=\n
+
+# sent_id = 14
+# text = А врабчето жънало, жънало, цялата нива пожънало, прибрало снопите.
+1	А	а	CCONJ	Cp	_	3	cc	_	_
+2	врабчето	врабче	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	3	nsubj	_	_
+3	жънало	жънам	VERB	Vpiicam-sni	Aspect=Perf|Definite=Ind|Gender=Neut|Number=Sing|Tense=Past|VerbForm=Part|Voice=Act	0	root	_	SpaceAfter=No
+4	,	,	PUNCT	punct	_	5	punct	_	_
+5	жънало	жънам	VERB	Vppicao-sni	Aspect=Imp|Definite=Ind|Gender=Neut|Number=Sing|Tense=Imp|VerbForm=Part|Voice=Act	3	conj	_	SpaceAfter=No
+6	,	,	PUNCT	punct	_	9	punct	_	_
+7	цялата	цял	ADJ	Afsd	Definite=Def|Degree=Pos|Gender=Fem|Number=Sing	8	amod	_	_
+8	нива	нива	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	9	nsubj	_	_
+9	пожънало	пожъна	VERB	Vppicao-sni	Aspect=Perf|Definite=Ind|Gender=Neut|Number=Sing|Tense=Past|VerbForm=Part|Voice=Act	3	conj	_	SpaceAfter=No
+10	,	,	PUNCT	punct	_	11	punct	_	_
+11	прибрало	прибера-(се)	VERB	Vpptcao-sni	Aspect=Perf|Definite=Ind|Gender=Neut|Number=Sing|Tense=Past|VerbForm=Part|Voice=Act	3	conj	_	_
+12	снопите	сноп	NOUN	Ncmpd	Definite=Def|Gender=Masc|Number=Plur	11	obj	_	SpaceAfter=No
+13	.	.	PUNCT	punct	_	3	punct	_	SpacesAfter=\n
+
+# sent_id = 15
+# text = – Ела, кумичке, да вършеем!
+1	–	–	INTJ	I	_	2	discourse	_	_
+2	Ела	дойда	VERB	Vpiiz--2s	Aspect=Imp|Mood=Imp|Number=Sing|Person=2|VerbForm=Fin	0	root	_	SpaceAfter=No
+3	,	,	PUNCT	punct	_	4	punct	_	_
+4	кумичке	кумичка	NOUN	Ncms-v	Definite=Ind|Gender=Neut|Number=Sing	2	vocative	_	SpaceAfter=No
+5	,	,	PUNCT	punct	_	4	punct	_	_
+6	да	да	AUX	Tx	_	7	aux	_	_
+7	вършеем	вършеа	VERB	Vpptf-r1p	Aspect=Perf|Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin|Voice=Act	2	advcl	_	SpaceAfter=No
+8	!	!	PUNCT	punct	_	2	punct	_	SpacesAfter=\n
+
+# sent_id = 16
+# text = – Ти вършей, врабченце, братче, пък аз ще подпирам и днес облака, защото, ако падне – свършено е с житцето ни!
+1	–	–	PART	Te	_	3	discourse	_	_
+2	Ти	аз	PRON	Ppe-os2	Case=Nom|Number=Sing|Person=2|PronType=Prs	3	nsubj	_	_
+3	вършей	вършей	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	12	vocative	_	SpaceAfter=No
+4	,	,	PUNCT	punct	_	5	punct	_	_
+5	врабченце	врабченце	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	3	vocative	_	SpaceAfter=No
+6	,	,	PUNCT	punct	_	7	punct	_	_
+7	братче	братко	NOUN	Ncms-v	Gender=Masc|Number=Sing	3	vocative	_	SpaceAfter=No
+8	,	,	PUNCT	punct	_	3	punct	_	_
+9	пък	пък	PART	Te	_	12	discourse	_	_
+10	аз	аз	PRON	Ppe-os1	Case=Nom|Number=Sing|Person=1|PronType=Prs	12	nsubj	_	_
+11	ще	ще	AUX	Tx	_	12	aux	_	_
+12	подпирам	подпирам	VERB	Vpitf-r1s	Aspect=Imp|Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+13	и	и	CCONJ	Cp	_	15	cc	_	_
+14	днес	днес	ADV	Dt	Degree=Pos	15	advmod	_	_
+15	облака	облака	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	12	obj	_	SpaceAfter=No
+16	,	,	PUNCT	punct	_	20	punct	_	_
+17	защото	защото	ADV	Prc	_	22	advmod	_	SpaceAfter=No
+18	,	,	PUNCT	punct	_	20	punct	_	_
+19	ако	ако	SCONJ	Cs	_	20	mark	_	_
+20	падне	падна-(се)	VERB	Vppif-r3s	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	12	advcl	_	_
+21	–	–	ADV	punct	_	22	advmod	_	_
+22	свършено	свърша-(се)	ADJ	Vpptcv--sni	Aspect=Perf|Definite=Ind|Gender=Neut|Number=Sing|VerbForm=Part|Voice=Pass	20	conj	_	_
+23	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	22	aux:pass	_	_
+24	с	с	ADP	R	_	25	case	_	_
+25	житцето	житце	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	22	iobj	_	_
+26	ни	наш	PRON	Pszt--1	Person=1|Poss=Yes|PronType=Prs	25	det	_	SpaceAfter=No
+27	!	!	PUNCT	punct	_	12	punct	_	SpacesAfter=\n
+
+# sent_id = 17
+# text = Врабчето впрегнало воловете, овършало житото и повикало лисицата.
+1	Врабчето	врабче	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	2	nsubj	_	_
+2	впрегнало	впрегна-(се)	VERB	Vpptcao-sni	Aspect=Perf|Definite=Ind|Gender=Neut|Number=Sing|Tense=Past|VerbForm=Part|Voice=Act	0	root	_	_
+3	воловете	вол	NOUN	Ncmpd	Definite=Def|Gender=Masc|Number=Plur	2	obj	_	SpaceAfter=No
+4	,	,	PUNCT	punct	_	5	punct	_	_
+5	овършало	овършам-(се)	VERB	Vpptcao-sni	Aspect=Perf|Definite=Ind|Gender=Neut|Number=Sing|Tense=Past|VerbForm=Part|Voice=Act	2	conj	_	_
+6	житото	жито	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	5	obj	_	_
+7	и	и	CCONJ	Cp	_	8	cc	_	_
+8	повикало	повикам	VERB	Vpptcao-sni	Aspect=Perf|Definite=Ind|Gender=Neut|Number=Sing|Tense=Past|VerbForm=Part|Voice=Act	2	conj	_	_
+9	лисицата	лисица	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	8	obj	_	SpaceAfter=No
+10	.	.	PUNCT	punct	_	2	punct	_	SpacesAfter=\n
+
+# sent_id = 18
+# text = – Ела, кумичке, да разделим зърното!
+1	–	–	INTJ	I	_	2	discourse	_	_
+2	Ела	дойда	VERB	Vpiiz--2s	Aspect=Imp|Mood=Imp|Number=Sing|Person=2|VerbForm=Fin	0	root	_	SpaceAfter=No
+3	,	,	PUNCT	punct	_	4	punct	_	_
+4	кумичке	кумичка	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	2	vocative	_	SpaceAfter=No
+5	,	,	PUNCT	punct	_	4	punct	_	_
+6	да	да	AUX	Tx	_	7	aux	_	_
+7	разделим	разделя-(се)	VERB	Vpptf-r1p	Aspect=Perf|Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin|Voice=Act	2	advcl	_	_
+8	зърното	зърно	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	7	obj	_	SpaceAfter=No
+9	!	!	PUNCT	punct	_	2	punct	_	SpacesAfter=\n
+
+# sent_id = 19
+# text = Лисицата дошла веднага и започнала да разпределя житото:
+1	Лисицата	лисица	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	2	nsubj	_	_
+2	дошла	дойда	VERB	Vppicao-sfi	Aspect=Perf|Definite=Ind|Gender=Fem|Number=Sing|Tense=Past|VerbForm=Part|Voice=Act	0	root	_	_
+3	веднага	веднага	ADV	Dt	Degree=Pos	2	advmod	_	_
+4	и	и	CCONJ	Cp	_	5	cc	_	_
+5	започнала	започна	VERB	Vpptcao-sfi	Aspect=Perf|Definite=Ind|Gender=Fem|Number=Sing|Tense=Past|VerbForm=Part|Voice=Act	2	conj	_	_
+6	да	да	AUX	Tx	_	7	aux	_	_
+7	разпределя	разпределям	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	5	xcomp	_	_
+8	житото	жито	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	7	obj	_	SpaceAfter=No
+9	:	:	PUNCT	punct	_	2	punct	_	SpacesAfter=\n
+
+# sent_id = 20
+# text = – На тебе, врабченце, една кофа зърно, а на мене две, защото аз вършех по-тежка работа: подпирах облака.
+1	–	–	CCONJ	Cc	_	3	cc	_	_
+2	На	на	ADP	R	_	3	case	_	_
+3	тебе	аз	PRON	Ppelas2	Case=Acc|Number=Sing|Person=2|PronType=Prs	8	nmod	_	SpaceAfter=No
+4	,	,	PUNCT	punct	_	5	punct	_	_
+5	врабченце	врабченце	NOUN	Ncms-v	Gender=Masc|Number=Sing	8	vocative	_	SpaceAfter=No
+6	,	,	PUNCT	punct	_	5	punct	_	_
+7	една	един	NUM	Mcfsi	Definite=Ind|Gender=Fem|Number=Sing|NumType=Card	8	nummod	_	_
+8	кофа	кофа	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	0	root	_	_
+9	зърно	зърно	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	8	nmod	_	SpaceAfter=No
+10	,	,	PUNCT	punct	_	11	punct	_	_
+11	а	а	CCONJ	Cp	_	14	cc	_	_
+12	на	на	ADP	R	_	13	case	_	_
+13	мене	аз	PRON	Ppelas1	Case=Acc|Number=Sing|Person=1|PronType=Prs	14	nmod	_	_
+14	две	два	NUM	Mcfpi	Definite=Ind|Gender=Fem|Number=Plur|NumType=Card	8	conj	_	SpaceAfter=No
+15	,	,	PUNCT	punct	_	18	punct	_	_
+16	защото	защото	ADV	Prc	_	18	advmod	_	_
+17	аз	аз	PRON	Ppe-os1	Case=Nom|Number=Sing|Person=1|PronType=Prs	18	nsubj	_	_
+18	вършех	върша	VERB	Vpitf-m1s	Aspect=Imp|Mood=Ind|Number=Sing|Person=1|Tense=Imp|VerbForm=Fin|Voice=Act	8	advcl	_	_
+19	по-тежка	тежък	ADJ	Afsi	Definite=Ind|Degree=Cmp|Gender=Fem|Number=Sing	20	amod	_	_
+20	работа	работа	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	18	obj	_	SpaceAfter=No
+21	:	:	PUNCT	punct	_	3	punct	_	_
+22	подпирах	подпирам	VERB	Vpptf-o1s	Aspect=Perf|Mood=Ind|Number=Sing|Person=1|Tense=Past|VerbForm=Fin|Voice=Act	8	conj	_	_
+23	облака	облака	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	22	obj	_	SpaceAfter=No
+24	.	.	PUNCT	punct	_	8	punct	_	SpacesAfter=\n
+
+# sent_id = 21
+# text = Врабчето прибрало своето жито, преглътнало и си отишло.
+1	Врабчето	врабче	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	2	nsubj	_	_
+2	прибрало	прибера-(се)	VERB	Vpptcao-sni	Aspect=Perf|Definite=Ind|Gender=Neut|Number=Sing|Tense=Past|VerbForm=Part|Voice=Act	0	root	_	_
+3	своето	свой	DET	Psxlos-nd	Definite=Def|Gender=Neut|Number=Sing|Poss=Yes|PronType=Prs|Reflex=Yes	4	det	_	_
+4	жито	жито	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	2	obj	_	SpaceAfter=No
+5	,	,	PUNCT	punct	_	6	punct	_	_
+6	преглътнало	преглътна	VERB	Vppicao-sni	Aspect=Perf|Definite=Ind|Gender=Neut|Number=Sing|Tense=Past|VerbForm=Part|Voice=Act	2	conj	_	_
+7	и	и	CCONJ	Cp	_	9	cc	_	_
+8	си	се	PRON	Ppxtd	Case=Dat|PronType=Prs|Reflex=Yes	9	expl	_	_
+9	отишло	отида-(си)	VERB	Vppicao-sni	Aspect=Perf|Definite=Ind|Gender=Neut|Number=Sing|Tense=Past|VerbForm=Part|Voice=Act	2	conj	_	SpaceAfter=No
+10	.	.	PUNCT	punct	_	2	punct	_	SpacesAfter=\n
+
+# sent_id = 22
+# text = – Защо си нажалено?
+1	–	–	CCONJ	Cc	_	4	cc	_	_
+2	Защо	защо	PRON	Pic	PronType=Int	4	nsubj:pass	_	_
+3	си	съм	AUX	Vxitf-r2s	Aspect=Imp|Mood=Ind|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin|Voice=Act	4	aux:pass	_	_
+4	нажалено	нажаля	VERB	Vpptcv--sni	Aspect=Perf|Definite=Ind|Gender=Neut|Number=Sing|VerbForm=Part|Voice=Pass	0	root	_	SpaceAfter=No
+5	?	?	PUNCT	punct	_	4	punct	_	SpacesAfter=\n
+
+# sent_id = 23
+# text = – попитало го кучето.
+1	–	–	CCONJ	Cc	_	2	cc	_	_
+2	попитало	попитам	VERB	Vpptcao-sni	Aspect=Perf|Definite=Ind|Gender=Neut|Number=Sing|Tense=Past|VerbForm=Part|Voice=Act	0	root	_	_
+3	го	аз	PRON	Ppetas3m	Case=Acc|Gender=Masc|Number=Sing|Person=3|PronType=Prs	2	obj	_	_
+4	кучето	куче	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	2	nsubj	_	SpaceAfter=No
+5	.	.	PUNCT	punct	_	2	punct	_	SpacesAfter=\n
+
+# sent_id = 24
+# text = Врабчето му разказало как го излъгала лисицата.
+1	Врабчето	врабче	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	3	nsubj	_	_
+2	му	мой	PRON	Psot--3--m	Person=3|Poss=Yes|PronType=Prs	1	det	_	_
+3	разказало	разкажа	VERB	Vpptcao-sni	Aspect=Perf|Definite=Ind|Gender=Neut|Number=Sing|Tense=Past|VerbForm=Part|Voice=Act	0	root	_	_
+4	как	как	ADV	Pim	PronType=Int	6	advmod	_	_
+5	го	аз	PRON	Ppetas3m	Case=Acc|Gender=Masc|Number=Sing|Person=3|PronType=Prs	6	obj	_	_
+6	излъгала	излъжа-(се)	VERB	Vpptcao-sfi	Aspect=Perf|Definite=Ind|Gender=Fem|Number=Sing|Tense=Past|VerbForm=Part|Voice=Act	3	ccomp	_	_
+7	лисицата	лисица	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	6	nsubj	_	SpaceAfter=No
+8	.	.	PUNCT	punct	_	3	punct	_	SpacesAfter=\n
+
+# sent_id = 25
+# text = Тогава кучето казало ядосано:
+1	Тогава	тогава	ADV	Pdt	PronType=Dem	3	advmod	_	_
+2	кучето	куче	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	3	nsubj	_	_
+3	казало	кажа	VERB	Vpptcao-sni	Aspect=Perf|Definite=Ind|Gender=Neut|Number=Sing|Tense=Past|VerbForm=Part|Voice=Act	0	root	_	_
+4	ядосано	ядосано	ADV	Dm	Degree=Pos	3	advmod	_	SpaceAfter=No
+5	:	:	PUNCT	punct	_	3	punct	_	SpacesAfter=\n
+
+# sent_id = 26
+# text = – Аз ще я науча!
+1	–	–	CCONJ	Cc	_	5	cc	_	_
+2	Аз	аз	PRON	Ppe-os1	Case=Nom|Number=Sing|Person=1|PronType=Prs	5	nsubj	_	_
+3	ще	ще	AUX	Tx	_	5	aux	_	_
+4	я	аз	PRON	Ppetas3f	Case=Acc|Gender=Fem|Number=Sing|Person=3|PronType=Prs	5	obj	_	_
+5	науча	науча-(се)	VERB	Vpptf-r1s	Aspect=Perf|Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	SpaceAfter=No
+6	!	!	PUNCT	punct	_	5	punct	_	SpacesAfter=\n
+
+# sent_id = 27
+# text = Заведи ме при житницата на лисицата!
+1	Заведи	заведя-(се)	VERB	Vpptz--2s	Aspect=Perf|Mood=Imp|Number=Sing|Person=2|VerbForm=Fin	0	root	_	_
+2	ме	аз	PRON	Ppetas1	Case=Acc|Number=Sing|Person=1|PronType=Prs	1	obj	_	_
+3	при	при	ADP	R	_	4	case	_	_
+4	житницата	житница	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	1	iobj	_	_
+5	на	на	ADP	R	_	6	case	_	_
+6	лисицата	лисица	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	4	nmod	_	SpaceAfter=No
+7	!	!	PUNCT	punct	_	1	punct	_	SpacesAfter=\n
+
+# sent_id = 28
+# text = Врабчето го завело.
+1	Врабчето	врабче	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	3	nsubj	_	_
+2	го	аз	PRON	Ppetas3m	Case=Acc|Gender=Masc|Number=Sing|Person=3|PronType=Prs	3	obj	_	_
+3	завело	заведа	VERB	Vpptcao-sni	Aspect=Perf|Definite=Ind|Gender=Neut|Number=Sing|Tense=Past|VerbForm=Part|Voice=Act	0	root	_	SpaceAfter=No
+4	.	.	PUNCT	punct	_	3	punct	_	SpacesAfter=\n
+
+# sent_id = 29
+# text = Кучето влязло в житницата и се заровило в зърното.
+1	Кучето	куче	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	2	nsubj	_	_
+2	влязло	вляза	VERB	Vppicao-sni	Aspect=Perf|Definite=Ind|Gender=Neut|Number=Sing|Tense=Past|VerbForm=Part|Voice=Act	0	root	_	_
+3	в	в	ADP	R	_	4	case	_	_
+4	житницата	житница	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	2	iobj	_	_
+5	и	и	CCONJ	Cp	_	7	cc	_	_
+6	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	7	expl	_	_
+7	заровило	заровя-(се)	VERB	Vpptcao-sni	Aspect=Perf|Definite=Ind|Gender=Neut|Number=Sing|Tense=Past|VerbForm=Part|Voice=Act	2	conj	_	_
+8	в	в	ADP	R	_	9	case	_	_
+9	зърното	зърно	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	7	iobj	_	SpaceAfter=No
+10	.	.	PUNCT	punct	_	2	punct	_	SpacesAfter=\n
+
+# sent_id = 30
+# text = На другия ден лисицата влязла в житницата си.
+1	На	на	ADP	R	_	3	case	_	_
+2	другия	друг	ADJ	Amsh	Definite=Def|Degree=Pos|Gender=Masc|Number=Sing	3	amod	_	_
+3	ден	ден	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	5	obl	_	_
+4	лисицата	лисица	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	5	nsubj	_	_
+5	влязла	вляза	VERB	Vppicao-sfi	Aspect=Perf|Definite=Ind|Gender=Fem|Number=Sing|Tense=Past|VerbForm=Part|Voice=Act	0	root	_	_
+6	в	в	ADP	R	_	7	case	_	_
+7	житницата	житница	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	5	iobj	_	_
+8	си	свой	PRON	Psxto	Case=Nom|Poss=Yes|PronType=Prs|Reflex=Yes	7	det	_	SpaceAfter=No
+9	.	.	PUNCT	punct	_	5	punct	_	SpacesAfter=\n
+
+# sent_id = 31
+# text = Почнала да пълни един чувал, защото щяла да ходи на воденица.
+1	Почнала	почна-(се)	VERB	Vpptcao-sfi	Aspect=Perf|Definite=Ind|Gender=Fem|Number=Sing|Tense=Past|VerbForm=Part|Voice=Act	0	root	_	_
+2	да	да	AUX	Tx	_	3	aux	_	_
+3	пълни	пълня-(се)	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	1	xcomp	_	_
+4	един	един	DET	Pfe-os-mi	Case=Nom|Definite=Ind|Gender=Masc|Number=Sing|PronType=Ind	5	det	_	_
+5	чувал	чувал	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	3	obj	_	SpaceAfter=No
+6	,	,	PUNCT	punct	_	8	punct	_	_
+7	защото	защото	ADV	Prc	_	8	advmod	_	_
+8	щяла	ща	VERB	Vpitcam-sfi	Aspect=Imp|Definite=Ind|Gender=Fem|Number=Sing|Tense=Imp|VerbForm=Part|Voice=Act	1	advcl	_	_
+9	да	да	AUX	Tx	_	10	aux	_	_
+10	ходи	ходя-(си)	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	8	xcomp	_	_
+11	на	на	ADP	R	_	12	case	_	_
+12	воденица	воденица	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	10	iobj	_	SpaceAfter=No
+13	.	.	PUNCT	punct	_	1	punct	_	SpacesAfter=\n
+
+# sent_id = 32
+# text = Както гребяла, открила едното ухо на кучето.
+1	Както	както	ADV	Prm	PronType=Rel	2	advmod	_	_
+2	гребяла	гребя	VERB	Vpitcam-sfi	Aspect=Imp|Definite=Ind|Gender=Fem|Number=Sing|Tense=Imp|VerbForm=Part|Voice=Act	4	advcl	_	SpaceAfter=No
+3	,	,	PUNCT	punct	_	2	punct	_	_
+4	открила	открия-(се)	VERB	Vpptcao-sfi	Aspect=Perf|Definite=Ind|Gender=Fem|Number=Sing|Tense=Past|VerbForm=Part|Voice=Act	0	root	_	_
+5	едното	един	DET	Mcnsd	Definite=Def|Gender=Neut|Number=Sing|Person=3|Poss=Yes|PronType=Prs	6	nummod	_	_
+6	ухо	ухо	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	4	obj	_	_
+7	на	на	ADP	R	_	8	case	_	_
+8	кучето	куче	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	6	nmod	_	SpaceAfter=No
+9	.	.	PUNCT	punct	_	4	punct	_	SpacesAfter=\n
+
+# sent_id = 33
+# text = Помислила, че е част от цървул, и го отхапала.
+1	Помислила	помисля	VERB	Vpptcao-sfi	Aspect=Perf|Definite=Ind|Gender=Fem|Number=Sing|Tense=Past|VerbForm=Part|Voice=Act	0	root	_	SpaceAfter=No
+2	,	,	PUNCT	punct	_	5	punct	_	_
+3	че	че	SCONJ	Cs	_	5	mark	_	_
+4	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	5	cop	_	_
+5	част	част	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	1	ccomp	_	_
+6	от	от	ADP	R	_	7	case	_	_
+7	цървул	цървул	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	5	nmod	_	SpaceAfter=No
+8	,	,	PUNCT	punct	_	5	punct	_	_
+9	и	и	CCONJ	Cp	_	11	cc	_	_
+10	го	аз	PRON	Ppetas3m	Case=Acc|Gender=Masc|Number=Sing|Person=3|PronType=Prs	11	obj	_	_
+11	отхапала	отхапя	VERB	Vpptcao-sfi	Aspect=Perf|Definite=Ind|Gender=Fem|Number=Sing|Tense=Past|VerbForm=Part|Voice=Act	1	conj	_	SpaceAfter=No
+12	.	.	PUNCT	punct	_	1	punct	_	SpacesAfter=\n
+
+# sent_id = 34
+# text = Тогава кучето скокнало.
+1	Тогава	тогава	ADV	Pdt	PronType=Dem	3	advmod	_	_
+2	кучето	куче	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	3	nsubj	_	_
+3	скокнало	скокна	VERB	Vppicao-sni	Aspect=Perf|Definite=Ind|Gender=Neut|Number=Sing|Tense=Past|VerbForm=Part|Voice=Act	0	root	_	SpaceAfter=No
+4	.	.	PUNCT	punct	_	3	punct	_	SpacesAfter=\n
+
+# sent_id = 35
+# text = Нахвърлило се върху нея и ѝ дало урок.
+1	Нахвърлило	нахвърля-(се)	VERB	Vpptcao-sni	Aspect=Perf|Definite=Ind|Gender=Neut|Number=Sing|Tense=Past|VerbForm=Part|Voice=Act	0	root	_	_
+2	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	1	expl	_	_
+3	върху	върху	ADP	R	_	4	case	_	_
+4	нея	аз	PRON	Ppelas3f	Case=Acc|Gender=Fem|Number=Sing|Person=3|PronType=Prs	1	iobj	_	_
+5	и	и	CCONJ	Cp	_	7	cc	_	_
+6	ѝ	ѝ	CCONJ	Cp	_	7	cc	_	_
+7	дало	дам-(се)	VERB	Vpptcao-sni	Aspect=Perf|Definite=Ind|Gender=Neut|Number=Sing|Tense=Past|VerbForm=Part|Voice=Act	1	conj	_	_
+8	урок	урок	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	7	obj	_	SpaceAfter=No
+9	.	.	PUNCT	punct	_	1	punct	_	SpaceAfter=No
+

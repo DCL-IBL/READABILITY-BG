@@ -1,0 +1,382 @@
+# newdoc id = 7klas_009
+# grade = 7
+# level = 7
+# type = informational
+# source_set = exam
+# generator = UDPipe 2, https://lindat.mff.cuni.cz/services/udpipe
+# udpipe_model = bulgarian-btb-ud-2.17-251125
+# udpipe_model_licence = CC BY-NC-SA
+# newdoc
+# newpar
+# sent_id = 1
+# text = Никола Иванов Фичев (Кольо Фичето) e останал в историята ни като уважаван и обичан строител, а талантът му и до днес буди възхита.
+1	Никола	никола	PROPN	Npmsi	Definite=Ind|Gender=Masc|Number=Sing	9	nsubj	_	_
+2	Иванов	иванов	PROPN	Hmsi	Definite=Ind|Gender=Masc|Number=Sing	1	flat	_	_
+3	Фичев	фичев	PROPN	Hmsi	Definite=Ind|Gender=Masc|Number=Sing	1	flat	_	_
+4	(	(	PUNCT	punct	_	5	punct	_	SpaceAfter=No
+5	Кольо	кольо	PROPN	Npmsi	Definite=Ind|Gender=Masc|Number=Sing	1	nmod	_	_
+6	Фичето	фиче	PROPN	Hmsi	Definite=Ind|Gender=Masc|Number=Sing	5	flat	_	SpaceAfter=No
+7	)	)	PUNCT	punct	_	5	punct	_	_
+8	e	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	9	aux	_	_
+9	останал	остана	VERB	Vppicao-smi	Aspect=Perf|Definite=Ind|Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part|Voice=Act	0	root	_	_
+10	в	в	ADP	R	_	11	case	_	_
+11	историята	история	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	9	iobj	_	_
+12	ни	наш	PRON	Pszt--1	Person=1|Poss=Yes|PronType=Prs	11	det	_	_
+13	като	като	ADP	R	_	17	case	_	_
+14	уважаван	уважавам	ADJ	Vpitcv--smi	Aspect=Imp|Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing|VerbForm=Part|Voice=Pass	17	amod	_	_
+15	и	и	CCONJ	Cp	_	16	cc	_	_
+16	обичан	обичам	ADJ	Vpitcv--smi	Aspect=Imp|Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing|VerbForm=Part|Voice=Pass	14	conj	_	_
+17	строител	строител	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	9	iobj	_	SpaceAfter=No
+18	,	,	PUNCT	punct	_	19	punct	_	_
+19	а	а	CCONJ	Cp	_	25	cc	_	_
+20	талантът	талант	NOUN	Ncmsf	Definite=Def|Gender=Masc|Number=Sing	25	nsubj	_	_
+21	му	мой	PRON	Psot--3--m	Person=3|Poss=Yes|PronType=Prs	20	det	_	_
+22	и	и	CCONJ	Cp	_	25	cc	_	_
+23	до	до	ADP	R	_	25	obl	_	_
+24	днес	днес	ADV	Dt	Degree=Pos	23	advmod	_	_
+25	буди	будя-(се)	VERB	Vpiif-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	9	conj	_	_
+26	възхита	възхитам	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	25	obj	_	SpaceAfter=No
+27	.	.	PUNCT	punct	_	9	punct	_	SpacesAfter=\n
+
+# sent_id = 2
+# text = Никола Фичев е смятан за една от най-ярките творчески фигури на Българското възраждане.
+1	Никола	никола	PROPN	Npmsi	Definite=Ind|Gender=Masc|Number=Sing	4	nsubj:pass	_	_
+2	Фичев	фичев	PROPN	Hmsi	Definite=Ind|Gender=Masc|Number=Sing	1	flat	_	_
+3	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	4	aux:pass	_	_
+4	смятан	смятам	VERB	Vpitcv--smi	Aspect=Imp|Definite=Ind|Gender=Masc|Number=Sing|VerbForm=Part|Voice=Pass	0	root	_	_
+5	за	за	ADP	R	_	6	case	_	_
+6	една	един	NUM	Mcfsi	Definite=Ind|Gender=Fem|Number=Sing|NumType=Card	4	iobj	_	_
+7	от	от	ADP	R	_	10	case	_	_
+8	най-ярките	ярк	ADJ	A-pd	Definite=Def|Degree=Sup|Number=Plur	10	amod	_	_
+9	творчески	творчески	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	10	amod	_	_
+10	фигури	фигура	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	6	nmod	_	_
+11	на	на	ADP	R	_	13	case	_	_
+12	Българското	български	ADJ	Ansd	Definite=Def|Degree=Pos|Gender=Neut|Number=Sing	13	amod	_	_
+13	възраждане	възраждане	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	10	nmod	_	SpaceAfter=No
+14	.	.	PUNCT	punct	_	4	punct	_	SpacesAfter=\n
+
+# sent_id = 3
+# text = От своите съвременници е бил оценяван като майстор, а от наследниците си – като всепризнат първомайстор на националната архитектура.
+1	От	от	ADP	R	_	3	case	_	_
+2	своите	свой	DET	Psxlop--d	Definite=Def|Number=Plur|Poss=Yes|PronType=Prs|Reflex=Yes	3	det	_	_
+3	съвременници	съвременник	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	6	obl	_	_
+4	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	6	aux:pass	_	_
+5	бил	съм	AUX	Vxitcat-smi	Aspect=Imp|Definite=Ind|Gender=Masc|Mood=Ind|Number=Sing|VerbForm=Part|Voice=Act	6	aux:pass	_	_
+6	оценяван	оценявам	VERB	Vpitcv--smi	Aspect=Imp|Definite=Ind|Gender=Masc|Number=Sing|VerbForm=Part|Voice=Pass	0	root	_	_
+7	като	като	ADP	R	_	8	case	_	_
+8	майстор	майстор	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	6	iobj	_	SpaceAfter=No
+9	,	,	PUNCT	punct	_	10	punct	_	_
+10	а	а	CCONJ	Cp	_	12	cc	_	_
+11	от	от	ADP	R	_	12	case	_	_
+12	наследниците	наследник	NOUN	Ncmpd	Definite=Def|Gender=Masc|Number=Plur	8	conj	_	_
+13	си	свой	PRON	Psxto	Case=Nom|Poss=Yes|PronType=Prs|Reflex=Yes	12	det	_	_
+14	–	–	ADV	Dd	Degree=Pos	17	advmod	_	_
+15	като	като	ADP	R	_	17	case	_	_
+16	всепризнат	всепризнат	ADJ	Amsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	17	amod	_	_
+17	първомайстор	първомайстор	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	12	nmod	_	_
+18	на	на	ADP	R	_	20	case	_	_
+19	националната	национален	ADJ	Afsd	Definite=Def|Degree=Pos|Gender=Fem|Number=Sing	20	amod	_	_
+20	архитектура	архитектура	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	17	nmod	_	SpaceAfter=No
+21	.	.	PUNCT	punct	_	6	punct	_	SpacesAfter=\n
+
+# sent_id = 4
+# text = На родна земя Кольо Фичето е съградил много къщи, църкви, камбанарии, чешми.
+1	На	на	ADP	R	_	3	case	_	_
+2	родна	роден	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	3	amod	_	_
+3	земя	земя	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	7	obl	_	_
+4	Кольо	кольо	PROPN	Npmsi	Definite=Ind|Gender=Masc|Number=Sing	7	nsubj	_	_
+5	Фичето	фиче	PROPN	Hmsi	Definite=Ind|Gender=Masc|Number=Sing	4	flat	_	_
+6	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	7	aux	_	_
+7	съградил	съградя	VERB	Vpptcao-smi	Aspect=Perf|Definite=Ind|Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part|Voice=Act	0	root	_	_
+8	много	много	ADV	Md-pi	Definite=Ind|Degree=Pos|Number=Plur|NumType=Card	9	advmod	_	_
+9	къщи	къща	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	7	obj	_	SpaceAfter=No
+10	,	,	PUNCT	punct	_	11	punct	_	_
+11	църкви	църква	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	9	conj	_	SpaceAfter=No
+12	,	,	PUNCT	punct	_	13	punct	_	_
+13	камбанарии	камбанария	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	9	conj	_	SpaceAfter=No
+14	,	,	PUNCT	punct	_	15	punct	_	_
+15	чешми	чешма	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	9	conj	_	SpaceAfter=No
+16	.	.	PUNCT	punct	_	7	punct	_	SpacesAfter=\n
+
+# sent_id = 5
+# text = Негово дело са и четири забележителни моста, като най-известният от тях е Покритият мост в Ловеч.
+1	Негово	мой	DET	Psol-s3nim	Definite=Ind|Gender=Neut|Number=Sing|Person=3|Poss=Yes|PronType=Prs	2	det	_	_
+2	дело	дело	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	0	root	_	_
+3	са	съм	AUX	Vxitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	2	cop	_	_
+4	и	и	CCONJ	Cp	_	7	cc	_	_
+5	четири	четири	NUM	Mc-pi	Definite=Ind|Number=Plur|NumType=Card	7	nummod	_	_
+6	забележителни	забележителен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	7	amod	_	_
+7	моста	мост	NOUN	Ncmt	Gender=Masc|Number=Count	2	nsubj	_	SpaceAfter=No
+8	,	,	PUNCT	punct	_	15	punct	_	_
+9	като	като	SCONJ	Cs	_	15	mark	_	_
+10	най-известният	известен	ADJ	Amsf	Definite=Def|Degree=Sup|Gender=Masc|Number=Sing	15	nsubj	_	_
+11	от	от	ADP	R	_	12	case	_	_
+12	тях	аз	PRON	Ppelap3	Case=Acc|Number=Plur|Person=3|PronType=Prs	10	obl	_	_
+13	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	15	cop	_	_
+14	Покритият	покрит	ADJ	Amsf	Definite=Def|Degree=Pos|Gender=Masc|Number=Sing	15	amod	_	_
+15	мост	мост	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	2	nsubj	_	_
+16	в	в	ADP	R	_	17	case	_	_
+17	Ловеч	ловеч	PROPN	Npmsi	Definite=Ind|Gender=Masc|Number=Sing	15	nmod	_	SpaceAfter=No
+18	.	.	PUNCT	punct	_	2	punct	_	SpacesAfter=\n
+
+# sent_id = 6
+# text = На част от архитектурните шедьоври на майстора можем да се любуваме и днес.
+1	На	на	ADP	R	_	2	case	_	_
+2	част	част	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	8	iobj	_	_
+3	от	от	ADP	R	_	5	case	_	_
+4	архитектурните	архитектурен	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	5	amod	_	_
+5	шедьоври	шедьовър	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	2	nmod	_	_
+6	на	на	ADP	R	_	7	case	_	_
+7	майстора	майстор	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	5	nmod	_	_
+8	можем	мога	VERB	Vpiif-r1p	Aspect=Imp|Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+9	да	да	AUX	Tx	_	11	aux	_	_
+10	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	11	expl	_	_
+11	любуваме	любувам	VERB	Vpitf-r1p	Aspect=Imp|Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin|Voice=Act	8	xcomp	_	_
+12	и	и	CCONJ	Cp	_	13	cc	_	_
+13	днес	днес	ADV	Dt	Degree=Pos	11	advmod	_	SpaceAfter=No
+14	.	.	PUNCT	punct	_	8	punct	_	SpacesAfter=\n
+
+# sent_id = 7
+# text = Те са толкова забележителни, че за тях се носят легенди, които често се появяват в социалните мрежи и предизвикват стотици коментари.
+1	Те	аз	PRON	Ppe-op3	Case=Nom|Number=Plur|Person=3|PronType=Prs	4	nsubj	_	_
+2	са	съм	AUX	Vxitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	4	cop	_	_
+3	толкова	толкова	ADV	Pdq	NumType=Card|PronType=Dem	4	advmod	_	_
+4	забележителни	забележителен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	0	root	_	SpaceAfter=No
+5	,	,	PUNCT	punct	_	10	punct	_	_
+6	че	че	SCONJ	Cs	_	10	mark	_	_
+7	за	за	ADP	R	_	8	case	_	_
+8	тях	аз	PRON	Ppelap3	Case=Acc|Number=Plur|Person=3|PronType=Prs	10	iobj	_	_
+9	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	10	expl	_	_
+10	носят	нося-(се)	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	4	advcl	_	_
+11	легенди	легенда	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	10	nsubj:pass	_	SpaceAfter=No
+12	,	,	PUNCT	punct	_	16	punct	_	_
+13	които	който	PRON	Pre-op	Case=Nom|Number=Plur|PronType=Rel	16	nsubj	_	_
+14	често	често	ADV	Dm	Degree=Pos	16	advmod	_	_
+15	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	16	expl	_	_
+16	появяват	появявам-се	VERB	Vpiif-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	11	acl:relcl	_	_
+17	в	в	ADP	R	_	19	case	_	_
+18	социалните	социален	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	19	amod	_	_
+19	мрежи	мрежа	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	16	obl	_	_
+20	и	и	CCONJ	Cp	_	21	cc	_	_
+21	предизвикват	предизвиквам	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	16	conj	_	_
+22	стотици	стотица	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	21	obj	_	_
+23	коментари	коментар	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	22	nmod	_	SpaceAfter=No
+24	.	.	PUNCT	punct	_	4	punct	_	SpacesAfter=\n
+
+# sent_id = 8
+# text = Една от тези легенди оживява отново след големия пожар в парижката катедрала „Света Богородица“ през 2019 година.
+1	Една	един	NUM	Mcfsi	Definite=Ind|Gender=Fem|Number=Sing|NumType=Card	5	nsubj	_	_
+2	от	от	ADP	R	_	4	case	_	_
+3	тези	този	DET	Pde-op	Number=Plur|PronType=Dem	4	det	_	_
+4	легенди	легенда	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	1	nmod	_	_
+5	оживява	оживявам-(се)	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+6	отново	отново	ADV	Dt	Degree=Pos	5	advmod	_	_
+7	след	след	ADP	R	_	9	case	_	_
+8	големия	голям	ADJ	Amsh	Definite=Def|Degree=Pos|Gender=Masc|Number=Sing	9	amod	_	_
+9	пожар	пожар	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	5	obl	_	_
+10	в	в	ADP	R	_	12	case	_	_
+11	парижката	парижки	ADJ	Afsd	Definite=Def|Degree=Pos|Gender=Fem|Number=Sing	12	amod	_	_
+12	катедрала	катедрала	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	9	nmod	_	_
+13	„	„	PUNCT	punct	_	14	punct	_	SpaceAfter=No
+14	Света	свят	PROPN	Npfsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	12	nmod	_	_
+15	Богородица“	богородица“	PROPN	Npfsi	Definite=Ind|Gender=Fem|Number=Sing	14	flat	_	_
+16	през	през	ADP	R	_	18	case	_	_
+17	2019	2019	ADJ	Mofsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing|NumType=Ord	18	amod	_	_
+18	година	година	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	9	nmod	_	SpaceAfter=No
+19	.	.	PUNCT	punct	_	5	punct	_	SpacesAfter=\n
+
+# sent_id = 9
+# text = Разказана е на професор Николай Тулешков от архимандрит Георги, игумен на Преображенския манастир край Велико Търново.
+1	Разказана	разкажа-(се)	VERB	Vpptcv--sfi	Aspect=Perf|Definite=Ind|Gender=Fem|Number=Sing|VerbForm=Part|Voice=Pass	0	root	_	_
+2	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	1	aux:pass	_	_
+3	на	на	ADP	R	_	4	case	_	_
+4	професор	професор	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	1	iobj	_	_
+5	Николай	николай	PROPN	Npmsi	Definite=Ind|Gender=Masc|Number=Sing	4	nmod	_	_
+6	Тулешков	тулешков	PROPN	Hmsi	Definite=Ind|Gender=Masc|Number=Sing	5	flat	_	_
+7	от	от	ADP	R	_	8	case	_	_
+8	архимандрит	архимандрит	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	4	nmod	_	_
+9	Георги	георги	PROPN	Npmsi	Definite=Ind|Gender=Masc|Number=Sing	8	nmod	_	SpaceAfter=No
+10	,	,	PUNCT	punct	_	11	punct	_	_
+11	игумен	игумен	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	8	nmod	_	_
+12	на	на	ADP	R	_	14	case	_	_
+13	Преображенския	преображенски	ADJ	Amsh	Definite=Def|Degree=Pos|Gender=Masc|Number=Sing	14	amod	_	_
+14	манастир	манастир	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	11	nmod	_	_
+15	край	край	ADP	R	_	16	case	_	_
+16	Велико	велик	PROPN	Ansi	Definite=Ind|Degree=Pos|Gender=Neut|Number=Sing	14	nmod	_	_
+17	Търново	търново	PROPN	Npnsi	Definite=Ind|Gender=Neut|Number=Sing	16	flat	_	SpaceAfter=No
+18	.	.	PUNCT	punct	_	1	punct	_	SpacesAfter=\n
+
+# sent_id = 10
+# text = Според нея Кольо Фичето, най-добрият архитект в цялата Османска империя, е спасил катедралата „Света Богородица“ във френската столица.
+1	Според	според	ADP	R	_	2	case	_	_
+2	нея	аз	PRON	Ppelas3f	Case=Acc|Gender=Fem|Number=Sing|Person=3|PronType=Prs	14	obl	_	_
+3	Кольо	кольо	PROPN	Npmsi	Definite=Ind|Gender=Masc|Number=Sing	14	nsubj	_	_
+4	Фичето	фиче	PROPN	Hmsi	Definite=Ind|Gender=Masc|Number=Sing	3	flat	_	SpaceAfter=No
+5	,	,	PUNCT	punct	_	7	punct	_	_
+6	най-добрият	добър	ADJ	Amsf	Definite=Def|Degree=Sup|Gender=Masc|Number=Sing	7	amod	_	_
+7	архитект	архитект	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	3	nmod	_	_
+8	в	в	ADP	R	_	11	case	_	_
+9	цялата	цял	ADJ	Afsd	Definite=Def|Degree=Pos|Gender=Fem|Number=Sing	11	amod	_	_
+10	Османска	османски	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	11	amod	_	_
+11	империя	империя	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	7	nmod	_	SpaceAfter=No
+12	,	,	PUNCT	punct	_	7	punct	_	_
+13	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	14	aux	_	_
+14	спасил	спася-(се)	VERB	Vpptcao-smi	Aspect=Perf|Definite=Ind|Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part|Voice=Act	0	root	_	_
+15	катедралата	катедрала	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	14	obj	_	_
+16	„	„	PUNCT	punct	_	18	punct	_	SpaceAfter=No
+17	Света	свет	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	18	amod	_	_
+18	Богородица“	богородица“	PROPN	Npfsi	Definite=Ind|Gender=Fem|Number=Sing	15	nmod	_	_
+19	във	във	ADP	R	_	21	case	_	_
+20	френската	френски	ADJ	Afsd	Definite=Def|Degree=Pos|Gender=Fem|Number=Sing	21	amod	_	_
+21	столица	столица	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	15	nmod	_	SpaceAfter=No
+22	.	.	PUNCT	punct	_	14	punct	_	SpacesAfter=\n
+
+# sent_id = 11
+# text = Стената на този столетен храм се пропукала и хората със страх очаквали величествената катедрала да рухне.
+1	Стената	стена	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	7	nsubj	_	_
+2	на	на	ADP	R	_	5	case	_	_
+3	този	този	DET	Pde-os-m	Gender=Masc|Number=Sing|PronType=Dem	5	det	_	_
+4	столетен	столетен	ADJ	Amsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	5	amod	_	_
+5	храм	храм	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	1	nmod	_	_
+6	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	7	expl	_	_
+7	пропукала	пропукам	VERB	Vpptcao-sfi	Aspect=Perf|Definite=Ind|Gender=Fem|Number=Sing|Tense=Past|VerbForm=Part|Voice=Act	0	root	_	_
+8	и	и	CCONJ	Cp	_	12	cc	_	_
+9	хората	хора	NOUN	Nc-ld	Definite=Def|Number=Ptan	12	nsubj	_	_
+10	със	със	ADP	R	_	11	case	_	_
+11	страх	страх	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	9	nmod	_	_
+12	очаквали	очаквам	VERB	Vpitcam-p-i	Aspect=Imp|Definite=Ind|Number=Plur|Tense=Imp|VerbForm=Part|Voice=Act	7	conj	_	_
+13	величествената	величествен	ADJ	Afsd	Definite=Def|Degree=Pos|Gender=Fem|Number=Sing	14	amod	_	_
+14	катедрала	катедрала	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	16	nsubj	_	_
+15	да	да	AUX	Tx	_	16	aux	_	_
+16	рухне	рухна	VERB	Vpptf-r3s	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	12	ccomp	_	SpaceAfter=No
+17	.	.	PUNCT	punct	_	7	punct	_	SpacesAfter=\n
+
+# sent_id = 12
+# text = По нареждане на валията на Русе, който бил френски възпитаник, българинът заминал за Париж.
+1	По	по	ADP	R	_	2	case	_	_
+2	нареждане	нареждане	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	14	obl	_	_
+3	на	на	ADP	R	_	4	case	_	_
+4	валията	валия	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	2	nmod	_	_
+5	на	на	ADP	R	_	6	case	_	_
+6	Русе	русе	PROPN	Npnsi	Definite=Ind|Gender=Neut|Number=Sing	4	nmod	_	SpaceAfter=No
+7	,	,	PUNCT	punct	_	11	punct	_	_
+8	който	който	PRON	Pre-os-m	Case=Nom|Gender=Masc|Number=Sing|PronType=Rel	11	nsubj	_	_
+9	бил	съм	AUX	Vxitcat-smi	Aspect=Imp|Definite=Ind|Gender=Masc|Mood=Ind|Number=Sing|VerbForm=Part|Voice=Act	11	cop	_	_
+10	френски	френски	ADJ	Amsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	11	amod	_	_
+11	възпитаник	възпитаник	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	4	acl:relcl	_	SpaceAfter=No
+12	,	,	PUNCT	punct	_	11	punct	_	_
+13	българинът	българин	NOUN	Ncmsf	Definite=Def|Gender=Masc|Number=Sing	14	nsubj	_	_
+14	заминал	замина	VERB	Vpptcao-smi	Aspect=Perf|Definite=Ind|Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part|Voice=Act	0	root	_	_
+15	за	за	ADP	R	_	16	case	_	_
+16	Париж	париж	PROPN	Npmsi	Definite=Ind|Gender=Masc|Number=Sing	14	iobj	_	SpaceAfter=No
+17	.	.	PUNCT	punct	_	14	punct	_	SpacesAfter=\n
+
+# sent_id = 13
+# text = Като пристигнал там, Кольо
+1	Като	като	SCONJ	Cs	_	2	mark	_	_
+2	пристигнал	пристигна	VERB	Vppicao-smi	Aspect=Perf|Definite=Ind|Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part|Voice=Act	0	root	_	_
+3	там	там	ADV	Pdl	PronType=Dem	2	obj	_	SpaceAfter=No
+4	,	,	PUNCT	punct	_	2	punct	_	_
+5	Кольо	кольо	PROPN	Npmsi	Definite=Ind|Gender=Masc|Number=Sing	2	nsubj	_	SpacesAfter=\n
+
+# sent_id = 14
+# text = Фичето открил причината за пукнатината.
+1	Фичето	фиче	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	2	nsubj	_	_
+2	открил	открия-(се)	VERB	Vpptcao-smi	Aspect=Perf|Definite=Ind|Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part|Voice=Act	0	root	_	_
+3	причината	причина	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	2	obj	_	_
+4	за	за	ADP	R	_	5	case	_	_
+5	пукнатината	пукнатина	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	3	nmod	_	SpaceAfter=No
+6	.	.	PUNCT	punct	_	2	punct	_	SpacesAfter=\n
+
+# sent_id = 15
+# text = Проблемът бил дълбока подпочвена вода, която рушала основите.
+1	Проблемът	проблем	NOUN	Ncmsf	Definite=Def|Gender=Masc|Number=Sing	0	root	_	_
+2	бил	съм	AUX	Vxitcat-smi	Aspect=Imp|Definite=Ind|Gender=Masc|Mood=Ind|Number=Sing|VerbForm=Part|Voice=Act	5	cop	_	_
+3	дълбока	дълбок	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	5	amod	_	_
+4	подпочвена	подпочвя-(се)	ADJ	Vpptcv--sfi	Aspect=Perf|Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing|VerbForm=Part|Voice=Pass	5	amod	_	_
+5	вода	вода	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	1	nsubj	_	SpaceAfter=No
+6	,	,	PUNCT	punct	_	8	punct	_	_
+7	която	който	PRON	Pre-os-f	Case=Nom|Gender=Fem|Number=Sing|PronType=Rel	8	nsubj	_	_
+8	рушала	рушам	VERB	Vpitcam-sfi	Aspect=Imp|Definite=Ind|Gender=Fem|Number=Sing|Tense=Imp|VerbForm=Part|Voice=Act	5	acl:relcl	_	_
+9	основите	основа	NOUN	Ncfpd	Definite=Def|Gender=Fem|Number=Plur	8	obj	_	SpaceAfter=No
+10	.	.	PUNCT	punct	_	1	punct	_	SpacesAfter=\n
+
+# sent_id = 16
+# text = Майсторът извел водата навън и дори изградил малка чешма на площада, от която водата да се изтича.
+1	Майсторът	майстор	NOUN	Ncmsf	Definite=Def|Gender=Masc|Number=Sing	2	nsubj	_	_
+2	извел	извя	VERB	Vpptcao-smi	Aspect=Perf|Definite=Ind|Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part|Voice=Act	0	root	_	_
+3	водата	вода	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	2	obj	_	_
+4	навън	навън	ADV	Dl	Degree=Pos	2	advmod	_	_
+5	и	и	CCONJ	Cp	_	7	cc	_	_
+6	дори	дори	PART	Te	_	7	discourse	_	_
+7	изградил	изградя	VERB	Vpptcao-smi	Aspect=Perf|Definite=Ind|Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part|Voice=Act	2	conj	_	_
+8	малка	малък	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	9	amod	_	_
+9	чешма	чешма	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	7	obj	_	_
+10	на	на	ADP	R	_	11	case	_	_
+11	площада	площад	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	9	nmod	_	SpaceAfter=No
+12	,	,	PUNCT	punct	_	18	punct	_	_
+13	от	от	ADP	R	_	14	case	_	_
+14	която	който	PRON	Pre-os-f	Case=Nom|Gender=Fem|Number=Sing|PronType=Rel	18	iobj	_	_
+15	водата	вода	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	18	nsubj	_	_
+16	да	да	AUX	Tx	_	18	aux	_	_
+17	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	18	expl	_	_
+18	изтича	изтичам	VERB	Vpiif-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	11	acl:relcl	_	SpaceAfter=No
+19	.	.	PUNCT	punct	_	2	punct	_	SpacesAfter=\n
+
+# sent_id = 17
+# text = Стената била възстановена и рушенето било спряно.
+1	Стената	стена	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	3	nsubj:pass	_	_
+2	била	съм	AUX	Vxitcat-sfi	Aspect=Imp|Definite=Ind|Gender=Fem|Mood=Ind|Number=Sing|VerbForm=Part|Voice=Act	3	aux:pass	_	_
+3	възстановена	възстановя-(се)	VERB	Vpptcv--sfi	Aspect=Perf|Definite=Ind|Gender=Fem|Number=Sing|VerbForm=Part|Voice=Pass	0	root	_	_
+4	и	и	CCONJ	Cp	_	7	cc	_	_
+5	рушенето	рушене	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	7	nsubj:pass	_	_
+6	било	съм	AUX	Vxitcat-sni	Aspect=Imp|Definite=Ind|Gender=Neut|Mood=Ind|Number=Sing|VerbForm=Part|Voice=Act	7	aux:pass	_	_
+7	спряно	спра-(се)	VERB	Vpptcv--sni	Aspect=Perf|Definite=Ind|Gender=Neut|Number=Sing|VerbForm=Part|Voice=Pass	3	conj	_	SpaceAfter=No
+8	.	.	PUNCT	punct	_	3	punct	_	SpacesAfter=\n
+
+# sent_id = 18
+# text = Като израз на признание поканили талантливия българин да остане във Франция, но той категорично отказал това предложение.
+1	Като	като	ADP	R	_	2	case	_	_
+2	израз	израз	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	5	obl	_	_
+3	на	на	ADP	R	_	4	case	_	_
+4	признание	признание	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	2	nmod	_	_
+5	поканили	поканя	VERB	Vpptcao-p-i	Aspect=Perf|Definite=Ind|Number=Plur|Tense=Past|VerbForm=Part|Voice=Act	0	root	_	_
+6	талантливия	талантлив	ADJ	Amsh	Definite=Def|Degree=Pos|Gender=Masc|Number=Sing	7	amod	_	_
+7	българин	българин	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	9	nsubj	_	_
+8	да	да	AUX	Tx	_	9	aux	_	_
+9	остане	остана	VERB	Vppif-r3s	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	5	ccomp	_	_
+10	във	във	ADP	R	_	11	case	_	_
+11	Франция	франция	PROPN	Npfsi	Definite=Ind|Gender=Fem|Number=Sing	9	iobj	_	SpaceAfter=No
+12	,	,	PUNCT	punct	_	13	punct	_	_
+13	но	но	CCONJ	Cc	_	16	cc	_	_
+14	той	аз	PRON	Ppe-os3m	Case=Nom|Gender=Masc|Number=Sing|Person=3|PronType=Prs	16	nsubj	_	_
+15	категорично	категорично	ADV	Dd	Degree=Pos	16	advmod	_	_
+16	отказал	откажа-(се)	VERB	Vpptcao-smi	Aspect=Perf|Definite=Ind|Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part|Voice=Act	5	conj	_	_
+17	това	този	DET	Pde-os-n	Case=Nom|Gender=Neut|Number=Sing|PronType=Dem	18	det	_	_
+18	предложение	предложение	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	16	obj	_	SpaceAfter=No
+19	.	.	PUNCT	punct	_	5	punct	_	SpacesAfter=\n
+
+# sent_id = 19
+# text = По същото време Кольо Фичето строял големия мост над река
+1	По	по	ADP	R	_	3	case	_	_
+2	същото	същ	ADJ	Ansd	Definite=Def|Degree=Pos|Gender=Neut|Number=Sing	3	amod	_	_
+3	време	време	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	6	obl	_	_
+4	Кольо	кольо	PROPN	Npmsi	Definite=Ind|Gender=Masc|Number=Sing	6	nsubj	_	_
+5	Фичето	фиче	PROPN	Hmsi	Definite=Ind|Gender=Masc|Number=Sing	4	flat	_	_
+6	строял	строа	VERB	Vpptcao-smi	Aspect=Perf|Definite=Ind|Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part|Voice=Act	0	root	_	_
+7	големия	голям	ADJ	Amsh	Definite=Def|Degree=Pos|Gender=Masc|Number=Sing	8	amod	_	_
+8	мост	мост	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	6	obj	_	_
+9	над	над	ADP	R	_	10	case	_	_
+10	река	река	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	8	nmod	_	SpacesAfter=\n
+
+# sent_id = 20
+# text = Янтра, познат днес като Беленския мост.
+1	Янтра	янтра	PROPN	Npfsi	Definite=Ind|Gender=Fem|Number=Sing	0	root	_	SpaceAfter=No
+2	,	,	PUNCT	punct	_	3	punct	_	_
+3	познат	познат	ADJ	Vpptcv--smi	Aspect=Perf|Definite=Ind|Gender=Masc|Number=Sing|VerbForm=Part|Voice=Pass	1	amod	_	_
+4	днес	днес	ADV	Dt	Degree=Pos	3	advmod	_	_
+5	като	като	ADP	R	_	7	case	_	_
+6	Беленския	беленски	ADJ	Amsh	Definite=Def|Degree=Pos|Gender=Masc|Number=Sing	7	amod	_	_
+7	мост	мост	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	3	obl	_	SpaceAfter=No
+8	.	.	PUNCT	punct	_	1	punct	_	SpaceAfter=No
+

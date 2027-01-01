@@ -1,0 +1,1182 @@
+# newdoc id = 4klas_s01
+# grade = 4
+# level = 4
+# type = informational
+# source_set = supplementary
+# generator = UDPipe 2, https://lindat.mff.cuni.cz/services/udpipe
+# udpipe_model = bulgarian-btb-ud-2.17-251125
+# udpipe_model_licence = CC BY-NC-SA
+# newdoc
+# newpar
+# sent_id = 1
+# text = Звездна нощ през август.
+1	Звездна	звезден	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	2	amod	_	_
+2	нощ	нощ	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	0	root	_	_
+3	през	през	ADP	R	_	4	case	_	_
+4	август	август	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	2	nmod	_	SpaceAfter=No
+5	.	.	PUNCT	punct	_	2	punct	_	_
+
+# sent_id = 2
+# text = На повече от две стъпки под повърхността на брега на Коста Рика, заровено в пясъка, лежи гнездо с яйца.
+1	На	на	ADP	R	_	2	case	_	_
+2	повече	повече	ADV	Md-pi	Definite=Ind|Degree=Pos|Number=Plur|NumType=Card	18	obl	_	_
+3	от	от	ADP	R	_	5	case	_	_
+4	две	два	NUM	Mcfpi	Definite=Ind|Gender=Fem|Number=Plur|NumType=Card	5	nummod	_	_
+5	стъпки	стъпка	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	2	obl	_	_
+6	под	под	ADP	R	_	7	case	_	_
+7	повърхността	повърхност	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	2	obl	_	_
+8	на	на	ADP	R	_	9	case	_	_
+9	брега	бряг	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	7	nmod	_	_
+10	на	на	ADP	R	_	11	case	_	_
+11	Коста	коста	PROPN	Npfsi	Definite=Ind|Gender=Fem|Number=Sing	9	nmod	_	_
+12	Рика	рика	PROPN	Npfsi	Definite=Ind|Gender=Fem|Number=Sing	11	flat	_	SpaceAfter=No
+13	,	,	PUNCT	punct	_	14	punct	_	_
+14	заровено	заровя-(се)	ADJ	Vpptcv--sni	Aspect=Perf|Definite=Ind|Gender=Neut|Number=Sing|VerbForm=Part|Voice=Pass	7	amod	_	_
+15	в	в	ADP	R	_	16	case	_	_
+16	пясъка	пясък	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	14	obl	_	SpaceAfter=No
+17	,	,	PUNCT	punct	_	14	punct	_	_
+18	лежи	лежа	VERB	Vpiif-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+19	гнездо	гнездо	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	18	nsubj	_	_
+20	с	с	ADP	R	_	21	case	_	_
+21	яйца	яйце	NOUN	Ncnpi	Definite=Ind|Gender=Neut|Number=Plur	19	nmod	_	SpaceAfter=No
+22	.	.	PUNCT	punct	_	18	punct	_	_
+
+# sent_id = 3
+# text = В него има повече от 100 яйца на зелена морска костенурка, всяко почти с големината на топка за голф.
+1	В	в	ADP	R	_	2	case	_	_
+2	него	аз	PRON	Ppelas3m	Case=Acc|Gender=Masc|Number=Sing|Person=3|PronType=Prs	3	obl	_	_
+3	има	има	VERB	Vnitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+4	повече	повече	ADV	Md-pi	Definite=Ind|Degree=Pos|Number=Plur|NumType=Card	3	obj	_	_
+5	от	от	ADP	R	_	7	case	_	_
+6	100	100	NUM	Mc-pi	Definite=Ind|Number=Plur|NumType=Card	7	nummod	_	_
+7	яйца	яйце	NOUN	Ncnpi	Definite=Ind|Gender=Neut|Number=Plur	4	obl	_	_
+8	на	на	ADP	R	_	11	case	_	_
+9	зелена	зелен	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	11	amod	_	_
+10	морска	морски	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	11	amod	_	_
+11	костенурка	костенурка	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	7	nmod	_	SpaceAfter=No
+12	,	,	PUNCT	punct	_	13	punct	_	_
+13	всяко	всеки	DET	Pce-os-n	Case=Nom|Gender=Neut|Number=Sing|PronType=Tot	11	conj	_	_
+14	почти	почти	ADV	Dq	Degree=Pos	16	advmod	_	_
+15	с	с	ADP	R	_	16	case	_	_
+16	големината	големина	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	13	nmod	_	_
+17	на	на	ADP	R	_	18	case	_	_
+18	топка	топка	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	16	nmod	_	_
+19	за	за	ADP	R	_	20	case	_	_
+20	голф.	голф.	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	18	nmod	_	_
+
+# sent_id = 4
+# text = Една от малките костенурки се размърдва и започва да се излюпва от яйцето си.
+1	Една	един	NUM	Mcfsi	Definite=Ind|Gender=Fem|Number=Sing|NumType=Card	6	nsubj	_	_
+2	от	от	ADP	R	_	4	case	_	_
+3	малките	малък	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	4	amod	_	_
+4	костенурки	костенурка	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	1	nmod	_	_
+5	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	6	expl	_	_
+6	размърдва	размърдвам-(се)	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+7	и	и	CCONJ	Cp	_	8	cc	_	_
+8	започва	започвам-(се)	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	6	conj	_	_
+9	да	да	AUX	Tx	_	11	aux	_	_
+10	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	11	expl	_	_
+11	излюпва	излюпвам	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	8	xcomp	_	_
+12	от	от	ADP	R	_	13	case	_	_
+13	яйцето	яйце	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	11	iobj	_	_
+14	си	свой	PRON	Psxto	Case=Nom|Poss=Yes|PronType=Prs|Reflex=Yes	13	det	_	SpaceAfter=No
+15	.	.	PUNCT	punct	_	6	punct	_	_
+
+# sent_id = 5
+# text = С острия връх на муцуната си тя пробива черупката.
+1	С	с	ADP	R	_	3	case	_	_
+2	острия	остен	ADJ	Amsh	Definite=Def|Degree=Pos|Gender=Masc|Number=Sing	3	amod	_	_
+3	връх	връх	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	8	obl	_	_
+4	на	на	ADP	R	_	5	case	_	_
+5	муцуната	муцуна	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	3	nmod	_	_
+6	си	свой	PRON	Psxto	Case=Nom|Poss=Yes|PronType=Prs|Reflex=Yes	5	det	_	_
+7	тя	аз	PRON	Ppe-os3f	Case=Nom|Gender=Fem|Number=Sing|Person=3|PronType=Prs	8	nsubj	_	_
+8	пробива	пробивам-(се)	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+9	черупката	черупка	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	8	obj	_	SpaceAfter=No
+10	.	.	PUNCT	punct	_	8	punct	_	_
+
+# sent_id = 6
+# text = Все още заровена в пясъка, малката морска костенурка излиза от яйцето.
+1	Все	все	ADV	Dq	Degree=Pos	2	advmod	_	_
+2	още	още	ADV	Dq	Degree=Pos	3	advmod	_	_
+3	заровена	заровя-(се)	ADJ	Vpptcv--sfi	Aspect=Perf|Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing|VerbForm=Part|Voice=Pass	9	amod	_	_
+4	в	в	ADP	R	_	5	case	_	_
+5	пясъка	пясък	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	3	obl	_	SpaceAfter=No
+6	,	,	PUNCT	punct	_	3	punct	_	_
+7	малката	малък	ADJ	Afsd	Definite=Def|Degree=Pos|Gender=Fem|Number=Sing	9	amod	_	_
+8	морска	морски	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	9	amod	_	_
+9	костенурка	костенурка	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	10	nsubj	_	_
+10	излиза	излизам	VERB	Vpiif-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+11	от	от	ADP	R	_	12	case	_	_
+12	яйцето	яйце	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	10	iobj	_	SpaceAfter=No
+13	.	.	PUNCT	punct	_	10	punct	_	_
+
+# sent_id = 7
+# text = Скоро цялото гнездо започва да кипи от движение.
+1	Скоро	скоро	ADV	Dt	Degree=Pos	4	advmod	_	_
+2	цялото	цял	ADJ	Ansd	Definite=Def|Degree=Pos|Gender=Neut|Number=Sing	3	amod	_	_
+3	гнездо	гнездо	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	4	nsubj	_	_
+4	започва	започвам-(се)	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+5	да	да	AUX	Tx	_	6	aux	_	_
+6	кипи	кипя	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	4	xcomp	_	_
+7	от	от	ADP	R	_	8	case	_	_
+8	движение	движение	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	6	iobj	_	SpaceAfter=No
+9	.	.	PUNCT	punct	_	4	punct	_	_
+
+# sent_id = 8
+# text = Малката костенурка използва плавниците си, за да се придвижи все по-нагоре и по-нагоре.
+1	Малката	малък	ADJ	Afsd	Definite=Def|Degree=Pos|Gender=Fem|Number=Sing	2	amod	_	_
+2	костенурка	костенурка	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	3	nsubj	_	_
+3	използва	използвам	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+4	плавниците	плавник	NOUN	Ncmpd	Definite=Def|Gender=Masc|Number=Plur	3	obj	_	_
+5	си	свой	PRON	Psxto	Case=Nom|Poss=Yes|PronType=Prs|Reflex=Yes	4	det	_	SpaceAfter=No
+6	,	,	PUNCT	punct	_	10	punct	_	_
+7	за	за	ADP	R	ExtPos=SCONJ	10	mark	_	_
+8	да	да	AUX	Tx	_	7	fixed	_	_
+9	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	10	expl	_	_
+10	придвижи	придвижа-(се)	VERB	Vpptf-r3s	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	3	advcl	_	_
+11	все	все	ADV	Dq	Degree=Pos	12	advmod	_	_
+12	по-нагоре	нагоре	ADV	Dl	Degree=Cmp	10	advmod	_	_
+13	и	и	CCONJ	Cp	_	14	cc	_	_
+14	по-нагоре	нагоре	ADV	Dl	Degree=Cmp	12	conj	_	SpaceAfter=No
+15	.	.	PUNCT	punct	_	3	punct	_	_
+
+# sent_id = 9
+# text = Може да ѝ отнеме повече от един ден, за да достигне до повърхността на пясъка.
+1	Може	може	VERB	Vniif-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+2	да	да	AUX	Tx	_	4	aux	_	_
+3	ѝ	ѝ	CCONJ	Cp	_	4	cc	_	_
+4	отнеме	отнема	VERB	Vpptf-r3s	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	1	ccomp	_	_
+5	повече	повече	ADV	Md-pi	Definite=Ind|Degree=Pos|Number=Plur|NumType=Card	4	obj	_	_
+6	от	от	ADP	R	_	8	case	_	_
+7	един	един	NUM	Mcmsi	Definite=Ind|Gender=Masc|Number=Sing|NumType=Card	8	nummod	_	_
+8	ден	ден	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	5	obl	_	SpaceAfter=No
+9	,	,	PUNCT	punct	_	12	punct	_	_
+10	за	за	ADP	R	ExtPos=SCONJ	12	mark	_	_
+11	да	да	AUX	Tx	_	10	fixed	_	_
+12	достигне	достигна	VERB	Vpptf-r3s	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	1	advcl	_	_
+13	до	до	ADP	R	_	14	case	_	_
+14	повърхността	повърхност	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	12	iobj	_	_
+15	на	на	ADP	R	_	16	case	_	_
+16	пясъка	пясък	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	14	nmod	_	SpaceAfter=No
+17	.	.	PUNCT	punct	_	1	punct	_	SpacesAfter=\n
+
+# sent_id = 10
+# text = Когато новоизлюпената костенурка достигне повърхността на пясъка, тя е привлечена от лунната светлина, отразяваща се в океана.
+1	Когато	когато	ADV	Prt	PronType=Rel	4	advmod	_	_
+2	новоизлюпената	новоизлюпен	ADJ	Afsd	Definite=Def|Degree=Pos|Gender=Fem|Number=Sing	3	amod	_	_
+3	костенурка	костенурка	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	4	nsubj	_	_
+4	достигне	достигна	VERB	Vpptf-r3s	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	11	advcl	_	_
+5	повърхността	повърхност	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	4	obj	_	_
+6	на	на	ADP	R	_	7	case	_	_
+7	пясъка	пясък	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	5	nmod	_	SpaceAfter=No
+8	,	,	PUNCT	punct	_	4	punct	_	_
+9	тя	аз	PRON	Ppe-os3f	Case=Nom|Gender=Fem|Number=Sing|Person=3|PronType=Prs	11	nsubj:pass	_	_
+10	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	11	aux:pass	_	_
+11	привлечена	привлеча-(се)	VERB	Vpptcv--sfi	Aspect=Perf|Definite=Ind|Gender=Fem|Number=Sing|VerbForm=Part|Voice=Pass	0	root	_	_
+12	от	от	ADP	R	_	14	case	_	_
+13	лунната	лунен	ADJ	Afsd	Definite=Def|Degree=Pos|Gender=Fem|Number=Sing	14	amod	_	_
+14	светлина	светлина	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	11	iobj	_	SpaceAfter=No
+15	,	,	PUNCT	punct	_	16	punct	_	_
+16	отразяваща	отразявам-(се)	ADJ	Vpitcar-sfi	Aspect=Imp|Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing|Tense=Pres|VerbForm=Part|Voice=Act	14	amod	_	_
+17	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	16	expl	_	_
+18	в	в	ADP	R	_	19	case	_	_
+19	океана	океан	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	16	obl	_	SpaceAfter=No
+20	.	.	PUNCT	punct	_	11	punct	_	_
+
+# sent_id = 11
+# text = За щастие няма светлини, идващи от близка улица или къща.
+1	За	за	ADP	R	_	2	case	_	_
+2	щастие	щастие	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	3	obl	_	_
+3	няма	нямам	VERB	Vnitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+4	светлини	светлина	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	3	obj	_	SpaceAfter=No
+5	,	,	PUNCT	punct	_	6	punct	_	_
+6	идващи	идвам	ADJ	Vpiicar-p-i	Aspect=Imp|Definite=Ind|Degree=Pos|Number=Plur|Tense=Pres|VerbForm=Part|Voice=Act	4	amod	_	_
+7	от	от	ADP	R	_	9	case	_	_
+8	близка	близък	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	9	amod	_	_
+9	улица	улица	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	6	obl	_	_
+10	или	или	CCONJ	Cp	_	11	cc	_	_
+11	къща	къща	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	9	conj	_	SpaceAfter=No
+12	.	.	PUNCT	punct	_	3	punct	_	_
+
+# sent_id = 12
+# text = Тези светлини могат да заблудят малката костенурка.
+1	Тези	този	DET	Pde-op	Number=Plur|PronType=Dem	2	det	_	_
+2	светлини	светлина	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	3	nsubj	_	_
+3	могат	мога	VERB	Vpiif-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+4	да	да	AUX	Tx	_	5	aux	_	_
+5	заблудят	заблудя-(се)	VERB	Vpptf-r3p	Aspect=Perf|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	3	xcomp	_	_
+6	малката	малък	ADJ	Afsd	Definite=Def|Degree=Pos|Gender=Fem|Number=Sing	7	amod	_	_
+7	костенурка	костенурка	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	5	obj	_	SpaceAfter=No
+8	.	.	PUNCT	punct	_	3	punct	_	_
+
+# sent_id = 13
+# text = Те могат да я накарат да тръгне в погрешна посока и да се отдалечи от морето.
+1	Те	аз	PRON	Ppe-op3	Case=Nom|Number=Plur|Person=3|PronType=Prs	2	nsubj	_	_
+2	могат	мога	VERB	Vpiif-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+3	да	да	AUX	Tx	_	5	aux	_	_
+4	я	аз	PRON	Ppetas3f	Case=Acc|Gender=Fem|Number=Sing|Person=3|PronType=Prs	5	obj	_	_
+5	накарат	накарам-(се)	VERB	Vpptf-r3p	Aspect=Perf|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	2	xcomp	_	_
+6	да	да	AUX	Tx	_	7	aux	_	_
+7	тръгне	тръгна-(си)	VERB	Vppif-r3s	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	5	xcomp	_	_
+8	в	в	ADP	R	_	10	case	_	_
+9	погрешна	погрешен	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	10	amod	_	_
+10	посока	посока	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	7	iobj	_	_
+11	и	и	CCONJ	Cp	_	14	cc	_	_
+12	да	да	AUX	Tx	_	14	aux	_	_
+13	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	14	expl	_	_
+14	отдалечи	отдалеча-(се)	VERB	Vpptf-r3s	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	7	conj	_	_
+15	от	от	ADP	R	_	16	case	_	_
+16	морето	море	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	14	iobj	_	SpaceAfter=No
+17	.	.	PUNCT	punct	_	2	punct	_	_
+
+# sent_id = 14
+# text = Пътят на новоизлюпената костенурка до водата е надпревара за оцеляване.
+1	Пътят	път	NOUN	Ncmsf	Definite=Def|Gender=Masc|Number=Sing	8	nsubj	_	_
+2	на	на	ADP	R	_	4	case	_	_
+3	новоизлюпената	новоизлюпен	ADJ	Afsd	Definite=Def|Degree=Pos|Gender=Fem|Number=Sing	4	amod	_	_
+4	костенурка	костенурка	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	1	nmod	_	_
+5	до	до	ADP	R	_	6	case	_	_
+6	водата	вода	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	4	nmod	_	_
+7	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	8	cop	_	_
+8	надпревара	надпревара	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	0	root	_	_
+9	за	за	ADP	R	_	10	case	_	_
+10	оцеляване	оцеляване	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	8	nmod	_	SpaceAfter=No
+11	.	.	PUNCT	punct	_	8	punct	_	_
+
+# sent_id = 15
+# text = Тя е не по-голяма от орех.
+1	Тя	аз	PRON	Ppe-os3f	Case=Nom|Gender=Fem|Number=Sing|Person=3|PronType=Prs	4	nsubj	_	_
+2	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	4	cop	_	_
+3	не	не	PART	Tn	Polarity=Neg	4	advmod	_	_
+4	по-голяма	голям	ADJ	Afsi	Definite=Ind|Degree=Cmp|Gender=Fem|Number=Sing	0	root	_	_
+5	от	от	ADP	R	_	6	case	_	_
+6	орех	орех	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	4	obl	_	SpaceAfter=No
+7	.	.	PUNCT	punct	_	4	punct	_	_
+
+# sent_id = 16
+# text = Раци и птици като нощната чапла сграбчват някои от другите костенурчета на брега.
+1	Раци	рак	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	7	nsubj	_	_
+2	и	и	CCONJ	Cp	_	3	cc	_	_
+3	птици	птик	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	1	conj	_	_
+4	като	като	ADP	R	_	6	case	_	_
+5	нощната	нощен	ADJ	Afsd	Definite=Def|Degree=Pos|Gender=Fem|Number=Sing	6	amod	_	_
+6	чапла	чапла	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	1	nmod	_	_
+7	сграбчват	сграбчвам-(се)	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+8	някои	някой	DET	Pfe-op	Case=Nom|Number=Plur|PronType=Ind	7	obj	_	_
+9	от	от	ADP	R	_	11	case	_	_
+10	другите	друг	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	11	amod	_	_
+11	костенурчета	костенурче	NOUN	Ncnpi	Definite=Ind|Gender=Neut|Number=Plur	8	nmod	_	_
+12	на	на	ADP	R	_	13	case	_	_
+13	брега	бряг	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	11	nmod	_	SpaceAfter=No
+14	.	.	PUNCT	punct	_	7	punct	_	_
+
+# sent_id = 17
+# text = Но тази малка костенурка успява да достигне до водата.
+1	Но	но	CCONJ	Cc	_	5	cc	_	_
+2	тази	този	DET	Pde-os-f	Case=Nom|Gender=Fem|Number=Sing|PronType=Dem	4	det	_	_
+3	малка	малък	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	4	amod	_	_
+4	костенурка	костенурка	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	5	nsubj	_	_
+5	успява	успявам	VERB	Vpiif-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+6	да	да	AUX	Tx	_	7	aux	_	_
+7	достигне	достигна	VERB	Vpptf-r3s	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	5	xcomp	_	_
+8	до	до	ADP	R	_	9	case	_	_
+9	водата	вода	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	7	iobj	_	SpaceAfter=No
+10	.	.	PUNCT	punct	_	5	punct	_	_
+
+# sent_id = 18
+# text = Разбиващите се вълни блъскат новоизлюпената костенурка назад.
+1	Разбиващите	разбивам	ADJ	Vpitcar-p-d	Aspect=Imp|Definite=Def|Degree=Pos|Number=Plur|Tense=Pres|VerbForm=Part|Voice=Act	3	amod	_	_
+2	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	1	expl	_	_
+3	вълни	вълна	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	4	nsubj	_	_
+4	блъскат	блъскам-(се)	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+5	новоизлюпената	новоизлюпен	ADJ	Afsd	Definite=Def|Degree=Pos|Gender=Fem|Number=Sing	6	amod	_	_
+6	костенурка	костенурка	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	4	obj	_	_
+7	назад	назад	ADV	Dl	Degree=Pos	4	advmod	_	SpaceAfter=No
+8	.	.	PUNCT	punct	_	4	punct	_	_
+
+# sent_id = 19
+# text = Тя с усилие ги преодолява.
+1	Тя	аз	PRON	Ppe-os3f	Case=Nom|Gender=Fem|Number=Sing|Person=3|PronType=Prs	5	nsubj	_	_
+2	с	с	ADP	R	_	3	case	_	_
+3	усилие	усилие	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	5	obl	_	_
+4	ги	аз	PRON	Ppetap3	Case=Acc|Number=Plur|Person=3|PronType=Prs	5	obj	_	_
+5	преодолява	преодолявам	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	SpaceAfter=No
+6	.	.	PUNCT	punct	_	5	punct	_	_
+
+# sent_id = 20
+# text = След това костенурчето продължава да плува денонощно, като не спира цели два дена.
+1	След	след	ADP	R	_	2	case	_	_
+2	това	този	PRON	Pde-os-n	Case=Nom|Gender=Neut|Number=Sing|PronType=Dem	4	obl	_	_
+3	костенурчето	костенурче	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	4	nsubj	_	_
+4	продължава	продължавам	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+5	да	да	AUX	Tx	_	6	aux	_	_
+6	плува	плувам	VERB	Vpiif-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	4	xcomp	_	_
+7	денонощно	денонощно	ADV	Dm	Degree=Pos	6	advmod	_	SpaceAfter=No
+8	,	,	PUNCT	punct	_	11	punct	_	_
+9	като	като	SCONJ	Cs	_	11	mark	_	_
+10	не	не	PART	Tn	Polarity=Neg	11	advmod	_	_
+11	спира	спирам-(се)	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	4	advcl	_	_
+12	цели	цел	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	14	amod	_	_
+13	два	два	NUM	Mcmpi	Definite=Ind|Gender=Masc|Number=Plur|NumType=Card	14	nummod	_	_
+14	дена	ден	NOUN	Ncmt	Gender=Masc|Number=Count	11	obl	_	SpaceAfter=No
+15	.	.	PUNCT	punct	_	4	punct	_	SpacesAfter=\n
+
+# sent_id = 21
+# text = Често наричат пътуването на новоизлюпената костенурка в открито море „изгубените години“.
+1	Често	често	ADV	Dm	Degree=Pos	2	advmod	_	_
+2	наричат	наричам-(се)	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+3	пътуването	пътуване	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	2	obj	_	_
+4	на	на	ADP	R	_	6	case	_	_
+5	новоизлюпената	новоизлюпен	ADJ	Afsd	Definite=Def|Degree=Pos|Gender=Fem|Number=Sing	6	amod	_	_
+6	костенурка	костенурка	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	3	nmod	_	_
+7	в	в	ADP	R	_	9	case	_	_
+8	открито	открит	ADJ	Ansi	Definite=Ind|Degree=Pos|Gender=Neut|Number=Sing	9	amod	_	_
+9	море	море	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	6	nmod	_	_
+10	„	„	PUNCT	punct	_	12	punct	_	SpaceAfter=No
+11	изгубените	изгубя-(се)	ADJ	Vpptcv--p-d	Aspect=Perf|Definite=Def|Degree=Pos|Number=Plur|VerbForm=Part|Voice=Pass	12	amod	_	_
+12	години“	години“	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	2	obl	_	SpaceAfter=No
+13	.	.	PUNCT	punct	_	2	punct	_	_
+
+# sent_id = 22
+# text = Учените знаят малко за този етап от живота на зелената морска костенурка.
+1	Учените	учен	NOUN	Ncmpd	Definite=Def|Gender=Masc|Number=Plur	2	nsubj	_	_
+2	знаят	знам	VERB	Vpiif-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+3	малко	малко	ADV	Md-pi	Definite=Ind|Degree=Pos|Number=Plur|NumType=Card	2	advmod	_	_
+4	за	за	ADP	R	_	6	case	_	_
+5	този	този	DET	Pde-os-m	Gender=Masc|Number=Sing|PronType=Dem	6	det	_	_
+6	етап	етап	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	2	iobj	_	_
+7	от	от	ADP	R	_	8	case	_	_
+8	живота	живот	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	6	nmod	_	_
+9	на	на	ADP	R	_	12	case	_	_
+10	зелената	зелен	ADJ	Afsd	Definite=Def|Degree=Pos|Gender=Fem|Number=Sing	12	amod	_	_
+11	морска	морски	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	12	amod	_	_
+12	костенурка	костенурка	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	8	nmod	_	SpaceAfter=No
+13	.	.	PUNCT	punct	_	2	punct	_	_
+
+# sent_id = 23
+# text = Тя вероятно се движи по теченията, плавайки сред сплетените морски водорасли.
+1	Тя	аз	PRON	Ppe-os3f	Case=Nom|Gender=Fem|Number=Sing|Person=3|PronType=Prs	4	nsubj	_	_
+2	вероятно	вероятно	ADV	Dd	Degree=Pos	4	advmod	_	_
+3	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	4	expl	_	_
+4	движи	движа-(се)	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+5	по	по	ADP	R	_	6	case	_	_
+6	теченията	течение	NOUN	Ncnpd	Definite=Def|Gender=Neut|Number=Plur	4	iobj	_	SpaceAfter=No
+7	,	,	PUNCT	punct	_	8	punct	_	_
+8	плавайки	плавайки	ADV	Vpitg	_	4	advmod	_	_
+9	сред	сред	ADP	R	_	12	case	_	_
+10	сплетените	сплетя	ADJ	Vpptcv--p-d	Aspect=Perf|Definite=Def|Degree=Pos|Number=Plur|VerbForm=Part|Voice=Pass	12	amod	_	_
+11	морски	морски	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	12	amod	_	_
+12	водорасли	водорасл	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	8	obl	_	SpaceAfter=No
+13	.	.	PUNCT	punct	_	4	punct	_	_
+
+# sent_id = 24
+# text = Новоизлюпената костенурка похапва скариди, малки медузи и охлюви, които се срещат сред водораслите.
+1	Новоизлюпената	новоизлюпен	ADJ	Afsd	Definite=Def|Degree=Pos|Gender=Fem|Number=Sing	2	amod	_	_
+2	костенурка	костенурка	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	3	nsubj	_	_
+3	похапва	похапвам	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+4	скариди	скарида	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	3	obj	_	SpaceAfter=No
+5	,	,	PUNCT	punct	_	7	punct	_	_
+6	малки	малък	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	7	amod	_	_
+7	медузи	медуза	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	4	conj	_	_
+8	и	и	CCONJ	Cp	_	9	cc	_	_
+9	охлюви	охлюв	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	4	conj	_	SpaceAfter=No
+10	,	,	PUNCT	punct	_	13	punct	_	_
+11	които	който	PRON	Pre-op	Case=Nom|Number=Plur|PronType=Rel	13	nsubj	_	_
+12	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	13	expl	_	_
+13	срещат	срещам-(се)	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	4	acl:relcl	_	_
+14	сред	сред	ADP	R	_	15	case	_	_
+15	водораслите	водорасл	NOUN	Ncmpd	Definite=Def|Gender=Masc|Number=Plur	13	obl	_	SpaceAfter=No
+16	.	.	PUNCT	punct	_	3	punct	_	_
+
+# sent_id = 25
+# text = За съжаление, хората изхвърлят в морето пластмасови отпадъци и други боклуци.
+1	За	за	ADP	R	_	2	case	_	_
+2	съжаление	съжаление	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	5	obl	_	SpaceAfter=No
+3	,	,	PUNCT	punct	_	2	punct	_	_
+4	хората	хора	NOUN	Nc-ld	Definite=Def|Number=Ptan	5	nsubj	_	_
+5	изхвърлят	изхвърлям	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+6	в	в	ADP	R	_	7	case	_	_
+7	морето	море	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	5	obl	_	_
+8	пластмасови	пластмасов	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	9	amod	_	_
+9	отпадъци	отпадък	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	5	obj	_	_
+10	и	и	CCONJ	Cp	_	12	cc	_	_
+11	други	друг	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	12	amod	_	_
+12	боклуци	боклук	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	9	conj	_	SpaceAfter=No
+13	.	.	PUNCT	punct	_	5	punct	_	_
+
+# sent_id = 26
+# text = Ако изяде някой от тях, костенурката може да умре.
+1	Ако	ако	SCONJ	Cs	_	2	mark	_	_
+2	изяде	изям-(се)	VERB	Vpptf-r3s	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	8	advcl	_	_
+3	някой	някой	DET	Pfe-os-m	Case=Nom|Gender=Masc|Number=Sing|PronType=Ind	2	nsubj	_	_
+4	от	от	ADP	R	_	5	case	_	_
+5	тях	аз	PRON	Ppelap3	Case=Acc|Number=Plur|Person=3|PronType=Prs	3	nmod	_	SpaceAfter=No
+6	,	,	PUNCT	punct	_	2	punct	_	_
+7	костенурката	костенурка	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	10	nsubj	_	_
+8	може	мога	VERB	Vpiif-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+9	да	да	AUX	Tx	_	10	aux	_	_
+10	умре	умра	VERB	Vppif-r3s	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	8	xcomp	_	SpaceAfter=No
+11	.	.	PUNCT	punct	_	8	punct	_	_
+
+# sent_id = 27
+# text = В морето има и много други опасности.
+1	В	в	ADP	R	_	2	case	_	_
+2	морето	море	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	3	obl	_	_
+3	има	има	VERB	Vnitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+4	и	и	CCONJ	Cp	_	7	cc	_	_
+5	много	много	ADV	Md-pi	Definite=Ind|Degree=Pos|Number=Plur|NumType=Card	7	advmod	_	_
+6	други	друг	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	7	amod	_	_
+7	опасности	опасност	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	3	obj	_	SpaceAfter=No
+8	.	.	PUNCT	punct	_	3	punct	_	_
+
+# sent_id = 28
+# text = Хищници като акулите плуват под малката костенурка, а големи птици летят над нея.
+1	Хищници	хищница	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	4	nsubj	_	_
+2	като	като	ADP	R	_	3	case	_	_
+3	акулите	акуля	NOUN	Ncfpd	Definite=Def|Gender=Fem|Number=Plur	1	nmod	_	_
+4	плуват	плувам	VERB	Vpiif-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+5	под	под	ADP	R	_	7	case	_	_
+6	малката	малък	ADJ	Afsd	Definite=Def|Degree=Pos|Gender=Fem|Number=Sing	7	amod	_	_
+7	костенурка	костенурка	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	4	iobj	_	SpaceAfter=No
+8	,	,	PUNCT	punct	_	9	punct	_	_
+9	а	а	CCONJ	Cp	_	12	cc	_	_
+10	големи	голям	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	11	amod	_	_
+11	птици	птик	NOUN	Ncmpi	Definite=Ind|Gender=Fem|Number=Plur	12	nsubj	_	_
+12	летят	летя	VERB	Vpiif-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	4	conj	_	_
+13	над	над	ADP	R	_	14	case	_	_
+14	нея	аз	PRON	Ppelas3f	Case=Acc|Gender=Fem|Number=Sing|Person=3|PronType=Prs	12	iobj	_	SpaceAfter=No
+15	.	.	PUNCT	punct	_	4	punct	_	_
+
+# sent_id = 29
+# text = За щастие, окраската на нейната черупка я предпазва.
+1	За	за	ADP	R	_	2	case	_	_
+2	щастие	щастие	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	9	obl	_	SpaceAfter=No
+3	,	,	PUNCT	punct	_	2	punct	_	_
+4	окраската	окраска	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	9	nsubj	_	_
+5	на	на	ADP	R	_	7	case	_	_
+6	нейната	мой	DET	Psol-s3fdf	Definite=Def|Gender=Fem|Number=Sing|Person=3|Poss=Yes|PronType=Prs	7	det	_	_
+7	черупка	черупка	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	4	nmod	_	_
+8	я	аз	PRON	Ppetas3f	Case=Acc|Gender=Fem|Number=Sing|Person=3|PronType=Prs	9	obj	_	_
+9	предпазва	предпазвам-(се)	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	SpaceAfter=No
+10	.	.	PUNCT	punct	_	9	punct	_	_
+
+# sent_id = 30
+# text = Отдолу тя е почти бяла, за да не могат акулите, плуващи под нея, да я забележат на дневна светлина.
+1	Отдолу	отдолу	ADV	Dl	Degree=Pos	5	advmod	_	_
+2	тя	аз	PRON	Ppe-os3f	Case=Nom|Gender=Fem|Number=Sing|Person=3|PronType=Prs	5	nsubj	_	_
+3	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	5	cop	_	_
+4	почти	почти	ADV	Dq	Degree=Pos	5	advmod	_	_
+5	бяла	бял	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	0	root	_	SpaceAfter=No
+6	,	,	PUNCT	punct	_	10	punct	_	_
+7	за	за	ADP	R	ExtPos=SCONJ	10	mark	_	_
+8	да	да	AUX	Tx	_	7	fixed	_	_
+9	не	не	PART	Tn	Polarity=Neg	10	advmod	_	_
+10	могат	мога	VERB	Vpiif-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	5	advcl	_	_
+11	акулите	акуля	NOUN	Ncmpd	Definite=Def|Gender=Masc|Number=Plur	10	nsubj	_	SpaceAfter=No
+12	,	,	PUNCT	punct	_	13	punct	_	_
+13	плуващи	плувам	ADJ	Vpiicar-p-i	Aspect=Imp|Definite=Ind|Degree=Pos|Number=Plur|Tense=Pres|VerbForm=Part|Voice=Act	11	amod	_	_
+14	под	под	ADP	R	_	15	case	_	_
+15	нея	аз	PRON	Ppelas3f	Case=Acc|Gender=Fem|Number=Sing|Person=3|PronType=Prs	13	obl	_	SpaceAfter=No
+16	,	,	PUNCT	punct	_	13	punct	_	_
+17	да	да	AUX	Tx	_	19	aux	_	_
+18	я	аз	PRON	Ppetas3f	Case=Acc|Gender=Fem|Number=Sing|Person=3|PronType=Prs	19	obj	_	_
+19	забележат	забележа-(се)	VERB	Vpptf-r3p	Aspect=Perf|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	10	xcomp	_	_
+20	на	на	ADP	R	_	22	case	_	_
+21	дневна	дневен	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	22	amod	_	_
+22	светлина	светлина	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	19	obl	_	SpaceAfter=No
+23	.	.	PUNCT	punct	_	5	punct	_	_
+
+# sent_id = 31
+# text = Горната част на черупката ѝ е тъмна, така че, гледана отгоре, тя се слива с тъмната вода.
+1	Горната	горен	ADJ	Afsd	Definite=Def|Degree=Pos|Gender=Fem|Number=Sing	2	amod	_	_
+2	част	част	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	7	nsubj	_	_
+3	на	на	ADP	R	_	4	case	_	_
+4	черупката	черупка	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	2	nmod	_	_
+5	ѝ	вой	PRON	Psot--3--f	Person=3|Poss=Yes|PronType=Prs	4	det	_	_
+6	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	7	cop	_	_
+7	тъмна	тъмен	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	0	root	_	SpaceAfter=No
+8	,	,	PUNCT	punct	_	17	punct	_	_
+9	така	така	ADV	Pdm	ExtPos=SCONJ|PronType=Dem	17	mark	_	_
+10	че	че	SCONJ	Cs	_	9	fixed	_	SpaceAfter=No
+11	,	,	PUNCT	punct	_	12	punct	_	_
+12	гледана	гледам	ADJ	Vpptcv--sfi	Aspect=Imp|Definite=Ind|Gender=Fem|Number=Sing|VerbForm=Part|Voice=Pass	17	advcl	_	_
+13	отгоре	отгоре	ADV	Dl	Degree=Pos	12	advmod	_	SpaceAfter=No
+14	,	,	PUNCT	punct	_	12	punct	_	_
+15	тя	аз	PRON	Ppe-os3f	Case=Nom|Gender=Fem|Number=Sing|Person=3|PronType=Prs	17	nsubj	_	_
+16	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	17	expl	_	_
+17	слива	сливам-(се)	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	7	conj	_	_
+18	с	с	ADP	R	_	20	case	_	_
+19	тъмната	тъмен	ADJ	Afsd	Definite=Def|Degree=Pos|Gender=Fem|Number=Sing	20	amod	_	_
+20	вода	вода	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	17	iobj	_	SpaceAfter=No
+21	.	.	PUNCT	punct	_	7	punct	_	SpacesAfter=\n
+
+# sent_id = 32
+# text = След няколко години костенурчето вече е млада костенурка.
+1	След	след	ADP	R	_	3	case	_	_
+2	няколко	няколко	DET	Md-pi	Definite=Ind|PronType=Ind	3	det	_	_
+3	години	година	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	8	nmod	_	_
+4	костенурчето	костенурче	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	8	nsubj	_	_
+5	вече	вече	ADV	Dt	Degree=Pos	8	advmod	_	_
+6	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	8	cop	_	_
+7	млада	млад	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	8	amod	_	_
+8	костенурка	костенурка	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	0	root	_	SpaceAfter=No
+9	.	.	PUNCT	punct	_	8	punct	_	_
+
+# sent_id = 33
+# text = Вече не е новоизлюпена, но все още не е възрастна костенурка.
+1	Вече	вече	ADV	Dt	Degree=Pos	4	advmod	_	_
+2	не	не	PART	Tn	Polarity=Neg	4	advmod	_	_
+3	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	4	cop	_	_
+4	новоизлюпена	новоизлюпен	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	0	root	_	SpaceAfter=No
+5	,	,	PUNCT	punct	_	6	punct	_	_
+6	но	но	CCONJ	Cc	_	12	cc	_	_
+7	все	все	ADV	Dq	Degree=Pos	8	advmod	_	_
+8	още	още	ADV	Dq	Degree=Pos	12	advmod	_	_
+9	не	не	PART	Tn	Polarity=Neg	12	advmod	_	_
+10	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	12	cop	_	_
+11	възрастна	възрастен	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	12	amod	_	_
+12	костенурка	костенурка	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	4	conj	_	SpaceAfter=No
+13	.	.	PUNCT	punct	_	4	punct	_	_
+
+# sent_id = 34
+# text = Черупката ѝ е станала почти с размерите на чиния.
+1	Черупката	черупка	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	4	nsubj	_	_
+2	ѝ	ѝ	PRON	Psot--3--f	Person=3|Poss=Yes|PronType=Prs	1	det	_	_
+3	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	4	aux	_	_
+4	станала	стана	VERB	Vppicao-sfi	Aspect=Perf|Definite=Ind|Gender=Fem|Number=Sing|Tense=Past|VerbForm=Part|Voice=Act	0	root	_	_
+5	почти	почти	ADV	Dq	Degree=Pos	7	advmod	_	_
+6	с	с	ADP	R	_	7	case	_	_
+7	размерите	размер	NOUN	Ncmpd	Definite=Def|Gender=Masc|Number=Plur	4	obl	_	_
+8	на	на	ADP	R	_	9	case	_	_
+9	чиния	чиния	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	7	nmod	_	SpaceAfter=No
+10	.	.	PUNCT	punct	_	4	punct	_	_
+
+# sent_id = 35
+# text = Сега е време да напусне открития океан и да се насочи към топлите крайбрежни води на Флорида, САЩ.
+1	Сега	сега	ADV	Dt	Degree=Pos	2	advmod	_	_
+2	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+3	време	време	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	2	nsubj	_	_
+4	да	да	AUX	Tx	_	5	aux	_	_
+5	напусне	напусна	VERB	Vpptf-r3s	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	3	acl	_	_
+6	открития	открит	ADJ	Amsh	Definite=Def|Degree=Pos|Gender=Masc|Number=Sing	7	amod	_	_
+7	океан	океан	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	5	obj	_	_
+8	и	и	CCONJ	Cp	_	11	cc	_	_
+9	да	да	AUX	Tx	_	11	aux	_	_
+10	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	11	expl	_	_
+11	насочи	насоча-(се)	VERB	Vpptf-r3s	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	5	conj	_	_
+12	към	към	ADP	R	_	15	case	_	_
+13	топлите	топъл	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	15	amod	_	_
+14	крайбрежни	крайбрежен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	15	amod	_	_
+15	води	вода	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	11	iobj	_	_
+16	на	на	ADP	R	_	17	case	_	_
+17	Флорида	флорида	PROPN	Npfsi	Definite=Ind|Gender=Fem|Number=Sing	15	nmod	_	SpaceAfter=No
+18	,	,	PUNCT	punct	_	19	punct	_	_
+19	САЩ	сащ	PROPN	Npmpi	Definite=Ind|Gender=Masc|Number=Plur	17	nmod	_	SpaceAfter=No
+20	.	.	PUNCT	punct	_	2	punct	_	_
+
+# sent_id = 36
+# text = С по-голямата си черупка тя е по-защитена отколкото като новоизлюпена костенурка.
+1	С	с	ADP	R	_	4	case	_	_
+2	по-голямата	голям	ADJ	Afsd	Definite=Def|Degree=Cmp|Gender=Fem|Number=Sing	4	amod	_	_
+3	си	свой	PRON	Psxto	Case=Nom|Poss=Yes|PronType=Prs|Reflex=Yes	2	det	_	_
+4	черупка	черупка	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	7	obl	_	_
+5	тя	аз	PRON	Ppe-os3f	Case=Nom|Gender=Fem|Number=Sing|Person=3|PronType=Prs	7	nsubj	_	_
+6	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	7	cop	_	_
+7	по-защитена	защитен	ADJ	Afsi	Definite=Ind|Degree=Cmp|Gender=Fem|Number=Sing	0	root	_	_
+8	отколкото	колкото	ADV	Prq	NumType=Card|PronType=Rel	11	advmod	_	_
+9	като	като	ADP	R	_	11	case	_	_
+10	новоизлюпена	новоизлюпен	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	11	amod	_	_
+11	костенурка	костенурка	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	7	obl	_	SpaceAfter=No
+12	.	.	PUNCT	punct	_	7	punct	_	_
+
+# sent_id = 37
+# text = Сега тя се храни основно с водорасли и морска трева, макар че понякога поглъща и по някоя медуза.
+1	Сега	сега	ADV	Dt	Degree=Pos	4	advmod	_	_
+2	тя	аз	PRON	Ppe-os3f	Case=Nom|Gender=Fem|Number=Sing|Person=3|PronType=Prs	4	nsubj	_	_
+3	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	4	expl	_	_
+4	храни	храня-(се)	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+5	основно	основно	ADV	Dd	Degree=Pos	7	advmod	_	_
+6	с	с	ADP	R	_	7	case	_	_
+7	водорасли	водорасл	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	4	obl	_	_
+8	и	и	CCONJ	Cp	_	10	cc	_	_
+9	морска	морски	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	10	amod	_	_
+10	трева	трева	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	7	conj	_	SpaceAfter=No
+11	,	,	PUNCT	punct	_	15	punct	_	_
+12	макар	макар	ADP	R	_	15	case	_	_
+13	че	че	SCONJ	Cs	_	15	mark	_	_
+14	понякога	някога	ADV	Pft	PronType=Ind	15	advmod	_	_
+15	поглъща	поглъщам	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	4	advcl	_	_
+16	и	и	CCONJ	Cp	_	19	cc	_	_
+17	по	по	ADP	R	_	19	case	_	_
+18	някоя	някой	DET	Pfe-os-f	Gender=Fem|Number=Sing|PronType=Ind	19	det	_	_
+19	медуза	медуза	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	15	obj	_	SpaceAfter=No
+20	.	.	PUNCT	punct	_	4	punct	_	_
+
+# sent_id = 38
+# text = Минават години, докато тя бавно расте и става възрастна костенурка.
+1	Минават	минавам-(се)	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+2	години	година	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	1	nsubj	_	SpaceAfter=No
+3	,	,	PUNCT	punct	_	7	punct	_	_
+4	докато	докато	SCONJ	Cs	_	7	mark	_	_
+5	тя	аз	PRON	Ppe-os3f	Case=Nom|Gender=Fem|Number=Sing|Person=3|PronType=Prs	7	nsubj	_	_
+6	бавно	бавно	ADV	Dm	Degree=Pos	7	advmod	_	_
+7	расте	раста	VERB	Vpiif-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	1	advcl	_	_
+8	и	и	CCONJ	Cp	_	9	cc	_	_
+9	става	ставам	VERB	Vpiif-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	7	conj	_	_
+10	възрастна	възрастен	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	11	amod	_	_
+11	костенурка	костенурка	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	9	obj	_	SpaceAfter=No
+12	.	.	PUNCT	punct	_	1	punct	_	_
+
+# sent_id = 39
+# text = Премества се по-далече от брега, при местата си за хранене.
+1	Премества	премествам-(се)	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+2	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	1	expl	_	_
+3	по-далече	далече	ADV	Dl	Degree=Cmp	1	obj	_	_
+4	от	от	ADP	R	_	5	case	_	_
+5	брега	бряг	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	3	obl	_	SpaceAfter=No
+6	,	,	PUNCT	punct	_	8	punct	_	_
+7	при	при	ADP	R	_	8	case	_	_
+8	местата	място	NOUN	Ncnpd	Definite=Def|Gender=Neut|Number=Plur	3	obl	_	_
+9	си	свой	PRON	Psxto	Case=Nom|Poss=Yes|PronType=Prs|Reflex=Yes	8	det	_	_
+10	за	за	ADP	R	_	11	case	_	_
+11	хранене	хранене	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	8	nmod	_	SpaceAfter=No
+12	.	.	PUNCT	punct	_	1	punct	_	_
+
+# sent_id = 40
+# text = През нощта тя си почива във водата под скали и под издатини, задържайки дъха си до пет часа.
+1	През	през	ADP	R	_	2	case	_	_
+2	нощта	нощ	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	5	obl	_	_
+3	тя	аз	PRON	Ppe-os3f	Case=Nom|Gender=Fem|Number=Sing|Person=3|PronType=Prs	5	nsubj	_	_
+4	си	се	PRON	Ppxtd	Case=Dat|PronType=Prs|Reflex=Yes	5	expl	_	_
+5	почива	почивам-(си)	VERB	Vpiif-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+6	във	във	ADP	R	_	7	case	_	_
+7	водата	вода	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	5	obl	_	_
+8	под	под	ADP	R	_	9	case	_	_
+9	скали	скала	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	7	nmod	_	_
+10	и	и	CCONJ	Cp	_	12	cc	_	_
+11	под	под	ADP	R	_	12	case	_	_
+12	издатини	издатина	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	9	conj	_	SpaceAfter=No
+13	,	,	PUNCT	punct	_	14	punct	_	_
+14	задържайки	задържам-(се)	ADV	Vpitg	_	5	advmod	_	_
+15	дъха	дъх	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	14	obj	_	_
+16	си	свой	PRON	Psxto	Case=Nom|Poss=Yes|PronType=Prs|Reflex=Yes	15	det	_	_
+17	до	до	ADP	R	_	19	case	_	_
+18	пет	пет	NUM	Mc-pi	Definite=Ind|Number=Plur|NumType=Card	19	nummod	_	_
+19	часа	час	NOUN	Ncmt	Gender=Masc|Number=Count	14	obl	_	SpaceAfter=No
+20	.	.	PUNCT	punct	_	5	punct	_	_
+
+# sent_id = 41
+# text = Всеки ден отива да пасе от едно и също място с морска трева, наречена костенурска трева.
+1	Всеки	всеки	DET	Pce-os-m	Case=Nom|Gender=Masc|Number=Sing|PronType=Tot	2	det	_	_
+2	ден	ден	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	3	obl	_	_
+3	отива	отивам-(си)	VERB	Vpiif-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+4	да	да	AUX	Tx	_	5	aux	_	_
+5	пасе	паса	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	3	xcomp	_	_
+6	от	от	ADP	R	_	10	case	_	_
+7	едно	един	DET	Pfe-os-ni	Case=Nom|Definite=Ind|Gender=Neut|Number=Sing|PronType=Ind	10	det	_	_
+8	и	и	CCONJ	Cp	_	9	cc	_	_
+9	също	същ	ADJ	Ansi	Definite=Ind|Degree=Pos|Gender=Neut|Number=Sing	7	conj	_	_
+10	място	място	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	5	iobj	_	_
+11	с	с	ADP	R	_	13	case	_	_
+12	морска	морски	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	13	amod	_	_
+13	трева	трева	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	5	obl	_	SpaceAfter=No
+14	,	,	PUNCT	punct	_	17	punct	_	_
+15	наречена	нарека	ADJ	Vpptcv--sfi	Aspect=Perf|Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing|VerbForm=Part|Voice=Pass	17	amod	_	_
+16	костенурска	костенурски	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	17	amod	_	_
+17	трева	трева	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	13	nmod	_	SpaceAfter=No
+18	.	.	PUNCT	punct	_	3	punct	_	_
+
+# sent_id = 42
+# text = Като косачка тя поддържа своето пасище от морска трева ниско окосено.
+1	Като	като	ADP	R	_	2	case	_	_
+2	косачка	косачка	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	4	obl	_	_
+3	тя	аз	PRON	Ppe-os3f	Case=Nom|Gender=Fem|Number=Sing|Person=3|PronType=Prs	4	nsubj	_	_
+4	поддържа	поддържам	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+5	своето	свой	DET	Psxlos-nd	Definite=Def|Gender=Neut|Number=Sing|Poss=Yes|PronType=Prs|Reflex=Yes	6	det	_	_
+6	пасище	пасище	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	4	obj	_	_
+7	от	от	ADP	R	_	9	case	_	_
+8	морска	морски	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	9	amod	_	_
+9	трева	трева	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	4	obl	_	_
+10	ниско	ниско	ADV	Dm	Degree=Pos	11	advmod	_	_
+11	окосено	окося	ADJ	Vpptcv--sni	Aspect=Perf|Definite=Ind|Gender=Neut|Number=Sing|VerbForm=Part|Voice=Pass	4	obj	_	SpaceAfter=No
+12	.	.	PUNCT	punct	_	4	punct	_	_
+
+# sent_id = 43
+# text = От яденето на морска трева и водорасли телесната ѝ мазнина става зелена.
+1	От	от	ADP	R	_	2	case	_	_
+2	яденето	ядене	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	11	obl	_	_
+3	на	на	ADP	R	_	5	case	_	_
+4	морска	морски	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	5	amod	_	_
+5	трева	трева	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	2	nmod	_	_
+6	и	и	CCONJ	Cp	_	7	cc	_	_
+7	водорасли	водорасли	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	5	conj	_	_
+8	телесната	телесен	ADJ	Afsd	Definite=Def|Degree=Pos|Gender=Fem|Number=Sing	10	amod	_	_
+9	ѝ	ѝ	CCONJ	Cp	_	10	cc	_	_
+10	мазнина	мазнина	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	11	nsubj	_	_
+11	става	ставам	VERB	Vpiif-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+12	зелена	зелен	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	11	obj	_	SpaceAfter=No
+13	.	.	PUNCT	punct	_	11	punct	_	_
+
+# sent_id = 44
+# text = Всъщност така зелените морски костенурки получават името си!
+1	Всъщност	всъщност	ADV	Dd	Degree=Pos	6	advmod	_	_
+2	така	така	ADV	Pdm	PronType=Dem	6	advmod	_	_
+3	зелените	зелен	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	5	amod	_	_
+4	морски	морски	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	5	amod	_	_
+5	костенурки	костенурка	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	6	nsubj	_	_
+6	получават	получавам	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+7	името	име	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	6	obj	_	_
+8	си	свой	PRON	Psxto	Case=Nom|Poss=Yes|PronType=Prs|Reflex=Yes	7	det	_	SpaceAfter=No
+9	!	!	PUNCT	punct	_	6	punct	_	SpacesAfter=\n
+
+# sent_id = 45
+# text = Когато костенурката е на около 26 години, тя тежи близо 130 килограма, а черупката ѝ е с дължина над 1 метър.
+1	Когато	когато	ADV	Prt	PronType=Rel	7	advmod	_	_
+2	костенурката	костенурка	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	7	nsubj	_	_
+3	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	7	cop	_	_
+4	на	на	ADP	R	_	7	case	_	_
+5	около	около	ADP	R	_	7	case	_	_
+6	26	26	NUM	Mc-pi	Definite=Ind|Number=Plur|NumType=Card	7	nummod	_	_
+7	години	година	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	10	advcl	_	SpaceAfter=No
+8	,	,	PUNCT	punct	_	7	punct	_	_
+9	тя	аз	PRON	Ppe-os3f	Case=Nom|Gender=Fem|Number=Sing|Person=3|PronType=Prs	10	nsubj	_	_
+10	тежи	тежа	VERB	Vpiif-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+11	близо	близо	ADV	Dl	Degree=Pos	12	advmod	_	_
+12	130	130	NUM	Mc-pi	Definite=Ind|Number=Plur|NumType=Card	13	nummod	_	_
+13	килограма	килограм	NOUN	Ncmt	Gender=Masc|Number=Count	10	obj	_	SpaceAfter=No
+14	,	,	PUNCT	punct	_	15	punct	_	_
+15	а	а	CCONJ	Cp	_	20	cc	_	_
+16	черупката	черупка	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	20	nsubj	_	_
+17	ѝ	аш	PRON	Psot--3--f	Person=3|Poss=Yes|PronType=Prs	16	det	_	_
+18	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	20	cop	_	_
+19	с	с	ADP	R	_	20	case	_	_
+20	дължина	дължина	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	10	conj	_	_
+21	над	над	ADP	R	_	23	case	_	_
+22	1	един	NUM	Mcmsi	Definite=Ind|Gender=Masc|Number=Sing|NumType=Card	23	nummod	_	_
+23	метър	метър	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	20	nmod	_	SpaceAfter=No
+24	.	.	PUNCT	punct	_	10	punct	_	_
+
+# sent_id = 46
+# text = Сега тя се впуска в ново приключение.
+1	Сега	сега	ADV	Dt	Degree=Pos	4	advmod	_	_
+2	тя	аз	PRON	Ppe-os3f	Case=Nom|Gender=Fem|Number=Sing|Person=3|PronType=Prs	4	nsubj	_	_
+3	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	4	expl	_	_
+4	впуска	впускам-се	VERB	Vpiif-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+5	в	в	ADP	R	_	7	case	_	_
+6	ново	нов	ADJ	Ansi	Definite=Ind|Degree=Pos|Gender=Neut|Number=Sing	7	amod	_	_
+7	приключение	приключение	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	4	iobj	_	SpaceAfter=No
+8	.	.	PUNCT	punct	_	4	punct	_	_
+
+# sent_id = 47
+# text = Започва нейното дълго и трудно завръщане към брега, на който се е родила.
+1	Започва	започвам-(се)	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+2	нейното	мой	DET	Psol-s3ndf	Definite=Def|Gender=Neut|Number=Sing|Person=3|Poss=Yes|PronType=Prs	6	det	_	_
+3	дълго	дълъг	ADJ	Ansi	Definite=Ind|Degree=Pos|Gender=Neut|Number=Sing	6	amod	_	_
+4	и	и	CCONJ	Cp	_	5	cc	_	_
+5	трудно	труден	ADJ	Ansi	Definite=Ind|Degree=Pos|Gender=Neut|Number=Sing	3	conj	_	_
+6	завръщане	завръщане	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	1	nsubj	_	_
+7	към	към	ADP	R	_	8	case	_	_
+8	брега	бряг	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	6	nmod	_	SpaceAfter=No
+9	,	,	PUNCT	punct	_	14	punct	_	_
+10	на	на	ADP	R	_	11	case	_	_
+11	който	който	PRON	Pre-os-m	Case=Nom|Gender=Masc|Number=Sing|PronType=Rel	14	iobj	_	_
+12	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	14	expl	_	_
+13	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	14	aux	_	_
+14	родила	родя-(се)	VERB	Vpptcao-sfi	Aspect=Perf|Definite=Ind|Gender=Fem|Number=Sing|Tense=Past|VerbForm=Part|Voice=Act	8	acl:relcl	_	SpaceAfter=No
+15	.	.	PUNCT	punct	_	1	punct	_	_
+
+# sent_id = 48
+# text = Там тя ще снесе своите яйца.
+1	Там	там	ADV	Pdl	PronType=Dem	4	advmod	_	_
+2	тя	аз	PRON	Ppe-os3f	Case=Nom|Gender=Fem|Number=Sing|Person=3|PronType=Prs	4	nsubj	_	_
+3	ще	ще	AUX	Tx	_	4	aux	_	_
+4	снесе	снеса-(се)	VERB	Vpptf-r3s	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+5	своите	свой	DET	Psxlop--d	Definite=Def|Number=Plur|Poss=Yes|PronType=Prs|Reflex=Yes	6	det	_	_
+6	яйца	яйце	NOUN	Ncnpi	Definite=Ind|Gender=Neut|Number=Plur	4	obj	_	SpaceAfter=No
+7	.	.	PUNCT	punct	_	4	punct	_	_
+
+# sent_id = 49
+# text = Морската костенурка трябва да пропътува повече от 1000 километра, но тя е добре подготвена за пътешествието.
+1	Морската	морски	ADJ	Afsd	Definite=Def|Degree=Pos|Gender=Fem|Number=Sing	2	amod	_	_
+2	костенурка	костенурка	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	5	nsubj	_	_
+3	трябва	трябва	VERB	Vniif-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+4	да	да	AUX	Tx	_	5	aux	_	_
+5	пропътува	пропътувам	VERB	Vppif-r3s	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	3	ccomp	_	_
+6	повече	повече	ADV	Md-pi	Definite=Ind|Degree=Pos|Number=Plur|NumType=Card	5	obj	_	_
+7	от	от	ADP	R	_	9	case	_	_
+8	1000	1000	NUM	Mc-pi	Definite=Ind|Number=Plur|NumType=Card	9	nummod	_	_
+9	километра	километър	NOUN	Ncmt	Gender=Masc|Number=Count	6	obl	_	SpaceAfter=No
+10	,	,	PUNCT	punct	_	11	punct	_	_
+11	но	но	CCONJ	Cc	_	15	cc	_	_
+12	тя	аз	PRON	Ppe-os3f	Case=Nom|Gender=Fem|Number=Sing|Person=3|PronType=Prs	15	nsubj:pass	_	_
+13	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	15	aux:pass	_	_
+14	добре	добре	ADV	Dm	Degree=Pos	15	advmod	_	_
+15	подготвена	подготвя-(се)	ADJ	Vpptcv--sfi	Aspect=Perf|Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing|VerbForm=Part|Voice=Pass	3	conj	_	_
+16	за	за	ADP	R	_	17	case	_	_
+17	пътешествието	пътешествие	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	15	obl	_	SpaceAfter=No
+18	.	.	PUNCT	punct	_	3	punct	_	_
+
+# sent_id = 50
+# text = Плавниците ѝ са като криле.
+1	Плавниците	плавник	NOUN	Ncmpd	Definite=Def|Gender=Masc|Number=Plur	5	nsubj	_	_
+2	ѝ	неин	PRON	Psot--3--f	Person=3|Poss=Yes|PronType=Prs	1	det	_	_
+3	са	съм	AUX	Vxitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	5	cop	_	_
+4	като	като	ADP	R	_	5	case	_	_
+5	криле	крило	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	0	root	_	SpaceAfter=No
+6	.	.	PUNCT	punct	_	5	punct	_	_
+
+# sent_id = 51
+# text = Тя сякаш лети във водата.
+1	Тя	аз	PRON	Ppe-os3f	Case=Nom|Gender=Fem|Number=Sing|Person=3|PronType=Prs	3	nsubj	_	_
+2	сякаш	сякаш	ADV	Dd	Degree=Pos	3	advmod	_	_
+3	лети	летя	VERB	Vpiif-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+4	във	във	ADP	R	_	5	case	_	_
+5	водата	вода	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	3	iobj	_	SpaceAfter=No
+6	.	.	PUNCT	punct	_	3	punct	_	_
+
+# sent_id = 52
+# text = Изследователите все още проучват как зелената морска костенурка намира пътя си през океана.
+1	Изследователите	изследовател	NOUN	Ncmpd	Definite=Def|Gender=Masc|Number=Plur	4	nsubj	_	_
+2	все	все	ADV	Dq	Degree=Pos	3	advmod	_	_
+3	още	още	ADV	Dq	Degree=Pos	4	advmod	_	_
+4	проучват	проучвам	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+5	как	как	ADV	Pim	PronType=Int	9	advmod	_	_
+6	зелената	зелен	ADJ	Afsd	Definite=Def|Degree=Pos|Gender=Fem|Number=Sing	8	amod	_	_
+7	морска	морски	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	8	amod	_	_
+8	костенурка	костенурка	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	9	nsubj	_	_
+9	намира	намирам-(се)	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	4	ccomp	_	_
+10	пътя	път	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	9	obj	_	_
+11	си	свой	PRON	Psxto	Case=Nom|Poss=Yes|PronType=Prs|Reflex=Yes	10	det	_	_
+12	през	през	ADP	R	_	13	case	_	_
+13	океана	океан	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	9	obl	_	SpaceAfter=No
+14	.	.	PUNCT	punct	_	4	punct	_	_
+
+# sent_id = 53
+# text = Те мислят, че костенурките могат да усещат промените в магнитното поле на Земята и така да си създават нещо като мисловна карта.
+1	Те	аз	PRON	Ppe-op3	Case=Nom|Number=Plur|Person=3|PronType=Prs	2	nsubj	_	_
+2	мислят	мисля	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	SpaceAfter=No
+3	,	,	PUNCT	punct	_	6	punct	_	_
+4	че	че	SCONJ	Cs	_	6	mark	_	_
+5	костенурките	костенурка	NOUN	Ncfpd	Definite=Def|Gender=Fem|Number=Plur	6	nsubj	_	_
+6	могат	мога	VERB	Vpiif-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	2	ccomp	_	_
+7	да	да	AUX	Tx	_	8	aux	_	_
+8	усещат	усещам-(се)	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	6	xcomp	_	_
+9	промените	промяна	NOUN	Ncfpd	Definite=Def|Gender=Fem|Number=Plur	8	obj	_	_
+10	в	в	ADP	R	_	12	case	_	_
+11	магнитното	магнитен	ADJ	Ansd	Definite=Def|Degree=Pos|Gender=Neut|Number=Sing	12	amod	_	_
+12	поле	поле	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	9	nmod	_	_
+13	на	на	ADP	R	_	14	case	_	_
+14	Земята	земя	PROPN	Npfsd	Definite=Def|Gender=Fem|Number=Sing	12	nmod	_	_
+15	и	и	CCONJ	Cp	_	19	cc	_	_
+16	така	така	ADV	Pdm	PronType=Dem	19	advmod	_	_
+17	да	да	AUX	Tx	_	19	aux	_	_
+18	си	се	PRON	Ppxtd	Case=Dat|PronType=Prs|Reflex=Yes	19	expl	_	_
+19	създават	създавам	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	6	conj	_	_
+20	нещо	някой	PRON	Pfe-os-ni	Case=Nom|Definite=Ind|Gender=Neut|Number=Sing|PronType=Ind	19	obj	_	_
+21	като	като	ADP	R	_	23	case	_	_
+22	мисловна	мисловен	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	23	amod	_	_
+23	карта	карта	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	19	obl	_	SpaceAfter=No
+24	.	.	PUNCT	punct	_	2	punct	_	_
+
+# sent_id = 54
+# text = Тяхната памет за химикали или миризми във водата може би също им помага да се ориентират.
+1	Тяхната	наш	DET	Pszl-s3fd	Definite=Def|Gender=Fem|Number=Sing|Person=3|Poss=Yes|PronType=Prs	2	det	_	_
+2	памет	памет	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	13	nsubj	_	_
+3	за	за	ADP	R	_	4	case	_	_
+4	химикали	химикал	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	2	nmod	_	_
+5	или	или	CCONJ	Cp	_	6	cc	_	_
+6	миризми	миризъм	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	4	conj	_	_
+7	във	във	ADP	R	_	8	case	_	_
+8	водата	вода	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	6	nmod	_	_
+9	може	може	VERB	Vniif-r3s	Aspect=Imp|ExtPos=ADV|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	13	advcl	_	_
+10	би	съм	AUX	Vxitu-o3s	Aspect=Imp|Mood=Cnd|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	9	fixed	_	_
+11	също	също	ADV	Dm	Degree=Pos	13	advmod	_	_
+12	им	аз	PRON	Ppetdp3	Case=Dat|Number=Plur|Person=3|PronType=Prs	13	iobj	_	_
+13	помага	помагам	VERB	Vpiif-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+14	да	да	AUX	Tx	_	16	aux	_	_
+15	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	16	expl	_	_
+16	ориентират	ориентирам	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	13	ccomp	_	SpaceAfter=No
+17	.	.	PUNCT	punct	_	13	punct	_	_
+
+# sent_id = 55
+# text = След като се завърне в родното си място, костенурката си намира партньор.
+1	След	след	ADP	R	ExtPos=SCONJ	4	mark	_	_
+2	като	като	ADP	R	_	1	fixed	_	_
+3	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	4	expl	_	_
+4	завърне	завърна-(се)	VERB	Vpptf-r3s	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	12	advcl	_	_
+5	в	в	ADP	R	_	8	case	_	_
+6	родното	роден	ADJ	Ansd	Definite=Def|Degree=Pos|Gender=Neut|Number=Sing	8	amod	_	_
+7	си	свой	PRON	Psxto	Case=Nom|Poss=Yes|PronType=Prs|Reflex=Yes	6	det	_	_
+8	място	място	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	4	iobj	_	SpaceAfter=No
+9	,	,	PUNCT	punct	_	4	punct	_	_
+10	костенурката	костенурка	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	12	nsubj	_	_
+11	си	се	PRON	Ppxtd	Case=Dat|PronType=Prs|Reflex=Yes	12	expl	_	_
+12	намира	намирам-(се)	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+13	партньор	партньор	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	12	obj	_	SpaceAfter=No
+14	.	.	PUNCT	punct	_	12	punct	_	_
+
+# sent_id = 56
+# text = Няколко седмици по-късно тя изчаква Слънцето да залезе и излиза на брега.
+1	Няколко	няколко	ADV	Md-pi	Definite=Ind|Degree=Pos|Number=Plur|NumType=Card	2	advmod	_	_
+2	седмици	седмица	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	5	obl	_	_
+3	по-късно	късно	ADV	Dt	Degree=Cmp	2	advmod	_	_
+4	тя	аз	PRON	Ppe-os3f	Case=Nom|Gender=Fem|Number=Sing|Person=3|PronType=Prs	5	nsubj	_	_
+5	изчаква	изчаквам	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+6	Слънцето	слънце	PROPN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	8	nsubj	_	_
+7	да	да	AUX	Tx	_	8	aux	_	_
+8	залезе	заляза	VERB	Vppif-r3s	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	5	ccomp	_	_
+9	и	и	CCONJ	Cp	_	10	cc	_	_
+10	излиза	излизам	VERB	Vpiif-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	5	conj	_	_
+11	на	на	ADP	R	_	12	case	_	_
+12	брега	бряг	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	10	iobj	_	SpaceAfter=No
+13	.	.	PUNCT	punct	_	5	punct	_	SpacesAfter=\n
+
+# sent_id = 57
+# text = Излязла от водата, костенурката с мъка се придвижва по пясъка.
+1	Излязла	изляза	VERB	Vppicao-sfi	Aspect=Perf|Definite=Ind|Gender=Fem|Number=Sing|Tense=Past|VerbForm=Part|Voice=Act	9	advcl	_	_
+2	от	от	ADP	R	_	3	case	_	_
+3	водата	вода	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	1	obl	_	SpaceAfter=No
+4	,	,	PUNCT	punct	_	1	punct	_	_
+5	костенурката	костенурка	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	9	nsubj	_	_
+6	с	с	ADP	R	_	7	case	_	_
+7	мъка	мъка	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	5	nmod	_	_
+8	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	9	expl	_	_
+9	придвижва	придвижвам	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+10	по	по	ADP	R	_	11	case	_	_
+11	пясъка	пясък	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	9	iobj	_	SpaceAfter=No
+12	.	.	PUNCT	punct	_	9	punct	_	_
+
+# sent_id = 58
+# text = Тя допълзява до място, от което приливът няма да отнесе яйцата ѝ.
+1	Тя	аз	PRON	Ppe-os3f	Case=Nom|Gender=Fem|Number=Sing|Person=3|PronType=Prs	2	nsubj	_	_
+2	допълзява	допълзявам	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+3	до	до	ADP	R	_	4	case	_	_
+4	място	място	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	2	iobj	_	SpaceAfter=No
+5	,	,	PUNCT	punct	_	9	punct	_	_
+6	от	от	ADP	R	_	7	case	_	_
+7	което	който	PRON	Pre-os-n	Case=Nom|Gender=Neut|Number=Sing|PronType=Rel	9	obl	_	_
+8	приливът	прилив	NOUN	Ncmsf	Definite=Def|Gender=Masc|Number=Sing	11	nsubj	_	_
+9	няма	нямам	VERB	Vnitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	4	acl:relcl	_	_
+10	да	да	AUX	Tx	_	11	aux	_	_
+11	отнесе	отнеса-(се)	VERB	Vpptf-r3s	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	9	ccomp	_	_
+12	яйцата	яйце	NOUN	Ncnpd	Definite=Def|Gender=Neut|Number=Plur	11	obj	_	_
+13	ѝ	вой	PRON	Psot--3--f	Person=3|Poss=Yes|PronType=Prs	12	det	_	SpaceAfter=No
+14	.	.	PUNCT	punct	_	2	punct	_	_
+
+# sent_id = 59
+# text = С помощта на предните си плавници изкопава широка яма.
+1	С	с	ADP	R	_	2	case	_	_
+2	помощта	помощ	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	7	obl	_	_
+3	на	на	ADP	R	_	6	case	_	_
+4	предните	преден	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	6	amod	_	_
+5	си	свой	PRON	Psxto	Case=Nom|Poss=Yes|PronType=Prs|Reflex=Yes	4	det	_	_
+6	плавници	плавник	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	2	nmod	_	_
+7	изкопава	изкопавам	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+8	широка	широк	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	9	amod	_	_
+9	яма	яма	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	7	obj	_	SpaceAfter=No
+10	.	.	PUNCT	punct	_	7	punct	_	_
+
+# sent_id = 60
+# text = Тя ще бъде нейното гнездо.
+1	Тя	аз	PRON	Ppe-os3f	Case=Nom|Gender=Fem|Number=Sing|Person=3|PronType=Prs	5	nsubj	_	_
+2	ще	ще	AUX	Tx	_	5	aux	_	_
+3	бъде	бъда	AUX	Vyptf-r3s	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	5	cop	_	_
+4	нейното	мой	DET	Psol-s3ndf	Definite=Def|Gender=Neut|Number=Sing|Person=3|Poss=Yes|PronType=Prs	5	det	_	_
+5	гнездо	гнездо	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	0	root	_	SpaceAfter=No
+6	.	.	PUNCT	punct	_	5	punct	_	_
+
+# sent_id = 61
+# text = Със задните си плавници издълбава по-малка дупка в ямата.
+1	Със	със	ADP	R	_	4	case	_	_
+2	задните	заден	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	4	amod	_	_
+3	си	свой	PRON	Psxto	Case=Nom|Poss=Yes|PronType=Prs|Reflex=Yes	2	det	_	_
+4	плавници	плавник	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	5	obl	_	_
+5	издълбава	издълбавам	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+6	по-малка	малък	ADJ	Afsi	Definite=Ind|Degree=Cmp|Gender=Fem|Number=Sing	7	amod	_	_
+7	дупка	дупка	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	5	obj	_	_
+8	в	в	ADP	R	_	9	case	_	_
+9	ямата	яма	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	5	obl	_	SpaceAfter=No
+10	.	.	PUNCT	punct	_	5	punct	_	_
+
+# sent_id = 62
+# text = След два часа усилена работа костенурката е готова да снесе повече от 100 твърди бели яйца вътре в по-малката и по-дълбока дупка.
+1	След	след	ADP	R	_	3	case	_	_
+2	два	два	NUM	Mcmpi	Definite=Ind|Gender=Masc|Number=Plur|NumType=Card	3	nummod	_	_
+3	часа	час	NOUN	Ncmt	Gender=Masc|Number=Count	8	obl	_	_
+4	усилена	усиля-(се)	ADJ	Vpptcv--sfi	Aspect=Perf|Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing|VerbForm=Part|Voice=Pass	5	amod	_	_
+5	работа	работа	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	3	nmod	_	_
+6	костенурката	костенурка	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	8	nsubj	_	_
+7	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	8	cop	_	_
+8	готова	готов	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	0	root	_	_
+9	да	да	AUX	Tx	_	10	aux	_	_
+10	снесе	снеса	VERB	Vpptf-r3s	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	8	csubj	_	_
+11	повече	повече	ADV	Md-pi	Definite=Ind|Degree=Pos|Number=Plur|NumType=Card	10	obj	_	_
+12	от	от	ADP	R	_	16	case	_	_
+13	100	100	NUM	Mc-pi	Definite=Ind|Number=Plur|NumType=Card	16	nummod	_	_
+14	твърди	твърд	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	16	amod	_	_
+15	бели	бял	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	16	amod	_	_
+16	яйца	яйце	NOUN	Ncnpi	Definite=Ind|Gender=Neut|Number=Plur	11	obl	_	_
+17	вътре	вътре	ADV	Dl	Degree=Pos	16	advmod	_	_
+18	в	в	ADP	R	_	22	case	_	_
+19	по-малката	алък	ADJ	Afsd	Definite=Def|Degree=Cmp|Gender=Fem|Number=Sing	22	amod	_	_
+20	и	и	CCONJ	Cp	_	21	cc	_	_
+21	по-дълбока	дълбок	ADJ	Afsi	Definite=Ind|Degree=Cmp|Gender=Fem|Number=Sing	19	conj	_	_
+22	дупка	дупка	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	17	obl	_	SpaceAfter=No
+23	.	.	PUNCT	punct	_	8	punct	_	_
+
+# sent_id = 63
+# text = Когато приключи, ги зарива с пясък.
+1	Когато	когато	ADV	Prt	PronType=Rel	2	advmod	_	_
+2	приключи	приключа	VERB	Vpptf-o3s	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	5	advcl	_	SpaceAfter=No
+3	,	,	PUNCT	punct	_	2	punct	_	_
+4	ги	аз	PRON	Ppetap3	Case=Acc|Number=Plur|Person=3|PronType=Prs	5	obj	_	_
+5	зарива	заривам-(се)	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+6	с	с	ADP	R	_	7	case	_	_
+7	пясък	пясък	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	5	obl	_	SpaceAfter=No
+8	.	.	PUNCT	punct	_	5	punct	_	_
+
+# sent_id = 64
+# text = След това затрупва с пясък цялото гнездо.
+1	След	след	ADP	R	_	2	case	_	_
+2	това	този	PRON	Pde-os-n	Case=Nom|Gender=Neut|Number=Sing|PronType=Dem	3	obl	_	_
+3	затрупва	затрупвам-(се)	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+4	с	с	ADP	R	_	5	case	_	_
+5	пясък	пясък	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	3	obl	_	_
+6	цялото	цял	ADJ	Ansd	Definite=Def|Degree=Pos|Gender=Neut|Number=Sing	7	amod	_	_
+7	гнездо	гнездо	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	3	obj	_	SpaceAfter=No
+8	.	.	PUNCT	punct	_	3	punct	_	_
+
+# sent_id = 65
+# text = През следващите два месеца тя ще изкопае и снесе яйца в още три гнезда.
+1	През	през	ADP	R	_	4	case	_	_
+2	следващите	следвам	ADJ	Vpitcar-p-d	Aspect=Imp|Definite=Def|Degree=Pos|Number=Plur|Tense=Pres|VerbForm=Part|Voice=Act	4	amod	_	_
+3	два	два	NUM	Mcmpi	Definite=Ind|Gender=Masc|Number=Plur|NumType=Card	4	nummod	_	_
+4	месеца	месец	NOUN	Ncmt	Gender=Masc|Number=Count	7	obl	_	_
+5	тя	аз	PRON	Ppe-os3f	Case=Nom|Gender=Fem|Number=Sing|Person=3|PronType=Prs	7	nsubj	_	_
+6	ще	ще	AUX	Tx	_	7	aux	_	_
+7	изкопае	изкопая	VERB	Vpptf-r3s	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+8	и	и	CCONJ	Cp	_	9	cc	_	_
+9	снесе	снеса	VERB	Vpptf-r3s	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	7	conj	_	_
+10	яйца	яйце	NOUN	Ncnpi	Definite=Ind|Gender=Neut|Number=Plur	7	obj	_	_
+11	в	в	ADP	R	_	14	case	_	_
+12	още	още	ADV	Dq	Degree=Pos	14	advmod	_	_
+13	три	три	NUM	Mc-pi	Definite=Ind|Number=Plur|NumType=Card	14	nummod	_	_
+14	гнезда	гнезда	NOUN	Ncmt	Gender=Masc|Number=Count	7	obl	_	SpaceAfter=No
+15	.	.	PUNCT	punct	_	7	punct	_	_
+
+# sent_id = 66
+# text = След два месеца новоизлюпените костенурчета ще пробият черупките си, за да започнат своето собствено пътуване.
+1	След	след	ADP	R	_	3	case	_	_
+2	два	два	NUM	Mcmpi	Definite=Ind|Gender=Masc|Number=Plur|NumType=Card	3	nummod	_	_
+3	месеца	месец	NOUN	Ncmt	Gender=Masc|Number=Count	7	obl	_	_
+4	новоизлюпените	новоизлюпен	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	5	amod	_	_
+5	костенурчета	костенурче	NOUN	Ncnpi	Definite=Ind|Gender=Neut|Number=Plur	7	nsubj	_	_
+6	ще	ще	AUX	Tx	_	7	aux	_	_
+7	пробият	пробия-(се)	VERB	Vpptf-r3p	Aspect=Perf|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+8	черупките	черупка	NOUN	Ncfpd	Definite=Def|Gender=Fem|Number=Plur	7	obj	_	_
+9	си	свой	PRON	Psxto	Case=Nom|Poss=Yes|PronType=Prs|Reflex=Yes	8	det	_	SpaceAfter=No
+10	,	,	PUNCT	punct	_	13	punct	_	_
+11	за	за	ADP	R	ExtPos=SCONJ	13	mark	_	_
+12	да	да	AUX	Tx	_	11	fixed	_	_
+13	започнат	започна	VERB	Vpptf-r3p	Aspect=Perf|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	7	advcl	_	_
+14	своето	свой	DET	Psxlos-nd	Definite=Def|Gender=Neut|Number=Sing|Poss=Yes|PronType=Prs|Reflex=Yes	16	det	_	_
+15	собствено	собствен	ADJ	Ansi	Definite=Ind|Degree=Pos|Gender=Neut|Number=Sing	16	amod	_	_
+16	пътуване	пътуване	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	13	obj	_	SpaceAfter=No
+17	.	.	PUNCT	punct	_	7	punct	_	SpacesAfter=\n
+
+# sent_id = 67
+# text = След като е снесла всичките си яйца, възрастната костенурка отново поема към местата си за хранене около бреговете на Флорида.
+1	След	след	ADP	R	ExtPos=SCONJ	4	mark	_	_
+2	като	като	ADP	R	_	1	fixed	_	_
+3	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	4	aux	_	_
+4	снесла	снеса-(се)	VERB	Vpptcao-sfi	Aspect=Perf|Definite=Ind|Gender=Fem|Number=Sing|Tense=Past|VerbForm=Part|Voice=Act	12	advcl	_	_
+5	всичките	всичка	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	7	amod	_	_
+6	си	свой	PRON	Psxto	Case=Nom|Poss=Yes|PronType=Prs|Reflex=Yes	5	det	_	_
+7	яйца	яйце	NOUN	Ncnpi	Definite=Ind|Gender=Neut|Number=Plur	4	obj	_	SpaceAfter=No
+8	,	,	PUNCT	punct	_	4	punct	_	_
+9	възрастната	възрастен	ADJ	Afsd	Definite=Def|Degree=Pos|Gender=Fem|Number=Sing	10	amod	_	_
+10	костенурка	костенурка	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	12	nsubj	_	_
+11	отново	отново	ADV	Dt	Degree=Pos	12	advmod	_	_
+12	поема	поемам	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+13	към	към	ADP	R	_	14	case	_	_
+14	местата	място	NOUN	Ncnpd	Definite=Def|Gender=Neut|Number=Plur	12	iobj	_	_
+15	си	свой	PRON	Psxto	Case=Nom|Poss=Yes|PronType=Prs|Reflex=Yes	14	det	_	_
+16	за	за	ADP	R	_	17	case	_	_
+17	хранене	хранене	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	14	nmod	_	_
+18	около	около	ADP	R	_	19	case	_	_
+19	бреговете	брег	NOUN	Ncmpd	Definite=Def|Gender=Masc|Number=Plur	14	nmod	_	_
+20	на	на	ADP	R	_	21	case	_	_
+21	Флорида	флорида	PROPN	Npfsi	Definite=Ind|Gender=Fem|Number=Sing	19	nmod	_	SpaceAfter=No
+22	.	.	PUNCT	punct	_	12	punct	_	_
+
+# sent_id = 68
+# text = На всеки няколко години тя заедно с други възрастни костенурки се връща на същия бряг, за да снесе отново яйца.
+1	На	на	ADP	R	_	4	case	_	_
+2	всеки	всеки	DET	Pce-os-m	Case=Nom|Gender=Masc|Number=Sing|PronType=Tot	4	det	_	_
+3	няколко	няколко	NUM	Md-pi	Definite=Ind|Gender=Fem|Number=Sing|NumType=Card	4	nummod	_	_
+4	години	година	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	12	obl	_	_
+5	тя	аз	PRON	Ppe-os3f	Case=Nom|Gender=Fem|Number=Sing|Person=3|PronType=Prs	12	nsubj	_	_
+6	заедно	заедно	ADV	Dm	Degree=Pos	12	advmod	_	_
+7	с	с	ADP	R	_	10	case	_	_
+8	други	друг	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	10	amod	_	_
+9	възрастни	възрастен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	10	amod	_	_
+10	костенурки	костенурка	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	12	obl	_	_
+11	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	12	expl	_	_
+12	връща	връщам-(се)	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+13	на	на	ADP	R	_	15	case	_	_
+14	същия	същ	ADJ	Amsh	Definite=Def|Degree=Pos|Gender=Masc|Number=Sing	15	amod	_	_
+15	бряг	бряг	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	12	iobj	_	SpaceAfter=No
+16	,	,	PUNCT	punct	_	19	punct	_	_
+17	за	за	ADP	R	ExtPos=SCONJ	19	mark	_	_
+18	да	да	AUX	Tx	_	17	fixed	_	_
+19	снесе	снеса	VERB	Vpptf-r3s	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	12	advcl	_	_
+20	отново	отново	ADV	Dt	Degree=Pos	19	advmod	_	_
+21	яйца	яйце	NOUN	Ncnpi	Definite=Ind|Gender=Neut|Number=Plur	19	obj	_	SpaceAfter=No
+22	.	.	PUNCT	punct	_	12	punct	_	_
+
+# sent_id = 69
+# text = Всяка зелена морска костенурка прави това през целия си живот, който може да продължи до 80 години.
+1	Всяка	всеки	DET	Pce-os-f	Gender=Fem|Number=Sing|PronType=Tot	4	det	_	_
+2	зелена	зелен	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	4	amod	_	_
+3	морска	морски	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	4	amod	_	_
+4	костенурка	костенурка	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	5	nsubj	_	_
+5	прави	правя-(се)	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+6	това	този	PRON	Pde-os-n	Case=Nom|Gender=Neut|Number=Sing|PronType=Dem	5	obj	_	_
+7	през	през	ADP	R	_	10	case	_	_
+8	целия	цял	ADJ	Amsh	Definite=Def|Degree=Pos|Gender=Masc|Number=Sing	10	amod	_	_
+9	си	свой	PRON	Psxto	Case=Nom|Poss=Yes|PronType=Prs|Reflex=Yes	8	det	_	_
+10	живот	живот	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	5	obl	_	SpaceAfter=No
+11	,	,	PUNCT	punct	_	13	punct	_	_
+12	който	който	PRON	Pre-os-m	Case=Nom|Gender=Masc|Number=Sing|PronType=Rel	13	nsubj	_	_
+13	може	мога	VERB	Vpiif-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	10	acl:relcl	_	_
+14	да	да	AUX	Tx	_	15	aux	_	_
+15	продължи	продължа	VERB	Vpptf-r3s	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	13	xcomp	_	_
+16	до	до	ADP	R	_	18	case	_	_
+17	80	осемдесет	NUM	Mc-pi	Definite=Ind|Number=Plur|NumType=Card	18	nummod	_	_
+18	години	година	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	15	iobj	_	SpaceAfter=No
+19	.	.	PUNCT	punct	_	5	punct	_	_
+
+# sent_id = 70
+# text = През това време ще се родят хиляди малки зелени морски костенурки, които ще се отправят към открито море.
+1	През	през	ADP	R	_	3	case	_	_
+2	това	този	DET	Pde-os-n	Case=Nom|Gender=Neut|Number=Sing|PronType=Dem	3	det	_	_
+3	време	време	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	6	obl	_	_
+4	ще	ще	AUX	Tx	_	6	aux	_	_
+5	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	6	expl	_	_
+6	родят	родя-(се)	VERB	Vpptf-r3p	Aspect=Perf|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+7	хиляди	хиляда	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	6	nsubj	_	_
+8	малки	малък	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	11	amod	_	_
+9	зелени	зелен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	11	amod	_	_
+10	морски	морски	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	11	amod	_	_
+11	костенурки	костенурка	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	7	nmod	_	SpaceAfter=No
+12	,	,	PUNCT	punct	_	16	punct	_	_
+13	които	който	PRON	Pre-op	Case=Nom|Number=Plur|PronType=Rel	16	nsubj	_	_
+14	ще	ще	AUX	Tx	_	16	aux	_	_
+15	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	16	expl	_	_
+16	отправят	отправя-(се)	VERB	Vpptf-r3p	Aspect=Perf|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	11	acl:relcl	_	_
+17	към	към	ADP	R	_	19	case	_	_
+18	открито	открит	ADJ	Ansi	Definite=Ind|Degree=Pos|Gender=Neut|Number=Sing	19	amod	_	_
+19	море	море	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	16	iobj	_	SpaceAfter=No
+20	.	.	PUNCT	punct	_	6	punct	_	SpaceAfter=No
+

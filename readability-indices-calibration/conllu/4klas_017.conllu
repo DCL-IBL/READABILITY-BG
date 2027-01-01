@@ -1,0 +1,157 @@
+# newdoc id = 4klas_017
+# grade = 4
+# level = 4
+# type = literary
+# source_set = exam
+# generator = UDPipe 2, https://lindat.mff.cuni.cz/services/udpipe
+# udpipe_model = bulgarian-btb-ud-2.17-251125
+# udpipe_model_licence = CC BY-NC-SA
+# newdoc
+# newpar
+# sent_id = 1
+# text = Отидохме на Ежкова полянка.
+1	Отидохме	отида	VERB	Vppif-o1p	Aspect=Perf|Mood=Ind|Number=Plur|Person=1|Tense=Past|VerbForm=Fin|Voice=Act	0	root	_	_
+2	на	на	ADP	R	_	4	case	_	_
+3	Ежкова	ежкова	PROPN	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	4	amod	_	_
+4	полянка	полянка	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	1	iobj	_	SpaceAfter=No
+5	.	.	PUNCT	punct	_	1	punct	_	SpacesAfter=\n
+
+# sent_id = 2
+# text = Внимателно прегледахме опадалата шума.
+1	Внимателно	внимателно	ADV	Dm	Degree=Pos	2	advmod	_	_
+2	прегледахме	прегледам	VERB	Vpptf-o1p	Aspect=Perf|Mood=Ind|Number=Plur|Person=1|Tense=Past|VerbForm=Fin|Voice=Act	0	root	_	_
+3	опадалата	опадая	ADJ	Afsd	Aspect=Perf|Definite=Def|Degree=Pos|Gender=Fem|Number=Sing|Tense=Past|VerbForm=Part|Voice=Act	4	amod	_	_
+4	шума	шума	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	2	obj	_	SpaceAfter=No
+5	.	.	PUNCT	punct	_	2	punct	_	SpacesAfter=\n
+
+# sent_id = 3
+# text = Може би Ежко и сега мързеливо бе заспал, както го намерихме лятос след богатия нощен лов направо на полянката, без да се прибере вкъщи.
+1	Може	може	VERB	Vniif-r3s	Aspect=Imp|ExtPos=ADV|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	8	advcl	_	_
+2	би	съм	AUX	Vxitu-o3s	Aspect=Imp|Mood=Cnd|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	1	fixed	_	_
+3	Ежко	ежко	ADV	Dm	Degree=Pos	8	advmod	_	_
+4	и	и	CCONJ	Cp	_	6	cc	_	_
+5	сега	сега	ADV	Dt	Degree=Pos	6	advmod	_	_
+6	мързеливо	мързеливо	ADV	Dm	Degree=Pos	8	advmod	_	_
+7	бе	съм	AUX	Vxitf-t3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	8	aux	_	_
+8	заспал	заспя	VERB	Vppicao-smi	Aspect=Perf|Definite=Ind|Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part|Voice=Act	0	root	_	SpaceAfter=No
+9	,	,	PUNCT	punct	_	12	punct	_	_
+10	както	както	ADV	Prm	PronType=Rel	12	advmod	_	_
+11	го	аз	PRON	Ppetas3m	Case=Acc|Gender=Masc|Number=Sing|Person=3|PronType=Prs	12	obj	_	_
+12	намерихме	намеря-(се)	VERB	Vpptf-o1p	Aspect=Perf|Mood=Ind|Number=Plur|Person=1|Tense=Past|VerbForm=Fin|Voice=Act	8	advcl	_	_
+13	лятос	лятос	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	12	obl	_	_
+14	след	след	ADP	R	_	17	case	_	_
+15	богатия	богат	ADJ	Amsh	Definite=Def|Degree=Pos|Gender=Masc|Number=Sing	17	amod	_	_
+16	нощен	нощен	ADJ	Amsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	17	amod	_	_
+17	лов	лов	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	12	obl	_	_
+18	направо	направо	ADV	Dl	Degree=Pos	17	advmod	_	_
+19	на	на	ADP	R	_	20	case	_	_
+20	полянката	полянка	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	17	nmod	_	SpaceAfter=No
+21	,	,	PUNCT	punct	_	25	punct	_	_
+22	без	без	ADP	R	_	25	case	_	_
+23	да	да	AUX	Tx	_	25	aux	_	_
+24	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	25	expl	_	_
+25	прибере	прибера-(се)	VERB	Vpptf-r3s	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	17	acl	_	_
+26	вкъщи	вкъщи	ADV	Dl	Degree=Pos	25	advmod	_	SpaceAfter=No
+27	.	.	PUNCT	punct	_	8	punct	_	SpacesAfter=\n
+
+# sent_id = 4
+# text = Но сега го нямаше.
+1	Но	но	CCONJ	Cc	_	4	cc	_	_
+2	сега	сега	ADV	Dt	Degree=Pos	4	advmod	_	_
+3	го	аз	PRON	Ppetas3m	Case=Acc|Gender=Masc|Number=Sing|Person=3|PronType=Prs	4	obj	_	_
+4	нямаше	нямам	VERB	Vnitf-m3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin|Voice=Act	0	root	_	SpaceAfter=No
+5	.	.	PUNCT	punct	_	4	punct	_	SpacesAfter=\n
+
+# sent_id = 5
+# text = Трапчинката, в която го бяхме намерили, сега беше празна, а на дъното под боровите игли какво мислите намерихме?
+1	Трапчинката	трапчинка	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	11	nsubj	_	SpaceAfter=No
+2	,	,	PUNCT	punct	_	7	punct	_	_
+3	в	в	ADP	R	_	4	case	_	_
+4	която	който	PRON	Pre-os-f	Case=Nom|Gender=Fem|Number=Sing|PronType=Rel	7	obl	_	_
+5	го	аз	PRON	Ppetas3m	Case=Acc|Gender=Masc|Number=Sing|Person=3|PronType=Prs	7	obj	_	_
+6	бяхме	съм	AUX	Vxitf-t1p	Aspect=Imp|Mood=Ind|Number=Plur|Person=1|Tense=Past|VerbForm=Fin|Voice=Act	7	aux	_	_
+7	намерили	намеря-(се)	VERB	Vpptcao-p-i	Aspect=Perf|Definite=Ind|Number=Plur|Tense=Past|VerbForm=Part|Voice=Act	1	acl:relcl	_	SpaceAfter=No
+8	,	,	PUNCT	punct	_	7	punct	_	_
+9	сега	сега	ADV	Dt	Degree=Pos	11	advmod	_	_
+10	беше	съм	AUX	Vxitf-t3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	11	cop	_	_
+11	празна	празен	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	0	root	_	SpaceAfter=No
+12	,	,	PUNCT	punct	_	13	punct	_	_
+13	а	а	CCONJ	Cp	_	21	cc	_	_
+14	на	на	ADP	R	_	15	case	_	_
+15	дъното	дъно	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	21	obl	_	_
+16	под	под	ADP	R	_	18	case	_	_
+17	боровите	боров	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	18	amod	_	_
+18	игли	игла	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	15	nmod	_	_
+19	какво	какъв	DET	Pia--s-n	Gender=Neut|Number=Sing|PronType=Int	21	obj	_	_
+20	мислите	мисля	VERB	Vpitf-r2p	Aspect=Imp|Mood=Ind|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin|Voice=Act	21	obj	_	_
+21	намерихме	намеря-(се)	VERB	Vpptf-o1p	Aspect=Perf|Mood=Ind|Number=Plur|Person=1|Tense=Past|VerbForm=Fin|Voice=Act	11	conj	_	SpaceAfter=No
+22	?	?	PUNCT	punct	_	11	punct	_	SpacesAfter=\n
+
+# sent_id = 6
+# text = Две жаби с големи зелени шарки.
+1	Две	два	NUM	Mcfpi	Definite=Ind|Gender=Fem|Number=Plur|NumType=Card	2	nummod	_	_
+2	жаби	жаба	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	0	root	_	_
+3	с	с	ADP	R	_	6	case	_	_
+4	големи	голям	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	6	amod	_	_
+5	зелени	зелен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	6	amod	_	_
+6	шарки	шарка	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	2	nmod	_	SpaceAfter=No
+7	.	.	PUNCT	punct	_	2	punct	_	SpacesAfter=\n
+
+# sent_id = 7
+# text = Така разбрахме, че нашият Ежко вече отдавна не е бил тук.
+1	Така	така	ADV	Pdm	PronType=Dem	2	advmod	_	_
+2	разбрахме	разбря-(се)	VERB	Vpptf-o1p	Aspect=Perf|Mood=Ind|Number=Plur|Person=1|Tense=Past|VerbForm=Fin|Voice=Act	0	root	_	SpaceAfter=No
+3	,	,	PUNCT	punct	_	12	punct	_	_
+4	че	че	SCONJ	Cs	_	12	mark	_	_
+5	нашият	наш	DET	Pszl-s1mf	Definite=Def|Gender=Masc|Number=Sing|Person=1|Poss=Yes|PronType=Prs	6	det	_	_
+6	Ежко	ежко	PROPN	Npmsi	Definite=Ind|Gender=Masc|Number=Sing	12	nsubj	_	_
+7	вече	вече	ADV	Dt	Degree=Pos	12	advmod	_	_
+8	отдавна	отдавна	ADV	Dt	Degree=Pos	12	advmod	_	_
+9	не	не	PART	Tn	Polarity=Neg	12	advmod	_	_
+10	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	12	aux	_	_
+11	бил	съм	AUX	Vxitcat-smi	Aspect=Imp|Definite=Ind|Gender=Masc|Mood=Ind|Number=Sing|VerbForm=Part|Voice=Act	12	cop	_	_
+12	тук	там	ADV	Pdl	PronType=Dem	2	ccomp	_	SpaceAfter=No
+13	.	.	PUNCT	punct	_	2	punct	_	SpacesAfter=\n
+
+# sent_id = 8
+# text = Тази нощ, може би и предната.
+1	Тази	този	DET	Pde-os-f	Case=Nom|Gender=Fem|Number=Sing|PronType=Dem	2	det	_	_
+2	нощ	нощ	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	7	obl	_	SpaceAfter=No
+3	,	,	PUNCT	punct	_	4	punct	_	_
+4	може	може	VERB	Vniif-r3s	Aspect=Imp|ExtPos=ADV|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	7	advcl	_	_
+5	би	съм	AUX	Vxitu-o3s	Aspect=Imp|Mood=Cnd|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	4	fixed	_	_
+6	и	и	CCONJ	Cp	_	7	cc	_	_
+7	предната	преден	ADJ	Afsd	Definite=Def|Degree=Pos|Gender=Fem|Number=Sing	0	root	_	SpaceAfter=No
+8	.	.	PUNCT	punct	_	7	punct	_	SpacesAfter=\n
+
+# sent_id = 9
+# text = Сигурно уплашен от дъждовете, сериозно се е заел най-после да си търси зимовище.
+1	Сигурно	сигурно	ADV	Dd	Degree=Pos	2	advmod	_	_
+2	уплашен	уплаша	ADJ	Vpptcv--smi	Aspect=Perf|Definite=Ind|Gender=Masc|Number=Sing|VerbForm=Part|Voice=Pass	9	nsubj	_	_
+3	от	от	ADP	R	_	4	case	_	_
+4	дъждовете	дъжд	NOUN	Ncmpd	Definite=Def|Gender=Masc|Number=Plur	2	obl	_	SpaceAfter=No
+5	,	,	PUNCT	punct	_	2	punct	_	_
+6	сериозно	сериозно	ADV	Dm	Degree=Pos	9	advmod	_	_
+7	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	9	expl	_	_
+8	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	9	aux	_	_
+9	заел	заема-(се)	VERB	Vpptcao-smi	Aspect=Perf|Definite=Ind|Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part|Voice=Act	0	root	_	_
+10	най-после	после	ADV	Dt	Degree=Sup	9	advmod	_	_
+11	да	да	AUX	Tx	_	13	aux	_	_
+12	си	се	PRON	Ppxtd	Case=Dat|PronType=Prs|Reflex=Yes	13	expl	_	_
+13	търси	търся	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	9	ccomp	_	_
+14	зимовище	зимовище	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	13	obj	_	SpaceAfter=No
+15	.	.	PUNCT	punct	_	9	punct	_	SpacesAfter=\n
+
+# sent_id = 10
+# text = Дано си намери!
+1	Дано	дано	PART	Tm	_	3	discourse	_	_
+2	си	се	PRON	Ppxtd	Case=Dat|PronType=Prs|Reflex=Yes	3	expl	_	_
+3	намери	намеря-(се)	VERB	Vpptf-r3s	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	SpaceAfter=No
+4	!	!	PUNCT	punct	_	3	punct	_	SpacesAfter=\n
+
+# sent_id = 11
+# text = По Симеон Янев
+1	По	по	ADP	R	_	2	case	_	_
+2	Симеон	симеон	PROPN	Npmsi	Definite=Ind|Gender=Masc|Number=Sing	0	root	_	_
+3	Янев	янев	PROPN	Hmsi	Definite=Ind|Gender=Masc|Number=Sing	2	flat	_	SpaceAfter=No
+

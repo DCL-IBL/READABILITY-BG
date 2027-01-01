@@ -1,0 +1,300 @@
+# newdoc id = 4klas_026
+# grade = 4
+# level = 4
+# type = informational
+# source_set = exam
+# generator = UDPipe 2, https://lindat.mff.cuni.cz/services/udpipe
+# udpipe_model = bulgarian-btb-ud-2.17-251125
+# udpipe_model_licence = CC BY-NC-SA
+# newdoc
+# newpar
+# sent_id = 1
+# text = Добре дошли в Мотилия
+1	Добре	добре	ADV	Dm	Degree=Pos	2	advmod	_	_
+2	дошли	дойда	VERB	Vppicao-p-i	Aspect=Perf|Definite=Ind|Number=Plur|Tense=Past|VerbForm=Part|Voice=Act	0	root	_	_
+3	в	в	ADP	R	_	4	case	_	_
+4	Мотилия	мотилия	PROPN	Npfsi	Definite=Ind|Gender=Fem|Number=Sing	2	iobj	_	SpacesAfter=\n
+
+# sent_id = 2
+# text = – Страната на мотовете!
+1	–	–	CCONJ	Cc	_	2	cc	_	_
+2	Страната	страна	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	0	root	_	_
+3	на	на	ADP	R	_	4	case	_	_
+4	мотовете	мот	NOUN	Ncmpd	Definite=Def|Gender=Masc|Number=Plur	2	nmod	_	SpaceAfter=No
+5	!	!	PUNCT	punct	_	2	punct	_	SpacesAfter=\n
+
+# sent_id = 3
+# text = Начело на Мотилия е принцеса
+1	Начело	начело	ADV	Dl	Degree=Pos	0	root	_	_
+2	на	на	ADP	R	_	3	case	_	_
+3	Мотилия	мотилия	PROPN	Npfsi	Definite=Ind|Gender=Fem|Number=Sing	1	obl	_	_
+4	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	1	cop	_	_
+5	принцеса	принцеса	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	1	nsubj	_	SpacesAfter=\n
+
+# sent_id = 4
+# text = Пагу.
+1	Пагу	пагу	PROPN	Npmsi	Definite=Ind|Gender=Masc|Number=Sing	0	root	_	SpaceAfter=No
+2	.	.	PUNCT	punct	_	1	punct	_	SpacesAfter=\n
+
+# sent_id = 5
+# text = В това кралство живеят „чудати древни същества”.
+1	В	в	ADP	R	_	3	case	_	_
+2	това	този	DET	Pde-os-n	Case=Nom|Gender=Neut|Number=Sing|PronType=Dem	3	det	_	_
+3	кралство	кралство	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	4	obl	_	_
+4	живеят	живея	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+5	„	„	PUNCT	punct	_	8	punct	_	SpaceAfter=No
+6	чудати	чудат	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	8	amod	_	_
+7	древни	древен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	8	amod	_	_
+8	същества”	съществам	NOUN	Ncmpi	Definite=Ind|Gender=Neut|Number=Plur	4	nsubj	_	SpaceAfter=No
+9	.	.	PUNCT	punct	_	4	punct	_	SpacesAfter=\n
+
+# sent_id = 6
+# text = Мотовете са винаги усмихнати и добронамерени, живеят стотици години.
+1	Мотовете	мот	NOUN	Ncmpd	Definite=Def|Gender=Masc|Number=Plur	4	nsubj	_	_
+2	са	съм	AUX	Vxitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	4	cop	_	_
+3	винаги	винаги	ADV	Dt	Degree=Pos	4	advmod	_	_
+4	усмихнати	усмихнат	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	0	root	_	_
+5	и	и	CCONJ	Cp	_	6	cc	_	_
+6	добронамерени	добронамерен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	4	conj	_	SpaceAfter=No
+7	,	,	PUNCT	punct	_	8	punct	_	_
+8	живеят	живея	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	4	conj	_	_
+9	стотици	стотица	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	8	obj	_	_
+10	години	година	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	9	nmod	_	SpaceAfter=No
+11	.	.	PUNCT	punct	_	4	punct	_	SpacesAfter=\n
+
+# sent_id = 7
+# text = Невидими са за хората освен за онези, на които имат доверие.
+1	Невидими	невидим	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	0	root	_	_
+2	са	съм	AUX	Vxitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	1	cop	_	_
+3	за	за	ADP	R	_	4	case	_	_
+4	хората	хора	NOUN	Nc-ld	Definite=Def|Number=Ptan	1	obl	_	_
+5	освен	освен	ADP	R	_	7	case	_	_
+6	за	за	ADP	R	_	7	case	_	_
+7	онези	този	DET	Pde-op	Number=Plur|PronType=Dem	1	obl	_	SpaceAfter=No
+8	,	,	PUNCT	punct	_	11	punct	_	_
+9	на	на	ADP	R	_	10	case	_	_
+10	които	който	PRON	Pre-op	Case=Nom|Number=Plur|PronType=Rel	11	iobj	_	_
+11	имат	имам	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	7	acl:relcl	_	_
+12	доверие	доверие	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	11	obj	_	SpaceAfter=No
+13	.	.	PUNCT	punct	_	1	punct	_	SpacesAfter=\n
+
+# sent_id = 8
+# text = Главният герой в книгата е малкият мот Мукс, както и Бобо – едно будно хлапе.
+1	Главният	главен	ADJ	Amsf	Definite=Def|Degree=Pos|Gender=Masc|Number=Sing	2	amod	_	_
+2	герой	герой	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	0	root	_	_
+3	в	в	ADP	R	_	4	case	_	_
+4	книгата	книга	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	2	nmod	_	_
+5	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	2	cop	_	_
+6	малкият	малък	ADJ	Amsf	Definite=Def|Degree=Pos|Gender=Masc|Number=Sing	7	amod	_	_
+7	мот	мот	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	2	nsubj	_	_
+8	Мукс	мукс	PROPN	Hmsi	Definite=Ind|Gender=Masc|Number=Sing	7	nmod	_	SpaceAfter=No
+9	,	,	PUNCT	punct	_	10	punct	_	_
+10	както	както	ADV	Prm	ExtPos=SCONJ|PronType=Rel	12	cc	_	_
+11	и	и	CCONJ	Cp	_	10	fixed	_	_
+12	Бобо	бобо	PROPN	Npmsi	Definite=Ind|Gender=Masc|Number=Sing	7	conj	_	_
+13	–	–	PROPN	Vpptf-o3s	Degree=Pos	16	advmod	_	_
+14	едно	един	DET	Pfe-os-ni	Case=Nom|Definite=Ind|Gender=Neut|Number=Sing|PronType=Ind	16	det	_	_
+15	будно	буден	ADJ	Ansi	Definite=Ind|Degree=Pos|Gender=Neut|Number=Sing	16	amod	_	_
+16	хлапе	хлапе	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	12	nmod	_	SpaceAfter=No
+17	.	.	PUNCT	punct	_	2	punct	_	SpacesAfter=\n
+
+# sent_id = 9
+# text = Един ден всички мотове са извикани спешно от принцеса
+1	Един	един	DET	Pfe-os-mi	Case=Nom|Definite=Ind|Gender=Masc|Number=Sing|PronType=Ind	2	det	_	_
+2	ден	ден	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	6	obl	_	_
+3	всички	всеки	DET	Pce-op	Case=Nom|Number=Plur|PronType=Tot	4	det	_	_
+4	мотове	мот	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	6	nsubj:pass	_	_
+5	са	съм	AUX	Vxitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	6	aux:pass	_	_
+6	извикани	извикам	VERB	Vpptcv--p-i	Aspect=Perf|Definite=Ind|Number=Plur|VerbForm=Part|Voice=Pass	0	root	_	_
+7	спешно	спешно	ADV	Dm	Degree=Pos	6	advmod	_	_
+8	от	от	ADP	R	_	9	case	_	_
+9	принцеса	принцес	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	6	iobj	_	SpacesAfter=\n
+
+# sent_id = 10
+# text = Пагу.
+1	Пагу	пагу	PROPN	Npmsi	Definite=Ind|Gender=Masc|Number=Sing	0	root	_	SpaceAfter=No
+2	.	.	PUNCT	punct	_	1	punct	_	SpacesAfter=\n
+
+# sent_id = 11
+# text = Новините са обезпокоителни: хората са станали все по-потиснати, вглъбени в проблемите си, вманиачени по новите си електронни придобивки, забравили са да се радват на малките неща от живота.
+1	Новините	новина	NOUN	Ncfpd	Definite=Def|Gender=Fem|Number=Plur	3	nsubj	_	_
+2	са	съм	AUX	Vxitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	3	cop	_	_
+3	обезпокоителни	обезпокоителен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	0	root	_	SpaceAfter=No
+4	:	:	PUNCT	punct	_	7	punct	_	_
+5	хората	хора	NOUN	Nc-ld	Definite=Def|Number=Ptan	7	nsubj	_	_
+6	са	съм	AUX	Vxitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	7	aux	_	_
+7	станали	стана	VERB	Vppicao-p-i	Aspect=Perf|Definite=Ind|Number=Plur|Tense=Past|VerbForm=Part|Voice=Act	3	conj	_	_
+8	все	все	ADV	Dq	Degree=Pos	9	advmod	_	_
+9	по-потиснати	потиснат	ADJ	Vpptcv--p-i	Definite=Ind|Degree=Cmp|Number=Plur	7	obj	_	SpaceAfter=No
+10	,	,	PUNCT	punct	_	11	punct	_	_
+11	вглъбени	вглъбя-(се)	ADJ	Vpptcv--p-i	Aspect=Perf|Definite=Ind|Degree=Pos|Number=Plur|VerbForm=Part|Voice=Pass	9	conj	_	_
+12	в	в	ADP	R	_	13	case	_	_
+13	проблемите	проблем	NOUN	Ncmpd	Definite=Def|Gender=Masc|Number=Plur	11	obl	_	_
+14	си	свой	PRON	Psxto	Case=Nom|Poss=Yes|PronType=Prs|Reflex=Yes	13	det	_	SpaceAfter=No
+15	,	,	PUNCT	punct	_	16	punct	_	_
+16	вманиачени	вманиачен	ADJ	Vpptcv--p-i	Aspect=Perf|Definite=Ind|Degree=Pos|Number=Plur|VerbForm=Part|Voice=Pass	7	conj	_	_
+17	по	по	ADP	R	_	21	case	_	_
+18	новите	нов	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	21	amod	_	_
+19	си	свой	PRON	Psxto	Case=Nom|Poss=Yes|PronType=Prs|Reflex=Yes	18	det	_	_
+20	електронни	електронен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	21	amod	_	_
+21	придобивки	придобивка	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	16	obl	_	SpaceAfter=No
+22	,	,	PUNCT	punct	_	23	punct	_	_
+23	забравили	забравя-(се)	VERB	Vpptcao-p-i	Aspect=Perf|Definite=Ind|Number=Plur|Tense=Past|VerbForm=Part|Voice=Act	3	conj	_	_
+24	са	съм	AUX	Vxitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	23	aux	_	_
+25	да	да	AUX	Tx	_	27	aux	_	_
+26	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	27	expl	_	_
+27	радват	радвам-(се)	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	23	xcomp	_	_
+28	на	на	ADP	R	_	30	case	_	_
+29	малките	малък	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	30	amod	_	_
+30	неща	някой	DET	Pfe-op--i	Definite=Ind|Number=Plur|PronType=Ind	27	iobj	_	_
+31	от	от	ADP	R	_	32	case	_	_
+32	живота	живот	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	30	nmod	_	SpaceAfter=No
+33	.	.	PUNCT	punct	_	3	punct	_	SpacesAfter=\n
+
+# sent_id = 12
+# text = А това се отразява на мотовете.
+1	А	а	CCONJ	Cp	_	4	cc	_	_
+2	това	този	PRON	Pde-os-n	Case=Nom|Gender=Neut|Number=Sing|PronType=Dem	4	nsubj	_	_
+3	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	4	expl	_	_
+4	отразява	отразявам-(се)	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+5	на	на	ADP	R	_	6	case	_	_
+6	мотовете	мот	NOUN	Ncmpd	Definite=Def|Gender=Masc|Number=Plur	4	iobj	_	SpaceAfter=No
+7	.	.	PUNCT	punct	_	4	punct	_	SpacesAfter=\n
+
+# sent_id = 13
+# text = Когато хората не са в хармония със себе си, мотовете посивяват и има опасност да изчезнат от света на хората.
+1	Когато	когато	ADV	Prt	PronType=Rel	6	advmod	_	_
+2	хората	хора	NOUN	Nc-ld	Definite=Def|Number=Ptan	6	nsubj	_	_
+3	не	не	PART	Tn	Polarity=Neg	6	advmod	_	_
+4	са	съм	AUX	Vxitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	6	cop	_	_
+5	в	в	ADP	R	_	6	case	_	_
+6	хармония	хармония	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	12	advcl	_	_
+7	със	със	ADP	R	_	8	case	_	_
+8	себе	себе	PRON	Ppxla	Case=Acc|ExtPos=PRON|PronType=Prs|Reflex=Yes	6	nmod	_	_
+9	си	си	PART	T	_	8	fixed	_	SpaceAfter=No
+10	,	,	PUNCT	punct	_	6	punct	_	_
+11	мотовете	мот	NOUN	Ncmpd	Definite=Def|Gender=Masc|Number=Plur	12	nsubj	_	_
+12	посивяват	посивявам-(се)	VERB	Vpiif-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+13	и	и	CCONJ	Cp	_	14	cc	_	_
+14	има	има	VERB	Vnitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	12	conj	_	_
+15	опасност	опасност	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	14	obj	_	_
+16	да	да	AUX	Tx	_	17	aux	_	_
+17	изчезнат	изчезна	VERB	Vppif-r3p	Aspect=Perf|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	15	acl	_	_
+18	от	от	ADP	R	_	19	case	_	_
+19	света	свят	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	17	iobj	_	_
+20	на	на	ADP	R	_	21	case	_	_
+21	хората	хора	NOUN	Nc-ld	Definite=Def|Number=Ptan	19	nmod	_	SpaceAfter=No
+22	.	.	PUNCT	punct	_	12	punct	_	SpacesAfter=\n
+
+# sent_id = 14
+# text = Затова някой трябва да измисли план как да направят хората отново щастливи.
+1	Затова	затова	ADV	Pds	_	3	advmod	_	_
+2	някой	някой	PRON	Pfe-os-m	Case=Nom|Gender=Masc|Number=Sing|PronType=Ind	5	nsubj	_	_
+3	трябва	трябва	VERB	Vniif-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+4	да	да	AUX	Tx	_	5	aux	_	_
+5	измисли	измисля	VERB	Vpptf-r3s	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	3	ccomp	_	_
+6	план	план	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	5	obj	_	_
+7	как	как	ADV	Pim	PronType=Int	9	advmod	_	_
+8	да	да	AUX	Tx	_	9	aux	_	_
+9	направят	направя-(се)	VERB	Vpptf-r3p	Aspect=Perf|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	6	acl	_	_
+10	хората	хора	NOUN	Nc-ld	Definite=Def|Number=Ptan	9	nsubj	_	_
+11	отново	отново	ADV	Dt	Degree=Pos	12	advmod	_	_
+12	щастливи	щастлив	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	9	obj	_	SpaceAfter=No
+13	.	.	PUNCT	punct	_	3	punct	_	SpacesAfter=\n
+
+# sent_id = 15
+# text = Този някой се оказва малкият Бобо.
+1	Този	този	DET	Pde-os-m	Gender=Masc|Number=Sing|PronType=Dem	2	det	_	_
+2	някой	някой	PRON	Pfe-os-m	Case=Nom|Gender=Masc|Number=Sing|PronType=Ind	4	nsubj	_	_
+3	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	4	expl	_	_
+4	оказва	оказвам-(се)	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+5	малкият	малък	ADJ	Amsf	Definite=Def|Degree=Pos|Gender=Masc|Number=Sing	6	amod	_	_
+6	Бобо	бобо	PROPN	Npmsi	Definite=Ind|Gender=Masc|Number=Sing	4	nsubj	_	SpaceAfter=No
+7	.	.	PUNCT	punct	_	4	punct	_	SpacesAfter=\n
+
+# sent_id = 16
+# text = Дали героите ще успеят да помогнат на хората или някой ще им попречи?
+1	Дали	дали	PART	Ti	_	4	discourse	_	_
+2	героите	герой	NOUN	Ncmpd	Definite=Def|Gender=Masc|Number=Plur	4	nsubj	_	_
+3	ще	ще	AUX	Tx	_	4	aux	_	_
+4	успеят	успея	VERB	Vppif-r3p	Aspect=Perf|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+5	да	да	AUX	Tx	_	6	aux	_	_
+6	помогнат	помогна	VERB	Vppif-r3p	Aspect=Perf|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	4	xcomp	_	_
+7	на	на	ADP	R	_	8	case	_	_
+8	хората	хора	NOUN	Nc-ld	Definite=Def|Number=Ptan	6	iobj	_	_
+9	или	или	CCONJ	Cp	_	13	cc	_	_
+10	някой	някой	PRON	Pfe-os-m	Case=Nom|Gender=Masc|Number=Sing|PronType=Ind	13	nsubj	_	_
+11	ще	ще	AUX	Tx	_	13	aux	_	_
+12	им	аз	PRON	Ppetdp3	Case=Dat|Number=Plur|Person=3|PronType=Prs	13	iobj	_	_
+13	попречи	попреча	VERB	Vpptf-r3s	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	4	conj	_	SpaceAfter=No
+14	?	?	PUNCT	punct	_	4	punct	_	SpacesAfter=\n
+
+# sent_id = 17
+# text = Всичко това ще разберете в увлекателната книжка „Приключенията на мотовете“!
+1	Всичко	всеки	PRON	Pce-os-n	Case=Nom|Gender=Neut|Number=Sing|PronType=Tot	4	obj	_	_
+2	това	този	PRON	Pde-os-n	Case=Nom|Gender=Neut|Number=Sing|PronType=Dem	4	obj	_	_
+3	ще	ще	AUX	Tx	_	4	aux	_	_
+4	разберете	разбера-(се)	VERB	Vpptf-r2p	Aspect=Perf|Mood=Ind|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+5	в	в	ADP	R	_	7	case	_	_
+6	увлекателната	увлекателен	ADJ	Afsd	Definite=Def|Degree=Pos|Gender=Fem|Number=Sing	7	amod	_	_
+7	книжка	книжка	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	4	obl	_	_
+8	„	„	PUNCT	punct	_	9	punct	_	SpaceAfter=No
+9	Приключенията	приключение	NOUN	Ncnpd	Definite=Def|Gender=Neut|Number=Plur	7	nmod	_	_
+10	на	на	ADP	R	_	11	case	_	_
+11	мотовете“	мотовете“	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	9	nmod	_	SpaceAfter=No
+12	!	!	PUNCT	punct	_	4	punct	_	SpacesAfter=\n
+
+# sent_id = 18
+# text = Признавам, че исках да прочета тази книжка, привлечена от изящния ѝ външен вид.
+1	Признавам	признавам-(се)	VERB	Vpitf-r1s	Aspect=Imp|Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	SpaceAfter=No
+2	,	,	PUNCT	punct	_	4	punct	_	_
+3	че	че	SCONJ	Cs	_	4	mark	_	_
+4	исках	искам	VERB	Vpitf-m1s	Aspect=Imp|Mood=Ind|Number=Sing|Person=1|Tense=Imp|VerbForm=Fin|Voice=Act	1	ccomp	_	_
+5	да	да	AUX	Tx	_	6	aux	_	_
+6	прочета	прочета	VERB	Vpptf-r1s	Aspect=Perf|Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin|Voice=Act	4	ccomp	_	_
+7	тази	този	DET	Pde-os-f	Case=Nom|Gender=Fem|Number=Sing|PronType=Dem	8	det	_	_
+8	книжка	книжка	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	6	obj	_	SpaceAfter=No
+9	,	,	PUNCT	punct	_	10	punct	_	_
+10	привлечена	привлеча	ADJ	Vpptcv--sfi	Aspect=Perf|Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing|VerbForm=Part|Voice=Pass	8	amod	_	_
+11	от	от	ADP	R	_	15	case	_	_
+12	изящния	изящен	ADJ	Amsh	Definite=Def|Degree=Pos|Gender=Masc|Number=Sing	15	amod	_	_
+13	ѝ	ѝ	CCONJ	Cp	_	14	cc	_	_
+14	външен	външен	ADJ	Amsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	12	conj	_	_
+15	вид	вид	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	10	obl	_	SpaceAfter=No
+16	.	.	PUNCT	punct	_	1	punct	_	SpacesAfter=\n
+
+# sent_id = 19
+# text = След като я прочетох, съм възхитена от идеята на текста, написан от Радостина Николова.
+1	След	след	ADP	R	ExtPos=SCONJ	4	mark	_	_
+2	като	като	ADP	R	_	1	fixed	_	_
+3	я	аз	PRON	Ppetas3f	Case=Acc|Gender=Fem|Number=Sing|Person=3|PronType=Prs	4	obj	_	_
+4	прочетох	прочета	VERB	Vpptf-o1s	Aspect=Perf|Mood=Ind|Number=Sing|Person=1|Tense=Past|VerbForm=Fin|Voice=Act	7	advcl	_	SpaceAfter=No
+5	,	,	PUNCT	punct	_	4	punct	_	_
+6	съм	съм	AUX	Vxitf-r1s	Aspect=Imp|Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin|Voice=Act	7	aux:pass	_	_
+7	възхитена	възхитя-(се)	VERB	Vpptcv--sfi	Aspect=Perf|Definite=Ind|Gender=Fem|Number=Sing|VerbForm=Part|Voice=Pass	0	root	_	_
+8	от	от	ADP	R	_	9	case	_	_
+9	идеята	идея	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	7	iobj	_	_
+10	на	на	ADP	R	_	11	case	_	_
+11	текста	текст	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	9	nmod	_	SpaceAfter=No
+12	,	,	PUNCT	punct	_	13	punct	_	_
+13	написан	напиша	ADJ	Vpptcv--smi	Aspect=Perf|Definite=Ind|Gender=Masc|Number=Sing|VerbForm=Part|Voice=Pass	11	amod	_	_
+14	от	от	ADP	R	_	15	case	_	_
+15	Радостина	радостина	PROPN	Npfsi	Definite=Ind|Gender=Fem|Number=Sing	13	obl	_	_
+16	Николова	николова	PROPN	Hfsi	Definite=Ind|Gender=Fem|Number=Sing	15	flat	_	SpaceAfter=No
+17	.	.	PUNCT	punct	_	7	punct	_	SpacesAfter=\n
+
+# sent_id = 20
+# text = Толкова е актуален и поучителен!
+1	Толкова	толкова	ADV	Pdq	NumType=Card|PronType=Dem	3	advmod	_	_
+2	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	3	cop	_	_
+3	актуален	актуален	ADJ	Amsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	0	root	_	_
+4	и	и	CCONJ	Cp	_	5	cc	_	_
+5	поучителен	поучителен	ADJ	Amsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	3	conj	_	SpaceAfter=No
+6	!	!	PUNCT	punct	_	3	punct	_	SpacesAfter=\n
+
+# sent_id = 21
+# text = По Милена Трендафилова
+1	По	по	ADP	R	_	2	case	_	_
+2	Милена	милена	PROPN	Npfsi	Definite=Ind|Gender=Fem|Number=Sing	0	root	_	_
+3	Трендафилова	трендафилова	PROPN	Hfsi	Definite=Ind|Gender=Fem|Number=Sing	2	flat	_	SpaceAfter=No
+

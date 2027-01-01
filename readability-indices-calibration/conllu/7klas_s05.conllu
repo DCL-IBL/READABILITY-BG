@@ -1,0 +1,302 @@
+# newdoc id = 7klas_s05
+# grade = 7
+# level = 7
+# type = informational
+# source_set = supplementary
+# generator = UDPipe 2, https://lindat.mff.cuni.cz/services/udpipe
+# udpipe_model = bulgarian-btb-ud-2.17-251125
+# udpipe_model_licence = CC BY-NC-SA
+# newdoc
+# newpar
+# sent_id = 1
+# text = На 1 април, наричан Ден на лъжата, трябва да бъде излъган всеки срещнат.
+1	На	на	ADP	R	_	3	case	_	_
+2	1	първи	ADJ	Momsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing|NumType=Ord	3	amod	_	_
+3	април	април	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	10	obl	_	SpaceAfter=No
+4	,	,	PUNCT	punct	_	6	punct	_	_
+5	наричан	наричам-(се)	ADJ	Vpitcv--smi	Aspect=Imp|Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing|VerbForm=Part|Voice=Pass	6	amod	_	_
+6	Ден	ден	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	3	nmod	_	_
+7	на	на	ADP	R	_	8	case	_	_
+8	лъжата	лъжа	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	6	nmod	_	SpaceAfter=No
+9	,	,	PUNCT	punct	_	6	punct	_	_
+10	трябва	трябва	VERB	Vniif-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+11	да	да	AUX	Tx	_	13	aux	_	_
+12	бъде	бъда	AUX	Vyptf-r3s	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	13	aux:pass	_	_
+13	излъган	излъга-(се)	VERB	Vpptcv--smi	Aspect=Perf|Definite=Ind|Gender=Masc|Number=Sing|VerbForm=Part|Voice=Pass	10	ccomp	_	_
+14	всеки	всеки	DET	Pce-os-m	Case=Nom|Gender=Masc|Number=Sing|PronType=Tot	15	det	_	_
+15	срещнат	срещна-(се)	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	13	nsubj:pass	_	SpaceAfter=No
+16	.	.	PUNCT	punct	_	10	punct	_	_
+
+# sent_id = 2
+# text = Лъжата е разрешена, за да се развеселяват хората.
+1	Лъжата	лъжа	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	3	nsubj:pass	_	_
+2	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	3	aux:pass	_	_
+3	разрешена	разреша	VERB	Vpptcv--sfi	Aspect=Perf|Definite=Ind|Gender=Fem|Number=Sing|VerbForm=Part|Voice=Pass	0	root	_	SpaceAfter=No
+4	,	,	PUNCT	punct	_	8	punct	_	_
+5	за	за	ADP	R	ExtPos=SCONJ	8	mark	_	_
+6	да	да	AUX	Tx	_	5	fixed	_	_
+7	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	8	expl	_	_
+8	развеселяват	развеселявам	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	3	advcl	_	_
+9	хората	хора	NOUN	Nc-ld	Definite=Def|Number=Ptan	8	nsubj:pass	_	SpaceAfter=No
+10	.	.	PUNCT	punct	_	3	punct	_	_
+
+# sent_id = 3
+# text = От най-древни времена почитали април като несериозен месец.
+1	От	от	ADP	R	_	3	case	_	_
+2	най-древни	древен	ADJ	A-pi	Definite=Ind|Degree=Sup|Number=Plur	3	amod	_	_
+3	времена	време	NOUN	Ncnpi	Definite=Ind|Gender=Neut|Number=Plur	4	obl	_	_
+4	почитали	почитам	VERB	Vpitcam-p-i	Aspect=Imp|Definite=Ind|Number=Plur|Tense=Imp|VerbForm=Part|Voice=Act	0	root	_	_
+5	април	април	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	4	obj	_	_
+6	като	като	ADP	R	_	8	case	_	_
+7	несериозен	несериозен	ADJ	Amsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	8	amod	_	_
+8	месец	месец	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	4	obl	_	SpaceAfter=No
+9	.	.	PUNCT	punct	_	4	punct	_	_
+
+# sent_id = 4
+# text = Години наред се вярвало, че който излъже на този ден, него няма да го хапят бълхите през лятото.
+1	Години	година	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	4	obl	_	_
+2	наред	наред	ADV	Dm	Degree=Pos	1	advmod	_	_
+3	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	4	expl	_	_
+4	вярвало	вярва	VERB	Vpitcam-sni	Aspect=Imp|Definite=Ind|Gender=Neut|Number=Sing|Tense=Imp|VerbForm=Part|Voice=Act	0	root	_	SpaceAfter=No
+5	,	,	PUNCT	punct	_	14	punct	_	_
+6	че	че	SCONJ	Cs	_	14	mark	_	_
+7	който	който	PRON	Pre-os-m	Case=Nom|Gender=Masc|Number=Sing|PronType=Rel	8	nsubj	_	_
+8	излъже	излъжа-(се)	VERB	Vpptf-o3s	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	14	advcl	_	_
+9	на	на	ADP	R	_	11	case	_	_
+10	този	този	DET	Pde-os-m	Gender=Masc|Number=Sing|PronType=Dem	11	det	_	_
+11	ден	ден	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	8	iobj	_	SpaceAfter=No
+12	,	,	PUNCT	punct	_	8	punct	_	_
+13	него	аз	PRON	Ppelas3m	Case=Acc|Gender=Masc|Number=Sing|Person=3|PronType=Prs	14	obj	_	_
+14	няма	нямам	VERB	Vnitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	4	ccomp	_	_
+15	да	да	AUX	Tx	_	17	aux	_	_
+16	го	аз	PRON	Ppetas3m	Case=Acc|Gender=Masc|Number=Sing|Person=3|PronType=Prs	17	expl	_	_
+17	хапят	хапя	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	14	ccomp	_	_
+18	бълхите	бълх	NOUN	Ncmpd	Definite=Def|Gender=Masc|Number=Plur	17	nsubj	_	_
+19	през	през	ADP	R	_	20	case	_	_
+20	лятото	лято	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	17	obl	_	SpaceAfter=No
+21	.	.	PUNCT	punct	_	4	punct	_	_
+
+# sent_id = 5
+# text = Дори в Индия по това време нарочно предизвиквали комични недоразумения между хората.
+1	Дори	дори	PART	Te	_	3	discourse	_	_
+2	в	в	ADP	R	_	3	case	_	_
+3	Индия	индия	PROPN	Npfsi	Definite=Ind|Gender=Fem|Number=Sing	8	obl	_	_
+4	по	по	ADP	R	_	6	case	_	_
+5	това	този	DET	Pde-os-n	Case=Nom|Gender=Neut|Number=Sing|PronType=Dem	6	det	_	_
+6	време	време	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	8	obl	_	_
+7	нарочно	нарочно	ADV	Dm	Degree=Pos	8	advmod	_	_
+8	предизвиквали	предизвиквам	VERB	Vpitcam-p-i	Aspect=Imp|Definite=Ind|Number=Plur|Tense=Imp|VerbForm=Part|Voice=Act	0	root	_	_
+9	комични	комичен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	10	amod	_	_
+10	недоразумения	недоразумение	NOUN	Ncnpi	Definite=Ind|Gender=Neut|Number=Plur	8	obj	_	_
+11	между	между	ADP	R	_	12	case	_	_
+12	хората	хора	NOUN	Nc-ld	Definite=Def|Number=Ptan	10	nmod	_	SpaceAfter=No
+13	.	.	PUNCT	punct	_	8	punct	_	_
+
+# sent_id = 6
+# text = Датата 1 април била определена от французите като Ден на лъжата.
+1	Датата	дата	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	5	nsubj:pass	_	_
+2	1	първи	ADJ	Momsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing|NumType=Ord	3	amod	_	_
+3	април	април	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	1	nmod	_	_
+4	била	съм	AUX	Vxitcat-sfi	Aspect=Imp|Definite=Ind|Gender=Fem|Mood=Ind|Number=Sing|VerbForm=Part|Voice=Act	5	aux:pass	_	_
+5	определена	определя-(се)	VERB	Vpptcv--sfi	Aspect=Perf|Definite=Ind|Gender=Fem|Number=Sing|VerbForm=Part|Voice=Pass	0	root	_	_
+6	от	от	ADP	R	_	7	case	_	_
+7	французите	французин	NOUN	Ncmpd	Definite=Def|Gender=Masc|Number=Plur	5	iobj	_	_
+8	като	като	ADP	R	_	9	case	_	_
+9	Ден	ден	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	5	obl	_	_
+10	на	на	ADP	R	_	11	case	_	_
+11	лъжата	лъжа	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	9	nmod	_	SpaceAfter=No
+12	.	.	PUNCT	punct	_	5	punct	_	_
+
+# sent_id = 7
+# text = Той станал официален празник на 1 април 1564 г.
+1	Той	аз	PRON	Ppe-os3m	Case=Nom|Gender=Masc|Number=Sing|Person=3|PronType=Prs	2	nsubj	_	_
+2	станал	стана	VERB	Vppicao-smi	Aspect=Perf|Definite=Ind|Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part|Voice=Act	0	root	_	_
+3	официален	официален	ADJ	Amsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	4	amod	_	_
+4	празник	празник	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	2	obj	_	_
+5	на	на	ADP	R	_	7	case	_	_
+6	1	първи	ADJ	Momsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing|NumType=Ord	7	amod	_	_
+7	април	април	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	2	obl	_	_
+8	1564	1564	ADJ	Mofsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing|NumType=Ord	9	amod	_	_
+9	г.	година	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	7	nmod	_	_
+
+# sent_id = 8
+# text = Французите наричали деня „априлски риби”, защото по това време започвал риболовът.
+1	Французите	французин	NOUN	Ncmpd	Definite=Def|Gender=Masc|Number=Plur	2	nsubj	_	_
+2	наричали	наричам-(се)	VERB	Vpitcao-p-i	Aspect=Imp|Definite=Ind|Number=Plur|Tense=Imp|VerbForm=Part|Voice=Act	0	root	_	_
+3	деня	ден	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	2	obj	_	_
+4	„	„	PUNCT	punct	_	6	punct	_	SpaceAfter=No
+5	априлски	априлски	ADJ	Amsi	Definite=Ind|Degree=Pos|Number=Plur	6	amod	_	_
+6	риби”	риби”	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	3	nmod	_	SpaceAfter=No
+7	,	,	PUNCT	punct	_	12	punct	_	_
+8	защото	защото	ADV	Prc	_	12	advmod	_	_
+9	по	по	ADP	R	_	11	case	_	_
+10	това	този	DET	Pde-os-n	Case=Nom|Gender=Neut|Number=Sing|PronType=Dem	11	det	_	_
+11	време	време	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	12	obl	_	_
+12	започвал	започвам-(се)	VERB	Vpitcao-smi	Aspect=Imp|Definite=Ind|Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part|Voice=Act	2	advcl	_	_
+13	риболовът	риболов	NOUN	Ncmsf	Definite=Def|Gender=Masc|Number=Sing	12	nsubj	_	SpaceAfter=No
+14	.	.	PUNCT	punct	_	2	punct	_	_
+
+# sent_id = 9
+# text = Децата по улиците тайно забождали или залепвали хартиени риби по гърбовете на минувачите.
+1	Децата	дете	NOUN	Ncnpd	Definite=Def|Gender=Neut|Number=Plur	5	nsubj	_	_
+2	по	по	ADP	R	_	3	case	_	_
+3	улиците	улица	NOUN	Ncfpd	Definite=Def|Gender=Fem|Number=Plur	1	nmod	_	_
+4	тайно	тайно	ADV	Dm	Degree=Pos	5	advmod	_	_
+5	забождали	забождам-(се)	VERB	Vpitcam-p-i	Aspect=Imp|Definite=Ind|Number=Plur|Tense=Imp|VerbForm=Part|Voice=Act	0	root	_	_
+6	или	или	CCONJ	Cp	_	7	cc	_	_
+7	залепвали	залепвам	VERB	Vpitcam-p-i	Aspect=Imp|Definite=Ind|Number=Plur|Tense=Imp|VerbForm=Part|Voice=Act	5	conj	_	_
+8	хартиени	хартиен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	9	amod	_	_
+9	риби	риба	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	7	obj	_	_
+10	по	по	ADP	R	_	11	case	_	_
+11	гърбовете	гръб	NOUN	Ncmpd	Definite=Def|Gender=Masc|Number=Plur	7	obl	_	_
+12	на	на	ADP	R	_	13	case	_	_
+13	минувачите	минувач	NOUN	Ncmpd	Definite=Def|Gender=Masc|Number=Plur	11	nmod	_	SpaceAfter=No
+14	.	.	PUNCT	punct	_	5	punct	_	_
+
+# sent_id = 10
+# text = Близо столетие преди това, през 1446 г., празникът бил въведен от бургундския херцог Филип, зъл, циничен и отегчен от живота човек, който се чувствал добре само в компанията на шута си, с когото непрекъснато измисляли разни подигравки и издевателства над придворните.
+1	Близо	близо	ADV	Dl	Degree=Pos	2	advmod	_	_
+2	столетие	столетие	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	12	obl	_	_
+3	преди	преди	ADP	R	_	4	case	_	_
+4	това	този	PRON	Pde-os-n	Case=Nom|Gender=Neut|Number=Sing|PronType=Dem	2	nmod	_	SpaceAfter=No
+5	,	,	PUNCT	punct	_	8	punct	_	_
+6	през	през	ADP	R	_	8	case	_	_
+7	1446	1446	ADJ	Mofsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing|NumType=Ord	8	amod	_	_
+8	г.	година	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	2	nmod	_	SpaceAfter=No
+9	,	,	PUNCT	punct	_	8	punct	_	_
+10	празникът	празник	NOUN	Ncmsf	Definite=Def|Gender=Masc|Number=Sing	12	nsubj:pass	_	_
+11	бил	съм	AUX	Vxitcat-smi	Aspect=Imp|Definite=Ind|Gender=Masc|Mood=Ind|Number=Sing|VerbForm=Part|Voice=Act	12	aux:pass	_	_
+12	въведен	въведа	VERB	Vpptcv--smi	Aspect=Perf|Definite=Ind|Gender=Masc|Number=Sing|VerbForm=Part|Voice=Pass	0	root	_	_
+13	от	от	ADP	R	_	15	case	_	_
+14	бургундския	бургундски	ADJ	Amsh	Definite=Def|Degree=Pos|Gender=Masc|Number=Sing	15	amod	_	_
+15	херцог	херцог	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	12	iobj	_	_
+16	Филип	филип	PROPN	Npmsi	Definite=Ind|Gender=Masc|Number=Sing	15	nmod	_	SpaceAfter=No
+17	,	,	PUNCT	punct	_	25	punct	_	_
+18	зъл	зъл	ADJ	Amsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	25	amod	_	SpaceAfter=No
+19	,	,	PUNCT	punct	_	20	punct	_	_
+20	циничен	циничен	ADJ	Amsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	18	conj	_	_
+21	и	и	CCONJ	Cp	_	22	cc	_	_
+22	отегчен	отегча-(се)	ADJ	Vpptcv--smi	Aspect=Perf|Definite=Ind|Gender=Masc|Number=Sing|VerbForm=Part|Voice=Pass	18	conj	_	_
+23	от	от	ADP	R	_	24	case	_	_
+24	живота	живот	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	22	obl	_	_
+25	човек	човек	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	15	nmod	_	SpaceAfter=No
+26	,	,	PUNCT	punct	_	29	punct	_	_
+27	който	който	PRON	Pre-os-m	Case=Nom|Gender=Masc|Number=Sing|PronType=Rel	29	nsubj	_	_
+28	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	29	expl	_	_
+29	чувствал	чувствам-(се)	VERB	Vpitcao-smi	Aspect=Imp|Definite=Ind|Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part|Voice=Act	25	acl:relcl	_	_
+30	добре	добре	ADV	Dm	Degree=Pos	29	advmod	_	_
+31	само	само	ADV	Dd	Degree=Pos	33	advmod	_	_
+32	в	в	ADP	R	_	33	case	_	_
+33	компанията	компания	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	29	obl	_	_
+34	на	на	ADP	R	_	35	case	_	_
+35	шута	шут	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	33	nmod	_	_
+36	си	свой	PRON	Psxto	Case=Nom|Poss=Yes|PronType=Prs|Reflex=Yes	35	det	_	SpaceAfter=No
+37	,	,	PUNCT	punct	_	41	punct	_	_
+38	с	с	ADP	R	_	39	case	_	_
+39	когото	който	PRON	Pre-as-m	Animacy=Anim|Case=Acc|Gender=Masc|Number=Sing|PronType=Rel	41	obl	_	_
+40	непрекъснато	непрекъснато	ADV	Dm	Degree=Pos	41	advmod	_	_
+41	измисляли	измислям	VERB	Vpiicao-p-i	Aspect=Imp|Definite=Ind|Number=Plur|Tense=Imp|VerbForm=Part|Voice=Act	25	acl:relcl	_	_
+42	разни	разен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	43	amod	_	_
+43	подигравки	подигравка	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	41	nsubj	_	_
+44	и	и	CCONJ	Cp	_	45	cc	_	_
+45	издевателства	издевателство	NOUN	Ncnpi	Definite=Ind|Gender=Neut|Number=Plur	43	conj	_	_
+46	над	над	ADP	R	_	47	case	_	_
+47	придворните	придворен	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	43	nmod	_	SpaceAfter=No
+48	.	.	PUNCT	punct	_	12	punct	_	_
+
+# sent_id = 11
+# text = В България празникът е популяризиран от завърнали се от Европа в родината си български студенти.
+1	В	в	ADP	R	_	2	case	_	_
+2	България	българия	PROPN	Npfsi	Definite=Ind|Gender=Fem|Number=Sing	5	obl	_	_
+3	празникът	празник	NOUN	Ncmsf	Definite=Def|Gender=Masc|Number=Sing	5	nsubj:pass	_	_
+4	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	5	aux:pass	_	_
+5	популяризиран	популяризирам	VERB	Vpptcv--smi	Aspect=Perf|Definite=Ind|Gender=Masc|Number=Sing|VerbForm=Part|Voice=Pass	0	root	_	_
+6	от	от	ADP	R	_	15	case	_	_
+7	завърнали	завърна-(се)	ADJ	Vppicao-p-i	Aspect=Perf|Definite=Ind|Number=Plur|Tense=Past|VerbForm=Part|Voice=Act	15	amod	_	_
+8	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	7	expl	_	_
+9	от	от	ADP	R	_	10	case	_	_
+10	Европа	европа	PROPN	Npfsi	Definite=Ind|Gender=Fem|Number=Sing	7	obl	_	_
+11	в	в	ADP	R	_	12	case	_	_
+12	родината	родина	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	7	obl	_	_
+13	си	свой	PRON	Psxto	Case=Nom|Poss=Yes|PronType=Prs|Reflex=Yes	12	det	_	_
+14	български	български	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	15	amod	_	_
+15	студенти	студент	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	5	iobj	_	SpaceAfter=No
+16	.	.	PUNCT	punct	_	5	punct	_	_
+
+# sent_id = 12
+# text = През 1970 г. денят официално е обявен за Международен ден на радиохумора, т. е. никой не трябвало да приема сериозно първоаприлските новинарски емисии.
+1	През	през	ADP	R	_	3	case	_	_
+2	1970	1970	ADJ	Mofsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing|NumType=Ord	3	amod	_	_
+3	г.	година	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	7	obl	_	_
+4	денят	ден	NOUN	Ncmsf	Definite=Def|Gender=Masc|Number=Sing	7	nsubj:pass	_	_
+5	официално	официално	ADV	Dm	Degree=Pos	7	advmod	_	_
+6	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	7	aux:pass	_	_
+7	обявен	обявя-(се)	VERB	Vpptcv--smi	Aspect=Perf|Definite=Ind|Gender=Masc|Number=Sing|VerbForm=Part|Voice=Pass	0	root	_	_
+8	за	за	ADP	R	_	10	case	_	_
+9	Международен	международен	ADJ	Amsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	10	amod	_	_
+10	ден	ден	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	7	iobj	_	_
+11	на	на	ADP	R	_	12	case	_	_
+12	радиохумора	радиохумор	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	10	nmod	_	SpaceAfter=No
+13	,	,	PUNCT	punct	_	18	punct	_	_
+14	т.	точка	ADV	Cc	_	18	advmod	_	_
+15	е.	е.	NOUN	Ncfsi	_	18	advmod	_	_
+16	никой	никой	PRON	Pne-os-m	Case=Nom|Gender=Masc|Number=Sing|PronType=Neg	18	nsubj	_	_
+17	не	не	PART	Tn	Polarity=Neg	18	advmod	_	_
+18	трябвало	трябва	VERB	Vniicam-sni	Aspect=Imp|Definite=Ind|Gender=Neut|Number=Sing|Tense=Imp|VerbForm=Part|Voice=Act	7	conj	_	_
+19	да	да	AUX	Tx	_	20	aux	_	_
+20	приема	приемам	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	18	ccomp	_	_
+21	сериозно	сериозно	ADV	Dm	Degree=Pos	20	advmod	_	_
+22	първоаприлските	първоаприлски	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	24	amod	_	_
+23	новинарски	новинарски	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	24	amod	_	_
+24	емисии	емисия	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	20	obj	_	SpaceAfter=No
+25	.	.	PUNCT	punct	_	7	punct	_	_
+
+# sent_id = 13
+# text = В една такава емисия например се съобщавало следното: след шестгодишни наблюдения учените установили, че небето избледнява и че коефициентът на синьото драстично се е понижил от 9,3 на 6,9%, следователно е възможно в най-близко време небето да загуби синия си цвят.
+1	В	в	ADP	R	_	4	case	_	_
+2	една	един	DET	Pfe-os-fi	Definite=Ind|Gender=Fem|Number=Sing|PronType=Ind	4	det	_	_
+3	такава	такъв	DET	Pda--s-f	Gender=Fem|Number=Sing|PronType=Dem	4	det	_	_
+4	емисия	емисия	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	7	obl	_	_
+5	например	например	ADV	Dd	Degree=Pos	7	advmod	_	_
+6	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	7	expl	_	_
+7	съобщавало	съобщавам	VERB	Vpitcao-sni	Aspect=Imp|Definite=Ind|Gender=Neut|Number=Sing|Tense=Past|VerbForm=Part|Voice=Act	0	root	_	_
+8	следното	следен	ADJ	Ansd	Definite=Def|Degree=Pos|Gender=Neut|Number=Sing	7	nsubj	_	SpaceAfter=No
+9	:	:	PUNCT	punct	_	14	punct	_	_
+10	след	след	ADP	R	_	12	case	_	_
+11	шестгодишни	шестгодишен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	12	amod	_	_
+12	наблюдения	наблюдение	NOUN	Ncnpi	Definite=Ind|Gender=Neut|Number=Plur	14	obl	_	_
+13	учените	уча-(се)	NOUN	Ncmpd	Definite=Def|Gender=Masc|Number=Plur	14	nsubj	_	_
+14	установили	установя-(се)	VERB	Vpptcao-p-i	Aspect=Perf|Definite=Ind|Number=Plur|Tense=Past|VerbForm=Part|Voice=Act	7	csubj	_	SpaceAfter=No
+15	,	,	PUNCT	punct	_	18	punct	_	_
+16	че	че	SCONJ	Cs	_	18	mark	_	_
+17	небето	небе	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	18	nsubj	_	_
+18	избледнява	избледнявам	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	8	acl	_	_
+19	и	и	CCONJ	Cp	_	27	cc	_	_
+20	че	че	SCONJ	Cs	_	27	mark	_	_
+21	коефициентът	коефициент	NOUN	Ncmsf	Definite=Def|Gender=Masc|Number=Sing	27	nsubj	_	_
+22	на	на	ADP	R	_	23	case	_	_
+23	синьото	синьо	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	21	nmod	_	_
+24	драстично	драстично	ADV	Dm	Degree=Pos	27	advmod	_	_
+25	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	27	expl	_	_
+26	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	27	aux	_	_
+27	понижил	понижа	VERB	Vpptcao-smi	Aspect=Perf|Definite=Ind|Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part|Voice=Act	18	conj	_	_
+28	от	от	ADP	R	_	29	case	_	_
+29	9,3	9,3	NUM	Mc-pi	Definite=Ind|Number=Plur|NumType=Card	27	obl	_	_
+30	на	на	ADP	R	_	32	case	_	_
+31	6,9	6,9	NUM	Mc-pi	Definite=Ind|Number=Plur|NumType=Card	32	nummod	_	SpaceAfter=No
+32	%	процент	NOUN	Ncmt	Gender=Masc|Number=Count	29	nmod	_	SpaceAfter=No
+33	,	,	PUNCT	punct	_	36	punct	_	_
+34	следователно	следователно	SCONJ	Cs	_	36	mark	_	_
+35	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	36	cop	_	_
+36	възможно	възможно	ADV	Dd	Degree=Pos	27	advcl	_	_
+37	в	в	ADP	R	_	39	case	_	_
+38	най-близко	най-близък	ADJ	Ansi	Definite=Ind|Degree=Sup|Gender=Neut|Number=Sing	39	amod	_	_
+39	време	време	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	36	obl	_	_
+40	небето	небе	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	42	nsubj	_	_
+41	да	да	AUX	Tx	_	42	aux	_	_
+42	загуби	загубя-(се)	VERB	Vpptf-r3s	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	36	csubj	_	_
+43	синия	син	ADJ	Amsh	Definite=Def|Degree=Pos|Gender=Masc|Number=Sing	45	amod	_	_
+44	си	свой	PRON	Psxto	Case=Nom|Poss=Yes|PronType=Prs|Reflex=Yes	43	det	_	_
+45	цвят	цвят	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	42	obj	_	SpaceAfter=No
+46	.	.	PUNCT	punct	_	7	punct	_	SpaceAfter=No
+

@@ -1,0 +1,577 @@
+# newdoc id = 7klas_017
+# grade = 7
+# level = 7
+# type = informational
+# source_set = exam
+# generator = UDPipe 2, https://lindat.mff.cuni.cz/services/udpipe
+# udpipe_model = bulgarian-btb-ud-2.17-251125
+# udpipe_model_licence = CC BY-NC-SA
+# newdoc
+# newpar
+# sent_id = 1
+# text = Ученикът Максим Иванов и баща му Стефан Иванов прекосиха Атлантическия океан с изработената от тях лодка.
+1	Ученикът	ученик	NOUN	Ncmsf	Definite=Def|Gender=Masc|Number=Sing	9	nsubj	_	_
+2	Максим	максим	PROPN	Npmsi	Definite=Ind|Gender=Masc|Number=Sing	1	nmod	_	_
+3	Иванов	иванов	PROPN	Hmsi	Definite=Ind|Gender=Masc|Number=Sing	2	flat	_	_
+4	и	и	CCONJ	Cp	_	5	cc	_	_
+5	баща	баща	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	1	conj	_	_
+6	му	мой	PRON	Psot--3--m	Person=3|Poss=Yes|PronType=Prs	5	det	_	_
+7	Стефан	стефан	PROPN	Npmsi	Definite=Ind|Gender=Masc|Number=Sing	5	nmod	_	_
+8	Иванов	иванов	PROPN	Hmsi	Definite=Ind|Gender=Masc|Number=Sing	7	flat	_	_
+9	прекосиха	прекося	VERB	Vpptf-o3p	Aspect=Perf|Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	0	root	_	_
+10	Атлантическия	атлантически	ADJ	Amsh	Definite=Def|Degree=Pos|Gender=Masc|Number=Sing	11	amod	_	_
+11	океан	океан	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	9	obj	_	_
+12	с	с	ADP	R	_	16	case	_	_
+13	изработената	изработя	ADJ	Vpptcv--sfd	Aspect=Perf|Definite=Def|Degree=Pos|Gender=Fem|Number=Sing|VerbForm=Part|Voice=Pass	16	amod	_	_
+14	от	от	ADP	R	_	15	case	_	_
+15	тях	аз	PRON	Ppelap3	Case=Acc|Number=Plur|Person=3|PronType=Prs	13	obl	_	_
+16	лодка	лодка	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	9	obl	_	SpaceAfter=No
+17	.	.	PUNCT	punct	_	9	punct	_	SpacesAfter=\n
+
+# sent_id = 2
+# text = В средата на юни 2020 г. българите отплаваха от Португалия и след 115 дни акостираха благополучно на брега на остров Барбадос на 6 октомври същата година.
+1	В	в	ADP	R	_	2	case	_	_
+2	средата	среда	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	8	obl	_	_
+3	на	на	ADP	R	_	4	case	_	_
+4	юни	юни	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	2	nmod	_	_
+5	2020	2020	ADJ	Mofsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing|NumType=Ord	6	amod	_	_
+6	г.	година	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	4	nmod	_	_
+7	българите	българин	NOUN	Ncmpd	Definite=Def|Gender=Masc|Number=Plur	8	nsubj	_	_
+8	отплаваха	отплавам	VERB	Vpiif-m3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	0	root	_	_
+9	от	от	ADP	R	_	10	case	_	_
+10	Португалия	португалия	PROPN	Npfsi	Definite=Ind|Gender=Fem|Number=Sing	8	iobj	_	_
+11	и	и	CCONJ	Cp	_	15	cc	_	_
+12	след	след	ADP	R	_	14	case	_	_
+13	115	115	NUM	Mc-pi	Definite=Ind|Number=Plur|NumType=Card	14	nummod	_	_
+14	дни	ден	NOUN	Ncmt	Gender=Masc|Number=Count	15	obl	_	_
+15	акостираха	акостирам	VERB	Vppif-o3p	Aspect=Perf|Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	8	conj	_	_
+16	благополучно	благополучно	ADV	Dm	Degree=Pos	15	advmod	_	_
+17	на	на	ADP	R	_	18	case	_	_
+18	брега	бряг	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	15	iobj	_	_
+19	на	на	ADP	R	_	20	case	_	_
+20	остров	остров	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	18	nmod	_	_
+21	Барбадос	барбадос	PROPN	Npmsi	Definite=Ind|Gender=Masc|Number=Sing	20	nmod	_	_
+22	на	на	ADP	R	_	24	case	_	_
+23	6	шести	ADJ	Momsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing|NumType=Ord	24	amod	_	_
+24	октомври	октомври	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	15	obl	_	_
+25	същата	същ	ADJ	Afsd	Definite=Def|Degree=Pos|Gender=Fem|Number=Sing	26	amod	_	_
+26	година	година	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	24	nmod	_	SpaceAfter=No
+27	.	.	PUNCT	punct	_	8	punct	_	SpacesAfter=\n
+
+# sent_id = 3
+# text = Двамата ентусиасти изминаха 4444 морски мили с лодката, изработена от фибростъкло в гаража им.
+1	Двамата	двама	NUM	Mc-pd	Definite=Def|Number=Plur|NumType=Card	2	nummod	_	_
+2	ентусиасти	ентусиаст	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	3	nsubj	_	_
+3	изминаха	измина	VERB	Vpptf-o3p	Aspect=Perf|Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	0	root	_	_
+4	4444	4444	NUM	Mc-pi	Definite=Ind|Number=Plur|NumType=Card	6	nummod	_	_
+5	морски	морски	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	6	amod	_	_
+6	мили	мила	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	3	obj	_	_
+7	с	с	ADP	R	_	8	case	_	_
+8	лодката	лодка	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	3	obl	_	SpaceAfter=No
+9	,	,	PUNCT	punct	_	10	punct	_	_
+10	изработена	изработя	ADJ	Vpptcv--sfi	Aspect=Perf|Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing|VerbForm=Part|Voice=Pass	8	amod	_	_
+11	от	от	ADP	R	_	12	case	_	_
+12	фибростъкло	фибростъкло	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	10	obl	_	_
+13	в	в	ADP	R	_	14	case	_	_
+14	гаража	гараж	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	10	obl	_	_
+15	им	техен	PRON	Pszt--3	Person=3|Poss=Yes|PronType=Prs	14	det	_	SpaceAfter=No
+16	.	.	PUNCT	punct	_	3	punct	_	SpacesAfter=\n
+
+# sent_id = 4
+# text = 17-годишният Максим постави световен рекорд за най-млад гребец в света, прекосил успешно океан.
+1	17-годишният	17-годишният	ADJ	Amsf	Definite=Def|Degree=Pos|Gender=Masc|Number=Sing	2	amod	_	_
+2	Максим	максим	PROPN	Npmsi	Definite=Ind|Gender=Masc|Number=Sing	3	nsubj	_	_
+3	постави	поставя-(се)	VERB	Vpptf-o3s	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	0	root	_	_
+4	световен	световен	ADJ	Amsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	5	amod	_	_
+5	рекорд	рекорд	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	3	obj	_	_
+6	за	за	ADP	R	_	8	case	_	_
+7	най-млад	млад	ADJ	Amsi	Definite=Ind|Degree=Sup|Gender=Masc|Number=Sing	8	amod	_	_
+8	гребец	гребец	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	5	nmod	_	_
+9	в	в	ADP	R	_	10	case	_	_
+10	света	свят	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	8	nmod	_	SpaceAfter=No
+11	,	,	PUNCT	punct	_	12	punct	_	_
+12	прекосил	прекося-(се)	VERB	Vpptcao-smi	Aspect=Perf|Definite=Ind|Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part|Voice=Act	3	conj	_	_
+13	успешно	успешно	ADV	Dm	Degree=Pos	12	advmod	_	_
+14	океан	океан	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	12	obj	_	SpaceAfter=No
+15	.	.	PUNCT	punct	_	3	punct	_	SpacesAfter=\n
+
+# sent_id = 5
+# text = Когато пътешествието е започнало, той е бил едва на 16 години и 293 дни.
+1	Когато	когато	ADV	Prt	PronType=Rel	4	advmod	_	_
+2	пътешествието	пътешествие	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	4	nsubj	_	_
+3	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	4	aux	_	_
+4	започнало	започна	VERB	Vpptcao-sni	Aspect=Perf|Definite=Ind|Gender=Neut|Number=Sing|Tense=Past|VerbForm=Part|Voice=Act	12	advcl	_	SpaceAfter=No
+5	,	,	PUNCT	punct	_	4	punct	_	_
+6	той	аз	PRON	Ppe-os3m	Case=Nom|Gender=Masc|Number=Sing|Person=3|PronType=Prs	12	nsubj	_	_
+7	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	12	aux	_	_
+8	бил	съм	AUX	Vxitcat-smi	Aspect=Imp|Definite=Ind|Gender=Masc|Mood=Ind|Number=Sing|VerbForm=Part|Voice=Act	12	cop	_	_
+9	едва	едва	ADV	Dq	Degree=Pos	12	advmod	_	_
+10	на	на	ADP	R	_	12	case	_	_
+11	16	16	NUM	Mc-pi	Definite=Ind|Number=Plur|NumType=Card	12	nummod	_	_
+12	години	година	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	0	root	_	_
+13	и	и	CCONJ	Cp	_	15	cc	_	_
+14	293	293	NUM	Mc-pi	Definite=Ind|Number=Plur|NumType=Card	15	nummod	_	_
+15	дни	ден	NOUN	Ncmt	Gender=Masc|Number=Count	12	conj	_	SpaceAfter=No
+16	.	.	PUNCT	punct	_	12	punct	_	SpacesAfter=\n
+
+# sent_id = 6
+# text = Лодката „Неверест“ на бащата и сина пък стана първата в света океанска лодка, задвижвана само с гребла, която е прекосила Атлантика от изток на запад в сезона на ураганите.
+1	Лодката	лодка	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	9	nsubj	_	_
+2	„	„	PUNCT	punct	_	3	punct	_	SpaceAfter=No
+3	Неверест“	неверест“	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	1	nmod	_	_
+4	на	на	ADP	R	_	5	case	_	_
+5	бащата	баща	NOUN	Ncmsd	Definite=Def|Gender=Masc|Number=Sing	3	nmod	_	_
+6	и	и	CCONJ	Cp	_	7	cc	_	_
+7	сина	син	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	5	conj	_	_
+8	пък	пък	PART	Te	_	9	discourse	_	_
+9	стана	стана	VERB	Vppif-o3s	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	0	root	_	_
+10	първата	пръв	ADJ	Mofsd	Definite=Def|Degree=Pos|Gender=Fem|Number=Sing|NumType=Ord	14	amod	_	_
+11	в	в	ADP	R	_	12	case	_	_
+12	света	свят	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	10	obl	_	_
+13	океанска	океански	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	14	amod	_	_
+14	лодка	лодка	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	9	obj	_	SpaceAfter=No
+15	,	,	PUNCT	punct	_	16	punct	_	_
+16	задвижвана	задвижвам-(се)	ADJ	Vpitcv--sfi	Aspect=Imp|Definite=Ind|Gender=Fem|Number=Sing|VerbForm=Part|Voice=Pass	14	amod	_	_
+17	само	само	ADV	Dd	Degree=Pos	19	advmod	_	_
+18	с	с	ADP	R	_	19	case	_	_
+19	гребла	гребла	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	16	obl	_	SpaceAfter=No
+20	,	,	PUNCT	punct	_	23	punct	_	_
+21	която	който	PRON	Pre-os-f	Case=Nom|Gender=Fem|Number=Sing|PronType=Rel	23	nsubj	_	_
+22	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	23	aux	_	_
+23	прекосила	прекося	VERB	Vpptcao-sfi	Aspect=Perf|Definite=Ind|Gender=Fem|Number=Sing|Tense=Past|VerbForm=Part|Voice=Act	14	acl:relcl	_	_
+24	Атлантика	атлантика	PROPN	Npfsi	Definite=Ind|Gender=Fem|Number=Sing	23	obj	_	_
+25	от	от	ADP	R	_	26	case	_	_
+26	изток	изток	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	23	obl	_	_
+27	на	на	ADP	R	_	28	case	_	_
+28	запад	запад	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	26	nmod	_	_
+29	в	в	ADP	R	_	30	case	_	_
+30	сезона	сезон	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	23	obl	_	_
+31	на	на	ADP	R	_	32	case	_	_
+32	ураганите	ураганин	NOUN	Ncmpd	Definite=Def|Gender=Masc|Number=Plur	30	nmod	_	SpaceAfter=No
+33	.	.	PUNCT	punct	_	9	punct	_	SpacesAfter=\n
+
+# sent_id = 7
+# text = С това плаване Стефан и Максим реализираха първата океанска гребна експедиция за България.
+1	С	с	ADP	R	_	3	case	_	_
+2	това	този	DET	Pde-os-n	Case=Nom|Gender=Neut|Number=Sing|PronType=Dem	3	det	_	_
+3	плаване	плаване	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	7	obl	_	_
+4	Стефан	стефан	PROPN	Npmsi	Definite=Ind|Gender=Masc|Number=Sing	7	nsubj	_	_
+5	и	и	CCONJ	Cp	_	6	cc	_	_
+6	Максим	максим	PROPN	Npmsi	Definite=Ind|Gender=Masc|Number=Sing	4	conj	_	_
+7	реализираха	реализирам	VERB	Vpptf-o3p	Aspect=Perf|Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	0	root	_	_
+8	първата	пръв	ADJ	Mofsd	Definite=Def|Degree=Pos|Gender=Fem|Number=Sing|NumType=Ord	11	amod	_	_
+9	океанска	океански	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	11	amod	_	_
+10	гребна	гребен	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	11	amod	_	_
+11	експедиция	експедиция	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	7	obj	_	_
+12	за	за	ADP	R	_	13	case	_	_
+13	България	българия	PROPN	Npfsi	Definite=Ind|Gender=Fem|Number=Sing	11	nmod	_	SpaceAfter=No
+14	.	.	PUNCT	punct	_	7	punct	_	SpacesAfter=\n
+
+# sent_id = 8
+# text = В едно свое интервю двамата разказват, че по време на експедицията преодолели четири тропически бури и урагана „Теди“.
+1	В	в	ADP	R	_	4	case	_	_
+2	едно	един	DET	Pfe-os-ni	Case=Nom|Definite=Ind|Gender=Neut|Number=Sing|PronType=Ind	4	det	_	_
+3	свое	свой	DET	Psxlos-ni	Definite=Ind|Gender=Neut|Number=Sing|Poss=Yes|PronType=Prs|Reflex=Yes	4	det	_	_
+4	интервю	интервю	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	6	obl	_	_
+5	двамата	двама	NUM	Mc-pd	Definite=Def|Number=Plur|NumType=Card	6	nsubj	_	_
+6	разказват	разказвам	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	SpaceAfter=No
+7	,	,	PUNCT	punct	_	13	punct	_	_
+8	че	че	SCONJ	Cs	_	13	mark	_	_
+9	по	по	ADP	R	ExtPos=ADP	10	case	_	_
+10	време	време	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	13	obl	_	_
+11	на	на	ADP	R	_	12	case	_	_
+12	експедицията	експедиция	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	10	nmod	_	_
+13	преодолели	преодолея	VERB	Vpptcao-p-i	Aspect=Perf|Definite=Ind|Number=Plur|Tense=Past|VerbForm=Part|Voice=Act	6	ccomp	_	_
+14	четири	четири	NUM	Mc-pi	Definite=Ind|Number=Plur|NumType=Card	16	nummod	_	_
+15	тропически	тропически	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	16	amod	_	_
+16	бури	буря	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	13	nsubj	_	_
+17	и	и	CCONJ	Cp	_	18	cc	_	_
+18	урагана	урагана	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	16	conj	_	_
+19	„	„	PUNCT	punct	_	20	punct	_	SpaceAfter=No
+20	Теди“	теди“	PROPN	Npmsi	Definite=Ind|Gender=Masc|Number=Sing	18	nmod	_	SpaceAfter=No
+21	.	.	PUNCT	punct	_	6	punct	_	SpacesAfter=\n
+
+# sent_id = 9
+# text = Заради силните вълни, течения и ветрове Максим и Стефан прекарали няколко дни на морска котва.
+1	Заради	заради	ADP	R	_	3	case	_	_
+2	силните	силен	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	3	amod	_	_
+3	вълни	вълна	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	11	obl	_	SpaceAfter=No
+4	,	,	PUNCT	punct	_	5	punct	_	_
+5	течения	течение	NOUN	Ncnpi	Definite=Ind|Gender=Neut|Number=Plur	3	conj	_	_
+6	и	и	CCONJ	Cp	_	7	cc	_	_
+7	ветрове	вятър	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	3	conj	_	_
+8	Максим	максим	PROPN	Npmsi	Definite=Ind|Gender=Masc|Number=Sing	11	nsubj	_	_
+9	и	и	CCONJ	Cp	_	10	cc	_	_
+10	Стефан	стефан	PROPN	Npmsi	Definite=Ind|Gender=Masc|Number=Sing	8	conj	_	_
+11	прекарали	прекарам-(се)	VERB	Vpptcao-p-i	Aspect=Perf|Definite=Ind|Number=Plur|Tense=Past|VerbForm=Part|Voice=Act	0	root	_	_
+12	няколко	няколко	ADV	Md-pi	Definite=Ind|PronType=Ind	13	advmod	_	_
+13	дни	ден	NOUN	Ncmt	Gender=Masc|Number=Count	11	obl	_	_
+14	на	на	ADP	R	_	16	case	_	_
+15	морска	морски	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	16	amod	_	_
+16	котва	котва	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	11	obl	_	SpaceAfter=No
+17	.	.	PUNCT	punct	_	11	punct	_	SpacesAfter=\n
+
+# sent_id = 10
+# text = Въпреки всички трудности те не изгубили кураж.
+1	Въпреки	въпреки	ADP	R	_	3	case	_	_
+2	всички	всеки	DET	Pce-op	Case=Nom|Number=Plur|PronType=Tot	3	det	_	_
+3	трудности	трудност	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	6	obl	_	_
+4	те	аз	PRON	Ppe-op3	Case=Nom|Number=Plur|Person=3|PronType=Prs	6	nsubj	_	_
+5	не	не	PART	Tn	Polarity=Neg	6	advmod	_	_
+6	изгубили	изгубя-(се)	VERB	Vpptcao-p-i	Aspect=Perf|Definite=Ind|Number=Plur|Tense=Past|VerbForm=Part|Voice=Act	0	root	_	_
+7	кураж	кураж	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	6	obj	_	SpaceAfter=No
+8	.	.	PUNCT	punct	_	6	punct	_	SpacesAfter=\n
+
+# sent_id = 11
+# text = Всеки ден бил изпълнен с неочаквани изпитания, но бащата и синът не се поддали на отчаянието.
+1	Всеки	всеки	DET	Pce-os-m	Case=Nom|Gender=Masc|Number=Sing|PronType=Tot	2	det	_	_
+2	ден	ден	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	4	obl	_	_
+3	бил	съм	AUX	Vxitcat-smi	Aspect=Imp|Definite=Ind|Gender=Masc|Mood=Ind|Number=Sing|VerbForm=Part|Voice=Act	4	aux:pass	_	_
+4	изпълнен	изпълня-(се)	VERB	Vpptcv--smi	Aspect=Perf|Definite=Ind|Gender=Masc|Number=Sing|VerbForm=Part|Voice=Pass	0	root	_	_
+5	с	с	ADP	R	_	7	case	_	_
+6	неочаквани	неочакван	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	7	amod	_	_
+7	изпитания	изпитание	NOUN	Ncnpi	Definite=Ind|Gender=Neut|Number=Plur	4	obl	_	SpaceAfter=No
+8	,	,	PUNCT	punct	_	9	punct	_	_
+9	но	но	CCONJ	Cc	_	15	cc	_	_
+10	бащата	баща	NOUN	Ncmsd	Definite=Def|Gender=Masc|Number=Sing	15	nsubj	_	_
+11	и	и	CCONJ	Cp	_	12	cc	_	_
+12	синът	син	NOUN	Ncmsf	Definite=Def|Gender=Masc|Number=Sing	10	conj	_	_
+13	не	не	PART	Tn	Polarity=Neg	15	advmod	_	_
+14	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	15	expl	_	_
+15	поддали	поддам-(се)	VERB	Vpptcao-p-i	Aspect=Perf|Definite=Ind|Number=Plur|Tense=Past|VerbForm=Part|Voice=Act	4	conj	_	_
+16	на	на	ADP	R	_	17	case	_	_
+17	отчаянието	отчаяние	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	15	iobj	_	SpaceAfter=No
+18	.	.	PUNCT	punct	_	4	punct	_	SpacesAfter=\n
+
+# sent_id = 12
+# text = Срещали китове и акули, често ги придружавали летящи риби, веднъж наблизо зърнали косатки.
+1	Срещали	срещам-(се)	VERB	Vpitcam-p-i	Aspect=Imp|Definite=Ind|Number=Plur|Tense=Imp|VerbForm=Part|Voice=Act	0	root	_	_
+2	китове	кит	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	1	obj	_	_
+3	и	и	CCONJ	Cp	_	4	cc	_	_
+4	акули	акула	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	2	conj	_	SpaceAfter=No
+5	,	,	PUNCT	punct	_	8	punct	_	_
+6	често	често	ADV	Dm	Degree=Pos	8	advmod	_	_
+7	ги	аз	PRON	Ppetap3	Case=Acc|Number=Plur|Person=3|PronType=Prs	8	obj	_	_
+8	придружавали	придружавам	VERB	Vpitcam-p-i	Aspect=Imp|Definite=Ind|Number=Plur|Tense=Imp|VerbForm=Part|Voice=Act	1	conj	_	_
+9	летящи	летя	ADJ	Vpitcar-p-i	Aspect=Imp|Definite=Ind|Degree=Pos|Number=Plur|Tense=Pres|VerbForm=Part|Voice=Act	10	amod	_	_
+10	риби	риба	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	8	obj	_	SpaceAfter=No
+11	,	,	PUNCT	punct	_	14	punct	_	_
+12	веднъж	веднъж	ADV	Dq	Degree=Pos	14	advmod	_	_
+13	наблизо	наблизо	ADV	Dl	Degree=Pos	14	advmod	_	_
+14	зърнали	зърна-(се)	VERB	Vppicao-p-i	Aspect=Perf|Definite=Ind|Number=Plur|Tense=Past|VerbForm=Part|Voice=Act	1	conj	_	_
+15	косатки	косатка	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	14	obj	_	SpaceAfter=No
+16	.	.	PUNCT	punct	_	1	punct	_	SpacesAfter=\n
+
+# sent_id = 13
+# text = По време на плаването спрели само за 10 дни на Канарските острови, за да ремонтират автопилотната система и да отстранят течове в складовите помещения.
+1	По	по	ADP	R	ExtPos=ADP	2	case	_	_
+2	време	време	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	5	obl	_	_
+3	на	на	ADP	R	_	4	case	_	_
+4	плаването	плаване	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	2	nmod	_	_
+5	спрели	спра-(се)	VERB	Vpptcao-p-i	Aspect=Perf|Definite=Ind|Number=Plur|Tense=Past|VerbForm=Part|Voice=Act	0	root	_	_
+6	само	само	ADV	Dd	Degree=Pos	9	advmod	_	_
+7	за	за	ADP	R	_	9	case	_	_
+8	10	10	NUM	Mc-pi	Definite=Ind|Number=Plur|NumType=Card	9	nummod	_	_
+9	дни	ден	NOUN	Ncmt	Gender=Masc|Number=Count	5	obl	_	_
+10	на	на	ADP	R	_	12	case	_	_
+11	Канарските	канарски	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	12	amod	_	_
+12	острови	остров	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	5	iobj	_	SpaceAfter=No
+13	,	,	PUNCT	punct	_	16	punct	_	_
+14	за	за	ADP	R	ExtPos=SCONJ	16	mark	_	_
+15	да	да	AUX	Tx	_	14	fixed	_	_
+16	ремонтират	ремонтирам	VERB	Vpptf-r3p	Aspect=Perf|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	5	advcl	_	_
+17	автопилотната	автопилотен	ADJ	Afsd	Definite=Def|Degree=Pos|Gender=Fem|Number=Sing	18	amod	_	_
+18	система	система	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	16	obj	_	_
+19	и	и	CCONJ	Cp	_	21	cc	_	_
+20	да	да	AUX	Tx	_	21	aux	_	_
+21	отстранят	отстраня	VERB	Vpptf-r3p	Aspect=Perf|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	16	conj	_	_
+22	течове	теч	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	21	obj	_	_
+23	в	в	ADP	R	_	25	case	_	_
+24	складовите	складов	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	25	amod	_	_
+25	помещения	помещение	NOUN	Ncnpi	Definite=Ind|Gender=Neut|Number=Plur	21	obl	_	SpaceAfter=No
+26	.	.	PUNCT	punct	_	5	punct	_	SpacesAfter=\n
+
+# sent_id = 14
+# text = Експедицията на Максим и Стефан премина под знака на каузата за стимулиране на донорството.
+1	Експедицията	експедиция	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	6	nsubj	_	_
+2	на	на	ADP	R	_	3	case	_	_
+3	Максим	максим	PROPN	Npmsi	Definite=Ind|Gender=Masc|Number=Sing	1	nmod	_	_
+4	и	и	CCONJ	Cp	_	5	cc	_	_
+5	Стефан	стефан	PROPN	Npmsi	Definite=Ind|Gender=Masc|Number=Sing	3	conj	_	_
+6	премина	премина	VERB	Vpptf-o3s	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	0	root	_	_
+7	под	под	ADP	R	_	8	case	_	_
+8	знака	знак	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	6	obl	_	_
+9	на	на	ADP	R	_	10	case	_	_
+10	каузата	кауза	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	8	nmod	_	_
+11	за	за	ADP	R	_	12	case	_	_
+12	стимулиране	стимулиране	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	10	nmod	_	_
+13	на	на	ADP	R	_	14	case	_	_
+14	донорството	донорство	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	12	nmod	_	SpaceAfter=No
+15	.	.	PUNCT	punct	_	6	punct	_	SpacesAfter=\n
+
+# sent_id = 15
+# text = Гребците застанаха зад кампанията на Министерството на здравеопазването #ДА!
+1	Гребците	гребец	NOUN	Ncmpd	Definite=Def|Gender=Masc|Number=Plur	2	nsubj	_	_
+2	застанаха	застана	VERB	Vppif-o3p	Aspect=Perf|Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	0	root	_	_
+3	зад	зад	ADP	R	_	4	case	_	_
+4	кампанията	кампания	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	2	iobj	_	_
+5	на	на	ADP	R	_	6	case	_	_
+6	Министерството	министерство	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	4	nmod	_	_
+7	на	на	ADP	R	_	8	case	_	_
+8	здравеопазването	здравеопазване	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	6	nmod	_	_
+9	#ДА	#да	NOUN	Ncnsi	Definite=Ind|Gender=Masc|Number=Sing	6	nmod	_	SpaceAfter=No
+10	!	!	PUNCT	punct	_	2	punct	_	SpacesAfter=\n
+
+# sent_id = 16
+# text = ЗА ЖИВОТ!, която има за цел да повиши информираността в обществото за даряването на органи.
+1	ЗА	за	ADP	R	_	2	case	_	_
+2	ЖИВОТ	живот	PROPN	Npmsi	Definite=Ind|Gender=Masc|Number=Sing	0	root	_	SpaceAfter=No
+3	!	!	PUNCT	punct	_	2	punct	_	SpaceAfter=No
+4	,	,	PUNCT	punct	_	6	punct	_	_
+5	която	който	PRON	Pre-os-f	Case=Nom|Gender=Fem|Number=Sing|PronType=Rel	6	nsubj	_	_
+6	има	имам	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	2	acl:relcl	_	_
+7	за	за	ADP	R	_	8	case	_	_
+8	цел	цел	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	6	iobj	_	_
+9	да	да	AUX	Tx	_	10	aux	_	_
+10	повиши	повиша-(се)	VERB	Vpptf-r3s	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	8	acl	_	_
+11	информираността	информираност	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	10	obj	_	_
+12	в	в	ADP	R	_	13	case	_	_
+13	обществото	общество	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	11	nmod	_	_
+14	за	за	ADP	R	_	15	case	_	_
+15	даряването	даряване	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	11	nmod	_	_
+16	на	на	ADP	R	_	17	case	_	_
+17	органи	орган	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	15	nmod	_	SpaceAfter=No
+18	.	.	PUNCT	punct	_	2	punct	_	SpacesAfter=\n
+
+# sent_id = 17
+# text = Любо Мишев
+1	Любо	любо	PROPN	Npmsi	Definite=Ind|Gender=Masc|Number=Sing	0	root	_	_
+2	Мишев	мишев	PROPN	Hmsi	Definite=Ind|Gender=Masc|Number=Sing	1	flat	_	SpacesAfter=\n
+
+# sent_id = 18
+# text = Страхотни сте!
+1	Страхотни	страхотен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	0	root	_	_
+2	сте	съм	AUX	Vxitf-r2p	Aspect=Imp|Mood=Ind|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin|Voice=Act	1	cop	_	SpaceAfter=No
+3	!	!	PUNCT	punct	_	1	punct	_	SpacesAfter=\n
+
+# sent_id = 19
+# text = Браво, момчета!
+1	Браво	браво	ADV	Dm	Degree=Pos	0	root	_	SpaceAfter=No
+2	,	,	PUNCT	punct	_	3	punct	_	_
+3	момчета	момче	NOUN	Ncnpi	Definite=Ind|Gender=Neut|Number=Plur	1	conj	_	SpaceAfter=No
+4	!	!	PUNCT	punct	_	1	punct	_	SpacesAfter=\n
+
+# sent_id = 20
+# text = Възхищавам Ви се от цялото си сърце!
+1	Възхищавам	възхищавам	VERB	Vpitf-r1s	Aspect=Imp|Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+2	Ви	аз	PRON	Pphtds2	Case=Dat|Number=Sing|Person=2|PronType=Prs	1	iobj	_	_
+3	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	1	expl	_	_
+4	от	от	ADP	R	_	7	case	_	_
+5	цялото	цял	ADJ	Ansd	Definite=Def|Degree=Pos|Gender=Neut|Number=Sing	7	amod	_	_
+6	си	свой	PRON	Psxto	Case=Nom|Poss=Yes|PronType=Prs|Reflex=Yes	5	det	_	_
+7	сърце	сърце	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	1	iobj	_	SpaceAfter=No
+8	!	!	PUNCT	punct	_	1	punct	_	SpacesAfter=\n
+
+# sent_id = 21
+# text = Дано да сте разгледали прекрасния Барбадос.
+1	Дано	дано	PART	Tm	_	4	discourse	_	_
+2	да	да	AUX	Tx	_	4	aux	_	_
+3	сте	съм	AUX	Vxitf-r2p	Aspect=Imp|Mood=Ind|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin|Voice=Act	4	aux	_	_
+4	разгледали	разгледам	VERB	Vpptcao-p-i	Aspect=Perf|Definite=Ind|Number=Plur|Tense=Past|VerbForm=Part|Voice=Act	0	root	_	_
+5	прекрасния	прекрасен	ADJ	Amsh	Definite=Def|Degree=Pos|Gender=Masc|Number=Sing	6	amod	_	_
+6	Барбадос	барбадос	PROPN	Npmsi	Definite=Ind|Gender=Masc|Number=Sing	4	obj	_	SpaceAfter=No
+7	.	.	PUNCT	punct	_	4	punct	_	SpacesAfter=\n
+
+# sent_id = 22
+# text = Бях там миналата година на екскурзия, много е красиво!
+1	Бях	съм	AUX	Vxitf-t1s	Aspect=Imp|Mood=Ind|Number=Sing|Person=1|Tense=Past|VerbForm=Fin|Voice=Act	2	cop	_	_
+2	там	там	ADV	Pdl	PronType=Dem	0	root	_	_
+3	миналата	мина-(се)	ADJ	Vpptcao-sfd	Aspect=Perf|Definite=Def|Degree=Pos|Gender=Fem|Number=Sing|Tense=Past|VerbForm=Part|Voice=Act	4	amod	_	_
+4	година	година	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	2	obl	_	_
+5	на	на	ADP	R	_	6	case	_	_
+6	екскурзия	екскурзия	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	4	nmod	_	SpaceAfter=No
+7	,	,	PUNCT	punct	_	10	punct	_	_
+8	много	много	ADV	Md-pi	Definite=Ind|Degree=Pos|Number=Plur|NumType=Card	10	advmod	_	_
+9	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	10	cop	_	_
+10	красиво	красив	ADV	Dm	Degree=Pos	2	conj	_	SpaceAfter=No
+11	!	!	PUNCT	punct	_	2	punct	_	SpacesAfter=\n
+
+# sent_id = 23
+# text = #Да!ЗаЖивот!
+1	#	#	INTJ	I	_	4	discourse	_	SpaceAfter=No
+2	Да	да	PART	Ta	_	4	discourse	_	SpaceAfter=No
+3	!	!	PUNCT	punct	_	2	punct	_	SpaceAfter=No
+4	ЗаЖивот	заживот	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	0	root	_	SpaceAfter=No
+5	!	!	PUNCT	punct	_	4	punct	_	SpacesAfter=\n
+
+# sent_id = 24
+# text = Поздравления!
+1	Поздравления	поздравление	NOUN	Ncnpi	Definite=Ind|Gender=Neut|Number=Plur	0	root	_	SpaceAfter=No
+2	!	!	PUNCT	punct	_	1	punct	_	SpacesAfter=\n
+
+# sent_id = 25
+# text = Като моряк и навигатор знам, че е било трудно.
+1	Като	като	ADP	R	_	2	case	_	_
+2	моряк	моряк	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	5	obl	_	_
+3	и	и	CCONJ	Cp	_	4	cc	_	_
+4	навигатор	навигатор	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	2	conj	_	_
+5	знам	знам	VERB	Vpiif-r1s	Aspect=Imp|Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	SpaceAfter=No
+6	,	,	PUNCT	punct	_	10	punct	_	_
+7	че	че	SCONJ	Cs	_	10	mark	_	_
+8	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	10	aux	_	_
+9	било	съм	AUX	Vxitcat-sni	Aspect=Imp|Definite=Ind|Gender=Neut|Mood=Ind|Number=Sing|VerbForm=Part|Voice=Act	10	cop	_	_
+10	трудно	трудно	ADV	Dm	Degree=Pos	5	ccomp	_	SpaceAfter=No
+11	.	.	PUNCT	punct	_	5	punct	_	SpacesAfter=\n
+
+# sent_id = 26
+# text = Справихте се достойно, за което Ви поздравявам.
+1	Справихте	справихм-се	VERB	Vpptf-o2p	Aspect=Perf|Mood=Ind|Number=Plur|Person=2|Tense=Past|VerbForm=Fin|Voice=Act	0	root	_	_
+2	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	1	expl	_	_
+3	достойно	достойно	ADV	Dm	Degree=Pos	1	obj	_	SpaceAfter=No
+4	,	,	PUNCT	punct	_	8	punct	_	_
+5	за	за	ADP	R	_	6	case	_	_
+6	което	който	PRON	Pre-os-n	Case=Nom|Gender=Neut|Number=Sing|PronType=Rel	8	iobj	_	_
+7	Ви	аз	PRON	Pphtas2	Case=Acc|Number=Sing|Person=2|PronType=Prs	8	iobj	_	_
+8	поздравявам	поздравявам	VERB	Vpitf-r1s	Aspect=Imp|Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin|Voice=Act	3	acl:relcl	_	SpaceAfter=No
+9	.	.	PUNCT	punct	_	1	punct	_	SpacesAfter=\n
+
+# sent_id = 27
+# text = Най-важното е, че не загубихте вяра в успеха си.
+1	Най-важното	важен	ADJ	Ansd	Definite=Def|Degree=Sup|Gender=Neut|Number=Sing	2	nsubj	_	_
+2	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	SpaceAfter=No
+3	,	,	PUNCT	punct	_	6	punct	_	_
+4	че	че	SCONJ	Cs	_	6	mark	_	_
+5	не	не	PART	Tn	Polarity=Neg	6	advmod	_	_
+6	загубихте	загубя-(се)	VERB	Vpptf-o2p	Aspect=Perf|Mood=Ind|Number=Plur|Person=2|Tense=Past|VerbForm=Fin|Voice=Act	2	ccomp	_	_
+7	вяра	вяра	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	6	obj	_	_
+8	в	в	ADP	R	_	9	case	_	_
+9	успеха	успех	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	7	nmod	_	_
+10	си	свой	PRON	Psxto	Case=Nom|Poss=Yes|PronType=Prs|Reflex=Yes	9	det	_	SpaceAfter=No
+11	.	.	PUNCT	punct	_	2	punct	_	SpacesAfter=\n
+
+# sent_id = 28
+# text = #Да!ЗаЖивот!
+1	#	#	INTJ	I	_	4	discourse	_	SpaceAfter=No
+2	Да	да	PART	Ta	_	4	discourse	_	SpaceAfter=No
+3	!	!	PUNCT	punct	_	2	punct	_	SpaceAfter=No
+4	ЗаЖивот	заживот	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	0	root	_	SpaceAfter=No
+5	!	!	PUNCT	punct	_	4	punct	_	SpacesAfter=\n
+
+# sent_id = 29
+# text = Благодаря Ви, че подкрепихте достойната и благородна кауза „Да!ЗаЖивот“!
+1	Благодаря	благодаря	VERB	Vpiif-r1s	Aspect=Imp|Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+2	Ви	аз	PRON	Pphtds2	Case=Dat|Number=Sing|Person=2|PronType=Prs	1	iobj	_	SpaceAfter=No
+3	,	,	PUNCT	punct	_	5	punct	_	_
+4	че	че	SCONJ	Cs	_	5	mark	_	_
+5	подкрепихте	подкрепя	VERB	Vpptf-o2p	Aspect=Perf|Mood=Ind|Number=Plur|Person=2|Tense=Past|VerbForm=Fin|Voice=Act	1	ccomp	_	_
+6	достойната	достоен	ADJ	Afsd	Definite=Def|Degree=Pos|Gender=Fem|Number=Sing	9	amod	_	_
+7	и	и	CCONJ	Cp	_	8	cc	_	_
+8	благородна	благороден	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	6	conj	_	_
+9	кауза	кауза	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	5	obj	_	_
+10	„	„	PUNCT	punct	_	13	punct	_	SpaceAfter=No
+11	Да	да	PART	Ta	_	13	discourse	_	SpaceAfter=No
+12	!	!	PUNCT	punct	_	13	punct	_	SpaceAfter=No
+13	ЗаЖивот“	заживот“	ADJ	Ansd	Definite=Def|Degree=Pos|Gender=Neut|Number=Sing	1	vocative	_	SpaceAfter=No
+14	!	!	PUNCT	punct	_	1	punct	_	SpacesAfter=\n
+
+# sent_id = 30
+# text = Тази важна и значима идея дава надежда на много българи!
+1	Тази	този	DET	Pde-os-f	Case=Nom|Gender=Fem|Number=Sing|PronType=Dem	5	det	_	_
+2	важна	важен	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	5	amod	_	_
+3	и	и	CCONJ	Cp	_	4	cc	_	_
+4	значима	значим	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	2	conj	_	_
+5	идея	идея	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	6	nsubj	_	_
+6	дава	давам-(се)	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+7	надежда	надежда	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	6	obj	_	_
+8	на	на	ADP	R	_	10	case	_	_
+9	много	много	ADV	Md-pi	Definite=Ind|Degree=Pos|Number=Plur|NumType=Card	10	advmod	_	_
+10	българи	българин	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	7	nmod	_	SpaceAfter=No
+11	!	!	PUNCT	punct	_	6	punct	_	SpacesAfter=\n
+
+# sent_id = 31
+# text = Нека повече хора да разберат за стореното от Вас!
+1	Нека	нека	PART	Tv	_	0	root	_	_
+2	повече	повече	ADV	Md-pi	Definite=Ind|Degree=Pos|Number=Plur|NumType=Card	3	advmod	_	_
+3	хора	хора	NOUN	Nc-li	Definite=Ind|Number=Ptan	5	nsubj	_	_
+4	да	да	AUX	Tx	_	5	aux	_	_
+5	разберат	разбера-(се)	VERB	Vpptf-r3p	Aspect=Perf|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	1	ccomp	_	_
+6	за	за	ADP	R	_	7	case	_	_
+7	стореното	сторя-(се)	ADJ	Vpptcv--snd	Aspect=Perf|Definite=Def|Degree=Pos|Gender=Neut|Number=Sing|VerbForm=Part|Voice=Pass	5	iobj	_	_
+8	от	от	ADP	R	_	9	case	_	_
+9	Вас	аз	PRON	Ppelap2	Case=Acc|Number=Plur|Person=2|PronType=Prs	7	obl	_	SpaceAfter=No
+10	!	!	PUNCT	punct	_	1	punct	_	SpacesAfter=\n
+
+# sent_id = 32
+# text = #Да!ЗаЖивот!
+1	#	#	INTJ	I	_	4	discourse	_	SpaceAfter=No
+2	Да	да	PART	Ta	_	4	discourse	_	SpaceAfter=No
+3	!	!	PUNCT	punct	_	2	punct	_	SpaceAfter=No
+4	ЗаЖивот	заживот	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	0	root	_	SpaceAfter=No
+5	!	!	PUNCT	punct	_	4	punct	_	SpacesAfter=\n
+
+# sent_id = 33
+# text = Надежда Бояджиева Браво, смели момчета!!!
+1	Надежда	надежда	PROPN	Npfsi	Definite=Ind|Gender=Fem|Number=Sing	0	root	_	_
+2	Бояджиева	бояджиева	PROPN	Hfsi	Definite=Ind|Gender=Fem|Number=Sing	1	flat	_	_
+3	Браво	браво	ADV	Dm	Degree=Pos	1	advmod	_	SpaceAfter=No
+4	,	,	PUNCT	punct	_	6	punct	_	_
+5	смели	смел	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	6	amod	_	_
+6	момчета	момче	NOUN	Ncnpi	Definite=Ind|Gender=Neut|Number=Plur	1	conj	_	SpaceAfter=No
+7	!	!	PUNCT	punct	_	1	punct	_	SpaceAfter=No
+8	!	!	PUNCT	punct	_	1	punct	_	SpaceAfter=No
+9	!	!	PUNCT	punct	_	1	punct	_	SpacesAfter=\n
+
+# sent_id = 34
+# text = Прекланям се пред изключителния Ви подвиг!
+1	Прекланям	прекланям-(се)	VERB	Vpitf-r1s	Aspect=Imp|Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+2	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	1	expl	_	_
+3	пред	пред	ADP	R	_	6	case	_	_
+4	изключителния	изключителен	ADJ	Amsh	Definite=Def|Degree=Pos|Gender=Masc|Number=Sing	6	amod	_	_
+5	Ви	ваш	PRON	Psht--2	Person=2|Poss=Yes|PronType=Prs	4	det	_	_
+6	подвиг	подвиг	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	1	iobj	_	SpaceAfter=No
+7	!	!	PUNCT	punct	_	1	punct	_	SpacesAfter=\n
+
+# sent_id = 35
+# text = Поклон и пред жената, която като майка и съпруга е трябвало да съпреживее всички опасности отдалече!
+1	Поклон	поклон	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	0	root	_	_
+2	и	и	CCONJ	Cp	_	4	cc	_	_
+3	пред	пред	ADP	R	_	4	case	_	_
+4	жената	жена	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	1	conj	_	SpaceAfter=No
+5	,	,	PUNCT	punct	_	12	punct	_	_
+6	която	който	PRON	Pre-os-f	Case=Nom|Gender=Fem|Number=Sing|PronType=Rel	14	nsubj	_	_
+7	като	като	ADP	R	_	8	case	_	_
+8	майка	майка	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	14	obl	_	_
+9	и	и	CCONJ	Cp	_	10	cc	_	_
+10	съпруга	съпруга	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	8	conj	_	_
+11	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	12	aux	_	_
+12	трябвало	трябва	VERB	Vniicao-sni	Aspect=Imp|Definite=Ind|Gender=Neut|Number=Sing|Tense=Past|VerbForm=Part|Voice=Act	4	acl:relcl	_	_
+13	да	да	AUX	Tx	_	14	aux	_	_
+14	съпреживее	съпреживея	VERB	Vpptf-r3s	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	12	ccomp	_	_
+15	всички	всеки	DET	Pce-op	Case=Nom|Number=Plur|PronType=Tot	16	det	_	_
+16	опасности	опасност	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	14	obj	_	_
+17	отдалече	отдалече	ADV	Dl	Degree=Pos	16	advmod	_	SpaceAfter=No
+18	!	!	PUNCT	punct	_	1	punct	_	SpacesAfter=\n
+
+# sent_id = 36
+# text = За мен тя е герой точно колкото и Вие!!!
+1	За	за	ADP	R	_	2	case	_	_
+2	мен	аз	PRON	Ppelas1	Case=Acc|Number=Sing|Person=1|PronType=Prs	5	nmod	_	_
+3	тя	аз	PRON	Ppe-os3f	Case=Nom|Gender=Fem|Number=Sing|Person=3|PronType=Prs	5	nsubj	_	_
+4	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	5	cop	_	_
+5	герой	герой	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	0	root	_	_
+6	точно	точно	ADV	Dd	Degree=Pos	7	advmod	_	_
+7	колкото	колкото	ADV	Prq	NumType=Card|PronType=Rel	5	advmod	_	_
+8	и	и	CCONJ	Cp	_	9	cc	_	_
+9	Вие	аз	PRON	Pph-os2	Case=Nom|Number=Sing|Person=2|PronType=Prs	5	nsubj	_	SpaceAfter=No
+10	!	!	PUNCT	punct	_	5	punct	_	SpaceAfter=No
+11	!	!	PUNCT	punct	_	5	punct	_	SpaceAfter=No
+12	!	!	PUNCT	punct	_	5	punct	_	SpacesAfter=\n
+
+# sent_id = 37
+# text = #Да!ЗаЖивот!
+1	#	#	INTJ	I	_	4	discourse	_	SpaceAfter=No
+2	Да	да	PART	Ta	_	4	discourse	_	SpaceAfter=No
+3	!	!	PUNCT	punct	_	2	punct	_	SpaceAfter=No
+4	ЗаЖивот	заживот	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	0	root	_	SpaceAfter=No
+5	!	!	PUNCT	punct	_	4	punct	_	SpaceAfter=No
+

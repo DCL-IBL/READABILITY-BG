@@ -1,0 +1,88 @@
+# newdoc id = 4klas_020
+# grade = 4
+# level = 4
+# type = literary
+# source_set = exam
+# generator = UDPipe 2, https://lindat.mff.cuni.cz/services/udpipe
+# udpipe_model = bulgarian-btb-ud-2.17-251125
+# udpipe_model_licence = CC BY-NC-SA
+# newpar
+# sent_id = 1
+# text = Първите лунни лъчи блеснаха в тъмната есенна нощ.
+1	Първите	пръв	ADJ	Mo-pd	Definite=Def|Degree=Pos|Number=Plur|NumType=Ord	3	amod	_	_
+2	лунни	лунен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	3	amod	_	_
+3	лъчи	лъча	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	4	nsubj	_	_
+4	блеснаха	блесна	VERB	Vppif-o3p	Aspect=Perf|Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	0	root	_	_
+5	в	в	ADP	R	_	8	case	_	_
+6	тъмната	тъмен	ADJ	Afsd	Definite=Def|Degree=Pos|Gender=Fem|Number=Sing	8	amod	_	_
+7	есенна	есенен	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	8	amod	_	_
+8	нощ	нощ	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	4	obl	_	SpaceAfter=No
+9	.	.	PUNCT	punct	_	4	punct	_	_
+
+# sent_id = 2
+# text = Заплака небето.
+1	Заплака	заплакам	VERB	Vpptf-o3s	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	0	root	_	_
+2	небето	небе	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	1	obj	_	SpaceAfter=No
+3	.	.	PUNCT	punct	_	1	punct	_	_
+
+# sent_id = 3
+# text = Светнаха малките дъждовни капки.
+1	Светнаха	светна	VERB	Vpptf-o3p	Aspect=Perf|Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	0	root	_	_
+2	малките	малък	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	4	amod	_	_
+3	дъждовни	дъждовен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	4	amod	_	_
+4	капки	капка	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	1	obj	_	SpaceAfter=No
+5	.	.	PUNCT	punct	_	1	punct	_	_
+
+# sent_id = 4
+# text = Напоиха жадната почва.
+1	Напоиха	напоя-(се)	VERB	Vpptf-o3p	Aspect=Perf|Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	0	root	_	_
+2	жадната	жаден	ADJ	Afsd	Definite=Def|Degree=Pos|Gender=Fem|Number=Sing	3	amod	_	_
+3	почва	почва	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	1	obj	_	SpaceAfter=No
+4	.	.	PUNCT	punct	_	1	punct	_	_
+
+# sent_id = 5
+# text = Притихнаха в мрака дърветата.
+1	Притихнаха	притихна	VERB	Vppif-o3p	Aspect=Perf|Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	0	root	_	_
+2	в	в	ADP	R	_	3	case	_	_
+3	мрака	мрак	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	1	iobj	_	_
+4	дърветата	дърво	NOUN	Ncnpd	Definite=Def|Gender=Neut|Number=Plur	1	nsubj	_	SpaceAfter=No
+5	.	.	PUNCT	punct	_	1	punct	_	_
+
+# sent_id = 6
+# text = Старият дъб стоеше горд и красив.
+1	Старият	стар	ADJ	Amsf	Definite=Def|Degree=Pos|Gender=Masc|Number=Sing	2	amod	_	_
+2	дъб	дъб	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	3	nsubj	_	_
+3	стоеше	стоя	VERB	Vpiif-m3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin|Voice=Act	0	root	_	_
+4	горд	горд	ADJ	Amsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	3	obj	_	_
+5	и	и	CCONJ	Cp	_	6	cc	_	_
+6	красив	красив	ADJ	Amsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	4	conj	_	SpaceAfter=No
+7	.	.	PUNCT	punct	_	3	punct	_	_
+
+# sent_id = 7
+# text = Сенките на клоните му рисуваха странни форми по мокрия път и покривите на къщите.
+1	Сенките	сенка	NOUN	Ncfpd	Definite=Def|Gender=Fem|Number=Plur	5	nsubj	_	_
+2	на	на	ADP	R	_	3	case	_	_
+3	клоните	клон	NOUN	Ncmpd	Definite=Def|Gender=Masc|Number=Plur	1	nmod	_	_
+4	му	мой	PRON	Psot--3--m	Person=3|Poss=Yes|PronType=Prs	3	det	_	_
+5	рисуваха	рисувам	VERB	Vpitf-m3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Imp|VerbForm=Fin|Voice=Act	0	root	_	_
+6	странни	странен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	7	amod	_	_
+7	форми	форма	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	5	obj	_	_
+8	по	по	ADP	R	_	10	case	_	_
+9	мокрия	мокри	ADJ	Amsh	Definite=Def|Degree=Pos|Gender=Masc|Number=Sing	10	amod	_	_
+10	път	път	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	5	obl	_	_
+11	и	и	CCONJ	Cp	_	12	cc	_	_
+12	покривите	покрив	NOUN	Ncmpd	Definite=Def|Gender=Masc|Number=Plur	10	conj	_	_
+13	на	на	ADP	R	_	14	case	_	_
+14	къщите	къща	NOUN	Ncfpd	Definite=Def|Gender=Fem|Number=Plur	12	nmod	_	SpaceAfter=No
+15	.	.	PUNCT	punct	_	5	punct	_	_
+
+# sent_id = 8
+# text = Ледени ветрове тичаха по спящите улици.
+1	Ледени	леден	ADJ	Vpptcv--p-i	Aspect=Perf|Definite=Ind|Degree=Pos|Number=Plur|VerbForm=Part|Voice=Pass	2	amod	_	_
+2	ветрове	вятър	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	3	nsubj	_	_
+3	тичаха	тичам	VERB	Vpiif-m3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Imp|VerbForm=Fin|Voice=Act	0	root	_	_
+4	по	по	ADP	R	_	6	case	_	_
+5	спящите	спящ	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	6	amod	_	_
+6	улици	улица	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	3	obl	_	SpaceAfter=No
+7	.	.	PUNCT	punct	_	3	punct	_	SpacesAfter=\n
+

@@ -1,0 +1,475 @@
+# newdoc id = 12klas_004
+# grade = 12
+# level = 10
+# type = informational
+# source_set = exam
+# generator = UDPipe 2, https://lindat.mff.cuni.cz/services/udpipe
+# udpipe_model = bulgarian-btb-ud-2.17-251125
+# udpipe_model_licence = CC BY-NC-SA
+# newdoc
+# newpar
+# sent_id = 1
+# text = На едни им е додеяло от революции, други се чувстват окрилени от революционния кипеж.
+1	На	на	ADP	R	_	2	case	_	_
+2	едни	един	PRON	Pfe-op--i	Definite=Ind|Number=Plur|PronType=Ind	5	iobj	_	_
+3	им	аз	PRON	Ppetdp3	Case=Dat|Number=Plur|Person=3|PronType=Prs	5	expl	_	_
+4	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	5	aux	_	_
+5	додеяло	додея	VERB	Vpptcao-sni	Aspect=Perf|Definite=Ind|Gender=Neut|Number=Sing|Tense=Past|VerbForm=Part|Voice=Act	0	root	_	_
+6	от	от	ADP	R	_	7	case	_	_
+7	революции	революция	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	5	iobj	_	SpaceAfter=No
+8	,	,	PUNCT	punct	_	11	punct	_	_
+9	други	друг	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	11	nsubj	_	_
+10	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	11	expl	_	_
+11	чувстват	чувствам-(се)	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	5	conj	_	_
+12	окрилени	окриля-(се)	ADJ	Vpptcv--p-i	Aspect=Perf|Definite=Ind|Degree=Pos|Number=Plur|VerbForm=Part|Voice=Pass	11	obj	_	_
+13	от	от	ADP	R	_	15	case	_	_
+14	революционния	революционен	ADJ	Amsh	Definite=Def|Degree=Pos|Gender=Masc|Number=Sing	15	amod	_	_
+15	кипеж	кипеж	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	12	obl	_	SpaceAfter=No
+16	.	.	PUNCT	punct	_	5	punct	_	SpacesAfter=\n
+
+# sent_id = 2
+# text = Революциите са двуостър меч.
+1	Революциите	революция	NOUN	Ncfpd	Definite=Def|Gender=Fem|Number=Plur	4	nsubj	_	_
+2	са	съм	AUX	Vxitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	4	cop	_	_
+3	двуостър	двуостър	ADJ	Amsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	4	amod	_	_
+4	меч	меч	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	0	root	_	SpaceAfter=No
+5	.	.	PUNCT	punct	_	4	punct	_	SpacesAfter=\n
+
+# sent_id = 3
+# text = Те не оставят място за неутралитет – едни са окрилени, на други крилата са подрязани.
+1	Те	аз	PRON	Ppe-op3	Case=Nom|Number=Plur|Person=3|PronType=Prs	3	nsubj	_	_
+2	не	не	PART	Tn	Polarity=Neg	3	advmod	_	_
+3	оставят	оставям-(се)	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+4	място	място	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	3	obj	_	_
+5	за	за	ADP	R	_	6	case	_	_
+6	неутралитет	неутралитет	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	4	nmod	_	_
+7	–	–	CCONJ	Cc	_	10	cc	_	_
+8	едни	един	DET	Pfe-op--i	Definite=Ind|Number=Plur|PronType=Ind	10	nsubj:pass	_	_
+9	са	съм	AUX	Vxitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	10	aux:pass	_	_
+10	окрилени	окриля-(се)	VERB	Vpptcv--p-i	Aspect=Perf|Definite=Ind|Number=Plur|VerbForm=Part|Voice=Pass	3	conj	_	SpaceAfter=No
+11	,	,	PUNCT	punct	_	16	punct	_	_
+12	на	на	ADP	R	_	14	case	_	_
+13	други	друг	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	16	amod	_	_
+14	крилата	крило	NOUN	Ncnpd	Definite=Def|Gender=Neut|Number=Plur	16	nsubj:pass	_	_
+15	са	съм	AUX	Vxitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	16	aux:pass	_	_
+16	подрязани	подрязам	VERB	Vpptcv--p-i	Aspect=Perf|Definite=Ind|Number=Plur|VerbForm=Part|Voice=Pass	10	conj	_	SpaceAfter=No
+17	.	.	PUNCT	punct	_	3	punct	_	SpacesAfter=\n
+
+# sent_id = 4
+# text = Революциите винаги дават неизпълними обещания.
+1	Революциите	революция	NOUN	Ncfpd	Definite=Def|Gender=Fem|Number=Plur	3	nsubj	_	_
+2	винаги	винаги	ADV	Dt	Degree=Pos	3	advmod	_	_
+3	дават	давам-(се)	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+4	неизпълними	неизпълним	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	5	amod	_	_
+5	обещания	обещание	NOUN	Ncnpi	Definite=Ind|Gender=Neut|Number=Plur	3	obj	_	SpaceAfter=No
+6	.	.	PUNCT	punct	_	3	punct	_	SpacesAfter=\n
+
+# sent_id = 5
+# text = Били сме щели да бъдем свободни, били сме щели да станем като нормалните държави – да пътуваме, да търгуваме, да печелим, да забогатяваме, да пишем и да говорим каквото си искаме, несправедливостите да се махнат, законността да се възцари.
+1	Били	съм	AUX	Vxitcat-p-i	Aspect=Imp|Definite=Ind|Mood=Ind|Number=Plur|VerbForm=Part|Voice=Act	3	aux	_	_
+2	сме	съм	AUX	Vxitf-r1p	Aspect=Imp|Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin|Voice=Act	3	aux	_	_
+3	щели	ща	VERB	Vpitcao-p-i	Aspect=Imp|Definite=Ind|Number=Plur|Tense=Past|VerbForm=Part|Voice=Act	0	root	_	_
+4	да	да	AUX	Tx	_	6	aux	_	_
+5	бъдем	бъда	AUX	Vyptf-r1p	Aspect=Perf|Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin|Voice=Act	6	cop	_	_
+6	свободни	свободен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	3	xcomp	_	SpaceAfter=No
+7	,	,	PUNCT	punct	_	10	punct	_	_
+8	били	съм	AUX	Vxitcat-p-i	Aspect=Imp|Definite=Ind|Mood=Ind|Number=Plur|VerbForm=Part|Voice=Act	10	aux	_	_
+9	сме	съм	AUX	Vxitf-r1p	Aspect=Imp|Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin|Voice=Act	10	aux	_	_
+10	щели	ща	VERB	Vpitcao-p-i	Aspect=Imp|Definite=Ind|Number=Plur|Tense=Past|VerbForm=Part|Voice=Act	3	conj	_	_
+11	да	да	AUX	Tx	_	12	aux	_	_
+12	станем	стана	VERB	Vppif-r1p	Aspect=Perf|Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin|Voice=Act	10	ccomp	_	_
+13	като	като	ADP	R	_	15	case	_	_
+14	нормалните	нормален	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	15	amod	_	_
+15	държави	държава	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	12	obl	_	_
+16	–	–	PRON	Npmsi	_	18	obj	_	_
+17	да	да	AUX	Tx	_	18	aux	_	_
+18	пътуваме	пътувам	VERB	Vpiif-r1p	Aspect=Imp|Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin|Voice=Act	12	ccomp	_	SpaceAfter=No
+19	,	,	PUNCT	punct	_	21	punct	_	_
+20	да	да	AUX	Tx	_	21	aux	_	_
+21	търгуваме	търгувам	VERB	Vpiif-r1p	Aspect=Imp|Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin|Voice=Act	18	conj	_	SpaceAfter=No
+22	,	,	PUNCT	punct	_	24	punct	_	_
+23	да	да	AUX	Tx	_	21	aux	_	_
+24	печелим	печеля	VERB	Vpitf-r1p	Aspect=Imp|Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin|Voice=Act	18	conj	_	SpaceAfter=No
+25	,	,	PUNCT	punct	_	27	punct	_	_
+26	да	да	AUX	Tx	_	27	aux	_	_
+27	забогатяваме	забогатявам	VERB	Vpitf-r1p	Aspect=Imp|Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin|Voice=Act	18	conj	_	SpaceAfter=No
+28	,	,	PUNCT	punct	_	30	punct	_	_
+29	да	да	AUX	Tx	_	30	aux	_	_
+30	пишем	пиша	VERB	Vpitf-r1p	Aspect=Imp|Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin|Voice=Act	18	conj	_	_
+31	и	и	CCONJ	Cp	_	33	cc	_	_
+32	да	да	AUX	Tx	_	33	aux	_	_
+33	говорим	говоря	VERB	Vpitf-r1p	Aspect=Imp|Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin|Voice=Act	18	conj	_	_
+34	каквото	какъвто	PRON	Pre--s	Number=Sing|PronType=Rel	36	obj	_	_
+35	си	се	PRON	Ppxtd	Case=Dat|PronType=Prs|Reflex=Yes	36	expl	_	_
+36	искаме	искам	VERB	Vpitf-r1p	Aspect=Imp|Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin|Voice=Act	33	ccomp	_	SpaceAfter=No
+37	,	,	PUNCT	punct	_	38	punct	_	_
+38	несправедливостите	несправедливост	NOUN	Ncfpd	Definite=Def|Gender=Fem|Number=Plur	41	nsubj	_	_
+39	да	да	AUX	Tx	_	41	aux	_	_
+40	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	41	expl	_	_
+41	махнат	махна-(се)	VERB	Vpptf-r3p	Aspect=Perf|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	33	ccomp	_	SpaceAfter=No
+42	,	,	PUNCT	punct	_	46	punct	_	_
+43	законността	законност	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	46	nsubj	_	_
+44	да	да	AUX	Tx	_	46	aux	_	_
+45	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	46	expl	_	_
+46	възцари	възцаря-(се)	VERB	Vpptf-r3s	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	41	conj	_	SpaceAfter=No
+47	.	.	PUNCT	punct	_	3	punct	_	SpacesAfter=\n
+
+# sent_id = 6
+# text = И още, и още…
+1	И	и	CCONJ	Cp	_	2	cc	_	_
+2	още	още	ADV	Dq	Degree=Pos	0	root	_	SpaceAfter=No
+3	,	,	PUNCT	punct	_	4	punct	_	_
+4	и	и	CCONJ	Cp	_	5	cc	_	_
+5	още	още	ADV	Dq	Degree=Pos	2	conj	_	SpaceAfter=No
+6	…	…	PUNCT	punct	_	2	punct	_	SpacesAfter=\n
+
+# sent_id = 7
+# text = Стига толкова, стига!
+1	Стига	стига	PART	Tv	_	0	root	_	_
+2	толкова	толкова	ADV	Pdq	NumType=Card|PronType=Dem	1	advmod	_	SpaceAfter=No
+3	,	,	PUNCT	punct	_	4	punct	_	_
+4	стига	стига	PART	Tv	_	1	advcl	_	SpaceAfter=No
+5	!	!	PUNCT	punct	_	1	punct	_	SpacesAfter=\n
+
+# sent_id = 8
+# text = Едни са измамени, други са спечелили, трети са спечелили много.
+1	Едни	един	PRON	Pfe-op--i	Definite=Ind|Number=Plur|PronType=Ind	3	nsubj:pass	_	_
+2	са	съм	AUX	Vxitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	3	aux:pass	_	_
+3	измамени	измамя	VERB	Vpptcv--p-i	Aspect=Perf|Definite=Ind|Number=Plur|VerbForm=Part|Voice=Pass	0	root	_	SpaceAfter=No
+4	,	,	PUNCT	punct	_	7	punct	_	_
+5	други	друг	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	7	nsubj	_	_
+6	са	съм	AUX	Vxitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	7	aux	_	_
+7	спечелили	спечеля	VERB	Vpptcao-p-i	Aspect=Perf|Definite=Ind|Number=Plur|Tense=Past|VerbForm=Part|Voice=Act	3	conj	_	SpaceAfter=No
+8	,	,	PUNCT	punct	_	11	punct	_	_
+9	трети	трети	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	11	nsubj	_	_
+10	са	съм	AUX	Vxitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	11	aux	_	_
+11	спечелили	спечеля	VERB	Vpptcao-p-i	Aspect=Perf|Definite=Ind|Number=Plur|Tense=Past|VerbForm=Part|Voice=Act	3	conj	_	_
+12	много	много	ADV	Md-pi	Definite=Ind|Degree=Pos|Number=Plur|NumType=Card	11	obj	_	SpaceAfter=No
+13	.	.	PUNCT	punct	_	3	punct	_	SpacesAfter=\n
+
+# sent_id = 9
+# text = Преживяхме много революции, но свободни не станахме.
+1	Преживяхме	преживея	VERB	Vpptf-o1p	Aspect=Perf|Mood=Ind|Number=Plur|Person=1|Tense=Past|VerbForm=Fin|Voice=Act	0	root	_	_
+2	много	много	ADV	Md-pi	Definite=Ind|Degree=Pos|Number=Plur|NumType=Card	3	advmod	_	_
+3	революции	революция	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	1	obj	_	SpaceAfter=No
+4	,	,	PUNCT	punct	_	5	punct	_	_
+5	но	но	CCONJ	Cc	_	8	cc	_	_
+6	свободни	свободен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	8	nsubj	_	_
+7	не	не	PART	Tn	Polarity=Neg	8	advmod	_	_
+8	станахме	стана	VERB	Vppif-o1p	Aspect=Perf|Mood=Ind|Number=Plur|Person=1|Tense=Past|VerbForm=Fin|Voice=Act	1	conj	_	SpaceAfter=No
+9	.	.	PUNCT	punct	_	1	punct	_	SpacesAfter=\n
+
+# sent_id = 10
+# text = И не знаем къде да търсим причината – дали в революциите, дали в тяхната недостатъчност.
+1	И	и	CCONJ	Cp	_	3	cc	_	_
+2	не	не	PART	Tn	Polarity=Neg	3	advmod	_	_
+3	знаем	знам	VERB	Vpiif-r1p	Aspect=Imp|Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+4	къде	къде	ADV	Pil	PronType=Int	6	advmod	_	_
+5	да	да	AUX	Tx	_	6	aux	_	_
+6	търсим	търся	VERB	Vpitf-r1p	Aspect=Imp|Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin|Voice=Act	3	ccomp	_	_
+7	причината	причина	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	6	obj	_	_
+8	–	–	PRON	Psot--2	Person=2|Poss=Yes|PronType=Prs	7	det	_	_
+9	дали	дали	PART	Ti	_	11	discourse	_	_
+10	в	в	ADP	R	_	11	case	_	_
+11	революциите	революция	NOUN	Ncfpd	Definite=Def|Gender=Fem|Number=Plur	7	nmod	_	SpaceAfter=No
+12	,	,	PUNCT	punct	_	13	punct	_	_
+13	дали	дали	PART	Ti	_	16	cc	_	_
+14	в	в	ADP	R	_	16	case	_	_
+15	тяхната	наш	DET	Pszl-s3fd	Definite=Def|Gender=Fem|Number=Sing|Person=3|Poss=Yes|PronType=Prs	16	det	_	_
+16	недостатъчност	недостатъчност	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	11	conj	_	SpaceAfter=No
+17	.	.	PUNCT	punct	_	3	punct	_	SpacesAfter=\n
+
+# sent_id = 11
+# text = Някой ни беше внушил, че революциите раждат свобода, че свободата се извоюва с революция.
+1	Някой	някой	PRON	Pfe-os-m	Case=Nom|Gender=Masc|Number=Sing|PronType=Ind	4	nsubj	_	_
+2	ни	аз	PRON	Ppetdp1	Case=Dat|Number=Plur|Person=1|PronType=Prs	4	iobj	_	_
+3	беше	съм	AUX	Vxitf-t3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	4	aux	_	_
+4	внушил	внуша-(се)	VERB	Vpptcao-smi	Aspect=Perf|Definite=Ind|Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part|Voice=Act	0	root	_	SpaceAfter=No
+5	,	,	PUNCT	punct	_	8	punct	_	_
+6	че	че	SCONJ	Cs	_	8	mark	_	_
+7	революциите	революция	NOUN	Ncfpd	Definite=Def|Gender=Fem|Number=Plur	8	nsubj	_	_
+8	раждат	раждам-(се)	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	4	ccomp	_	_
+9	свобода	свобода	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	8	obj	_	SpaceAfter=No
+10	,	,	PUNCT	punct	_	14	punct	_	_
+11	че	че	SCONJ	Cs	_	14	mark	_	_
+12	свободата	свобода	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	14	nsubj:pass	_	_
+13	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	14	expl	_	_
+14	извоюва	извоювам	VERB	Vpptf-r3s	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	8	advcl	_	_
+15	с	с	ADP	R	_	16	case	_	_
+16	революция	революция	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	14	obl	_	SpaceAfter=No
+17	.	.	PUNCT	punct	_	4	punct	_	SpacesAfter=\n
+
+# sent_id = 12
+# text = Може някъде и да е така, но у нас не е.
+1	Може	може	VERB	Vniif-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+2	някъде	някъде	ADV	Pfl	PronType=Ind	6	advmod	_	_
+3	и	и	CCONJ	Cp	_	6	cc	_	_
+4	да	да	AUX	Tx	_	6	aux	_	_
+5	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	6	cop	_	_
+6	така	така	ADV	Pdm	PronType=Dem	1	ccomp	_	SpaceAfter=No
+7	,	,	PUNCT	punct	_	8	punct	_	_
+8	но	но	CCONJ	Cc	_	12	cc	_	_
+9	у	у	ADP	R	_	10	case	_	_
+10	нас	аз	PRON	Ppelap1	Case=Acc|Number=Plur|Person=1|PronType=Prs	12	obl	_	_
+11	не	не	PART	Tn	Polarity=Neg	12	advmod	_	_
+12	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	1	conj	_	SpaceAfter=No
+13	.	.	PUNCT	punct	_	1	punct	_	SpacesAfter=\n
+
+# sent_id = 13
+# text = Различните народи правят различни революции.
+1	Различните	различен	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	2	amod	_	_
+2	народи	народ	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	3	nsubj	_	_
+3	правят	правя-(се)	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+4	различни	различен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	5	amod	_	_
+5	революции	революция	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	3	obj	_	SpaceAfter=No
+6	.	.	PUNCT	punct	_	3	punct	_	SpacesAfter=\n
+
+# sent_id = 14
+# text = Но различните народи по различен начин постигат свободата си и не е задължително да е винаги с революция.
+1	Но	но	CCONJ	Cc	_	7	cc	_	_
+2	различните	различен	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	3	amod	_	_
+3	народи	народ	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	7	nsubj	_	_
+4	по	по	ADP	R	_	6	case	_	_
+5	различен	различен	ADJ	Amsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	6	amod	_	_
+6	начин	начин	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	7	obl	_	_
+7	постигат	постигам	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+8	свободата	свобода	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	7	obj	_	_
+9	си	свой	PRON	Psxto	Case=Nom|Poss=Yes|PronType=Prs|Reflex=Yes	8	det	_	_
+10	и	и	CCONJ	Cp	_	13	cc	_	_
+11	не	не	PART	Tn	Polarity=Neg	13	advmod	_	_
+12	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	13	cop	_	_
+13	задължително	задължително	ADV	Dm	Degree=Pos	7	conj	_	_
+14	да	да	AUX	Tx	_	16	aux	_	_
+15	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	16	cop	_	_
+16	винаги	винаги	ADV	Dt	Degree=Pos	13	advmod	_	_
+17	с	с	ADP	R	_	18	case	_	_
+18	революция	революция	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	13	obl	_	SpaceAfter=No
+19	.	.	PUNCT	punct	_	7	punct	_	SpacesAfter=\n
+
+# sent_id = 15
+# text = То затова народите са различни – едни успяват, други се провалят.
+1	То	аз	PRON	Ppe-os3n	Case=Nom|Gender=Neut|Number=Sing|Person=3|PronType=Prs	5	nsubj	_	_
+2	затова	затова	ADV	Pds	_	5	advmod	_	_
+3	народите	народ	NOUN	Ncmpd	Definite=Def|Gender=Masc|Number=Plur	5	nsubj	_	_
+4	са	съм	AUX	Vxitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	5	cop	_	_
+5	различни	различен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	0	root	_	_
+6	–	–	CCONJ	Cp	_	8	cc	_	_
+7	едни	един	PRON	Pfe-op--i	Definite=Ind|Number=Plur|PronType=Ind	8	nsubj	_	_
+8	успяват	успявам	VERB	Vpiif-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	5	conj	_	SpaceAfter=No
+9	,	,	PUNCT	punct	_	12	punct	_	_
+10	други	друг	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	12	nsubj	_	_
+11	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	12	expl	_	_
+12	провалят	проваля-(се)	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	8	conj	_	SpaceAfter=No
+13	.	.	PUNCT	punct	_	5	punct	_	SpacesAfter=\n
+
+# sent_id = 16
+# text = Тези, които се провалят, обикновено обвиняват за своя провал успелите.
+1	Тези	този	DET	Pde-op	Number=Plur|PronType=Dem	8	nsubj	_	SpaceAfter=No
+2	,	,	PUNCT	punct	_	5	punct	_	_
+3	които	който	PRON	Pre-op	Case=Nom|Number=Plur|PronType=Rel	5	nsubj	_	_
+4	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	5	expl	_	_
+5	провалят	провалям-(се)	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	1	acl:relcl	_	SpaceAfter=No
+6	,	,	PUNCT	punct	_	5	punct	_	_
+7	обикновено	обикновено	ADV	Dd	Degree=Pos	8	advmod	_	_
+8	обвиняват	обвинявам	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+9	за	за	ADP	R	_	11	case	_	_
+10	своя	свой	DET	Psxlos-mh	Definite=Def|Gender=Masc|Number=Sing|Poss=Yes|PronType=Prs|Reflex=Yes	11	det	_	_
+11	провал	провал	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	8	obl	_	_
+12	успелите	успел	ADJ	Ncmpd	Definite=Def|Gender=Masc|Number=Plur	8	obj	_	SpaceAfter=No
+13	.	.	PUNCT	punct	_	8	punct	_	SpacesAfter=\n
+
+# sent_id = 17
+# text = А причината за провала, независимо дали обществен, или личен, е винаги вътре.
+1	А	а	CCONJ	Cp	_	15	cc	_	_
+2	причината	причина	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	15	nsubj	_	_
+3	за	за	ADP	R	_	4	case	_	_
+4	провала	провал	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	2	nmod	_	SpaceAfter=No
+5	,	,	PUNCT	punct	_	6	punct	_	_
+6	независимо	независимо	ADV	Dm	Degree=Pos	2	advmod	_	_
+7	дали	дали	PART	Ti	_	8	discourse	_	_
+8	обществен	обществен	ADJ	Amsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	6	amod	_	SpaceAfter=No
+9	,	,	PUNCT	punct	_	10	punct	_	_
+10	или	или	CCONJ	Cp	_	11	cc	_	_
+11	личен	личен	ADJ	Amsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	8	conj	_	SpaceAfter=No
+12	,	,	PUNCT	punct	_	8	punct	_	_
+13	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	15	cop	_	_
+14	винаги	винаги	ADV	Dt	Degree=Pos	15	advmod	_	_
+15	вътре	вътре	ADV	Dl	Degree=Pos	0	root	_	SpaceAfter=No
+16	.	.	PUNCT	punct	_	15	punct	_	SpacesAfter=\n
+
+# sent_id = 18
+# text = Дори когато един организъм се заразява с вирус отвън, причината пак е в него, в слабата му способност за защита.
+1	Дори	дори	PART	Te	_	6	discourse	_	_
+2	когато	когато	ADV	Prt	PronType=Rel	6	advmod	_	_
+3	един	един	DET	Pfe-os-mi	Case=Nom|Definite=Ind|Gender=Masc|Number=Sing|PronType=Ind	4	det	_	_
+4	организъм	организъм	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	6	nsubj	_	_
+5	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	6	expl	_	_
+6	заразява	заразявам-(се)	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	15	advcl	_	_
+7	с	с	ADP	R	_	8	case	_	_
+8	вирус	вирус	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	6	iobj	_	_
+9	отвън	отвън	ADV	Dl	Degree=Pos	6	advmod	_	SpaceAfter=No
+10	,	,	PUNCT	punct	_	6	punct	_	_
+11	причината	причина	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	15	nsubj	_	_
+12	пак	пак	ADV	Dt	Degree=Pos	15	advmod	_	_
+13	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	15	cop	_	_
+14	в	в	ADP	R	_	15	case	_	_
+15	него	аз	PRON	Ppelas3m	Case=Acc|Gender=Masc|Number=Sing|Person=3|PronType=Prs	0	root	_	SpaceAfter=No
+16	,	,	PUNCT	punct	_	20	punct	_	_
+17	в	в	ADP	R	_	20	case	_	_
+18	слабата	слаб	ADJ	Afsd	Definite=Def|Degree=Pos|Gender=Fem|Number=Sing	20	amod	_	_
+19	му	мой	PRON	Psot--3--m	Person=3|Poss=Yes|PronType=Prs	18	det	_	_
+20	способност	способност	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	15	conj	_	_
+21	за	за	ADP	R	_	22	case	_	_
+22	защита	защита	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	20	nmod	_	SpaceAfter=No
+23	.	.	PUNCT	punct	_	15	punct	_	SpacesAfter=\n
+
+# sent_id = 19
+# text = Защото други организми устояват на същия вирус.
+1	Защото	защото	ADV	Prc	_	4	advmod	_	_
+2	други	друг	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	3	amod	_	_
+3	организми	организъм	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	4	nsubj	_	_
+4	устояват	устоявам	VERB	Vpiif-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+5	на	на	ADP	R	_	7	case	_	_
+6	същия	същ	ADJ	Amsh	Definite=Def|Degree=Pos|Gender=Masc|Number=Sing	7	amod	_	_
+7	вирус	вирус	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	4	iobj	_	SpaceAfter=No
+8	.	.	PUNCT	punct	_	4	punct	_	SpacesAfter=\n
+
+# sent_id = 20
+# text = А провалените търсят кой ги е заразил, вместо да усилят защитата си.
+1	А	а	CCONJ	Cp	_	3	cc	_	_
+2	провалените	проваля-(се)	ADJ	Vpptcv--p-d	Aspect=Perf|Definite=Def|Degree=Pos|Number=Plur|VerbForm=Part|Voice=Pass	3	nsubj	_	_
+3	търсят	търся	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+4	кой	кой	PRON	Pie-os-m	Case=Nom|Gender=Masc|Number=Sing|PronType=Int	7	nsubj	_	_
+5	ги	аз	PRON	Ppetap3	Case=Acc|Number=Plur|Person=3|PronType=Prs	7	obj	_	_
+6	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	7	aux	_	_
+7	заразил	заразя-(се)	VERB	Vpptcao-smi	Aspect=Perf|Definite=Ind|Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part|Voice=Act	3	ccomp	_	SpaceAfter=No
+8	,	,	PUNCT	punct	_	11	punct	_	_
+9	вместо	вместо	ADP	R	_	11	case	_	_
+10	да	да	AUX	Tx	_	11	aux	_	_
+11	усилят	усиля	VERB	Vpptf-r3p	Aspect=Perf|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	7	advcl	_	_
+12	защитата	защита	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	11	obj	_	_
+13	си	свой	PRON	Psxto	Case=Nom|Poss=Yes|PronType=Prs|Reflex=Yes	12	det	_	SpaceAfter=No
+14	.	.	PUNCT	punct	_	3	punct	_	SpacesAfter=\n
+
+# sent_id = 21
+# text = Да погледнат навътре, не могат.
+1	Да	да	AUX	Tx	_	2	aux	_	_
+2	погледнат	погледна	VERB	Vpptf-r3p	Aspect=Perf|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	6	advcl	_	_
+3	навътре	навътре	ADV	Dl	Degree=Pos	2	obj	_	SpaceAfter=No
+4	,	,	PUNCT	punct	_	2	punct	_	_
+5	не	не	PART	Tn	Polarity=Neg	6	advmod	_	_
+6	могат	мога	VERB	Vpiif-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	SpaceAfter=No
+7	.	.	PUNCT	punct	_	6	punct	_	SpacesAfter=\n
+
+# sent_id = 22
+# text = Поглеждането навътре би било за тях проглеждане, но те си остават слепи.
+1	Поглеждането	поглеждане	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	7	nsubj	_	_
+2	навътре	навътре	ADV	Dl	Degree=Pos	6	advmod	_	_
+3	би	съм	AUX	Vxitu-o3s	Aspect=Imp|Mood=Cnd|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	7	aux	_	_
+4	било	съм	AUX	Vxitcat-sni	Aspect=Imp|Definite=Ind|Gender=Neut|Mood=Ind|Number=Sing|VerbForm=Part|Voice=Act	7	cop	_	_
+5	за	за	ADP	R	_	6	case	_	_
+6	тях	аз	PRON	Ppelap3	Case=Acc|Number=Plur|Person=3|PronType=Prs	7	nmod	_	_
+7	проглеждане	проглеждане	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	0	root	_	SpaceAfter=No
+8	,	,	PUNCT	punct	_	9	punct	_	_
+9	но	но	CCONJ	Cc	_	12	cc	_	_
+10	те	аз	PRON	Ppe-op3	Case=Nom|Number=Plur|Person=3|PronType=Prs	12	nsubj	_	_
+11	си	се	PRON	Ppxtd	Case=Dat|PronType=Prs|Reflex=Yes	12	expl	_	_
+12	остават	оставам	VERB	Vpiif-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	7	conj	_	_
+13	слепи	слеп	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	12	obj	_	SpaceAfter=No
+14	.	.	PUNCT	punct	_	7	punct	_	SpacesAfter=\n
+
+# sent_id = 23
+# text = После компенсират тази слепота с излишък от самочувствие и с геройско изтъкване.
+1	После	после	ADV	Dt	Degree=Pos	2	advmod	_	_
+2	компенсират	компенсирам	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+3	тази	този	DET	Pde-os-f	Case=Nom|Gender=Fem|Number=Sing|PronType=Dem	4	det	_	_
+4	слепота	слепота	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	2	obj	_	_
+5	с	с	ADP	R	_	6	case	_	_
+6	излишък	излишък	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	2	obl	_	_
+7	от	от	ADP	R	_	8	case	_	_
+8	самочувствие	самочувствие	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	6	nmod	_	_
+9	и	и	CCONJ	Cp	_	12	cc	_	_
+10	с	с	ADP	R	_	12	case	_	_
+11	геройско	геройски	ADJ	Ansi	Definite=Ind|Degree=Pos|Gender=Neut|Number=Sing	12	amod	_	_
+12	изтъкване	изтъкване	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	6	conj	_	SpaceAfter=No
+13	.	.	PUNCT	punct	_	2	punct	_	SpacesAfter=\n
+
+# sent_id = 24
+# text = Сякаш другите народи нямат велики герои, бляскави победи и славна история.
+1	Сякаш	сякаш	ADV	Dd	Degree=Pos	4	advmod	_	_
+2	другите	друг	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	3	amod	_	_
+3	народи	народ	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	4	nsubj	_	_
+4	нямат	нямам	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+5	велики	велик	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	6	amod	_	_
+6	герои	герой	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	4	obj	_	SpaceAfter=No
+7	,	,	PUNCT	punct	_	9	punct	_	_
+8	бляскави	бляскав	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	9	amod	_	_
+9	победи	победа	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	6	conj	_	_
+10	и	и	CCONJ	Cp	_	12	cc	_	_
+11	славна	славен	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	12	amod	_	_
+12	история	история	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	6	conj	_	SpaceAfter=No
+13	.	.	PUNCT	punct	_	4	punct	_	SpacesAfter=\n
+
+# sent_id = 25
+# text = Сякаш само ние на света сме най-първи във всичко.
+1	Сякаш	сякаш	ADV	Dd	Degree=Pos	7	advmod	_	_
+2	само	само	ADV	Dd	Degree=Pos	3	advmod	_	_
+3	ние	аз	PRON	Ppe-op1	Case=Nom|Number=Plur|Person=1|PronType=Prs	7	nsubj	_	_
+4	на	на	ADP	R	_	5	case	_	_
+5	света	свят	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	3	nmod	_	_
+6	сме	съм	AUX	Vxitf-r1p	Aspect=Imp|Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin|Voice=Act	7	cop	_	_
+7	най-първи	първ	ADJ	A-pi	Definite=Ind|Degree=Sup|Number=Plur	0	root	_	_
+8	във	във	ADP	R	_	9	case	_	_
+9	всичко	всеки	PRON	Pce-os-n	Case=Nom|Gender=Neut|Number=Sing|PronType=Tot	7	obl	_	SpaceAfter=No
+10	.	.	PUNCT	punct	_	7	punct	_	SpacesAfter=\n
+
+# sent_id = 26
+# text = Само дето всичката ни слава е все в миналото – далечно и близко, но с което ние сякаш сме скъсали генетичната си връзка и изглежда, че не сме го наследили реално.
+1	Само	само	ADV	Dd	Degree=Pos	9	advmod	_	_
+2	дето	където	ADV	Prl	PronType=Rel	9	advmod	_	_
+3	всичката	всичеки	NOUN	Afsd	Definite=Def|Gender=Fem|Number=Sing	5	amod	_	_
+4	ни	наш	PRON	Pszt--1	Person=1|Poss=Yes|PronType=Prs	3	det	_	_
+5	слава	слава	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	9	nsubj	_	_
+6	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	9	cop	_	_
+7	все	все	ADV	Dq	Degree=Pos	9	advmod	_	_
+8	в	в	ADP	R	_	9	case	_	_
+9	миналото	минало	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	0	root	_	_
+10	–	–	ADV	Dm	Degree=Pos	11	advmod	_	_
+11	далечно	далечно	ADV	Dm	Degree=Pos	9	advmod	_	_
+12	и	и	CCONJ	Cp	_	13	cc	_	_
+13	близко	близък	ADJ	Ansi	Definite=Ind|Degree=Pos|Gender=Neut|Number=Sing	11	conj	_	SpaceAfter=No
+14	,	,	PUNCT	punct	_	15	punct	_	_
+15	но	но	CCONJ	Cc	_	21	cc	_	_
+16	с	с	ADP	R	_	17	case	_	_
+17	което	който	PRON	Pre-os-n	Case=Nom|Gender=Neut|Number=Sing|PronType=Rel	21	iobj	_	_
+18	ние	аз	PRON	Ppe-op1	Case=Nom|Number=Plur|Person=1|PronType=Prs	21	nsubj	_	_
+19	сякаш	сякаш	ADV	Dd	Degree=Pos	21	advmod	_	_
+20	сме	съм	AUX	Vxitf-r1p	Aspect=Imp|Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin|Voice=Act	21	aux	_	_
+21	скъсали	скъсам-(се)	VERB	Vpptcao-p-i	Aspect=Perf|Definite=Ind|Number=Plur|Tense=Past|VerbForm=Part|Voice=Act	9	acl:relcl	_	_
+22	генетичната	генетичен	ADJ	Afsd	Definite=Def|Degree=Pos|Gender=Fem|Number=Sing	24	amod	_	_
+23	си	свой	PRON	Psxto	Case=Nom|Poss=Yes|PronType=Prs|Reflex=Yes	22	det	_	_
+24	връзка	връзка	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	21	obj	_	_
+25	и	и	CCONJ	Cp	_	26	cc	_	_
+26	изглежда	изглежда	VERB	Vniif-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	21	conj	_	SpaceAfter=No
+27	,	,	PUNCT	punct	_	32	punct	_	_
+28	че	че	SCONJ	Cs	_	32	mark	_	_
+29	не	не	PART	Tn	Polarity=Neg	32	advmod	_	_
+30	сме	съм	AUX	Vxitf-r1p	Aspect=Imp|Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin|Voice=Act	32	aux	_	_
+31	го	аз	PRON	Ppetas3n	Case=Acc|Gender=Neut|Number=Sing|Person=3|PronType=Prs	32	obj	_	_
+32	наследили	наследя	VERB	Vpptcao-p-i	Aspect=Perf|Definite=Ind|Number=Plur|Tense=Past|VerbForm=Part|Voice=Act	26	ccomp	_	_
+33	реално	реално	ADV	Dm	Degree=Pos	32	advmod	_	SpaceAfter=No
+34	.	.	PUNCT	punct	_	9	punct	_	SpacesAfter=\n
+
+# sent_id = 27
+# text = Потомци сме на лъвове, а постъпваме като мишки.
+1	Потомци	потомец	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	4	nsubj	_	_
+2	сме	съм	AUX	Vxitf-r1p	Aspect=Imp|Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin|Voice=Act	4	cop	_	_
+3	на	на	ADP	R	_	4	case	_	_
+4	лъвове	лъв	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	0	root	_	SpaceAfter=No
+5	,	,	PUNCT	punct	_	6	punct	_	_
+6	а	а	CCONJ	Cp	_	7	cc	_	_
+7	постъпваме	постъпвам	VERB	Vpiif-r1p	Aspect=Imp|Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin|Voice=Act	4	conj	_	_
+8	като	като	ADP	R	_	9	case	_	_
+9	мишки	мишка	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	7	obl	_	SpaceAfter=No
+10	.	.	PUNCT	punct	_	4	punct	_	SpaceAfter=No
+

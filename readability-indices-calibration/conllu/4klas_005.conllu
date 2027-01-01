@@ -1,0 +1,334 @@
+# newdoc id = 4klas_005
+# grade = 4
+# level = 4
+# type = literary
+# source_set = exam
+# generator = UDPipe 2, https://lindat.mff.cuni.cz/services/udpipe
+# udpipe_model = bulgarian-btb-ud-2.17-251125
+# udpipe_model_licence = CC BY-NC-SA
+# newdoc
+# newpar
+# sent_id = 1
+# text = Кучето и петелът станали приятели.
+1	Кучето	куче	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	4	nsubj	_	_
+2	и	и	CCONJ	Cp	_	3	cc	_	_
+3	петелът	петел	NOUN	Ncmsf	Definite=Def|Gender=Masc|Number=Sing	1	conj	_	_
+4	станали	стана	VERB	Vppicao-p-i	Aspect=Perf|Definite=Ind|Number=Plur|Tense=Past|VerbForm=Part|Voice=Act	0	root	_	_
+5	приятели	приятел	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	4	obj	_	SpaceAfter=No
+6	.	.	PUNCT	punct	_	4	punct	_	SpacesAfter=\n
+
+# sent_id = 2
+# text = Ходели винаги заедно и взаимно си помагали.
+1	Ходели	ходя-(се)	VERB	Vpiicao-p-i	Aspect=Imp|Definite=Ind|Number=Plur|Tense=Past|VerbForm=Part|Voice=Act	0	root	_	_
+2	винаги	винаги	ADV	Dt	Degree=Pos	1	advmod	_	_
+3	заедно	заедно	ADV	Dm	Degree=Pos	1	advmod	_	_
+4	и	и	CCONJ	Cp	_	7	cc	_	_
+5	взаимно	взаимно	ADV	Dm	Degree=Pos	7	advmod	_	_
+6	си	се	PRON	Ppxtd	Case=Dat|PronType=Prs|Reflex=Yes	7	expl	_	_
+7	помагали	помагам	VERB	Vpiicao-p-i	Aspect=Imp|Definite=Ind|Number=Plur|Tense=Past|VerbForm=Part|Voice=Act	1	conj	_	SpaceAfter=No
+8	.	.	PUNCT	punct	_	1	punct	_	SpacesAfter=\n
+
+# sent_id = 3
+# text = Една вечер нощта ги заварила в гъста и непроходима гора и те потърсили място да пренощуват.
+1	Една	един	DET	Pfe-os-fi	Definite=Ind|Gender=Fem|Number=Sing|PronType=Ind	2	det	_	_
+2	вечер	вечер	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	5	obl	_	_
+3	нощта	нощ	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	5	nsubj	_	_
+4	ги	аз	PRON	Ppetap3	Case=Acc|Number=Plur|Person=3|PronType=Prs	5	obj	_	_
+5	заварила	заваря	VERB	Vpptcao-sfi	Aspect=Perf|Definite=Ind|Gender=Fem|Number=Sing|Tense=Past|VerbForm=Part|Voice=Act	0	root	_	_
+6	в	в	ADP	R	_	10	case	_	_
+7	гъста	гъст	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	10	amod	_	_
+8	и	и	CCONJ	Cp	_	9	cc	_	_
+9	непроходима	непроходим	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	7	conj	_	_
+10	гора	гора	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	5	iobj	_	_
+11	и	и	CCONJ	Cp	_	13	cc	_	_
+12	те	аз	PRON	Ppe-op3	Case=Nom|Number=Plur|Person=3|PronType=Prs	13	nsubj	_	_
+13	потърсили	потърся	VERB	Vpptcao-p-i	Aspect=Perf|Definite=Ind|Number=Plur|Tense=Past|VerbForm=Part|Voice=Act	5	conj	_	_
+14	място	място	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	13	obj	_	_
+15	да	да	AUX	Tx	_	16	aux	_	_
+16	пренощуват	пренощувам	VERB	Vpiif-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	14	acl	_	SpaceAfter=No
+17	.	.	PUNCT	punct	_	5	punct	_	SpacesAfter=\n
+
+# sent_id = 4
+# text = Петелът рекъл на кучето:
+1	Петелът	петел	NOUN	Ncmsf	Definite=Def|Gender=Masc|Number=Sing	2	nsubj	_	_
+2	рекъл	река	VERB	Vpptcao-smi	Aspect=Perf|Definite=Ind|Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part|Voice=Act	0	root	_	_
+3	на	на	ADP	R	_	4	case	_	_
+4	кучето	куче	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	2	iobj	_	SpaceAfter=No
+5	:	:	PUNCT	punct	_	2	punct	_	SpacesAfter=\n
+
+# sent_id = 5
+# text = – Виждаш ли онзи вековен дъб?
+1	–	–	PART	Cs	_	2	discourse	_	_
+2	Виждаш	виждам-(се)	VERB	Vpitf-r2s	Aspect=Imp|Mood=Ind|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+3	ли	ли	PART	Ti	_	2	discourse	_	_
+4	онзи	този	DET	Pde-os-m	Gender=Masc|Number=Sing|PronType=Dem	6	det	_	_
+5	вековен	вековен	ADJ	Amsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	6	amod	_	_
+6	дъб	дъб	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	2	obj	_	SpaceAfter=No
+7	?	?	PUNCT	punct	_	2	punct	_	SpacesAfter=\n
+
+# sent_id = 6
+# text = Аз ще си приготвя гнездо на най-високия клон, а ти използвай дупката в дървото, която ще е идеално легло за теб.
+1	Аз	аз	PRON	Ppe-os1	Case=Nom|Number=Sing|Person=1|PronType=Prs	4	nsubj	_	_
+2	ще	ще	AUX	Tx	_	4	aux	_	_
+3	си	се	PRON	Ppxtd	Case=Dat|PronType=Prs|Reflex=Yes	4	expl	_	_
+4	приготвя	приготвя-(се)	VERB	Vpptf-r1s	Aspect=Perf|Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+5	гнездо	гнездо	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	4	obj	_	_
+6	на	на	ADP	R	_	8	case	_	_
+7	най-високия	високи	ADJ	Amsh	Definite=Def|Degree=Sup|Gender=Masc|Number=Sing	8	amod	_	_
+8	клон	клон	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	4	obl	_	SpaceAfter=No
+9	,	,	PUNCT	punct	_	10	punct	_	_
+10	а	а	CCONJ	Cp	_	12	cc	_	_
+11	ти	аз	PRON	Ppe-os2	Case=Nom|Number=Sing|Person=2|PronType=Prs	12	nsubj	_	_
+12	използвай	използвам	VERB	Vpitz--2s	Aspect=Imp|Mood=Imp|Number=Sing|Person=2|VerbForm=Fin	4	conj	_	_
+13	дупката	дупка	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	12	obj	_	_
+14	в	в	ADP	R	_	15	case	_	_
+15	дървото	дърво	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	13	nmod	_	SpaceAfter=No
+16	,	,	PUNCT	punct	_	21	punct	_	_
+17	която	който	PRON	Pre-os-f	Case=Nom|Gender=Fem|Number=Sing|PronType=Rel	21	nsubj	_	_
+18	ще	ще	AUX	Tx	_	21	aux	_	_
+19	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	21	cop	_	_
+20	идеално	идеален	ADJ	Ansi	Definite=Ind|Degree=Pos|Gender=Neut|Number=Sing	21	amod	_	_
+21	легло	легло	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	13	acl:relcl	_	_
+22	за	за	ADP	R	_	23	case	_	_
+23	теб	аз	PRON	Ppelas2	Case=Acc|Number=Sing|Person=2|PronType=Prs	21	nmod	_	SpaceAfter=No
+24	.	.	PUNCT	punct	_	4	punct	_	SpacesAfter=\n
+
+# sent_id = 7
+# text = На сутринта петелът се събудил и по стар навик започнал да кукурига, казвайки:
+1	На	на	ADP	R	_	2	case	_	_
+2	сутринта	сутрин	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	5	obl	_	_
+3	петелът	петел	NOUN	Ncmsf	Definite=Def|Gender=Masc|Number=Sing	5	nsubj	_	_
+4	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	5	expl	_	_
+5	събудил	събудя-(се)	VERB	Vpptcao-smi	Aspect=Perf|Definite=Ind|Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part|Voice=Act	0	root	_	_
+6	и	и	CCONJ	Cp	_	10	cc	_	_
+7	по	по	ADP	R	_	9	case	_	_
+8	стар	стар	ADJ	Amsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	9	amod	_	_
+9	навик	навик	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	10	obl	_	_
+10	започнал	започна	VERB	Vpptcao-smi	Aspect=Perf|Definite=Ind|Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part|Voice=Act	5	conj	_	_
+11	да	да	AUX	Tx	_	12	aux	_	_
+12	кукурига	кукуригам	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	10	xcomp	_	SpaceAfter=No
+13	,	,	PUNCT	punct	_	14	punct	_	_
+14	казвайки	казвам-(се)	ADV	Vpitg	_	10	advmod	_	SpaceAfter=No
+15	:	:	PUNCT	punct	_	5	punct	_	SpacesAfter=\n
+
+# sent_id = 8
+# text = – Изгрявай, о, златно слънце!
+1	–	–	INTJ	I	_	2	discourse	_	_
+2	Изгрявай	изгрявам	VERB	Vpitz--2s	Aspect=Imp|Mood=Imp|Number=Sing|Person=2|VerbForm=Fin	0	root	_	SpaceAfter=No
+3	,	,	PUNCT	punct	_	7	punct	_	_
+4	о	о	INTJ	I	_	7	discourse	_	SpaceAfter=No
+5	,	,	PUNCT	punct	_	4	punct	_	_
+6	златно	златен	ADJ	Ansi	Definite=Ind|Degree=Pos|Gender=Neut|Number=Sing	7	amod	_	_
+7	слънце	слънце	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	2	vocative	_	SpaceAfter=No
+8	!	!	PUNCT	punct	_	2	punct	_	SpacesAfter=\n
+
+# sent_id = 9
+# text = Изсуши нощната влага, стопли земята и събуди всички живи същества!
+1	Изсуши	изсуша-(се)	VERB	Vpptf-o3s	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	0	root	_	_
+2	нощната	нощен	ADJ	Afsd	Definite=Def|Degree=Pos|Gender=Fem|Number=Sing	3	amod	_	_
+3	влага	влага	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	1	obj	_	SpaceAfter=No
+4	,	,	PUNCT	punct	_	5	punct	_	_
+5	стопли	стопля-(се)	VERB	Vpptf-o3s	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	1	conj	_	_
+6	земята	земя	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	5	obj	_	_
+7	и	и	CCONJ	Cp	_	8	cc	_	_
+8	събуди	събудя-(се)	VERB	Vpptf-o3s	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	1	conj	_	_
+9	всички	всеки	DET	Pce-op	Case=Nom|Number=Plur|PronType=Tot	11	det	_	_
+10	живи	жив	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	11	amod	_	_
+11	същества	същество	NOUN	Ncnpi	Definite=Ind|Gender=Neut|Number=Plur	8	obj	_	SpaceAfter=No
+12	!	!	PUNCT	punct	_	1	punct	_	SpacesAfter=\n
+
+# sent_id = 10
+# text = Песента на петела събудила една стара лисица, която сладко спяла в своето леговище, намиращо се съвсем близко до стария дъб.
+1	Песента	песен	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	4	nsubj	_	_
+2	на	на	ADP	R	_	3	case	_	_
+3	петела	петел	NOUN	Ncmsh	Definite=Ind|Gender=Fem|Number=Sing	1	nmod	_	_
+4	събудила	събудя-(се)	VERB	Vpptcao-sfi	Aspect=Perf|Definite=Ind|Gender=Fem|Number=Sing|Tense=Past|VerbForm=Part|Voice=Act	0	root	_	_
+5	една	един	DET	Pfe-os-fi	Definite=Ind|Gender=Fem|Number=Sing|PronType=Ind	7	det	_	_
+6	стара	стар	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	7	amod	_	_
+7	лисица	лисица	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	4	obj	_	SpaceAfter=No
+8	,	,	PUNCT	punct	_	11	punct	_	_
+9	която	който	PRON	Pre-os-f	Case=Nom|Gender=Fem|Number=Sing|PronType=Rel	11	nsubj	_	_
+10	сладко	сладко	ADV	Dm	Degree=Pos	11	advmod	_	_
+11	спяла	спея	VERB	Vppicao-sfi	Aspect=Perf|Definite=Ind|Gender=Fem|Number=Sing|Tense=Past|VerbForm=Part|Voice=Act	7	acl:relcl	_	_
+12	в	в	ADP	R	_	14	case	_	_
+13	своето	свой	DET	Psxlos-nd	Definite=Def|Gender=Neut|Number=Sing|Poss=Yes|PronType=Prs|Reflex=Yes	14	det	_	_
+14	леговище	леговище	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	11	obl	_	SpaceAfter=No
+15	,	,	PUNCT	punct	_	16	punct	_	_
+16	намиращо	намирам-(се)	ADJ	Vpitcar-sni	Aspect=Imp|Definite=Ind|Degree=Pos|Gender=Neut|Number=Sing|Tense=Pres|VerbForm=Part|Voice=Act	14	amod	_	_
+17	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	16	expl	_	_
+18	съвсем	съвсем	ADV	Dq	Degree=Pos	19	advmod	_	_
+19	близко	близко	ADV	Dl	Degree=Pos	16	advmod	_	_
+20	до	до	ADP	R	_	22	case	_	_
+21	стария	стар	ADJ	Amsh	Definite=Def|Degree=Pos|Gender=Masc|Number=Sing	22	amod	_	_
+22	дъб	дъб	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	19	obl	_	SpaceAfter=No
+23	.	.	PUNCT	punct	_	4	punct	_	SpacesAfter=\n
+
+# sent_id = 11
+# text = Събудила се тя, протегнала се недоволно и прозявайки се, си рекла:
+1	Събудила	събудя-(се)	VERB	Vpptcao-sfi	Aspect=Perf|Definite=Ind|Gender=Fem|Number=Sing|Tense=Past|VerbForm=Part|Voice=Act	0	root	_	_
+2	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	1	expl	_	_
+3	тя	аз	PRON	Ppe-os3f	Case=Nom|Gender=Fem|Number=Sing|Person=3|PronType=Prs	1	nsubj	_	SpaceAfter=No
+4	,	,	PUNCT	punct	_	5	punct	_	_
+5	протегнала	протегна-(се)	VERB	Vpptcao-sfi	Aspect=Perf|Definite=Ind|Gender=Fem|Number=Sing|Tense=Past|VerbForm=Part|Voice=Act	1	conj	_	_
+6	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	5	expl	_	_
+7	недоволно	недоволно	ADV	Dm	Degree=Pos	5	advmod	_	_
+8	и	и	CCONJ	Cp	_	13	cc	_	_
+9	прозявайки	прозявам-(се)	ADV	Vpitg	_	13	advmod	_	_
+10	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	9	expl	_	SpaceAfter=No
+11	,	,	PUNCT	punct	_	9	punct	_	_
+12	си	се	PRON	Ppxtd	Case=Dat|PronType=Prs|Reflex=Yes	13	expl	_	_
+13	рекла	река	VERB	Vpptcao-sfi	Aspect=Perf|Definite=Ind|Gender=Fem|Number=Sing|Tense=Past|VerbForm=Part|Voice=Act	1	conj	_	SpaceAfter=No
+14	:	:	PUNCT	punct	_	1	punct	_	SpacesAfter=\n
+
+# sent_id = 12
+# text = – Как ми се искаше да си поспя още малко, но песента на това петле събуди у мене и апетита ми.
+1	–	–	CCONJ	Cc	_	5	cc	_	_
+2	Как	как	ADV	Pim	PronType=Int	5	advmod	_	_
+3	ми	аз	PRON	Ppetds1	Case=Dat|Number=Sing|Person=1|PronType=Prs	5	iobj	_	_
+4	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	5	expl	_	_
+5	искаше	искам	VERB	Vpitf-m3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin|Voice=Act	0	root	_	_
+6	да	да	AUX	Tx	_	8	aux	_	_
+7	си	се	PRON	Ppxtd	Case=Dat|PronType=Prs|Reflex=Yes	8	expl	_	_
+8	поспя	поспя	VERB	Vppif-r1s	Aspect=Perf|Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin|Voice=Act	5	ccomp	_	_
+9	още	още	ADV	Dq	Degree=Pos	10	advmod	_	_
+10	малко	малко	ADV	Md-pi	Definite=Ind|Degree=Pos|Number=Plur|NumType=Card	8	advmod	_	SpaceAfter=No
+11	,	,	PUNCT	punct	_	12	punct	_	_
+12	но	но	CCONJ	Cc	_	17	cc	_	_
+13	песента	песен	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	17	nsubj	_	_
+14	на	на	ADP	R	_	16	case	_	_
+15	това	този	DET	Pde-os-n	Case=Nom|Gender=Neut|Number=Sing|PronType=Dem	16	det	_	_
+16	петле	петле	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	13	nmod	_	_
+17	събуди	събудя-(се)	VERB	Vpptf-o3s	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	5	conj	_	_
+18	у	у	ADP	R	_	19	case	_	_
+19	мене	аз	PRON	Ppelas1	Case=Acc|Number=Sing|Person=1|PronType=Prs	17	obl	_	_
+20	и	и	CCONJ	Cp	_	21	cc	_	_
+21	апетита	апетит	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	17	obj	_	_
+22	ми	мой	PRON	Psot--1	Person=1|Poss=Yes|PronType=Prs	21	det	_	SpaceAfter=No
+23	.	.	PUNCT	punct	_	5	punct	_	SpacesAfter=\n
+
+# sent_id = 13
+# text = Излязла от убежището си, приближила се до дървото и казала на петела:
+1	Излязла	изляза	VERB	Vppicao-sfi	Aspect=Perf|Definite=Ind|Gender=Fem|Number=Sing|Tense=Past|VerbForm=Part|Voice=Act	0	root	_	_
+2	от	от	ADP	R	_	3	case	_	_
+3	убежището	убежище	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	1	iobj	_	_
+4	си	свой	PRON	Psxto	Case=Nom|Poss=Yes|PronType=Prs|Reflex=Yes	3	det	_	SpaceAfter=No
+5	,	,	PUNCT	punct	_	6	punct	_	_
+6	приближила	приближа-(се)	VERB	Vpptcao-sfi	Aspect=Perf|Definite=Ind|Gender=Fem|Number=Sing|Tense=Past|VerbForm=Part|Voice=Act	1	conj	_	_
+7	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	6	expl	_	_
+8	до	до	ADP	R	_	9	case	_	_
+9	дървото	дърво	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	6	iobj	_	_
+10	и	и	CCONJ	Cp	_	11	cc	_	_
+11	казала	кажа	VERB	Vpptcao-sfi	Aspect=Perf|Definite=Ind|Gender=Fem|Number=Sing|Tense=Past|VerbForm=Part|Voice=Act	1	conj	_	_
+12	на	на	ADP	R	_	13	case	_	_
+13	петела	петел	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	11	iobj	_	SpaceAfter=No
+14	:	:	PUNCT	punct	_	1	punct	_	SpacesAfter=\n
+
+# sent_id = 14
+# text = – Хей, красиво петле със златно гласче, мога да се кача при тебе горе на дървото, ако ти не можеш да слезеш при мен.
+1	–	–	INTJ	I	_	10	discourse	_	_
+2	Хей	хей	INTJ	I	_	10	discourse	_	SpaceAfter=No
+3	,	,	PUNCT	punct	_	2	punct	_	_
+4	красиво	красив	ADJ	Ansi	Definite=Ind|Degree=Pos|Gender=Neut|Number=Sing	5	amod	_	_
+5	петле	петле	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	10	vocative	_	_
+6	със	със	ADP	R	_	8	case	_	_
+7	златно	златен	ADJ	Ansi	Definite=Ind|Degree=Pos|Gender=Neut|Number=Sing	8	amod	_	_
+8	гласче	гласче	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	5	nmod	_	SpaceAfter=No
+9	,	,	PUNCT	punct	_	5	punct	_	_
+10	мога	мога	VERB	Vpiif-r1s	Aspect=Imp|Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+11	да	да	AUX	Tx	_	13	aux	_	_
+12	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	13	expl	_	_
+13	кача	кача	VERB	Vpptf-r1s	Aspect=Perf|Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin|Voice=Act	10	xcomp	_	_
+14	при	при	ADP	R	_	15	case	_	_
+15	тебе	аз	PRON	Ppelas2	Case=Acc|Number=Sing|Person=2|PronType=Prs	13	iobj	_	_
+16	горе	горе	ADV	Dl	Degree=Pos	13	advmod	_	_
+17	на	на	ADP	R	_	18	case	_	_
+18	дървото	дърво	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	13	iobj	_	SpaceAfter=No
+19	,	,	PUNCT	punct	_	23	punct	_	_
+20	ако	ако	SCONJ	Cs	_	23	mark	_	_
+21	ти	аз	PRON	Ppe-os2	Case=Nom|Number=Sing|Person=2|PronType=Prs	23	nsubj	_	_
+22	не	не	PART	Tn	Polarity=Neg	23	advmod	_	_
+23	можеш	мога	VERB	Vpiif-r2s	Aspect=Imp|Mood=Ind|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin|Voice=Act	10	advcl	_	_
+24	да	да	AUX	Tx	_	25	aux	_	_
+25	слезеш	сляза	VERB	Vppif-r2s	Aspect=Perf|Mood=Ind|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin|Voice=Act	23	xcomp	_	_
+26	при	при	ADP	R	_	27	case	_	_
+27	мен	аз	PRON	Ppelas1	Case=Acc|Number=Sing|Person=1|PronType=Prs	25	iobj	_	SpaceAfter=No
+28	.	.	PUNCT	punct	_	10	punct	_	SpacesAfter=\n
+
+# sent_id = 15
+# text = И тогава бихме могли да попеем заедно сутрешна песен за възхвала на природата.
+1	И	и	CCONJ	Cp	_	4	cc	_	_
+2	тогава	тогава	ADV	Pdt	PronType=Dem	4	advmod	_	_
+3	бихме	съм	AUX	Vxitu-o1p	Aspect=Imp|Mood=Cnd|Number=Plur|Person=1|VerbForm=Fin	4	aux	_	_
+4	могли	мога	VERB	Vpiicao-p-i	Aspect=Imp|Definite=Ind|Number=Plur|Tense=Past|VerbForm=Part|Voice=Act	0	root	_	_
+5	да	да	AUX	Tx	_	6	aux	_	_
+6	попеем	попея	VERB	Vpptf-r1p	Aspect=Perf|Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin|Voice=Act	4	xcomp	_	_
+7	заедно	заедно	ADV	Dm	Degree=Pos	6	advmod	_	_
+8	сутрешна	сутрешен	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	9	amod	_	_
+9	песен	песен	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	6	obj	_	_
+10	за	за	ADP	R	_	11	case	_	_
+11	възхвала	възхвала	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	9	nmod	_	_
+12	на	на	ADP	R	_	13	case	_	_
+13	природата	природа	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	11	nmod	_	SpaceAfter=No
+14	.	.	PUNCT	punct	_	4	punct	_	SpacesAfter=\n
+
+# sent_id = 16
+# text = Хитрото петле отговорило:
+1	Хитрото	хитро	ADJ	Ansd	Definite=Def|Degree=Pos|Gender=Neut|Number=Sing	2	amod	_	_
+2	петле	петле	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	3	nsubj	_	_
+3	отговорило	отговоря	VERB	Vpptcao-sni	Aspect=Perf|Definite=Ind|Gender=Neut|Number=Sing|Tense=Past|VerbForm=Part|Voice=Act	0	root	_	SpaceAfter=No
+4	:	:	PUNCT	punct	_	3	punct	_	SpacesAfter=\n
+
+# sent_id = 17
+# text = – С голямо удоволствие.
+1	–	–	CCONJ	Cc	_	4	cc	_	_
+2	С	с	ADP	R	_	4	case	_	_
+3	голямо	голям	ADJ	Ansi	Definite=Ind|Degree=Pos|Gender=Neut|Number=Sing	4	amod	_	_
+4	удоволствие	удоволствие	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	0	root	_	SpaceAfter=No
+5	.	.	PUNCT	punct	_	4	punct	_	SpacesAfter=\n
+
+# sent_id = 18
+# text = В кухината на дъба спи моят портиер.
+1	В	в	ADP	R	_	2	case	_	_
+2	кухината	кухина	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	5	obl	_	_
+3	на	на	ADP	R	_	4	case	_	_
+4	дъба	дъб	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	2	nmod	_	_
+5	спи	спя	VERB	Vpiif-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+6	моят	мой	DET	Psol-s1mf	Definite=Def|Gender=Masc|Number=Sing|Person=1|Poss=Yes|PronType=Prs	7	det	_	_
+7	портиер	портиер	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	5	nsubj	_	SpaceAfter=No
+8	.	.	PUNCT	punct	_	5	punct	_	SpacesAfter=\n
+
+# sent_id = 19
+# text = Приближѝ се и той ще ти помогне да се качиш при мен на дървото.
+1	Приближѝ	приближа-(се)	VERB	Vpptf-o3s	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	0	root	_	_
+2	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	1	expl	_	_
+3	и	и	CCONJ	Cp	_	7	cc	_	_
+4	той	аз	PRON	Ppe-os3m	Case=Nom|Gender=Masc|Number=Sing|Person=3|PronType=Prs	7	nsubj	_	_
+5	ще	ще	AUX	Tx	_	7	aux	_	_
+6	ти	аз	PRON	Ppetds2	Case=Dat|Number=Sing|Person=2|PronType=Prs	7	iobj	_	_
+7	помогне	помогна	VERB	Vppif-r3s	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	1	conj	_	_
+8	да	да	AUX	Tx	_	10	aux	_	_
+9	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	10	expl	_	_
+10	качиш	кача-(се)	VERB	Vpptf-r2s	Aspect=Perf|Mood=Ind|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin|Voice=Act	7	ccomp	_	_
+11	при	при	ADP	R	_	12	case	_	_
+12	мен	аз	PRON	Ppelas1	Case=Acc|Number=Sing|Person=1|PronType=Prs	10	iobj	_	_
+13	на	на	ADP	R	_	14	case	_	_
+14	дървото	дърво	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	10	iobj	_	SpaceAfter=No
+15	.	.	PUNCT	punct	_	1	punct	_	SpacesAfter=\n
+
+# sent_id = 20
+# text = Когато лисицата се приближила, кучето се хвърлило отгоре й и я сграбчило.
+1	Когато	когато	ADV	Prt	PronType=Rel	4	advmod	_	_
+2	лисицата	лисица	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	4	nsubj	_	_
+3	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	4	expl	_	_
+4	приближила	приближа-(се)	VERB	Vpptcao-sfi	Aspect=Perf|Definite=Ind|Gender=Fem|Number=Sing|Tense=Past|VerbForm=Part|Voice=Act	8	advcl	_	SpaceAfter=No
+5	,	,	PUNCT	punct	_	4	punct	_	_
+6	кучето	куче	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	8	nsubj	_	_
+7	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	8	expl	_	_
+8	хвърлило	хвърля-(се)	VERB	Vpptcao-sni	Aspect=Perf|Definite=Ind|Gender=Neut|Number=Sing|Tense=Past|VerbForm=Part|Voice=Act	0	root	_	_
+9	отгоре	отгоре	ADV	Dl	Degree=Pos	8	advmod	_	_
+10	й	аз	PRON	Ppetds3f	Case=Dat|Gender=Fem|Number=Sing|Person=3|PronType=Prs	8	iobj	_	_
+11	и	и	CCONJ	Cp	_	13	cc	_	_
+12	я	аз	PRON	Ppetas3f	Case=Acc|Gender=Fem|Number=Sing|Person=3|PronType=Prs	13	obj	_	_
+13	сграбчило	сграбча	VERB	Vpptcao-sni	Aspect=Perf|Definite=Ind|Gender=Neut|Number=Sing|Tense=Past|VerbForm=Part|Voice=Act	8	conj	_	SpaceAfter=No
+14	.	.	PUNCT	punct	_	8	punct	_	SpaceAfter=No
+

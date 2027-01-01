@@ -1,0 +1,503 @@
+# newdoc id = 7klas_011
+# grade = 7
+# level = 7
+# type = informational
+# source_set = exam
+# generator = UDPipe 2, https://lindat.mff.cuni.cz/services/udpipe
+# udpipe_model = bulgarian-btb-ud-2.17-251125
+# udpipe_model_licence = CC BY-NC-SA
+# newdoc
+# newpar
+# sent_id = 1
+# text = Килимарството е вековна българска традиция, която е част от националната ни самобитност.
+1	Килимарството	килимарство	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	5	nsubj	_	_
+2	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	5	cop	_	_
+3	вековна	вековен	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	5	amod	_	_
+4	българска	български	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	5	amod	_	_
+5	традиция	традиция	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	0	root	_	SpaceAfter=No
+6	,	,	PUNCT	punct	_	9	punct	_	_
+7	която	който	PRON	Pre-os-f	Case=Nom|Gender=Fem|Number=Sing|PronType=Rel	9	nsubj	_	_
+8	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	9	cop	_	_
+9	част	част	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	5	acl:relcl	_	_
+10	от	от	ADP	R	_	13	case	_	_
+11	националната	национален	ADJ	Afsd	Definite=Def|Degree=Pos|Gender=Fem|Number=Sing	13	amod	_	_
+12	ни	наш	PRON	Pszt--1	Person=1|Poss=Yes|PronType=Prs	11	det	_	_
+13	самобитност	самобитност	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	9	nmod	_	SpaceAfter=No
+14	.	.	PUNCT	punct	_	5	punct	_	SpacesAfter=\n
+
+# sent_id = 2
+# text = В майсторски изработените килими обикновено е закодирана дълбока символика, а разнообразието от цветове винаги е създавало неповторима атмосфера в българските домове.
+1	В	в	ADP	R	_	4	case	_	_
+2	майсторски	майсторски	ADJ	Dm	Degree=Pos	4	advmod	_	_
+3	изработените	изработя	ADJ	Vpptcv--p-d	Aspect=Perf|Definite=Def|Degree=Pos|Number=Plur|VerbForm=Part|Voice=Pass	4	amod	_	_
+4	килими	килима	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	7	obl	_	_
+5	обикновено	обикновено	ADV	Dd	Degree=Pos	7	advmod	_	_
+6	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	7	aux:pass	_	_
+7	закодирана	закодирам	VERB	Vpptcv--sfi	Aspect=Perf|Definite=Ind|Gender=Fem|Number=Sing|VerbForm=Part|Voice=Pass	0	root	_	_
+8	дълбока	дълбок	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	9	amod	_	_
+9	символика	символика	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	7	nsubj:pass	_	SpaceAfter=No
+10	,	,	PUNCT	punct	_	11	punct	_	_
+11	а	а	CCONJ	Cp	_	17	cc	_	_
+12	разнообразието	разнообразие	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	17	nsubj	_	_
+13	от	от	ADP	R	_	14	case	_	_
+14	цветове	цвят	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	12	nmod	_	_
+15	винаги	винаги	ADV	Dt	Degree=Pos	17	advmod	_	_
+16	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	17	aux	_	_
+17	създавало	създавам	VERB	Vpitcao-sni	Aspect=Imp|Definite=Ind|Gender=Neut|Number=Sing|Tense=Past|VerbForm=Part|Voice=Act	7	conj	_	_
+18	неповторима	неповторим	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	19	amod	_	_
+19	атмосфера	атмосфера	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	17	obj	_	_
+20	в	в	ADP	R	_	22	case	_	_
+21	българските	български	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	22	amod	_	_
+22	домове	дом	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	17	obl	_	SpaceAfter=No
+23	.	.	PUNCT	punct	_	7	punct	_	SpacesAfter=\n
+
+# sent_id = 3
+# text = По българските земи килимарството достига своя разцвет през епохата на Възраждането.
+1	По	по	ADP	R	_	3	case	_	_
+2	българските	български	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	3	amod	_	_
+3	земи	земя	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	5	obl	_	_
+4	килимарството	килимарство	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	5	nsubj	_	_
+5	достига	достигам	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+6	своя	свой	DET	Psxlos-mh	Definite=Def|Gender=Masc|Number=Sing|Poss=Yes|PronType=Prs|Reflex=Yes	7	det	_	_
+7	разцвет	разцвет	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	5	obj	_	_
+8	през	през	ADP	R	_	9	case	_	_
+9	епохата	епоха	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	5	obl	_	_
+10	на	на	ADP	R	_	11	case	_	_
+11	Възраждането	възраждане	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	9	nmod	_	SpaceAfter=No
+12	.	.	PUNCT	punct	_	5	punct	_	SpacesAfter=\n
+
+# sent_id = 4
+# text = Двата основни килимарски центъра са градовете Котел и Чипровци, затова и технологията на тъкането е наречена котленска, съответно чипровска.
+1	Двата	два	NUM	Mcmpd	Definite=Def|Gender=Masc|Number=Plur|NumType=Card	4	nummod	_	_
+2	основни	основен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	4	amod	_	_
+3	килимарски	килимарски	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	4	amod	_	_
+4	центъра	център	NOUN	Ncmt	Gender=Masc|Number=Count	0	root	_	_
+5	са	съм	AUX	Vxitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	4	cop	_	_
+6	градовете	град	NOUN	Ncmpd	Definite=Def|Gender=Masc|Number=Plur	4	nsubj	_	_
+7	Котел	котел	PROPN	Npmsi	Definite=Ind|Gender=Masc|Number=Sing	6	nmod	_	_
+8	и	и	CCONJ	Cp	_	9	cc	_	_
+9	Чипровци	чипровци	PROPN	Npmpi	Definite=Ind|Gender=Masc|Number=Plur	7	conj	_	SpaceAfter=No
+10	,	,	PUNCT	punct	_	17	punct	_	_
+11	затова	затова	ADV	Pds	_	17	advmod	_	_
+12	и	и	CCONJ	Cp	_	13	cc	_	_
+13	технологията	технология	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	17	nsubj:pass	_	_
+14	на	на	ADP	R	_	15	case	_	_
+15	тъкането	тъкане	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	13	nmod	_	_
+16	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	17	aux:pass	_	_
+17	наречена	нарека	VERB	Vpptcv--sfi	Aspect=Perf|Definite=Ind|Gender=Fem|Number=Sing|VerbForm=Part|Voice=Pass	4	advcl	_	_
+18	котленска	котленски	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	17	obj	_	SpaceAfter=No
+19	,	,	PUNCT	punct	_	21	punct	_	_
+20	съответно	съответно	ADV	Dd	Degree=Pos	21	advmod	_	_
+21	чипровска	чипровски	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	17	obj	_	SpaceAfter=No
+22	.	.	PUNCT	punct	_	4	punct	_	SpacesAfter=\n
+
+# sent_id = 5
+# text = Основата на килимите обикновено е била от вълна или от памук, а втъканите нишки – вълнени.
+1	Основата	основа	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	8	nsubj	_	_
+2	на	на	ADP	R	_	3	case	_	_
+3	килимите	килима	NOUN	Ncfpd	Definite=Def|Gender=Fem|Number=Plur	1	nmod	_	_
+4	обикновено	обикновено	ADV	Dd	Degree=Pos	8	advmod	_	_
+5	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	8	aux	_	_
+6	била	съм	AUX	Vxitcat-sfi	Aspect=Imp|Definite=Ind|Gender=Fem|Mood=Ind|Number=Sing|VerbForm=Part|Voice=Act	8	cop	_	_
+7	от	от	ADP	R	_	8	case	_	_
+8	вълна	вълна	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	0	root	_	_
+9	или	или	CCONJ	Cp	_	11	cc	_	_
+10	от	от	ADP	R	_	11	case	_	_
+11	памук	памук	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	8	conj	_	SpaceAfter=No
+12	,	,	PUNCT	punct	_	13	punct	_	_
+13	а	а	CCONJ	Cp	_	17	cc	_	_
+14	втъканите	втъкам	ADJ	Vpitcv--p-d	Aspect=Imp|Definite=Def|Degree=Pos|Number=Plur|VerbForm=Part|Voice=Pass	15	amod	_	_
+15	нишки	нишка	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	17	nsubj:pass	_	_
+16	–	–	AUX	Dm	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	17	aux:pass	_	_
+17	вълнени	вълня-(се)	VERB	Vpptcv--p-i	Aspect=Perf|Definite=Ind|Number=Plur|VerbForm=Part|Voice=Pass	8	conj	_	SpaceAfter=No
+18	.	.	PUNCT	punct	_	8	punct	_	SpacesAfter=\n
+
+# sent_id = 6
+# text = Първоначално обагрянето на вълнените нишки се е постигало с естествени багрила.
+1	Първоначално	първоначално	ADV	Dt	Degree=Pos	8	advmod	_	_
+2	обагрянето	обагряне	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	8	nsubj	_	_
+3	на	на	ADP	R	_	5	case	_	_
+4	вълнените	вълня-(се)	ADJ	Vpptcv--p-d	Aspect=Perf|Definite=Def|Degree=Pos|Number=Plur|VerbForm=Part|Voice=Pass	5	amod	_	_
+5	нишки	нишка	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	2	nmod	_	_
+6	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	8	expl	_	_
+7	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	8	aux	_	_
+8	постигало	постигам	VERB	Vpitcao-sni	Aspect=Imp|Definite=Ind|Gender=Neut|Number=Sing|Tense=Past|VerbForm=Part|Voice=Act	0	root	_	_
+9	с	с	ADP	R	_	11	case	_	_
+10	естествени	естествен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	11	amod	_	_
+11	багрила	багрило	NOUN	Ncnpi	Definite=Ind|Gender=Neut|Number=Plur	8	obl	_	SpaceAfter=No
+12	.	.	PUNCT	punct	_	8	punct	_	SpacesAfter=\n
+
+# sent_id = 7
+# text = Сред предпочитаните цветове са тъмносиният, аленочервеният, зеленият и черният, като във всеки отделен килим винаги преобладава само един от тях.
+1	Сред	сред	ADP	R	_	3	case	_	_
+2	предпочитаните	предпочитам	ADJ	Vpitcv--p-d	Aspect=Imp|Definite=Def|Degree=Pos|Number=Plur|VerbForm=Part|Voice=Pass	3	amod	_	_
+3	цветове	цвят	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	0	root	_	_
+4	са	съм	AUX	Vxitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	3	cop	_	_
+5	тъмносиният	тъмносин	ADJ	Amsf	Definite=Def|Degree=Pos|Gender=Masc|Number=Sing	3	nsubj	_	SpaceAfter=No
+6	,	,	PUNCT	punct	_	7	punct	_	_
+7	аленочервеният	аленочервен	ADJ	Amsf	Definite=Def|Degree=Pos|Gender=Masc|Number=Sing	5	conj	_	SpaceAfter=No
+8	,	,	PUNCT	punct	_	9	punct	_	_
+9	зеленият	зелен	ADJ	Amsf	Definite=Def|Degree=Pos|Gender=Masc|Number=Sing	5	conj	_	_
+10	и	и	CCONJ	Cp	_	11	cc	_	_
+11	черният	черн	ADJ	Amsf	Definite=Def|Degree=Pos|Gender=Masc|Number=Sing	5	conj	_	SpaceAfter=No
+12	,	,	PUNCT	punct	_	19	punct	_	_
+13	като	като	SCONJ	Cs	_	19	mark	_	_
+14	във	във	ADP	R	_	17	case	_	_
+15	всеки	всеки	DET	Pce-os-m	Case=Nom|Gender=Masc|Number=Sing|PronType=Tot	17	det	_	_
+16	отделен	отделен	ADJ	Amsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	17	amod	_	_
+17	килим	килим	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	19	obl	_	_
+18	винаги	винаги	ADV	Dt	Degree=Pos	19	advmod	_	_
+19	преобладава	преобладавам	VERB	Vpiif-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	3	advcl	_	_
+20	само	само	ADV	Dd	Degree=Pos	21	advmod	_	_
+21	един	един	NUM	Mcmsi	Definite=Ind|Gender=Masc|Number=Sing|NumType=Card	19	nsubj	_	_
+22	от	от	ADP	R	_	23	case	_	_
+23	тях	аз	PRON	Ppelap3	Case=Acc|Number=Plur|Person=3|PronType=Prs	21	nmod	_	SpaceAfter=No
+24	.	.	PUNCT	punct	_	3	punct	_	SpacesAfter=\n
+
+# sent_id = 8
+# text = В зависимост от трудността на елементите и на композицията една тъкачка е изтъкавала средно по два квадратни метра за един месец.
+1	В	в	ADP	R	ExtPos=ADP	4	case	_	_
+2	зависимост	зависимост	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	1	fixed	_	_
+3	от	от	ADP	R	_	1	fixed	_	_
+4	трудността	трудност	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	13	obl	_	_
+5	на	на	ADP	R	_	6	case	_	_
+6	елементите	елемент	NOUN	Ncmpd	Definite=Def|Gender=Masc|Number=Plur	4	nmod	_	_
+7	и	и	CCONJ	Cp	_	9	cc	_	_
+8	на	на	ADP	R	_	9	case	_	_
+9	композицията	композиция	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	6	conj	_	_
+10	една	един	DET	Pfe-os-fi	Definite=Ind|Gender=Fem|Number=Sing|PronType=Ind	11	det	_	_
+11	тъкачка	тъкачка	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	13	nsubj	_	_
+12	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	13	aux	_	_
+13	изтъкавала	изтъкавам	VERB	Vpitcao-sfi	Aspect=Imp|Definite=Ind|Gender=Fem|Number=Sing|Tense=Past|VerbForm=Part|Voice=Act	0	root	_	_
+14	средно	средно	ADV	Dm	Degree=Pos	18	advmod	_	_
+15	по	по	ADP	R	_	16	case	_	_
+16	два	два	NUM	Mcmpi	Definite=Ind|Gender=Masc|Number=Plur|NumType=Card	18	nmod	_	_
+17	квадратни	квадратен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	18	amod	_	_
+18	метра	метър	NOUN	Ncmt	Gender=Masc|Number=Count	13	obj	_	_
+19	за	за	ADP	R	_	21	case	_	_
+20	един	един	NUM	Mcmsi	Definite=Ind|Gender=Masc|Number=Sing|NumType=Card	21	nummod	_	_
+21	месец	месец	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	13	obl	_	SpaceAfter=No
+22	.	.	PUNCT	punct	_	13	punct	_	SpacesAfter=\n
+
+# sent_id = 9
+# text = И понеже един килим се е тъчал бавно, котленките са се групирали и са си помагали.
+1	И	и	CCONJ	Cp	_	13	cc	_	_
+2	понеже	понеже	SCONJ	Cs	_	7	mark	_	_
+3	един	един	DET	Pfe-os-mi	Case=Nom|Definite=Ind|Gender=Masc|Number=Sing|PronType=Ind	4	det	_	_
+4	килим	килим	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	7	nsubj	_	_
+5	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	7	expl	_	_
+6	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	7	aux	_	_
+7	тъчал	тъчам-(се)	VERB	Vpitcao-smi	Aspect=Imp|Definite=Ind|Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part|Voice=Act	13	advcl	_	_
+8	бавно	бавно	ADV	Dm	Degree=Pos	7	advmod	_	SpaceAfter=No
+9	,	,	PUNCT	punct	_	7	punct	_	_
+10	котленките	котленка	NOUN	Ncfpd	Definite=Def|Gender=Fem|Number=Plur	13	nsubj	_	_
+11	са	съм	AUX	Vxitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	13	aux	_	_
+12	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	13	expl	_	_
+13	групирали	групирам	VERB	Vpitcao-p-i	Aspect=Imp|Definite=Ind|Number=Plur|Tense=Past|VerbForm=Part|Voice=Act	0	root	_	_
+14	и	и	CCONJ	Cp	_	17	cc	_	_
+15	са	съм	AUX	Vxitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	17	aux	_	_
+16	си	се	PRON	Ppxtd	Case=Dat|PronType=Prs|Reflex=Yes	17	expl	_	_
+17	помагали	помагам	VERB	Vpiicao-p-i	Aspect=Imp|Definite=Ind|Number=Plur|Tense=Past|VerbForm=Part|Voice=Act	13	conj	_	SpaceAfter=No
+18	.	.	PUNCT	punct	_	13	punct	_	SpacesAfter=\n
+
+# sent_id = 10
+# text = За разлика от днес в миналото не всички стаи са били застилани с килими.
+1	За	за	ADP	R	ExtPos=ADP	6	case	_	_
+2	разлика	разлика	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	1	fixed	_	_
+3	от	от	ADP	R	_	1	fixed	_	_
+4	днес	днес	ADV	Dt	Degree=Pos	1	fixed	_	_
+5	в	в	ADP	R	_	6	case	_	_
+6	миналото	минало	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	12	obl	_	_
+7	не	не	PART	Tn	Polarity=Neg	9	advmod	_	_
+8	всички	всеки	DET	Pce-op	Case=Nom|Number=Plur|PronType=Tot	9	det	_	_
+9	стаи	стая	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	12	nsubj:pass	_	_
+10	са	съм	AUX	Vxitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	12	aux:pass	_	_
+11	били	съм	AUX	Vxitcat-p-i	Aspect=Imp|Definite=Ind|Mood=Ind|Number=Plur|VerbForm=Part|Voice=Act	12	aux:pass	_	_
+12	застилани	застилам	VERB	Vpptcv--p-i	Aspect=Perf|Definite=Ind|Number=Plur|VerbForm=Part|Voice=Pass	0	root	_	_
+13	с	с	ADP	R	_	14	case	_	_
+14	килими	килима	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	12	iobj	_	SpaceAfter=No
+15	.	.	PUNCT	punct	_	12	punct	_	SpacesAfter=\n
+
+# sent_id = 11
+# text = В найбогатите котленски домове килим е имало само в стаята, отредена за семейни тържества или за гости.
+1	В	в	ADP	R	_	4	case	_	_
+2	найбогатите	найбогат	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	4	amod	_	_
+3	котленски	котленски	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	4	amod	_	_
+4	домове	дом	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	7	obl	_	_
+5	килим	килим	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	7	obj	_	_
+6	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	7	aux	_	_
+7	имало	има	VERB	Vnitcao-sni	Aspect=Imp|Definite=Ind|Gender=Neut|Number=Sing|Tense=Past|VerbForm=Part|Voice=Act	0	root	_	_
+8	само	само	ADV	Dd	Degree=Pos	10	advmod	_	_
+9	в	в	ADP	R	_	10	case	_	_
+10	стаята	стая	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	7	obl	_	SpaceAfter=No
+11	,	,	PUNCT	punct	_	12	punct	_	_
+12	отредена	отредя-(се)	ADJ	Vpptcv--sfi	Aspect=Perf|Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing|VerbForm=Part|Voice=Pass	10	amod	_	_
+13	за	за	ADP	R	_	15	case	_	_
+14	семейни	семеен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	15	amod	_	_
+15	тържества	тържество	NOUN	Ncnpi	Definite=Ind|Gender=Neut|Number=Plur	12	obl	_	_
+16	или	или	CCONJ	Cp	_	18	cc	_	_
+17	за	за	ADP	R	_	18	case	_	_
+18	гости	гост	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	15	conj	_	SpaceAfter=No
+19	.	.	PUNCT	punct	_	7	punct	_	SpacesAfter=\n
+
+# sent_id = 12
+# text = Символиката, закодирана в чипровските килими, е древна и вероятно в корените ѝ се крият много магически и религиозни знаци.
+1	Символиката	символика	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	9	nsubj	_	SpaceAfter=No
+2	,	,	PUNCT	punct	_	3	punct	_	_
+3	закодирана	закодирам	ADJ	Vpptcv--sfi	Aspect=Perf|Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing|VerbForm=Part|Voice=Pass	1	amod	_	_
+4	в	в	ADP	R	_	6	case	_	_
+5	чипровските	чипровски	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	6	amod	_	_
+6	килими	килима	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	3	obl	_	SpaceAfter=No
+7	,	,	PUNCT	punct	_	3	punct	_	_
+8	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	9	cop	_	_
+9	древна	древен	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	0	root	_	_
+10	и	и	CCONJ	Cp	_	16	cc	_	_
+11	вероятно	вероятно	ADV	Dd	Degree=Pos	13	advmod	_	_
+12	в	в	ADP	R	_	13	case	_	_
+13	корените	корен	NOUN	Ncmpd	Definite=Def|Gender=Masc|Number=Plur	9	obl	_	_
+14	ѝ	ѝ	CCONJ	Cp	_	16	cc	_	_
+15	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	16	expl	_	_
+16	крият	крия-(се)	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	9	conj	_	_
+17	много	много	ADV	Md-pi	Definite=Ind|Degree=Pos|Number=Plur|NumType=Card	21	advmod	_	_
+18	магически	магически	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	21	amod	_	_
+19	и	и	CCONJ	Cp	_	20	cc	_	_
+20	религиозни	религиозен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	18	conj	_	_
+21	знаци	знак	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	16	nsubj:pass	_	SpaceAfter=No
+22	.	.	PUNCT	punct	_	9	punct	_	SpacesAfter=\n
+
+# sent_id = 13
+# text = За чипровските килими и днес продължава да битува вярването, че служат не само за украса и за създаване на уют в дома, но и че носят на къщата и на нейните обитатели добра сполука.
+1	За	за	ADP	R	_	3	case	_	_
+2	чипровските	чипровски	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	3	amod	_	_
+3	килими	килима	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	6	iobj	_	_
+4	и	и	CCONJ	Cp	_	5	cc	_	_
+5	днес	днес	ADV	Dt	Degree=Pos	3	conj	_	_
+6	продължава	продължавам	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+7	да	да	AUX	Tx	_	8	aux	_	_
+8	битува	битувам	VERB	Vpiif-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	6	xcomp	_	_
+9	вярването	вярване	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	8	nsubj	_	SpaceAfter=No
+10	,	,	PUNCT	punct	_	12	punct	_	_
+11	че	че	SCONJ	Cs	_	12	mark	_	_
+12	служат	служа	VERB	Vpiif-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	9	acl	_	_
+13	не	не	PART	Tn	Polarity=Neg	14	advmod	_	_
+14	само	само	ADV	Dd	Degree=Pos	16	advmod	_	_
+15	за	за	ADP	R	_	16	case	_	_
+16	украса	украс	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	12	iobj	_	_
+17	и	и	CCONJ	Cp	_	19	cc	_	_
+18	за	за	ADP	R	_	19	case	_	_
+19	създаване	създаване	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	16	conj	_	_
+20	на	на	ADP	R	_	21	case	_	_
+21	уют	уют	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	19	nmod	_	_
+22	в	в	ADP	R	_	23	case	_	_
+23	дома	дом	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	21	nmod	_	SpaceAfter=No
+24	,	,	PUNCT	punct	_	25	punct	_	_
+25	но	но	CCONJ	Cc	_	28	cc	_	_
+26	и	и	CCONJ	Cp	_	28	cc	_	_
+27	че	че	SCONJ	Cs	_	28	mark	_	_
+28	носят	нося-(се)	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	12	conj	_	_
+29	на	на	ADP	R	_	30	case	_	_
+30	къщата	къща	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	28	iobj	_	_
+31	и	и	CCONJ	Cp	_	34	cc	_	_
+32	на	на	ADP	R	_	34	case	_	_
+33	нейните	мой	DET	Psol-p3-df	Definite=Def|Number=Plur|Person=3|Poss=Yes|PronType=Prs	34	det	_	_
+34	обитатели	обитател	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	30	conj	_	_
+35	добра	добър	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	36	amod	_	_
+36	сполука	сполука	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	28	obj	_	SpaceAfter=No
+37	.	.	PUNCT	punct	_	6	punct	_	SpacesAfter=\n
+
+# sent_id = 14
+# text = Традицията на килимарското производство е жива и днес в България.
+1	Традицията	традиция	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	6	nsubj	_	_
+2	на	на	ADP	R	_	4	case	_	_
+3	килимарското	килимарски	ADJ	Ansd	Definite=Def|Degree=Pos|Gender=Neut|Number=Sing	4	amod	_	_
+4	производство	производство	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	1	nmod	_	_
+5	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	6	cop	_	_
+6	жива	жив	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	0	root	_	_
+7	и	и	CCONJ	Cp	_	8	cc	_	_
+8	днес	днес	ADV	Dt	Degree=Pos	6	conj	_	_
+9	в	в	ADP	R	_	10	case	_	_
+10	България	българия	PROPN	Npfsi	Definite=Ind|Gender=Fem|Number=Sing	6	obl	_	SpaceAfter=No
+11	.	.	PUNCT	punct	_	6	punct	_	SpacesAfter=\n
+
+# sent_id = 15
+# text = Майстори в Котел и Чипровци продължават да тъкат килими по съответните традиционни технологии.
+1	Майстори	майстор	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	6	nsubj	_	_
+2	в	в	ADP	R	_	3	case	_	_
+3	Котел	котел	PROPN	Npmsi	Definite=Ind|Gender=Masc|Number=Sing	1	nmod	_	_
+4	и	и	CCONJ	Cp	_	5	cc	_	_
+5	Чипровци	чипровец	PROPN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	3	conj	_	_
+6	продължават	продължавам	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+7	да	да	AUX	Tx	_	8	aux	_	_
+8	тъкат	тъкам	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	6	xcomp	_	_
+9	килими	килима	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	8	obj	_	_
+10	по	по	ADP	R	_	13	case	_	_
+11	съответните	съответен	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	13	amod	_	_
+12	традиционни	традиционен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	13	amod	_	_
+13	технологии	технология	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	8	obl	_	SpaceAfter=No
+14	.	.	PUNCT	punct	_	6	punct	_	SpacesAfter=\n
+
+# sent_id = 16
+# text = Вид килим
+1	Вид	вид	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	0	root	_	_
+2	килим	килим	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	1	nmod	_	SpacesAfter=\n
+
+# sent_id = 17
+# text = Котленски Характерни особености
+1	Котленски	котленски	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	3	amod	_	_
+2	Характерни	характерен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	3	amod	_	_
+3	особености	особеност	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	0	root	_	SpacesAfter=\n
+
+# sent_id = 18
+# text = За котленската техника са характерни ажурите (дупчиците) по контура на втъканите в килима фигури.
+1	За	за	ADP	R	_	3	case	_	_
+2	котленската	котленски	ADJ	Afsd	Definite=Def|Degree=Pos|Gender=Fem|Number=Sing	3	amod	_	_
+3	техника	техника	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	5	obl	_	_
+4	са	съм	AUX	Vxitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	5	cop	_	_
+5	характерни	характерен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	0	root	_	_
+6	ажурите	ажура	NOUN	Ncfpd	Definite=Def|Gender=Fem|Number=Plur	5	nsubj	_	_
+7	(	(	PUNCT	punct	_	8	punct	_	SpaceAfter=No
+8	дупчиците	дупчик	NOUN	Ncmpd	Definite=Def|Gender=Masc|Number=Plur	6	appos	_	SpaceAfter=No
+9	)	)	PUNCT	punct	_	8	punct	_	_
+10	по	по	ADP	R	_	11	case	_	_
+11	контура	контура	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	6	nmod	_	_
+12	на	на	ADP	R	_	16	case	_	_
+13	втъканите	втъкам	ADJ	Vpitcv--p-d	Aspect=Imp|Definite=Def|Degree=Pos|Number=Plur|VerbForm=Part|Voice=Pass	16	amod	_	_
+14	в	в	ADP	R	_	15	case	_	_
+15	килима	килим	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	13	obl	_	_
+16	фигури	фигура	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	11	nmod	_	SpaceAfter=No
+17	.	.	PUNCT	punct	_	5	punct	_	SpacesAfter=\n
+
+# sent_id = 19
+# text = Сред тези фигури се срещат изображения на вещи, използвани във всекидневието.
+1	Сред	сред	ADP	R	_	3	case	_	_
+2	тези	този	DET	Pde-op	Number=Plur|PronType=Dem	3	det	_	_
+3	фигури	фигура	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	5	obl	_	_
+4	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	5	expl	_	_
+5	срещат	срещам-(се)	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+6	изображения	изображение	NOUN	Ncnpi	Definite=Ind|Gender=Neut|Number=Plur	5	nsubj:pass	_	_
+7	на	на	ADP	R	_	8	case	_	_
+8	вещи	вещ	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	6	nmod	_	SpaceAfter=No
+9	,	,	PUNCT	punct	_	10	punct	_	_
+10	използвани	използвам	ADJ	Vpitcv--p-i	Aspect=Imp|Definite=Ind|Number=Plur|VerbForm=Part|Voice=Pass	8	amod	_	_
+11	във	във	ADP	R	_	12	case	_	_
+12	всекидневието	всекидневие	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	10	obl	_	SpaceAfter=No
+13	.	.	PUNCT	punct	_	5	punct	_	SpacesAfter=\n
+
+# sent_id = 20
+# text = Най-типични за котленските килими са стилизираните звезди с ченгелчета (къдрави звезди), а изображенията на пеперуди, птици, разцъфнали клончета са символ на пролетта и плодородието.
+1	Най-типични	типичен	ADJ	A-pi	Definite=Ind|Degree=Sup|Number=Plur	0	root	_	_
+2	за	за	ADP	R	_	4	case	_	_
+3	котленските	котленски	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	4	amod	_	_
+4	килими	килима	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	1	obl	_	_
+5	са	съм	AUX	Vxitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	1	cop	_	_
+6	стилизираните	стилизирам	ADJ	Vpptcv--p-d	Aspect=Perf|Definite=Def|Degree=Pos|Number=Plur|VerbForm=Part|Voice=Pass	7	amod	_	_
+7	звезди	звезда	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	1	nsubj	_	_
+8	с	с	ADP	R	_	9	case	_	_
+9	ченгелчета	ченгелче	NOUN	Ncnpi	Definite=Ind|Gender=Neut|Number=Plur	7	nmod	_	_
+10	(	(	PUNCT	punct	_	12	punct	_	SpaceAfter=No
+11	къдрави	къдрав	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	12	amod	_	_
+12	звезди	звезда	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	9	appos	_	SpaceAfter=No
+13	)	)	PUNCT	punct	_	12	punct	_	SpaceAfter=No
+14	,	,	PUNCT	punct	_	15	punct	_	_
+15	а	а	CCONJ	Cp	_	25	cc	_	_
+16	изображенията	изображение	NOUN	Ncnpd	Definite=Def|Gender=Neut|Number=Plur	25	nsubj	_	_
+17	на	на	ADP	R	_	18	case	_	_
+18	пеперуди	пеперуда	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	16	nmod	_	SpaceAfter=No
+19	,	,	PUNCT	punct	_	20	punct	_	_
+20	птици	птица	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	18	conj	_	SpaceAfter=No
+21	,	,	PUNCT	punct	_	23	punct	_	_
+22	разцъфнали	разцъфна-(се)	ADJ	Vppicao-p-i	Aspect=Perf|Definite=Ind|Number=Plur|Tense=Past|VerbForm=Part|Voice=Act	23	amod	_	_
+23	клончета	клонче	NOUN	Ncnpi	Definite=Ind|Gender=Neut|Number=Plur	18	conj	_	_
+24	са	съм	AUX	Vxitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	25	cop	_	_
+25	символ	символ	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	1	conj	_	_
+26	на	на	ADP	R	_	27	case	_	_
+27	пролетта	пролет	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	25	nmod	_	_
+28	и	и	CCONJ	Cp	_	29	cc	_	_
+29	плодородието	плодородие	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	27	conj	_	SpaceAfter=No
+30	.	.	PUNCT	punct	_	1	punct	_	SpacesAfter=\n
+
+# sent_id = 21
+# text = По този начин се разкрива постоянният стремеж на котленката към красивото.
+1	По	по	ADP	R	_	3	case	_	_
+2	този	този	DET	Pde-os-m	Gender=Masc|Number=Sing|PronType=Dem	3	det	_	_
+3	начин	начин	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	5	obl	_	_
+4	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	5	expl	_	_
+5	разкрива	разкривам-(се)	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+6	постоянният	постоянен	ADJ	Amsf	Definite=Def|Degree=Pos|Gender=Masc|Number=Sing	7	amod	_	_
+7	стремеж	стремеж	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	5	nsubj	_	_
+8	на	на	ADP	R	_	9	case	_	_
+9	котленката	котленка	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	7	nmod	_	_
+10	към	към	ADP	R	_	11	case	_	_
+11	красивото	красив	ADJ	Ansd	Definite=Def|Degree=Pos|Gender=Neut|Number=Sing	7	nmod	_	SpaceAfter=No
+12	.	.	PUNCT	punct	_	5	punct	_	SpacesAfter=\n
+
+# sent_id = 22
+# text = Чипровски Характерни за чипровските килими са геометричните фигури, като всяка фигура има определена символика.
+1	Чипровски	чипровски	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	2	nsubj	_	_
+2	Характерни	характерен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	0	root	_	_
+3	за	за	ADP	R	_	5	case	_	_
+4	чипровските	чипровски	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	5	amod	_	_
+5	килими	килима	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	2	obl	_	_
+6	са	съм	AUX	Vxitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	2	cop	_	_
+7	геометричните	геометричен	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	8	amod	_	_
+8	фигури	фигура	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	2	nsubj	_	SpaceAfter=No
+9	,	,	PUNCT	punct	_	13	punct	_	_
+10	като	като	SCONJ	Cs	_	13	mark	_	_
+11	всяка	всеки	DET	Pce-os-f	Gender=Fem|Number=Sing|PronType=Tot	12	det	_	_
+12	фигура	фигура	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	13	nsubj	_	_
+13	има	имам	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	2	advcl	_	_
+14	определена	определя-(се)	ADJ	Vpptcv--sfi	Aspect=Perf|Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing|VerbForm=Part|Voice=Pass	15	amod	_	_
+15	символика	символика	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	13	obj	_	SpaceAfter=No
+16	.	.	PUNCT	punct	_	2	punct	_	SpacesAfter=\n
+
+# sent_id = 23
+# text = Ромбът например се свързва с безкрайността и вечността.
+1	Ромбът	ромб	NOUN	Ncmsf	Definite=Def|Gender=Masc|Number=Sing	4	nsubj	_	_
+2	например	например	ADV	Dd	Degree=Pos	4	advmod	_	_
+3	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	4	expl	_	_
+4	свързва	свързвам-(се)	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+5	с	с	ADP	R	_	6	case	_	_
+6	безкрайността	безкрайност	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	4	iobj	_	_
+7	и	и	CCONJ	Cp	_	8	cc	_	_
+8	вечността	вечност	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	6	conj	_	SpaceAfter=No
+9	.	.	PUNCT	punct	_	4	punct	_	SpacesAfter=\n
+
+# sent_id = 24
+# text = Чипровските килими са двулицеви, т.е. са еднакви и от двете страни, наред с това са и практични, защото са с гладка повърхност, а така върху тях се задържа минимално количество прах.
+1	Чипровските	чипровски	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	2	amod	_	_
+2	килими	килима	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	4	nsubj	_	_
+3	са	съм	AUX	Vxitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	4	cop	_	_
+4	двулицеви	двулицев	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	0	root	_	SpaceAfter=No
+5	,	,	PUNCT	punct	_	6	punct	_	_
+6	т.е.	т.е.	CCONJ	Cc	_	8	cc	_	_
+7	са	съм	AUX	Vxitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	8	cop	_	_
+8	еднакви	еднакъв	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	4	conj	_	_
+9	и	и	CCONJ	Cp	_	12	cc	_	_
+10	от	от	ADP	R	_	12	case	_	_
+11	двете	два	NUM	Mcfpd	Definite=Def|Gender=Fem|Number=Plur|NumType=Card	12	nummod	_	_
+12	страни	страна	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	8	obl	_	SpaceAfter=No
+13	,	,	PUNCT	punct	_	19	punct	_	_
+14	наред	наред	ADV	Dm	Degree=Pos	19	advmod	_	_
+15	с	с	ADP	R	_	16	case	_	_
+16	това	този	PRON	Pde-os-n	Case=Nom|Gender=Neut|Number=Sing|PronType=Dem	14	obl	_	_
+17	са	съм	AUX	Vxitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	19	cop	_	_
+18	и	и	CCONJ	Cp	_	19	cc	_	_
+19	практични	практичен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	4	conj	_	SpaceAfter=No
+20	,	,	PUNCT	punct	_	25	punct	_	_
+21	защото	защото	ADV	Prc	_	25	advmod	_	_
+22	са	съм	AUX	Vxitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	25	cop	_	_
+23	с	с	ADP	R	_	25	case	_	_
+24	гладка	гладък	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	25	amod	_	_
+25	повърхност	повърхност	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	19	advcl	_	SpaceAfter=No
+26	,	,	PUNCT	punct	_	27	punct	_	_
+27	а	а	CCONJ	Cp	_	32	cc	_	_
+28	така	така	ADV	Pdm	PronType=Dem	32	advmod	_	_
+29	върху	върху	ADP	R	_	30	case	_	_
+30	тях	аз	PRON	Ppelap3	Case=Acc|Number=Plur|Person=3|PronType=Prs	32	iobj	_	_
+31	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	32	expl	_	_
+32	задържа	задържам-(се)	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	25	conj	_	_
+33	минимално	минимален	ADJ	Ansi	Definite=Ind|Degree=Pos|Gender=Neut|Number=Sing	34	amod	_	_
+34	количество	количество	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	32	nsubj:pass	_	_
+35	прах	прах	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	34	nmod	_	SpaceAfter=No
+36	.	.	PUNCT	punct	_	4	punct	_	SpaceAfter=No
+

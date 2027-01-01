@@ -1,0 +1,446 @@
+# newdoc id = 12klas_006
+# grade = 12
+# level = 10
+# type = informational
+# source_set = exam
+# generator = UDPipe 2, https://lindat.mff.cuni.cz/services/udpipe
+# udpipe_model = bulgarian-btb-ud-2.17-251125
+# udpipe_model_licence = CC BY-NC-SA
+# newdoc
+# newpar
+# sent_id = 1
+# text = Ян Вацлав
+1	Ян	ян	PROPN	Npmsi	Definite=Ind|Gender=Masc|Number=Sing	0	root	_	_
+2	Вацлав	вацлав	PROPN	Hmsi	Definite=Ind|Gender=Masc|Number=Sing	1	flat	_	SpacesAfter=\n
+
+# sent_id = 2
+# text = Мърквичка е чешки художник, когото българите дотолкова обикват, че започват да го наричат „българския чех“.
+1	Мърквичка	мърквичка	PROPN	Hfsi	Definite=Ind|Gender=Fem|Number=Sing	4	nsubj	_	_
+2	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	4	cop	_	_
+3	чешки	чешки	ADJ	Amsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	4	amod	_	_
+4	художник	художник	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	0	root	_	SpaceAfter=No
+5	,	,	PUNCT	punct	_	9	punct	_	_
+6	когото	който	PRON	Pre-as-m	Animacy=Anim|Case=Acc|Gender=Masc|Number=Sing|PronType=Rel	9	obj	_	_
+7	българите	българин	NOUN	Ncmpd	Definite=Def|Gender=Masc|Number=Plur	9	nsubj	_	_
+8	дотолкова	дотолкова	ADV	Pdq	Degree=Pos	9	advmod	_	_
+9	обикват	обиквам	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	4	acl:relcl	_	SpaceAfter=No
+10	,	,	PUNCT	punct	_	12	punct	_	_
+11	че	че	SCONJ	Cs	_	12	mark	_	_
+12	започват	започвам-(се)	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	9	ccomp	_	_
+13	да	да	AUX	Tx	_	15	aux	_	_
+14	го	аз	PRON	Ppetas3m	Case=Acc|Gender=Masc|Number=Sing|Person=3|PronType=Prs	15	obj	_	_
+15	наричат	нарича-(се)	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	12	xcomp	_	_
+16	„	„	PUNCT	punct	_	18	punct	_	SpaceAfter=No
+17	българския	български	ADJ	Amsh	Definite=Def|Degree=Pos|Gender=Masc|Number=Sing	18	amod	_	_
+18	чех“	чех“	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	15	obj	_	SpaceAfter=No
+19	.	.	PUNCT	punct	_	4	punct	_	SpacesAfter=\n
+
+# sent_id = 3
+# text = Двадесет и пет годишният чешки живописец и педагог пристига през 1881 г. в Пловдив по покана на правителството на Източна Румелия, а това е времето, за което казват:
+1	Двадесет	двадесет	NUM	Mc-pi	Definite=Ind|Number=Plur|NumType=Card	6	nummod	_	_
+2	и	и	CCONJ	Cp	_	3	cc	_	_
+3	пет	пет	NUM	Mc-pi	Definite=Ind|Number=Plur|NumType=Card	1	conj	_	_
+4	годишният	годишен	ADJ	Amsf	Definite=Def|Degree=Pos|Gender=Masc|Number=Sing	6	amod	_	_
+5	чешки	чешки	ADJ	Amsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	6	amod	_	_
+6	живописец	живописец	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	9	nsubj	_	_
+7	и	и	CCONJ	Cp	_	8	cc	_	_
+8	педагог	педагог	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	6	conj	_	_
+9	пристига	пристигам	VERB	Vpiif-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+10	през	през	ADP	R	_	12	case	_	_
+11	1881	1881	ADJ	Mofsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing|NumType=Ord	12	amod	_	_
+12	г.	година	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	9	obl	_	_
+13	в	в	ADP	R	_	14	case	_	_
+14	Пловдив	пловдив	PROPN	Npmsi	Definite=Ind|Gender=Masc|Number=Sing	9	iobj	_	_
+15	по	по	ADP	R	_	16	case	_	_
+16	покана	покана	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	9	obl	_	_
+17	на	на	ADP	R	_	18	case	_	_
+18	правителството	правителство	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	16	nmod	_	_
+19	на	на	ADP	R	_	21	case	_	_
+20	Източна	източен	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	21	amod	_	_
+21	Румелия	румелия	PROPN	Npfsi	Definite=Ind|Gender=Fem|Number=Sing	18	nmod	_	SpaceAfter=No
+22	,	,	PUNCT	punct	_	23	punct	_	_
+23	а	а	CCONJ	Cp	_	26	cc	_	_
+24	това	този	PRON	Pde-os-n	Case=Nom|Gender=Neut|Number=Sing|PronType=Dem	26	nsubj	_	_
+25	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	26	cop	_	_
+26	времето	време	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	9	conj	_	SpaceAfter=No
+27	,	,	PUNCT	punct	_	30	punct	_	_
+28	за	за	ADP	R	_	29	case	_	_
+29	което	който	PRON	Pre-os-n	Case=Nom|Gender=Neut|Number=Sing|PronType=Rel	30	iobj	_	_
+30	казват	казвам-(се)	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	26	acl:relcl	_	SpaceAfter=No
+31	:	:	PUNCT	punct	_	9	punct	_	SpacesAfter=\n
+
+# sent_id = 4
+# text = „Нямаше нищо, а трябваше всичко“.
+1	„	„	PUNCT	punct	_	2	punct	_	SpaceAfter=No
+2	Нямаше	нямам	VERB	Vnitf-m3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin|Voice=Act	0	root	_	_
+3	нищо	никой	PRON	Pne-os-ni	Case=Nom|Definite=Ind|Gender=Neut|Number=Sing|PronType=Neg	2	obj	_	SpaceAfter=No
+4	,	,	PUNCT	punct	_	5	punct	_	_
+5	а	а	CCONJ	Cp	_	6	cc	_	_
+6	трябваше	трябва	VERB	Vniif-m3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin|Voice=Act	2	conj	_	_
+7	всичко“	всиеки	PRON	Pce-os-n	Case=Nom|Gender=Neut|Number=Sing|PronType=Tot	6	obj	_	SpaceAfter=No
+8	.	.	PUNCT	punct	_	2	punct	_	SpacesAfter=\n
+
+# sent_id = 5
+# text = През същата година Мърквичка започва работа като учител по рисуване в Пловдив и има изключителни заслуги за утвърждаването на рисуването по натура като учебен метод в българското училище.
+1	През	през	ADP	R	_	3	case	_	_
+2	същата	същ	ADJ	Afsd	Definite=Def|Degree=Pos|Gender=Fem|Number=Sing	3	amod	_	_
+3	година	година	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	5	obl	_	_
+4	Мърквичка	мърквичка	PROPN	Hfsi	Definite=Ind|Gender=Fem|Number=Sing	5	nsubj	_	_
+5	започва	започвам-(се)	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+6	работа	работа	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	5	obj	_	_
+7	като	като	ADP	R	_	8	case	_	_
+8	учител	учител	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	5	obl	_	_
+9	по	по	ADP	R	_	10	case	_	_
+10	рисуване	рисуване	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	8	nmod	_	_
+11	в	в	ADP	R	_	12	case	_	_
+12	Пловдив	пловдив	PROPN	Npmsi	Definite=Ind|Gender=Masc|Number=Sing	8	nmod	_	_
+13	и	и	CCONJ	Cp	_	14	cc	_	_
+14	има	имам	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	5	conj	_	_
+15	изключителни	изключителен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	16	amod	_	_
+16	заслуги	заслуга	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	14	obj	_	_
+17	за	за	ADP	R	_	18	case	_	_
+18	утвърждаването	утвърждаване	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	16	nmod	_	_
+19	на	на	ADP	R	_	20	case	_	_
+20	рисуването	рисуване	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	18	nmod	_	_
+21	по	по	ADP	R	_	22	case	_	_
+22	натура	натура	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	20	nmod	_	_
+23	като	като	ADP	R	_	25	case	_	_
+24	учебен	учебен	ADJ	Amsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	25	amod	_	_
+25	метод	метод	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	18	nmod	_	_
+26	в	в	ADP	R	_	28	case	_	_
+27	българското	български	ADJ	Ansd	Definite=Def|Degree=Pos|Gender=Neut|Number=Sing	28	amod	_	_
+28	училище	училище	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	25	nmod	_	SpaceAfter=No
+29	.	.	PUNCT	punct	_	5	punct	_	SpacesAfter=\n
+
+# sent_id = 6
+# text = Той е първият, който обучава в тънкостите на рисувателните техники и момичета – нещо непознато дотогава даже в Германия.
+1	Той	аз	PRON	Ppe-os3m	Case=Nom|Gender=Masc|Number=Sing|Person=3|PronType=Prs	3	nsubj	_	_
+2	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	3	cop	_	_
+3	първият	пръв	ADJ	Momsf	Definite=Def|Degree=Pos|Gender=Masc|Number=Sing|NumType=Ord	0	root	_	SpaceAfter=No
+4	,	,	PUNCT	punct	_	6	punct	_	_
+5	който	който	PRON	Pre-os-m	Case=Nom|Gender=Masc|Number=Sing|PronType=Rel	6	nsubj	_	_
+6	обучава	обучавам	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	3	acl:relcl	_	_
+7	в	в	ADP	R	_	8	case	_	_
+8	тънкостите	тънкост	NOUN	Ncfpd	Definite=Def|Gender=Fem|Number=Plur	6	iobj	_	_
+9	на	на	ADP	R	_	11	case	_	_
+10	рисувателните	рисувателен	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	11	amod	_	_
+11	техники	техника	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	8	nmod	_	_
+12	и	и	CCONJ	Cp	_	13	cc	_	_
+13	момичета	момиче	NOUN	Ncnpi	Definite=Ind|Gender=Neut|Number=Plur	11	conj	_	_
+14	–	–	ADP	R	_	16	advmod	_	_
+15	нещо	някой	DET	Pfe-os-ni	Case=Nom|Definite=Ind|Gender=Neut|Number=Sing|PronType=Ind	16	nsubj	_	_
+16	непознато	непознат	ADJ	Ansi	Definite=Ind|Degree=Pos|Gender=Neut|Number=Sing	3	amod	_	_
+17	дотогава	тогава	ADV	Pdt	PronType=Dem	20	advmod	_	_
+18	даже	даже	PART	Te	_	20	discourse	_	_
+19	в	в	ADP	R	_	20	case	_	_
+20	Германия	германия	PROPN	Npfsi	Definite=Ind|Gender=Fem|Number=Sing	16	obl	_	SpaceAfter=No
+21	.	.	PUNCT	punct	_	3	punct	_	SpacesAfter=\n
+
+# sent_id = 7
+# text = След Съединението, вече в София, Мърквичка развива активна творческа и обществена дейност.
+1	След	след	ADP	R	_	2	case	_	_
+2	Съединението	съединение	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	9	obl	_	SpaceAfter=No
+3	,	,	PUNCT	punct	_	4	punct	_	_
+4	вече	вече	ADV	Dt	Degree=Pos	6	advmod	_	_
+5	в	в	ADP	R	_	6	case	_	_
+6	София	софия	PROPN	Npfsi	Definite=Ind|Gender=Fem|Number=Sing	2	nmod	_	SpaceAfter=No
+7	,	,	PUNCT	punct	_	6	punct	_	_
+8	Мърквичка	мърквичка	PROPN	Hfsi	Definite=Ind|Gender=Fem|Number=Sing	9	nsubj	_	_
+9	развива	развивам-(се)	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+10	активна	активен	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	14	amod	_	_
+11	творческа	творчески	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	14	amod	_	_
+12	и	и	CCONJ	Cp	_	13	cc	_	_
+13	обществена	обществен	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	11	conj	_	_
+14	дейност	дейност	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	9	obj	_	SpaceAfter=No
+15	.	.	PUNCT	punct	_	9	punct	_	SpacesAfter=\n
+
+# sent_id = 8
+# text = Когато през 1896 г. се създава
+1	Когато	когато	ADV	Prt	PronType=Rel	6	advmod	_	_
+2	през	през	ADP	R	_	4	case	_	_
+3	1896	1896	ADJ	Mofsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing|NumType=Ord	4	amod	_	_
+4	г.	година	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	6	obl	_	_
+5	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	6	expl	_	_
+6	създава	създавам	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	SpacesAfter=\n
+
+# sent_id = 9
+# text = Държавното рисувално училище (днешната Национална художествена академия), негов пръв директор става Мърквичка и училището бързо печели име и извън страната.
+1	Държавното	държавен	ADJ	Ansd	Definite=Def|Degree=Pos|Gender=Neut|Number=Sing	3	amod	_	_
+2	рисувално	рисувален	ADJ	Ansi	Definite=Ind|Degree=Pos|Gender=Neut|Number=Sing	3	amod	_	_
+3	училище	училище	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	14	nsubj	_	_
+4	(	(	PUNCT	punct	_	8	punct	_	SpaceAfter=No
+5	днешната	днешен	ADJ	Afsd	Definite=Def|Degree=Pos|Gender=Fem|Number=Sing	8	amod	_	_
+6	Национална	национален	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	8	amod	_	_
+7	художествена	художествен	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	8	amod	_	_
+8	академия	академия	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	3	appos	_	SpaceAfter=No
+9	)	)	PUNCT	punct	_	8	punct	_	SpaceAfter=No
+10	,	,	PUNCT	punct	_	8	punct	_	_
+11	негов	мой	DET	Psol-s3min	Definite=Ind|Gender=Masc|Number=Sing|Person=3|Poss=Yes|PronType=Prs	13	det	_	_
+12	пръв	пръв	ADJ	Amsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	13	amod	_	_
+13	директор	директор	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	3	nmod	_	_
+14	става	ставам	VERB	Vpiif-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+15	Мърквичка	мърквичка	PROPN	Hfsi	Definite=Ind|Gender=Fem|Number=Sing	14	obj	_	_
+16	и	и	CCONJ	Cp	_	19	cc	_	_
+17	училището	училище	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	19	nsubj	_	_
+18	бързо	бързо	ADV	Dm	Degree=Pos	19	advmod	_	_
+19	печели	печеля	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	14	conj	_	_
+20	име	име	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	19	obj	_	_
+21	и	и	CCONJ	Cp	_	23	cc	_	_
+22	извън	извън	ADP	R	_	23	case	_	_
+23	страната	страна	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	20	nmod	_	SpaceAfter=No
+24	.	.	PUNCT	punct	_	14	punct	_	SpacesAfter=\n
+
+# sent_id = 10
+# text = Той помага за подготовката на много български художници и за регламентирането на професията на художника.
+1	Той	аз	PRON	Ppe-os3m	Case=Nom|Gender=Masc|Number=Sing|Person=3|PronType=Prs	2	nsubj	_	_
+2	помага	помагам	VERB	Vpiif-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+3	за	за	ADP	R	_	4	case	_	_
+4	подготовката	подготовка	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	2	iobj	_	_
+5	на	на	ADP	R	_	8	case	_	_
+6	много	много	ADV	Md-pi	Definite=Ind|Degree=Pos|Number=Plur|NumType=Card	8	advmod	_	_
+7	български	български	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	8	amod	_	_
+8	художници	художник	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	4	nmod	_	_
+9	и	и	CCONJ	Cp	_	11	cc	_	_
+10	за	за	ADP	R	_	11	case	_	_
+11	регламентирането	регламентиране	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	4	conj	_	_
+12	на	на	ADP	R	_	13	case	_	_
+13	професията	професия	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	11	nmod	_	_
+14	на	на	ADP	R	_	15	case	_	_
+15	художника	художник	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	13	nmod	_	SpaceAfter=No
+16	.	.	PUNCT	punct	_	2	punct	_	SpacesAfter=\n
+
+# sent_id = 11
+# text = Мърквичка твори в почти всички жанрове на живописта – битов, исторически, портретен, пейзажен, натюрморт.
+1	Мърквичка	мърквичка	PROPN	Hfsi	Definite=Ind|Gender=Fem|Number=Sing	2	nsubj	_	_
+2	твори	творя	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+3	в	в	ADP	R	_	6	case	_	_
+4	почти	почти	ADV	Dq	Degree=Pos	5	advmod	_	_
+5	всички	всеки	DET	Pce-op	Case=Nom|Number=Plur|PronType=Tot	6	det	_	_
+6	жанрове	жанр	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	2	obl	_	_
+7	на	на	ADP	R	_	8	case	_	_
+8	живописта	живопист	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	6	nmod	_	_
+9	–	–	CCONJ	Cp	_	10	cc	_	_
+10	битов	битов	ADJ	Amsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	6	amod	_	SpaceAfter=No
+11	,	,	PUNCT	punct	_	12	punct	_	_
+12	исторически	исторически	ADJ	Amsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	10	conj	_	SpaceAfter=No
+13	,	,	PUNCT	punct	_	14	punct	_	_
+14	портретен	портретен	ADJ	Amsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	10	conj	_	SpaceAfter=No
+15	,	,	PUNCT	punct	_	16	punct	_	_
+16	пейзажен	пейзажен	ADJ	Amsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	10	conj	_	SpaceAfter=No
+17	,	,	PUNCT	punct	_	18	punct	_	_
+18	натюрморт	натюрморт	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	10	conj	_	SpaceAfter=No
+19	.	.	PUNCT	punct	_	2	punct	_	SpacesAfter=\n
+
+# sent_id = 12
+# text = Създава забележителни творби, сред които картината „Ръченица“.
+1	Създава	създавам	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+2	забележителни	забележителен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	3	amod	_	_
+3	творби	творба	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	1	obj	_	SpaceAfter=No
+4	,	,	PUNCT	punct	_	7	punct	_	_
+5	сред	сред	ADP	R	_	6	case	_	_
+6	които	който	PRON	Pre-op	Case=Nom|Number=Plur|PronType=Rel	7	nmod	_	_
+7	картината	картина	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	1	nsubj	_	_
+8	„	„	PUNCT	punct	_	9	punct	_	SpaceAfter=No
+9	Ръченица“	ръченица“	PROPN	Npfsi	Definite=Ind|Gender=Fem|Number=Sing	7	nmod	_	SpaceAfter=No
+10	.	.	PUNCT	punct	_	1	punct	_	SpacesAfter=\n
+
+# sent_id = 13
+# text = На нея е изобразен ирландският журналист и кореспондент на в. „Таймс“ Джеймс Баучер, който играе ръченица в една кръчма.
+1	На	на	ADP	R	_	2	case	_	_
+2	нея	аз	PRON	Ppelas3f	Case=Acc|Gender=Fem|Number=Sing|Person=3|PronType=Prs	4	obl	_	_
+3	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	4	aux:pass	_	_
+4	изобразен	изобразя	VERB	Vpptcv--smi	Aspect=Perf|Definite=Ind|Gender=Masc|Number=Sing|VerbForm=Part|Voice=Pass	0	root	_	_
+5	ирландският	ирландски	ADJ	Amsf	Definite=Def|Degree=Pos|Gender=Masc|Number=Sing	6	amod	_	_
+6	журналист	журналист	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	4	nsubj:pass	_	_
+7	и	и	CCONJ	Cp	_	8	cc	_	_
+8	кореспондент	кореспондент	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	6	conj	_	_
+9	на	на	ADP	R	_	10	case	_	_
+10	в.	в.	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	6	nmod	_	_
+11	„	„	PUNCT	punct	_	12	punct	_	SpaceAfter=No
+12	Таймс“	таймс“	PROPN	Npmsi	Definite=Ind|Gender=Masc|Number=Sing	10	nmod	_	_
+13	Джеймс	джеймс	PROPN	Npmsi	Definite=Ind|Gender=Masc|Number=Sing	6	nmod	_	_
+14	Баучер	баучер	PROPN	Hmsi	Definite=Ind|Gender=Masc|Number=Sing	13	flat	_	SpaceAfter=No
+15	,	,	PUNCT	punct	_	17	punct	_	_
+16	който	който	PRON	Pre-os-m	Case=Nom|Gender=Masc|Number=Sing|PronType=Rel	17	nsubj	_	_
+17	играе	играя	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	6	acl:relcl	_	_
+18	ръченица	ръченица	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	17	obj	_	_
+19	в	в	ADP	R	_	21	case	_	_
+20	една	един	DET	Pfe-os-fi	Definite=Ind|Gender=Fem|Number=Sing|PronType=Ind	21	det	_	_
+21	кръчма	кръчма	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	17	obl	_	SpaceAfter=No
+22	.	.	PUNCT	punct	_	4	punct	_	SpacesAfter=\n
+
+# sent_id = 14
+# text = Запознанството на двамата чужденци е случайно, но оставя трайна следа – след картината започват да наричат Баучер „ирландеца с българско сърце“.
+1	Запознанството	запознанство	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	6	nsubj	_	_
+2	на	на	ADP	R	_	4	case	_	_
+3	двамата	двама	NUM	Mc-pd	Definite=Def|Number=Plur|NumType=Card	4	nummod	_	_
+4	чужденци	чужденец	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	1	nmod	_	_
+5	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	6	cop	_	_
+6	случайно	случайно	ADJ	Ansi	Definite=Ind|Degree=Pos|Gender=Neut|Number=Sing	0	root	_	SpaceAfter=No
+7	,	,	PUNCT	punct	_	8	punct	_	_
+8	но	но	CCONJ	Cc	_	9	cc	_	_
+9	оставя	оставям-(се)	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	6	conj	_	_
+10	трайна	траен	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	11	amod	_	_
+11	следа	следа	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	9	obj	_	_
+12	–	–	CCONJ	Cc	_	15	cc	_	_
+13	след	след	ADP	R	_	14	case	_	_
+14	картината	картина	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	15	obl	_	_
+15	започват	започвам-(се)	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	9	conj	_	_
+16	да	да	AUX	Tx	_	17	aux	_	_
+17	наричат	нарича-(се)	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	15	xcomp	_	_
+18	Баучер	баучер	PROPN	Hmsi	Definite=Ind|Gender=Masc|Number=Sing	17	obj	_	_
+19	„	„	PUNCT	punct	_	20	punct	_	SpaceAfter=No
+20	ирландеца	ирландец	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	17	obj	_	_
+21	с	с	ADP	R	_	23	case	_	_
+22	българско	български	ADJ	Ansi	Definite=Ind|Degree=Pos|Gender=Neut|Number=Sing	23	amod	_	_
+23	сърце“	сърце“	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	20	nmod	_	SpaceAfter=No
+24	.	.	PUNCT	punct	_	6	punct	_	SpacesAfter=\n
+
+# sent_id = 15
+# text = В автобиографията си художникът споделя любопитни факти, свързани с народопсихологията на тогавашния българин.
+1	В	в	ADP	R	_	2	case	_	_
+2	автобиографията	автобиография	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	5	obl	_	_
+3	си	свой	PRON	Psxto	Case=Nom|Poss=Yes|PronType=Prs|Reflex=Yes	2	det	_	_
+4	художникът	художник	NOUN	Ncmsf	Definite=Def|Gender=Masc|Number=Sing	5	nsubj	_	_
+5	споделя	споделям	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+6	любопитни	любопитен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	7	amod	_	_
+7	факти	факт	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	5	obj	_	SpaceAfter=No
+8	,	,	PUNCT	punct	_	9	punct	_	_
+9	свързани	свържа	ADJ	Vpptcv--p-i	Aspect=Perf|Definite=Ind|Degree=Pos|Number=Plur|VerbForm=Part|Voice=Pass	7	amod	_	_
+10	с	с	ADP	R	_	11	case	_	_
+11	народопсихологията	народопсихология	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	9	obl	_	_
+12	на	на	ADP	R	_	14	case	_	_
+13	тогавашния	тогавашен	ADJ	Amsh	Definite=Def|Degree=Pos|Gender=Masc|Number=Sing	14	amod	_	_
+14	българин	българин	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	11	nmod	_	SpaceAfter=No
+15	.	.	PUNCT	punct	_	5	punct	_	SpacesAfter=\n
+
+# sent_id = 16
+# text = „Не беше възможно да се намери човек да позира“ – спомня си художникът.
+1	„	„	PUNCT	punct	_	4	punct	_	SpaceAfter=No
+2	Не	не	PART	Tn	Polarity=Neg	4	advmod	_	_
+3	беше	съм	AUX	Vxitf-t3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	4	cop	_	_
+4	възможно	възможно	ADV	Dd	Degree=Pos	0	root	_	_
+5	да	да	AUX	Tx	_	7	aux	_	_
+6	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	7	expl	_	_
+7	намери	намеря-(се)	VERB	Vpptf-r3s	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	4	csubj	_	_
+8	човек	човек	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	10	nsubj	_	_
+9	да	да	AUX	Tx	_	10	aux	_	_
+10	позира“	позирам	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	7	csubj	_	_
+11	–	–	PUNCT	punct	_	10	obj	_	_
+12	спомня	спомням-(си)	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	4	conj	_	_
+13	си	се	PRON	Ppxts	Case=Dat|PronType=Prs|Reflex=Yes	12	expl	_	_
+14	художникът	художник	NOUN	Ncmsf	Definite=Def|Gender=Masc|Number=Sing	12	nsubj	_	SpaceAfter=No
+15	.	.	PUNCT	punct	_	4	punct	_	SpacesAfter=\n
+
+# sent_id = 17
+# text = Предразсъдъците и суеверието за вещаещо гибел „зазиждане“ са сериозна пречка за създаването на студийни рисунки не само на хора, но и на животни.
+1	Предразсъдъците	предразсъдък	NOUN	Ncmpd	Definite=Def|Gender=Masc|Number=Plur	11	nsubj	_	_
+2	и	и	CCONJ	Cp	_	3	cc	_	_
+3	суеверието	суеверие	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	1	conj	_	_
+4	за	за	ADP	R	_	6	case	_	_
+5	вещаещо	вещая	ADJ	Vpitcar-sni	Aspect=Imp|Definite=Ind|Degree=Pos|Gender=Neut|Number=Sing|Tense=Pres|VerbForm=Part|Voice=Act	6	amod	_	_
+6	гибел	гибел	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	1	nmod	_	_
+7	„	„	PUNCT	punct	_	8	punct	_	SpaceAfter=No
+8	зазиждане“	зазиждане“	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	1	nmod	_	_
+9	са	съм	AUX	Vxitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	11	cop	_	_
+10	сериозна	сериозен	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	11	amod	_	_
+11	пречка	пречка	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	0	root	_	_
+12	за	за	ADP	R	_	13	case	_	_
+13	създаването	създаване	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	11	nmod	_	_
+14	на	на	ADP	R	_	16	case	_	_
+15	студийни	студиен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	16	amod	_	_
+16	рисунки	рисунка	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	13	nmod	_	_
+17	не	не	PART	Tn	Polarity=Neg	18	advmod	_	_
+18	само	само	ADV	Dd	Degree=Pos	20	advmod	_	_
+19	на	на	ADP	R	_	20	case	_	_
+20	хора	хора	NOUN	Nc-li	Definite=Ind|Number=Ptan	16	nmod	_	SpaceAfter=No
+21	,	,	PUNCT	punct	_	22	punct	_	_
+22	но	но	CCONJ	Cc	_	25	cc	_	_
+23	и	и	CCONJ	Cp	_	25	cc	_	_
+24	на	на	ADP	R	_	25	case	_	_
+25	животни	животно	NOUN	Ncnpi	Definite=Ind|Gender=Neut|Number=Plur	20	conj	_	SpaceAfter=No
+26	.	.	PUNCT	punct	_	11	punct	_	SpacesAfter=\n
+
+# sent_id = 18
+# text = А без модели не е възможно да се създаде живописна композиция, изобразяваща реалистично обичаите и носиите ни – тема, обикната от Мърквичка.
+1	А	а	CCONJ	Cp	_	6	cc	_	_
+2	без	без	ADP	R	_	3	case	_	_
+3	модели	модел	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	6	obl	_	_
+4	не	не	PART	Tn	Polarity=Neg	6	advmod	_	_
+5	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	6	cop	_	_
+6	възможно	възможно	ADV	Dd	Degree=Pos	0	root	_	_
+7	да	да	AUX	Tx	_	9	aux	_	_
+8	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	9	expl	_	_
+9	създаде	създам	VERB	Vpptf-r3s	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	6	csubj	_	_
+10	живописна	живописен	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	11	amod	_	_
+11	композиция	композиция	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	9	nsubj:pass	_	SpaceAfter=No
+12	,	,	PUNCT	punct	_	13	punct	_	_
+13	изобразяваща	изобразявам-(се)	ADJ	Vpitcar-sfi	Aspect=Imp|Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing|Tense=Pres|VerbForm=Part|Voice=Act	11	amod	_	_
+14	реалистично	реалистично	ADV	Dm	Degree=Pos	13	advmod	_	_
+15	обичаите	обичай	NOUN	Ncmpd	Definite=Def|Gender=Masc|Number=Plur	13	obj	_	_
+16	и	и	CCONJ	Cp	_	20	cc	_	_
+17	носиите	носия	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	20	amod	_	_
+18	ни	наш	PRON	Pszt--1	Person=1|Poss=Yes|PronType=Prs	17	det	_	_
+19	–	–	ADV	A	Degree=Pos	17	det	_	_
+20	тема	тема	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	15	conj	_	SpaceAfter=No
+21	,	,	PUNCT	punct	_	22	punct	_	_
+22	обикната	обикна	ADJ	Vpptcv--sfi	Aspect=Perf|Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing|VerbForm=Part|Voice=Pass	20	amod	_	_
+23	от	от	ADP	R	_	24	case	_	_
+24	Мърквичка	мърквичка	PROPN	Npfsi	Definite=Ind|Gender=Fem|Number=Sing	22	obl	_	SpaceAfter=No
+25	.	.	PUNCT	punct	_	6	punct	_	SpacesAfter=\n
+
+# sent_id = 19
+# text = „Вървях ли по улицата – разказва той – често се спирах и скрит, за да не ме види някой, рисувах интересен сюжет.
+1	„	„	PUNCT	punct	_	2	punct	_	SpaceAfter=No
+2	Вървях	вървя	VERB	Vpiif-m1s	Aspect=Imp|Mood=Ind|Number=Sing|Person=1|Tense=Imp|VerbForm=Fin|Voice=Act	7	parataxis	_	_
+3	ли	ли	PART	Ti	_	2	discourse	_	_
+4	по	по	ADP	R	_	5	case	_	_
+5	улицата	улица	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	2	iobj	_	_
+6	–	–	PRON	punct	_	7	obj	_	_
+7	разказва	разказвам	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+8	той	аз	PRON	Ppe-os3m	Case=Nom|Gender=Masc|Number=Sing|Person=3|PronType=Prs	12	nsubj	_	_
+9	–	–	ADV	Dm	Degree=Pos	12	nsubj	_	_
+10	често	често	ADV	Dm	Degree=Pos	12	advmod	_	_
+11	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	12	expl	_	_
+12	спирах	спирам-(се)	VERB	Vpitf-m1s	Aspect=Imp|Mood=Ind|Number=Sing|Person=1|Tense=Imp|VerbForm=Fin|Voice=Act	7	conj	_	_
+13	и	и	CCONJ	Cp	_	14	cc	_	_
+14	скрит	скрия-(се)	VERB	Vpptcv--smi	Aspect=Perf|Definite=Ind|Gender=Masc|Number=Sing|VerbForm=Part|Voice=Pass	12	conj	_	SpaceAfter=No
+15	,	,	PUNCT	punct	_	20	punct	_	_
+16	за	за	ADP	R	ExtPos=SCONJ	20	mark	_	_
+17	да	да	AUX	Tx	_	16	fixed	_	_
+18	не	не	PART	Tn	Polarity=Neg	20	advmod	_	_
+19	ме	аз	PRON	Ppetas1	Case=Acc|Number=Sing|Person=1|PronType=Prs	20	obj	_	_
+20	види	видя-(се)	VERB	Vpptf-r3s	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	12	advcl	_	_
+21	някой	някой	DET	Pfe-os-m	Case=Nom|Gender=Masc|Number=Sing|PronType=Ind	20	obj	_	SpaceAfter=No
+22	,	,	PUNCT	punct	_	20	punct	_	_
+23	рисувах	рисувам	VERB	Vpitf-m1s	Aspect=Imp|Mood=Ind|Number=Sing|Person=1|Tense=Imp|VerbForm=Fin|Voice=Act	7	conj	_	_
+24	интересен	интересен	ADJ	Amsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	25	amod	_	_
+25	сюжет	сюжет	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	23	obj	_	SpaceAfter=No
+26	.	.	PUNCT	punct	_	7	punct	_	SpacesAfter=\n
+
+# sent_id = 20
+# text = Случи ми се веднъж да рисувам магаре: щом неговият стопанин ме видя, веднага го отведе, за да не го урочасам.“
+1	Случи	случа-(се)	VERB	Vpptf-o3s	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	0	root	_	_
+2	ми	аз	PRON	Ppetds1	Case=Dat|Number=Sing|Person=1|PronType=Prs	1	iobj	_	_
+3	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	1	expl	_	_
+4	веднъж	веднъж	ADV	Dq	Degree=Pos	6	advmod	_	_
+5	да	да	AUX	Tx	_	6	aux	_	_
+6	рисувам	рисувам-(се)	VERB	Vpitf-r1s	Aspect=Imp|Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin|Voice=Act	1	csubj	_	_
+7	магаре	магаре	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	6	obj	_	SpaceAfter=No
+8	:	:	PUNCT	punct	_	17	punct	_	_
+9	щом	щом	SCONJ	Cs	_	13	mark	_	_
+10	неговият	мой	DET	Psol-s3mfm	Definite=Def|Gender=Masc|Number=Sing|Person=3|Poss=Yes|PronType=Prs	11	det	_	_
+11	стопанин	стопанин	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	13	nsubj	_	_
+12	ме	аз	PRON	Ppetas1	Case=Acc|Number=Sing|Person=1|PronType=Prs	13	obj	_	_
+13	видя	видя-(се)	VERB	Vpptf-r3s	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	17	advcl	_	SpaceAfter=No
+14	,	,	PUNCT	punct	_	13	punct	_	_
+15	веднага	веднага	ADV	Dt	Degree=Pos	17	advmod	_	_
+16	го	аз	PRON	Ppetas3m	Case=Acc|Gender=Masc|Number=Sing|Person=3|PronType=Prs	17	obj	_	_
+17	отведе	отведа	VERB	Vpptf-o3s	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	1	conj	_	SpaceAfter=No
+18	,	,	PUNCT	punct	_	23	punct	_	_
+19	за	за	ADP	R	ExtPos=SCONJ	23	mark	_	_
+20	да	да	AUX	Tx	_	19	fixed	_	_
+21	не	не	PART	Tn	Polarity=Neg	23	advmod	_	_
+22	го	аз	PRON	Ppetas3m	Case=Acc|Gender=Masc|Number=Sing|Person=3|PronType=Prs	23	obj	_	_
+23	урочасам.“	урочасам	VERB	Vpptf-r1p	Aspect=Perf|Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin|Voice=Act	17	advcl	_	SpaceAfter=No
+

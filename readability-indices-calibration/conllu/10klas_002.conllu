@@ -1,0 +1,477 @@
+# newdoc id = 10klas_002
+# grade = 10
+# level = 10
+# type = informational
+# source_set = exam
+# generator = UDPipe 2, https://lindat.mff.cuni.cz/services/udpipe
+# udpipe_model = bulgarian-btb-ud-2.17-251125
+# udpipe_model_licence = CC BY-NC-SA
+# newdoc
+# newpar
+# sent_id = 1
+# text = Удивителната българска пещера Дяволското гърло се намира в Западните
+1	Удивителната	удивителен	ADJ	Afsd	Definite=Def|Degree=Pos|Gender=Fem|Number=Sing	3	amod	_	_
+2	българска	български	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	3	amod	_	_
+3	пещера	пещера	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	7	nsubj	_	_
+4	Дяволското	дяволски	ADJ	Ansd	Definite=Def|Degree=Pos|Gender=Neut|Number=Sing	5	amod	_	_
+5	гърло	гърло	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	7	nsubj	_	_
+6	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	7	expl	_	_
+7	намира	намирам-(се)	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+8	в	в	ADP	R	_	9	case	_	_
+9	Западните	западен	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	7	iobj	_	SpacesAfter=\n
+
+# sent_id = 2
+# text = Родопи, близо до село Триград и на 17 км от град Девин.
+1	Родопи	родопи	PROPN	Npmsi	Definite=Ind|Gender=Masc|Number=Plur	0	root	_	SpaceAfter=No
+2	,	,	PUNCT	punct	_	3	punct	_	_
+3	близо	близо	ADV	Dl	Degree=Pos	1	advmod	_	_
+4	до	до	ADP	R	_	5	case	_	_
+5	село	село	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	3	obl	_	_
+6	Триград	триград	PROPN	Npmsi	Definite=Ind|Gender=Masc|Number=Sing	5	nmod	_	_
+7	и	и	CCONJ	Cp	_	10	cc	_	_
+8	на	на	ADP	R	_	10	case	_	_
+9	17	17	NUM	Mc-pi	Definite=Ind|Number=Plur|NumType=Card	10	nummod	_	_
+10	км	километър	NOUN	Ncmt	Gender=Masc|Number=Count	5	conj	_	_
+11	от	от	ADP	R	_	12	case	_	_
+12	град	град	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	10	nmod	_	_
+13	Девин	девин	PROPN	Npmsi	Definite=Ind|Gender=Masc|Number=Sing	12	nmod	_	SpaceAfter=No
+14	.	.	PUNCT	punct	_	1	punct	_	SpacesAfter=\n
+
+# sent_id = 3
+# text = Обектът омагьосва хората с възможността да се докоснат до частица от тайнствения и страшен подземен свят.
+1	Обектът	обект	NOUN	Ncmsf	Definite=Def|Gender=Masc|Number=Sing	2	nsubj	_	_
+2	омагьосва	омагьосвам	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+3	хората	хора	NOUN	Nc-ld	Definite=Def|Number=Ptan	2	obj	_	_
+4	с	с	ADP	R	_	5	case	_	_
+5	възможността	възможност	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	2	obl	_	_
+6	да	да	AUX	Tx	_	8	aux	_	_
+7	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	8	expl	_	_
+8	докоснат	докосна-(се)	VERB	Vpptf-r3p	Aspect=Perf|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	5	acl	_	_
+9	до	до	ADP	R	_	10	case	_	_
+10	частица	частица	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	8	iobj	_	_
+11	от	от	ADP	R	_	16	case	_	_
+12	тайнствения	тайнствен	ADJ	Amsh	Definite=Def|Degree=Pos|Gender=Masc|Number=Sing	16	amod	_	_
+13	и	и	CCONJ	Cp	_	14	cc	_	_
+14	страшен	страшен	ADJ	Amsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	12	conj	_	_
+15	подземен	подземен	ADJ	Amsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	16	amod	_	_
+16	свят	свят	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	10	nmod	_	SpaceAfter=No
+17	.	.	PUNCT	punct	_	2	punct	_	SpacesAfter=\n
+
+# sent_id = 4
+# text = Пещерата е пропастна и неразклонена.
+1	Пещерата	пещера	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	3	nsubj	_	_
+2	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	3	cop	_	_
+3	пропастна	пропастен	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	0	root	_	_
+4	и	и	CCONJ	Cp	_	5	cc	_	_
+5	неразклонена	неразклонен	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	3	conj	_	SpaceAfter=No
+6	.	.	PUNCT	punct	_	3	punct	_	SpacesAfter=\n
+
+# sent_id = 5
+# text = Входът ѝ наподобява дяволска глава, в гърлото на която от височина 42 метра се изливат водите на река
+1	Входът	вход	NOUN	Ncmsf	Definite=Def|Gender=Masc|Number=Sing	3	nsubj	_	_
+2	ѝ	ѝ	PRON	Psot--3--f	Person=3|Poss=Yes|PronType=Prs	1	det	_	_
+3	наподобява	наподобявам	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+4	дяволска	дяволски	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	5	amod	_	_
+5	глава	глава	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	3	obj	_	SpaceAfter=No
+6	,	,	PUNCT	punct	_	16	punct	_	_
+7	в	в	ADP	R	_	8	case	_	_
+8	гърлото	гърло	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	16	obl	_	_
+9	на	на	ADP	R	_	10	case	_	_
+10	която	който	PRON	Pre-os-f	Case=Nom|Gender=Fem|Number=Sing|PronType=Rel	8	nmod	_	_
+11	от	от	ADP	R	_	12	case	_	_
+12	височина	височина	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	16	obl	_	_
+13	42	42	NUM	Mc-pi	Definite=Ind|Number=Plur|NumType=Card	14	nummod	_	_
+14	метра	метър	NOUN	Ncmt	Gender=Masc|Number=Count	12	nmod	_	_
+15	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	16	expl	_	_
+16	изливат	изливам-(се)	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	5	acl:relcl	_	_
+17	водите	вода	NOUN	Ncfpd	Definite=Def|Gender=Fem|Number=Plur	16	nsubj:pass	_	_
+18	на	на	ADP	R	_	19	case	_	_
+19	река	река	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	17	nmod	_	SpacesAfter=\n
+
+# sent_id = 6
+# text = Триградска и образуват най-високия подземен водопад на Балканския полуостров.
+1	Триградска	триградска	PROPN	Hfsi	Definite=Ind|Gender=Fem|Number=Sing	0	root	_	_
+2	и	и	CCONJ	Cp	_	3	cc	_	_
+3	образуват	образувам	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	1	conj	_	_
+4	най-високия	високи	ADJ	Amsh	Definite=Def|Degree=Sup|Gender=Masc|Number=Sing	6	amod	_	_
+5	подземен	подземен	ADJ	Amsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	6	amod	_	_
+6	водопад	водопад	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	3	obj	_	_
+7	на	на	ADP	R	_	9	case	_	_
+8	Балканския	балкански	ADJ	Amsh	Definite=Def|Degree=Pos|Gender=Masc|Number=Sing	9	amod	_	_
+9	полуостров	полуостров	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	6	nmod	_	SpaceAfter=No
+10	.	.	PUNCT	punct	_	1	punct	_	SpacesAfter=\n
+
+# sent_id = 7
+# text = Заради оглушителния грохот това място е наречено Бучащата зала.
+1	Заради	заради	ADP	R	_	3	case	_	_
+2	оглушителния	оглушителен	ADJ	Amsh	Definite=Def|Degree=Pos|Gender=Masc|Number=Sing	3	amod	_	_
+3	грохот	грохот	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	7	obl	_	_
+4	това	този	DET	Pde-os-n	Case=Nom|Gender=Neut|Number=Sing|PronType=Dem	5	det	_	_
+5	място	място	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	7	nsubj:pass	_	_
+6	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	7	aux:pass	_	_
+7	наречено	наречка-(се)	VERB	Vpptcv--sni	Aspect=Perf|Definite=Ind|Gender=Neut|Number=Sing|VerbForm=Part|Voice=Pass	0	root	_	_
+8	Бучащата	бучащ	ADJ	Afsd	Definite=Def|Degree=Pos|Gender=Fem|Number=Sing	9	amod	_	_
+9	зала	зала	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	7	obj	_	SpaceAfter=No
+10	.	.	PUNCT	punct	_	7	punct	_	SpacesAfter=\n
+
+# sent_id = 8
+# text = На около 400 м от входа водите на реката се губят в сифон, дълъг повече от 150 м, а след него по 60-метрова галерия подземната река напуска пещерата и излиза отново на повърхността през друга пещера.
+1	На	на	ADP	R	_	4	case	_	_
+2	около	около	ADP	R	_	4	case	_	_
+3	400	четиристотин	NUM	Mc-pi	Definite=Ind|Number=Plur|NumType=Card	4	nummod	_	_
+4	м	метър	NOUN	Ncmt	Gender=Masc|Number=Count	11	obl	_	_
+5	от	от	ADP	R	_	6	case	_	_
+6	входа	вход	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	4	nmod	_	_
+7	водите	вода	NOUN	Ncfpd	Definite=Def|Gender=Fem|Number=Plur	11	nsubj	_	_
+8	на	на	ADP	R	_	9	case	_	_
+9	реката	река	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	7	nmod	_	_
+10	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	11	expl	_	_
+11	губят	губя-(се)	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+12	в	в	ADP	R	_	13	case	_	_
+13	сифон	сифон	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	11	iobj	_	SpaceAfter=No
+14	,	,	PUNCT	punct	_	15	punct	_	_
+15	дълъг	дълъг	ADJ	Amsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	13	amod	_	_
+16	повече	повече	ADV	Md-pi	Definite=Ind|Degree=Pos|Number=Plur|NumType=Card	15	advmod	_	_
+17	от	от	ADP	R	_	19	case	_	_
+18	150	150	NUM	Mc-pi	Definite=Ind|Number=Plur|NumType=Card	19	nummod	_	_
+19	м	метър	NOUN	Ncmt	Gender=Masc|Number=Count	16	obl	_	SpaceAfter=No
+20	,	,	PUNCT	punct	_	21	punct	_	_
+21	а	а	CCONJ	Cp	_	29	cc	_	_
+22	след	след	ADP	R	_	23	case	_	_
+23	него	аз	PRON	Ppelas3m	Case=Acc|Gender=Masc|Number=Sing|Person=3|PronType=Prs	29	obl	_	_
+24	по	по	ADP	R	_	26	case	_	_
+25	60-метрова	три-метров	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	26	amod	_	_
+26	галерия	галерия	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	29	obl	_	_
+27	подземната	подземен	ADJ	Afsd	Definite=Def|Degree=Pos|Gender=Fem|Number=Sing	28	amod	_	_
+28	река	река	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	29	nsubj	_	_
+29	напуска	напускам	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	11	conj	_	_
+30	пещерата	пещера	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	29	obj	_	_
+31	и	и	CCONJ	Cp	_	32	cc	_	_
+32	излиза	излизам	VERB	Vpiif-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	29	conj	_	_
+33	отново	отново	ADV	Dt	Degree=Pos	32	advmod	_	_
+34	на	на	ADP	R	_	35	case	_	_
+35	повърхността	повърхност	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	32	iobj	_	_
+36	през	през	ADP	R	_	38	case	_	_
+37	друга	друг	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	38	amod	_	_
+38	пещера	пещера	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	35	nmod	_	SpaceAfter=No
+39	.	.	PUNCT	punct	_	11	punct	_	SpacesAfter=\n
+
+# sent_id = 9
+# text = Първият опит за влизане в Дяволското гърло е направен през 1962 г. от алпинисти, но изследването е прекратено поради липсата на добро оборудване.
+1	Първият	пръв	ADJ	Momsf	Definite=Def|Degree=Pos|Gender=Masc|Number=Sing|NumType=Ord	2	amod	_	_
+2	опит	опит	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	9	nsubj:pass	_	_
+3	за	за	ADP	R	_	4	case	_	_
+4	влизане	влизане	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	2	nmod	_	_
+5	в	в	ADP	R	_	7	case	_	_
+6	Дяволското	дяволски	ADJ	Ansd	Definite=Def|Degree=Pos|Gender=Neut|Number=Sing	7	amod	_	_
+7	гърло	гърло	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	4	nmod	_	_
+8	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	9	aux:pass	_	_
+9	направен	направя-(се)	VERB	Vpptcv--smi	Aspect=Perf|Definite=Ind|Gender=Masc|Number=Sing|VerbForm=Part|Voice=Pass	0	root	_	_
+10	през	през	ADP	R	_	12	case	_	_
+11	1962	1962	ADJ	Mofsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing|NumType=Ord	12	amod	_	_
+12	г.	година	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	9	obl	_	_
+13	от	от	ADP	R	_	14	case	_	_
+14	алпинисти	алпинист	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	9	iobj	_	SpaceAfter=No
+15	,	,	PUNCT	punct	_	16	punct	_	_
+16	но	но	CCONJ	Cc	_	19	cc	_	_
+17	изследването	изследване	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	19	nsubj:pass	_	_
+18	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	19	aux:pass	_	_
+19	прекратено	прекратя	VERB	Vpptcv--sni	Aspect=Perf|Definite=Ind|Gender=Neut|Number=Sing|VerbForm=Part|Voice=Pass	9	conj	_	_
+20	поради	поради	ADP	R	_	21	case	_	_
+21	липсата	липса	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	19	obl	_	_
+22	на	на	ADP	R	_	24	case	_	_
+23	добро	добър	ADJ	Ansi	Definite=Ind|Degree=Pos|Gender=Neut|Number=Sing	24	amod	_	_
+24	оборудване	оборудване	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	21	nmod	_	SpaceAfter=No
+25	.	.	PUNCT	punct	_	9	punct	_	SpacesAfter=\n
+
+# sent_id = 10
+# text = Шест години по-късно нивото на река
+1	Шест	шест	NUM	Mc-pi	Definite=Ind|Number=Plur|NumType=Card	2	nummod	_	_
+2	години	година	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	0	root	_	_
+3	по-късно	късно	ADV	Dt	Degree=Cmp	2	advmod	_	_
+4	нивото	ниво	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	2	nsubj	_	_
+5	на	на	ADP	R	_	6	case	_	_
+6	река	река	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	4	nmod	_	SpacesAfter=\n
+
+# sent_id = 11
+# text = Триградска се покачва значително и тя завлича всичко по пътя си в гърлото на пещерата.
+1	Триградска	триградска	PROPN	Hfsi	Definite=Ind|Gender=Fem|Number=Sing	3	nsubj	_	_
+2	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	3	expl	_	_
+3	покачва	покачвам-(се)	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+4	значително	значително	ADV	Dm	Degree=Pos	3	advmod	_	_
+5	и	и	CCONJ	Cp	_	7	cc	_	_
+6	тя	аз	PRON	Ppe-os3f	Case=Nom|Gender=Fem|Number=Sing|Person=3|PronType=Prs	7	nsubj	_	_
+7	завлича	завличам	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	3	conj	_	_
+8	всичко	всеки	PRON	Pce-os-n	Case=Nom|Gender=Neut|Number=Sing|PronType=Tot	7	obj	_	_
+9	по	по	ADP	R	_	10	case	_	_
+10	пътя	път	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	7	obl	_	_
+11	си	свой	PRON	Psxto	Case=Nom|Poss=Yes|PronType=Prs|Reflex=Yes	10	det	_	_
+12	в	в	ADP	R	_	13	case	_	_
+13	гърлото	гърло	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	10	nmod	_	_
+14	на	на	ADP	R	_	15	case	_	_
+15	пещерата	пещера	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	13	nmod	_	SpaceAfter=No
+16	.	.	PUNCT	punct	_	3	punct	_	SpacesAfter=\n
+
+# sent_id = 12
+# text = Нищо от това никога не излиза на изхода на реката.
+1	Нищо	никой	DET	Pne-os-ni	Case=Nom|Definite=Ind|Gender=Neut|Number=Sing|PronType=Neg	6	nsubj	_	_
+2	от	от	ADP	R	_	3	case	_	_
+3	това	този	PRON	Pde-os-n	Case=Nom|Gender=Neut|Number=Sing|PronType=Dem	1	nmod	_	_
+4	никога	никога	ADV	Pnt	PronType=Neg	6	advmod	_	_
+5	не	не	PART	Tn	Polarity=Neg	6	advmod	_	_
+6	излиза	излизам	VERB	Vpiif-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+7	на	на	ADP	R	_	8	case	_	_
+8	изхода	изход	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	6	iobj	_	_
+9	на	на	ADP	R	_	10	case	_	_
+10	реката	река	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	8	nmod	_	SpaceAfter=No
+11	.	.	PUNCT	punct	_	6	punct	_	SpacesAfter=\n
+
+# sent_id = 13
+# text = Феноменът се прочува бързо.
+1	Феноменът	феномен	NOUN	Ncmsf	Definite=Def|Gender=Masc|Number=Sing	3	nsubj	_	_
+2	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	3	expl	_	_
+3	прочува	прочувам	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+4	бързо	бързо	ADV	Dm	Degree=Pos	3	advmod	_	SpaceAfter=No
+5	.	.	PUNCT	punct	_	3	punct	_	SpacesAfter=\n
+
+# sent_id = 14
+# text = През 1970 г. двама млади леководолази решават да проучат какво се случва с предметите, попадащи в пещерната река.
+1	През	през	ADP	R	_	3	case	_	_
+2	1970	1970	ADJ	Mofsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing|NumType=Ord	3	amod	_	_
+3	г.	година	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	7	obl	_	_
+4	двама	двама	NUM	Mc-pi	Definite=Ind|Number=Plur|NumType=Card	6	nummod	_	_
+5	млади	млад	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	6	amod	_	_
+6	леководолази	леководолаз	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	7	nsubj	_	_
+7	решават	решавам-(се)	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+8	да	да	AUX	Tx	_	9	aux	_	_
+9	проучат	проуча	VERB	Vpptf-r3p	Aspect=Perf|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	7	xcomp	_	_
+10	какво	какъв	DET	Pia--s-n	Gender=Neut|Number=Sing|PronType=Int	12	nsubj	_	_
+11	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	12	expl	_	_
+12	случва	случвам-(се)	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	9	ccomp	_	_
+13	с	с	ADP	R	_	14	case	_	_
+14	предметите	предмет	NOUN	Ncmpd	Definite=Def|Gender=Masc|Number=Plur	12	iobj	_	SpaceAfter=No
+15	,	,	PUNCT	punct	_	16	punct	_	_
+16	попадащи	попадам	ADJ	Vpiicar-p-i	Aspect=Imp|Definite=Ind|Degree=Pos|Number=Plur|Tense=Pres|VerbForm=Part|Voice=Act	14	amod	_	_
+17	в	в	ADP	R	_	19	case	_	_
+18	пещерната	пещерен	ADJ	Afsd	Definite=Def|Degree=Pos|Gender=Fem|Number=Sing	19	amod	_	_
+19	река	река	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	16	obl	_	SpaceAfter=No
+20	.	.	PUNCT	punct	_	7	punct	_	SpacesAfter=\n
+
+# sent_id = 15
+# text = Двамата влизат срещу течението ѝ , но не се завръщат.
+1	Двамата	двама	NUM	Mc-pd	Definite=Def|Number=Plur|NumType=Card	2	nsubj	_	_
+2	влизат	влизам	VERB	Vpiif-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+3	срещу	срещу	ADP	R	_	4	case	_	_
+4	течението	течение	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	2	iobj	_	_
+5	ѝ	вой	PRON	Psot--3--f	Person=3|Poss=Yes|PronType=Prs	4	det	_	_
+6	,	,	PUNCT	punct	_	7	punct	_	_
+7	но	но	CCONJ	Cc	_	10	cc	_	_
+8	не	не	PART	Tn	Polarity=Neg	10	advmod	_	_
+9	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	10	expl	_	_
+10	завръщат	завръщам-(се)	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	2	conj	_	SpaceAfter=No
+11	.	.	PUNCT	punct	_	2	punct	_	SpacesAfter=\n
+
+# sent_id = 16
+# text = Организираната спасителна акция е неуспешна.
+1	Организираната	организирам	ADJ	Vpptcv--sfd	Aspect=Perf|Definite=Def|Degree=Pos|Gender=Fem|Number=Sing|VerbForm=Part|Voice=Pass	3	amod	_	_
+2	спасителна	спасителен	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	3	amod	_	_
+3	акция	акция	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	5	nsubj	_	_
+4	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	5	cop	_	_
+5	неуспешна	неуспешен	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	0	root	_	SpaceAfter=No
+6	.	.	PUNCT	punct	_	5	punct	_	SpacesAfter=\n
+
+# sent_id = 17
+# text = През следващото десетилетие се правят редица нови опити да бъде разкрита загадката на родопската пещера, но те са безрезултатни.
+1	През	през	ADP	R	_	3	case	_	_
+2	следващото	следвам	ADJ	Vpitcar-snd	Aspect=Imp|Definite=Def|Degree=Pos|Gender=Neut|Number=Sing|Tense=Pres|VerbForm=Part|Voice=Act	3	amod	_	_
+3	десетилетие	десетилетие	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	5	obl	_	_
+4	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	5	expl	_	_
+5	правят	правя-(се)	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+6	редица	редица	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	5	nsubj:pass	_	_
+7	нови	нов	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	8	amod	_	_
+8	опити	опит	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	6	nmod	_	_
+9	да	да	AUX	Tx	_	11	aux	_	_
+10	бъде	бъда	AUX	Vyptf-r3s	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	11	aux:pass	_	_
+11	разкрита	разкрия-(се)	VERB	Vpptcv--sfi	Aspect=Perf|Definite=Ind|Gender=Fem|Number=Sing|VerbForm=Part|Voice=Pass	8	acl	_	_
+12	загадката	загадка	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	11	nsubj:pass	_	_
+13	на	на	ADP	R	_	15	case	_	_
+14	родопската	родопски	ADJ	Afsd	Definite=Def|Degree=Pos|Gender=Fem|Number=Sing	15	amod	_	_
+15	пещера	пещера	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	12	nmod	_	SpaceAfter=No
+16	,	,	PUNCT	punct	_	17	punct	_	_
+17	но	но	CCONJ	Cc	_	20	cc	_	_
+18	те	аз	PRON	Ppe-op3	Case=Nom|Number=Plur|Person=3|PronType=Prs	20	nsubj	_	_
+19	са	съм	AUX	Vxitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	20	cop	_	_
+20	безрезултатни	безрезултатен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	5	conj	_	SpaceAfter=No
+21	.	.	PUNCT	punct	_	5	punct	_	SpacesAfter=\n
+
+# sent_id = 18
+# text = Според гръцки спелеолози тайнствената река излиза в Гърция.
+1	Според	според	ADP	R	_	3	case	_	_
+2	гръцки	гръцки	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	3	amod	_	_
+3	спелеолози	спелеолог	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	6	obl	_	_
+4	тайнствената	тайнствен	ADJ	Afsd	Definite=Def|Degree=Pos|Gender=Fem|Number=Sing	5	amod	_	_
+5	река	река	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	6	nsubj	_	_
+6	излиза	излизам	VERB	Vpiif-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+7	в	в	ADP	R	_	8	case	_	_
+8	Гърция	гърция	PROPN	Npfsi	Definite=Ind|Gender=Fem|Number=Sing	6	iobj	_	SpaceAfter=No
+9	.	.	PUNCT	punct	_	6	punct	_	SpacesAfter=\n
+
+# sent_id = 19
+# text = Българските спелеолози осъществяват интересен експеримент – пускат боя в реката, за да проверят дали ще се появи от другата страна.
+1	Българските	български	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	2	amod	_	_
+2	спелеолози	спелеолог	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	3	nsubj	_	_
+3	осъществяват	осъществявам-(се)	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+4	интересен	интересен	ADJ	Amsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	5	amod	_	_
+5	експеримент	експеримент	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	3	obj	_	_
+6	–	–	CCONJ	Cp	_	7	cc	_	_
+7	пускат	пускам-(се)	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	3	conj	_	_
+8	боя	бой	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	7	obj	_	_
+9	в	в	ADP	R	_	10	case	_	_
+10	реката	река	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	7	iobj	_	SpaceAfter=No
+11	,	,	PUNCT	punct	_	14	punct	_	_
+12	за	за	ADP	R	ExtPos=SCONJ	14	mark	_	_
+13	да	да	AUX	Tx	_	12	fixed	_	_
+14	проверят	проверя	VERB	Vpptf-r3p	Aspect=Perf|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	7	advcl	_	_
+15	дали	дали	PART	Ti	_	18	discourse	_	_
+16	ще	ще	AUX	Tx	_	18	aux	_	_
+17	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	18	expl	_	_
+18	появи	появя-се	VERB	Vppif-r3s	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	14	ccomp	_	_
+19	от	от	ADP	R	_	21	case	_	_
+20	другата	друг	ADJ	Afsd	Definite=Def|Degree=Pos|Gender=Fem|Number=Sing	21	amod	_	_
+21	страна	страна	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	18	iobj	_	SpaceAfter=No
+22	.	.	PUNCT	punct	_	3	punct	_	SpacesAfter=\n
+
+# sent_id = 20
+# text = Според изчисленията им при разстояние от 250 м и при съответните дебит и скорост на течението оцветената вода трябва да се покаже след пет до осем минути.
+1	Според	според	ADP	R	_	2	case	_	_
+2	изчисленията	изчисление	NOUN	Ncnpd	Definite=Def|Gender=Neut|Number=Plur	19	obl	_	_
+3	им	техен	PRON	Pszt--3	Person=3|Poss=Yes|PronType=Prs	2	det	_	_
+4	при	при	ADP	R	_	5	case	_	_
+5	разстояние	разстояние	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	2	nmod	_	_
+6	от	от	ADP	R	_	8	case	_	_
+7	250	250	NUM	Mc-pi	Definite=Ind|Number=Plur|NumType=Card	8	nummod	_	_
+8	м	метър	NOUN	Ncmt	Gender=Masc|Number=Count	5	nmod	_	_
+9	и	и	CCONJ	Cp	_	12	cc	_	_
+10	при	при	ADP	R	_	12	case	_	_
+11	съответните	съответен	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	12	amod	_	_
+12	дебит	дебит	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	5	conj	_	_
+13	и	и	CCONJ	Cp	_	14	cc	_	_
+14	скорост	скорост	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	12	conj	_	_
+15	на	на	ADP	R	_	16	case	_	_
+16	течението	течение	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	12	nmod	_	_
+17	оцветената	оцветя-(се)	ADJ	Vpptcv--sfd	Aspect=Perf|Definite=Def|Degree=Pos|Gender=Fem|Number=Sing|VerbForm=Part|Voice=Pass	18	amod	_	_
+18	вода	вода	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	22	nsubj:pass	_	_
+19	трябва	трябва	VERB	Vniif-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+20	да	да	AUX	Tx	_	22	aux	_	_
+21	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	22	expl	_	_
+22	покаже	покажа-(се)	VERB	Vpptf-r3s	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	19	ccomp	_	_
+23	след	след	ADP	R	_	24	case	_	_
+24	пет	пет	NUM	Mc-pi	Definite=Ind|Number=Plur|NumType=Card	22	obl	_	_
+25	до	до	ADP	R	_	27	case	_	_
+26	осем	осем	NUM	Mc-pi	Definite=Ind|Number=Plur|NumType=Card	27	nummod	_	_
+27	минути	минута	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	24	nmod	_	SpaceAfter=No
+28	.	.	PUNCT	punct	_	19	punct	_	SpacesAfter=\n
+
+# sent_id = 21
+# text = Това обаче не се случва за очакваното време – боята излиза в другия край след два часа.
+1	Това	този	PRON	Pde-os-n	Case=Nom|Gender=Neut|Number=Sing|PronType=Dem	5	nsubj	_	_
+2	обаче	обаче	ADV	Dd	Degree=Pos	5	advmod	_	_
+3	не	не	PART	Tn	Polarity=Neg	5	advmod	_	_
+4	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	5	expl	_	_
+5	случва	случвам-(се)	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+6	за	за	ADP	R	_	8	case	_	_
+7	очакваното	очаквам	ADJ	Vpitcv--snd	Aspect=Imp|Definite=Def|Degree=Pos|Gender=Neut|Number=Sing|VerbForm=Part|Voice=Pass	8	amod	_	_
+8	време	време	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	5	obl	_	_
+9	–	–	CCONJ	Cc	_	11	cc	_	_
+10	боята	боя	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	11	nsubj	_	_
+11	излиза	излизам	VERB	Vpiif-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	5	conj	_	_
+12	в	в	ADP	R	_	14	case	_	_
+13	другия	друг	ADJ	Amsh	Definite=Def|Degree=Pos|Gender=Masc|Number=Sing	14	amod	_	_
+14	край	край	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	11	iobj	_	_
+15	след	след	ADP	R	_	17	case	_	_
+16	два	два	NUM	Mcmpi	Definite=Ind|Gender=Masc|Number=Plur|NumType=Card	17	nummod	_	_
+17	часа	час	NOUN	Ncmt	Gender=Masc|Number=Count	11	obl	_	SpaceAfter=No
+18	.	.	PUNCT	punct	_	5	punct	_	SpacesAfter=\n
+
+# sent_id = 22
+# text = Изчисленията сочат, че водата се губи в протежение на 25 км, но къде – никой не може да каже.
+1	Изчисленията	изчисление	NOUN	Ncnpd	Definite=Def|Gender=Neut|Number=Plur	2	nsubj	_	_
+2	сочат	соча	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	SpaceAfter=No
+3	,	,	PUNCT	punct	_	7	punct	_	_
+4	че	че	SCONJ	Cs	_	7	mark	_	_
+5	водата	вода	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	7	nsubj	_	_
+6	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	7	expl	_	_
+7	губи	губя-(се)	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	2	ccomp	_	_
+8	в	в	ADP	R	_	9	case	_	_
+9	протежение	протежение	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	7	obl	_	_
+10	на	на	ADP	R	_	12	case	_	_
+11	25	25	NUM	Mc-pi	Definite=Ind|Number=Plur|NumType=Card	12	nummod	_	_
+12	км	километър	NOUN	Ncmt	Gender=Masc|Number=Count	9	nmod	_	SpaceAfter=No
+13	,	,	PUNCT	punct	_	14	punct	_	_
+14	но	но	CCONJ	Cc	_	19	cc	_	_
+15	къде	къде	ADV	Pil	PronType=Int	19	advmod	_	_
+16	–	–	PROPN	Npmsi	_	19	discourse	_	_
+17	никой	никой	PRON	Pne-os-m	Case=Nom|Gender=Masc|Number=Sing|PronType=Neg	19	nsubj	_	_
+18	не	не	PART	Tn	Polarity=Neg	19	advmod	_	_
+19	може	мога	VERB	Vpiif-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	2	conj	_	_
+20	да	да	AUX	Tx	_	21	aux	_	_
+21	каже	кажа	VERB	Vpptf-r3s	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	19	xcomp	_	SpaceAfter=No
+22	.	.	PUNCT	punct	_	2	punct	_	SpacesAfter=\n
+
+# sent_id = 23
+# text = Направените различни хипотези остават недоказани.
+1	Направените	направя-(се)	ADJ	Vpptcv--p-d	Aspect=Perf|Definite=Def|Degree=Pos|Number=Plur|VerbForm=Part|Voice=Pass	3	amod	_	_
+2	различни	различен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	3	amod	_	_
+3	хипотези	хипотеза	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	4	nsubj	_	_
+4	остават	оставам	VERB	Vpiif-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+5	недоказани	недоказан	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	4	obj	_	SpaceAfter=No
+6	.	.	PUNCT	punct	_	4	punct	_	SpacesAfter=\n
+
+# sent_id = 24
+# text = Според една от тях под основната зала на пещерата има друга, по-голяма галерия.
+1	Според	според	ADP	R	_	2	case	_	_
+2	една	един	NUM	Mcfsi	Definite=Ind|Gender=Fem|Number=Sing|NumType=Card	10	obl	_	_
+3	от	от	ADP	R	_	4	case	_	_
+4	тях	аз	PRON	Ppelap3	Case=Acc|Number=Plur|Person=3|PronType=Prs	2	nmod	_	_
+5	под	под	ADP	R	_	7	case	_	_
+6	основната	основен	ADJ	Afsd	Definite=Def|Degree=Pos|Gender=Fem|Number=Sing	7	amod	_	_
+7	зала	зала	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	10	obl	_	_
+8	на	на	ADP	R	_	9	case	_	_
+9	пещерата	пещера	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	7	nmod	_	_
+10	има	има	VERB	Vnitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+11	друга	друг	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	14	amod	_	SpaceAfter=No
+12	,	,	PUNCT	punct	_	13	punct	_	_
+13	по-голяма	голям	ADJ	Afsi	Definite=Ind|Degree=Cmp|Gender=Fem|Number=Sing	11	conj	_	_
+14	галерия	галерия	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	10	obj	_	SpaceAfter=No
+15	.	.	PUNCT	punct	_	10	punct	_	SpacesAfter=\n
+
+# sent_id = 25
+# text = Вероятно тя действа като сифон, който непрекъснато върти водата и по някакъв начин я задържа.
+1	Вероятно	вероятно	ADV	Dd	Degree=Pos	3	advmod	_	_
+2	тя	аз	PRON	Ppe-os3f	Case=Nom|Gender=Fem|Number=Sing|Person=3|PronType=Prs	3	nsubj	_	_
+3	действа	действам	VERB	Vpiif-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+4	като	като	ADP	R	_	5	case	_	_
+5	сифон	сифон	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	3	obl	_	SpaceAfter=No
+6	,	,	PUNCT	punct	_	9	punct	_	_
+7	който	който	PRON	Pre-os-m	Case=Nom|Gender=Masc|Number=Sing|PronType=Rel	9	nsubj	_	_
+8	непрекъснато	непрекъснато	ADV	Dm	Degree=Pos	9	advmod	_	_
+9	върти	въртя-(се)	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	5	acl:relcl	_	_
+10	водата	вода	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	9	obj	_	_
+11	и	и	CCONJ	Cp	_	16	cc	_	_
+12	по	по	ADP	R	_	14	case	_	_
+13	някакъв	някакъв	DET	Pfa--s-m	Gender=Masc|Number=Sing|PronType=Ind	14	det	_	_
+14	начин	начин	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	16	obl	_	_
+15	я	аз	PRON	Ppetas3f	Case=Acc|Gender=Fem|Number=Sing|Person=3|PronType=Prs	16	obj	_	_
+16	задържа	задържам-(се)	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	9	conj	_	SpaceAfter=No
+17	.	.	PUNCT	punct	_	3	punct	_	SpacesAfter=\n
+
+# sent_id = 26
+# text = Но това си остава само догадка.
+1	Но	но	CCONJ	Cc	_	4	cc	_	_
+2	това	този	PRON	Pde-os-n	Case=Nom|Gender=Neut|Number=Sing|PronType=Dem	4	nsubj	_	_
+3	си	се	PRON	Ppxtd	Case=Dat|PronType=Prs|Reflex=Yes	4	expl	_	_
+4	остава	оставам	VERB	Vpiif-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+5	само	само	ADV	Dd	Degree=Pos	6	advmod	_	_
+6	догадка	догадка	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	4	obj	_	SpaceAfter=No
+7	.	.	PUNCT	punct	_	4	punct	_	SpaceAfter=No
+

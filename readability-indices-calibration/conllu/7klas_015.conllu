@@ -1,0 +1,330 @@
+# newdoc id = 7klas_015
+# grade = 7
+# level = 7
+# type = informational
+# source_set = exam
+# generator = UDPipe 2, https://lindat.mff.cuni.cz/services/udpipe
+# udpipe_model = bulgarian-btb-ud-2.17-251125
+# udpipe_model_licence = CC BY-NC-SA
+# newdoc
+# newpar
+# sent_id = 1
+# text = Знаете ли, че най-употребяваното превозно средство е велосипедът.
+1	Знаете	знам	VERB	Vpiif-r2p	Aspect=Imp|Mood=Ind|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+2	ли	ли	PART	Ti	_	1	discourse	_	SpaceAfter=No
+3	,	,	PUNCT	punct	_	7	punct	_	_
+4	че	че	SCONJ	Cs	_	7	mark	_	_
+5	най-употребяваното	употребявам	ADJ	Vpitcar-snd	Definite=Def|Degree=Sup|Gender=Neut|Number=Sing	7	amod	_	_
+6	превозно	превозен	ADJ	Ansi	Definite=Ind|Degree=Pos|Gender=Neut|Number=Sing	7	amod	_	_
+7	средство	средство	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	1	ccomp	_	_
+8	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	7	cop	_	_
+9	велосипедът	велосипед	NOUN	Ncmsf	Definite=Def|Gender=Masc|Number=Sing	7	nsubj	_	SpaceAfter=No
+10	.	.	PUNCT	punct	_	1	punct	_	SpacesAfter=\n
+
+# sent_id = 2
+# text = В началото на ХХ век колоезденето става масово както за удоволствие и за работа, така и за състезания.
+1	В	в	ADP	R	_	2	case	_	_
+2	началото	начало	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	7	obl	_	_
+3	на	на	ADP	R	_	5	case	_	_
+4	ХХ	хх	ADJ	Momsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing|NumType=Ord	5	amod	_	_
+5	век	век	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	2	nmod	_	_
+6	колоезденето	колоездене	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	7	nsubj	_	_
+7	става	ставам	VERB	Vpiif-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+8	масово	масово	ADV	Dm	Degree=Pos	7	obj	_	_
+9	както	както	ADV	Prm	PronType=Rel	11	cc	_	_
+10	за	за	ADP	R	_	11	case	_	_
+11	удоволствие	удоволствие	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	8	obl	_	_
+12	и	и	CCONJ	Cp	_	14	cc	_	_
+13	за	за	ADP	R	_	14	case	_	_
+14	работа	работа	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	11	conj	_	SpaceAfter=No
+15	,	,	PUNCT	punct	_	16	punct	_	_
+16	така	така	ADV	Pdm	ExtPos=SCONJ|PronType=Dem	19	cc	_	_
+17	и	и	CCONJ	Cp	_	16	fixed	_	_
+18	за	за	ADP	R	_	19	case	_	_
+19	състезания	състезание	NOUN	Ncnpi	Definite=Ind|Gender=Neut|Number=Plur	11	conj	_	SpaceAfter=No
+20	.	.	PUNCT	punct	_	7	punct	_	SpacesAfter=\n
+
+# sent_id = 3
+# text = Броят на колоездачните клубове започва да расте непрекъснато от двете страни на Атлантика.
+1	Броят	брой	NOUN	Ncmsf	Definite=Def|Gender=Masc|Number=Sing	5	nsubj	_	_
+2	на	на	ADP	R	_	4	case	_	_
+3	колоездачните	колоездачен	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	4	amod	_	_
+4	клубове	клуб	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	1	nmod	_	_
+5	започва	започвам-(се)	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+6	да	да	AUX	Tx	_	7	aux	_	_
+7	расте	раста	VERB	Vpiif-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	5	xcomp	_	_
+8	непрекъснато	непрекъснато	ADV	Dm	Degree=Pos	7	advmod	_	_
+9	от	от	ADP	R	_	11	case	_	_
+10	двете	два	NUM	Mcfpd	Definite=Def|Gender=Fem|Number=Plur|NumType=Card	11	nummod	_	_
+11	страни	страна	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	7	obl	_	_
+12	на	на	ADP	R	_	13	case	_	_
+13	Атлантика	атлантика	PROPN	Npfsi	Definite=Ind|Gender=Fem|Number=Sing	11	nmod	_	SpaceAfter=No
+14	.	.	PUNCT	punct	_	5	punct	_	SpacesAfter=\n
+
+# sent_id = 4
+# text = През ХІХ век, преди появата на автомобила, много от пътищата са подобрени благодарение на широката употреба на велосипедите.
+1	През	през	ADP	R	_	3	case	_	_
+2	ХІХ	хіх	ADJ	Momsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing|NumType=Ord	3	amod	_	_
+3	век	век	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	14	obl	_	SpaceAfter=No
+4	,	,	PUNCT	punct	_	6	punct	_	_
+5	преди	преди	ADP	R	_	6	case	_	_
+6	появата	поява	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	3	nmod	_	_
+7	на	на	ADP	R	_	8	case	_	_
+8	автомобила	автомобил	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	6	nmod	_	SpaceAfter=No
+9	,	,	PUNCT	punct	_	6	punct	_	_
+10	много	много	ADV	Md-pi	Definite=Ind|Degree=Pos|Number=Plur|NumType=Card	14	nsubj:pass	_	_
+11	от	от	ADP	R	_	12	case	_	_
+12	пътищата	път	NOUN	Ncmpd	Definite=Def|Gender=Masc|Number=Plur	10	obl	_	_
+13	са	съм	AUX	Vxitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	14	aux:pass	_	_
+14	подобрени	подобря-(се)	VERB	Vpptcv--p-i	Aspect=Perf|Definite=Ind|Number=Plur|VerbForm=Part|Voice=Pass	0	root	_	_
+15	благодарение	благодарение	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	14	obl	_	_
+16	на	на	ADP	R	_	18	case	_	_
+17	широката	широк	ADJ	Afsd	Definite=Def|Degree=Pos|Gender=Fem|Number=Sing	18	amod	_	_
+18	употреба	употреба	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	15	nmod	_	_
+19	на	на	ADP	R	_	20	case	_	_
+20	велосипедите	велосипед	NOUN	Ncmpd	Definite=Def|Gender=Masc|Number=Plur	18	nmod	_	SpaceAfter=No
+21	.	.	PUNCT	punct	_	14	punct	_	SpacesAfter=\n
+
+# sent_id = 5
+# text = Производството на автомобили и велосипеди нараства с почти еднакви темпове в периода 1950 – 1970 година, но след това велосипедното производство започва да се увеличава с бързи темпове и нараства почти четири пъти, докато производството на автомобили се увеличава само два пъти.
+1	Производството	производство	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	6	nsubj	_	_
+2	на	на	ADP	R	_	3	case	_	_
+3	автомобили	автомобил	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	1	nmod	_	_
+4	и	и	CCONJ	Cp	_	5	cc	_	_
+5	велосипеди	велосипед	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	3	conj	_	_
+6	нараства	нараствам	VERB	Vpiif-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+7	с	с	ADP	R	_	10	case	_	_
+8	почти	почти	ADV	Dq	Degree=Pos	9	advmod	_	_
+9	еднакви	еднакъв	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	10	amod	_	_
+10	темпове	темп	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	6	obl	_	_
+11	в	в	ADP	R	_	12	case	_	_
+12	периода	период	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	6	obl	_	_
+13	1950	1950	ADJ	Mofsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing|NumType=Ord	16	amod	_	_
+14	–	–	CCONJ	Cp	_	15	cc	_	_
+15	1970	1970	ADJ	Mofsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing|NumType=Ord	13	conj	_	_
+16	година	година	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	12	nmod	_	SpaceAfter=No
+17	,	,	PUNCT	punct	_	18	punct	_	_
+18	но	но	CCONJ	Cc	_	23	cc	_	_
+19	след	след	ADP	R	_	20	case	_	_
+20	това	този	PRON	Pde-os-n	Case=Nom|Gender=Neut|Number=Sing|PronType=Dem	23	obl	_	_
+21	велосипедното	велосипеден	ADJ	Ansd	Definite=Def|Degree=Pos|Gender=Neut|Number=Sing	22	amod	_	_
+22	производство	производство	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	23	nsubj	_	_
+23	започва	започвам-(се)	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	6	conj	_	_
+24	да	да	AUX	Tx	_	26	aux	_	_
+25	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	26	expl	_	_
+26	увеличава	увеличавам-(се)	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	23	xcomp	_	_
+27	с	с	ADP	R	_	29	case	_	_
+28	бързи	бърз	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	29	amod	_	_
+29	темпове	темп	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	26	obl	_	_
+30	и	и	CCONJ	Cp	_	31	cc	_	_
+31	нараства	нараствам	VERB	Vpiif-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	23	conj	_	_
+32	почти	почти	ADV	Dq	Degree=Pos	34	advmod	_	_
+33	четири	четири	NUM	Mc-pi	Definite=Ind|Number=Plur|NumType=Card	34	nummod	_	_
+34	пъти	път	NOUN	Ncmt	Gender=Masc|Number=Count	31	obl	_	SpaceAfter=No
+35	,	,	PUNCT	punct	_	41	punct	_	_
+36	докато	докато	SCONJ	Cs	_	41	mark	_	_
+37	производството	производство	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	41	nsubj	_	_
+38	на	на	ADP	R	_	39	case	_	_
+39	автомобили	автомобил	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	37	nmod	_	_
+40	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	41	expl	_	_
+41	увеличава	увеличавам-(се)	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	23	advcl	_	_
+42	само	само	ADV	Dd	Degree=Pos	44	advmod	_	_
+43	два	два	NUM	Mcmpi	Definite=Ind|Gender=Masc|Number=Plur|NumType=Card	44	nummod	_	_
+44	пъти	път	NOUN	Ncmt	Gender=Masc|Number=Count	41	obl	_	SpaceAfter=No
+45	.	.	PUNCT	punct	_	6	punct	_	SpacesAfter=\n
+
+# sent_id = 6
+# text = Днес се произвеждат годишно 130 милиона велосипеда и 50 милиона автомобила.
+1	Днес	днес	ADV	Dt	Degree=Pos	3	advmod	_	_
+2	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	3	expl	_	_
+3	произвеждат	произвеждам	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+4	годишно	годишно	ADV	Dm	Degree=Pos	3	advmod	_	_
+5	130	130	NUM	Mc-pi	Definite=Ind|Number=Plur|NumType=Card	6	nummod	_	_
+6	милиона	милион	NOUN	Ncmt	Gender=Masc|Number=Count	3	nsubj:pass	_	_
+7	велосипеда	велосипед	NOUN	Ncmt	Gender=Masc|Number=Count	6	nmod	_	_
+8	и	и	CCONJ	Cp	_	10	cc	_	_
+9	50	петдесет	NUM	Mc-pi	Definite=Ind|Number=Plur|NumType=Card	10	nummod	_	_
+10	милиона	милион	NOUN	Ncmt	Gender=Masc|Number=Count	6	conj	_	_
+11	автомобила	автомобил	NOUN	Ncmt	Gender=Masc|Number=Count	10	nmod	_	SpaceAfter=No
+12	.	.	PUNCT	punct	_	3	punct	_	SpacesAfter=\n
+
+# sent_id = 7
+# text = Велосипеди се използват от пощенските служби на много страни още от края на XIX век, като във Великобритания тези превозни средства са около 37 000, в Германия – 27 500, а в Унгария – 10 500.
+1	Велосипеди	велосипед	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	3	nsubj:pass	_	_
+2	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	3	expl	_	_
+3	използват	използвам	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+4	от	от	ADP	R	_	6	case	_	_
+5	пощенските	пощенски	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	6	amod	_	_
+6	служби	служба	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	3	iobj	_	_
+7	на	на	ADP	R	_	9	case	_	_
+8	много	много	ADV	Md-pi	Definite=Ind|Degree=Pos|Number=Plur|NumType=Card	9	advmod	_	_
+9	страни	страна	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	6	nmod	_	_
+10	още	още	ADV	Dq	Degree=Pos	12	advmod	_	_
+11	от	от	ADP	R	_	12	case	_	_
+12	края	край	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	3	obl	_	_
+13	на	на	ADP	R	_	15	case	_	_
+14	XIX	деветнадесети	ADJ	Momsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing|NumType=Ord	15	amod	_	_
+15	век	век	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	12	nmod	_	SpaceAfter=No
+16	,	,	PUNCT	punct	_	26	punct	_	_
+17	като	като	SCONJ	Cs	_	26	mark	_	_
+18	във	във	ADP	R	_	19	case	_	_
+19	Великобритания	великобритания	PROPN	Npfsi	Definite=Ind|Gender=Fem|Number=Sing	26	obl	_	_
+20	тези	този	DET	Pde-op	Number=Plur|PronType=Dem	22	det	_	_
+21	превозни	превозен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	22	amod	_	_
+22	средства	средство	NOUN	Ncnpi	Definite=Ind|Gender=Neut|Number=Plur	26	nsubj	_	_
+23	са	съм	AUX	Vxitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	25	cop	_	_
+24	около	около	ADP	R	_	25	case	_	_
+25	37	37	NUM	Mc-pi	Definite=Ind|Number=Plur|NumType=Card	12	nmod	_	_
+26	000	000	NUM	Mc-pi	Definite=Ind|Number=Plur|NumType=Card	25	flat	_	SpaceAfter=No
+27	,	,	PUNCT	punct	_	29	punct	_	_
+28	в	в	ADP	R	_	29	case	_	_
+29	Германия	германия	PROPN	Npfsi	Definite=Ind|Gender=Fem|Number=Sing	25	conj	_	_
+30	–	–	ADP	R	_	32	case	_	_
+31	27	27	NUM	Mc-pi	Definite=Ind|Number=Plur|NumType=Card	29	nummod	_	_
+32	500	петстотин	NUM	Mc-pi	Definite=Ind|Number=Plur|NumType=Card	29	conj	_	SpaceAfter=No
+33	,	,	PUNCT	punct	_	34	punct	_	_
+34	а	а	CCONJ	Cp	_	36	cc	_	_
+35	в	в	ADP	R	_	36	case	_	_
+36	Унгария	унгария	PROPN	Npfsi	Definite=Ind|Gender=Fem|Number=Sing	29	conj	_	_
+37	–	–	ADP	R	_	38	case	_	_
+38	10	10	NUM	Mc-pi	Definite=Ind|Number=Plur|NumType=Card	36	nummod	_	_
+39	500	петстотин	NUM	Mc-pi	Definite=Ind|Number=Plur|NumType=Card	38	flat	_	SpaceAfter=No
+40	.	.	PUNCT	punct	_	3	punct	_	SpacesAfter=\n
+
+# sent_id = 8
+# text = Полицаите в много страни патрулират с колела из улици и паркове.
+1	Полицаите	полицай	NOUN	Ncmpd	Definite=Def|Gender=Masc|Number=Plur	5	nsubj	_	_
+2	в	в	ADP	R	_	4	case	_	_
+3	много	много	ADV	Md-pi	Definite=Ind|Degree=Pos|Number=Plur|NumType=Card	4	advmod	_	_
+4	страни	страна	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	1	nmod	_	_
+5	патрулират	патрулирам	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+6	с	с	ADP	R	_	7	case	_	_
+7	колела	колело	NOUN	Ncnpi	Definite=Ind|Gender=Neut|Number=Plur	5	obl	_	_
+8	из	из	ADP	R	_	9	case	_	_
+9	улици	улица	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	5	obl	_	_
+10	и	и	CCONJ	Cp	_	11	cc	_	_
+11	паркове	парк	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	9	conj	_	SpaceAfter=No
+12	.	.	PUNCT	punct	_	5	punct	_	SpacesAfter=\n
+
+# sent_id = 9
+# text = Английското графство Кент например закупува 20 велосипеда през 1896 година, а през 1904 г. те вече са 129.
+1	Английското	английски	ADJ	Ansd	Definite=Def|Degree=Pos|Gender=Neut|Number=Sing	2	amod	_	_
+2	графство	графство	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	5	nsubj	_	_
+3	Кент	кент	PROPN	Npmsi	Definite=Ind|Gender=Masc|Number=Sing	2	nmod	_	_
+4	например	например	ADV	Dd	Degree=Pos	5	advmod	_	_
+5	закупува	закупувам	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+6	20	двадесет	NUM	Mc-pi	Definite=Ind|Number=Plur|NumType=Card	7	nummod	_	_
+7	велосипеда	велосипед	NOUN	Ncmt	Gender=Masc|Number=Count	5	obj	_	_
+8	през	през	ADP	R	_	10	case	_	_
+9	1896	1896	ADJ	Mofsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing|NumType=Ord	10	amod	_	_
+10	година	година	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	5	obl	_	SpaceAfter=No
+11	,	,	PUNCT	punct	_	12	punct	_	_
+12	а	а	CCONJ	Cp	_	19	cc	_	_
+13	през	през	ADP	R	_	15	case	_	_
+14	1904	1904	ADJ	Mofsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing|NumType=Ord	15	amod	_	_
+15	г.	година	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	19	nmod	_	_
+16	те	аз	PRON	Ppe-op3	Case=Nom|Number=Plur|Person=3|PronType=Prs	19	nsubj	_	_
+17	вече	вече	ADV	Dt	Degree=Pos	19	advmod	_	_
+18	са	съм	AUX	Vxitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	19	cop	_	_
+19	129	129	NUM	Mc-pi	Definite=Ind|Number=Plur|NumType=Card	5	conj	_	SpaceAfter=No
+20	.	.	PUNCT	punct	_	5	punct	_	SpacesAfter=\n
+
+# sent_id = 10
+# text = С двуколесното превозно средство се разнасят вестници, мляко, храна, дрехи, а където разстоянията са големи, са средство за придвижване на работниците.
+1	С	с	ADP	R	_	4	case	_	_
+2	двуколесното	двуколесен	ADJ	Ansd	Definite=Def|Degree=Pos|Gender=Neut|Number=Sing	4	amod	_	_
+3	превозно	превозен	ADJ	Ansi	Definite=Ind|Degree=Pos|Gender=Neut|Number=Sing	4	amod	_	_
+4	средство	средство	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	6	obl	_	_
+5	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	6	expl	_	_
+6	разнасят	разнасям-(се)	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+7	вестници	вестник	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	6	nsubj:pass	_	SpaceAfter=No
+8	,	,	PUNCT	punct	_	9	punct	_	_
+9	мляко	мляко	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	7	conj	_	SpaceAfter=No
+10	,	,	PUNCT	punct	_	11	punct	_	_
+11	храна	храна	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	7	conj	_	SpaceAfter=No
+12	,	,	PUNCT	punct	_	13	punct	_	_
+13	дрехи	дреха	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	7	conj	_	SpaceAfter=No
+14	,	,	PUNCT	punct	_	15	punct	_	_
+15	а	а	CCONJ	Cp	_	22	cc	_	_
+16	където	където	ADV	Prl	PronType=Rel	19	advmod	_	_
+17	разстоянията	разстояние	NOUN	Ncnpd	Definite=Def|Gender=Neut|Number=Plur	19	nsubj	_	_
+18	са	съм	AUX	Vxitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	19	cop	_	_
+19	големи	голям	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	22	advcl	_	SpaceAfter=No
+20	,	,	PUNCT	punct	_	19	punct	_	_
+21	са	съм	AUX	Vxitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	22	cop	_	_
+22	средство	средство	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	6	conj	_	_
+23	за	за	ADP	R	_	24	case	_	_
+24	придвижване	придвижване	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	22	nmod	_	_
+25	на	на	ADP	R	_	26	case	_	_
+26	работниците	работник	NOUN	Ncmpd	Definite=Def|Gender=Masc|Number=Plur	24	nmod	_	SpaceAfter=No
+27	.	.	PUNCT	punct	_	6	punct	_	SpacesAfter=\n
+
+# sent_id = 11
+# text = Преимуществото на велосипедите през XXI век е, че не зависят от автомобилните задръствания и може да се използват в пешеходните зони за работа, за спортуване и за развлечение.
+1	Преимуществото	преимущество	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	7	nsubj	_	_
+2	на	на	ADP	R	_	3	case	_	_
+3	велосипедите	велосипед	NOUN	Ncmpd	Definite=Def|Gender=Masc|Number=Plur	1	nmod	_	_
+4	през	през	ADP	R	_	6	case	_	_
+5	XXI	xxi	ADJ	Momsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing|NumType=Ord	6	amod	_	_
+6	век	век	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	1	nmod	_	_
+7	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	SpaceAfter=No
+8	,	,	PUNCT	punct	_	11	punct	_	_
+9	че	че	SCONJ	Cs	_	11	mark	_	_
+10	не	не	PART	Tn	Polarity=Neg	11	advmod	_	_
+11	зависят	завися	VERB	Vpiif-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	7	ccomp	_	_
+12	от	от	ADP	R	_	14	case	_	_
+13	автомобилните	автомобилен	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	14	amod	_	_
+14	задръствания	задръстване	NOUN	Ncnpi	Definite=Ind|Gender=Neut|Number=Plur	11	iobj	_	_
+15	и	и	CCONJ	Cp	_	16	cc	_	_
+16	може	може	VERB	Vniif-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	11	conj	_	_
+17	да	да	AUX	Tx	_	19	aux	_	_
+18	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	19	expl	_	_
+19	използват	използвам	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	16	xcomp	_	_
+20	в	в	ADP	R	_	22	case	_	_
+21	пешеходните	пешеходен	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	22	amod	_	_
+22	зони	зона	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	19	obl	_	_
+23	за	за	ADP	R	_	24	case	_	_
+24	работа	работа	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	22	nmod	_	SpaceAfter=No
+25	,	,	PUNCT	punct	_	27	punct	_	_
+26	за	за	ADP	R	_	27	case	_	_
+27	спортуване	спортуване	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	24	conj	_	_
+28	и	и	CCONJ	Cp	_	30	cc	_	_
+29	за	за	ADP	R	_	30	case	_	_
+30	развлечение	развлечение	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	24	conj	_	SpaceAfter=No
+31	.	.	PUNCT	punct	_	7	punct	_	SpacesAfter=\n
+
+# sent_id = 12
+# text = В много градове по света съществуват велоалеи само за велосипедисти.
+1	В	в	ADP	R	_	3	case	_	_
+2	много	много	ADV	Md-pi	Definite=Ind|Degree=Pos|Number=Plur|NumType=Card	3	advmod	_	_
+3	градове	град	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	6	obl	_	_
+4	по	по	ADP	R	_	5	case	_	_
+5	света	свят	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	3	nmod	_	_
+6	съществуват	съществувам	VERB	Vpiif-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+7	велоалеи	велоалей	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	6	nsubj	_	_
+8	само	само	ADV	Dd	Degree=Pos	10	advmod	_	_
+9	за	за	ADP	R	_	10	case	_	_
+10	велосипедисти	велосипедист	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	7	nmod	_	SpaceAfter=No
+11	.	.	PUNCT	punct	_	6	punct	_	SpacesAfter=\n
+
+# sent_id = 13
+# text = Според статистиката холандската столица Амстердам има 750 хиляди жители, 600 хиляди велосипеда и 400 километра велоалеи.
+1	Според	според	ADP	R	_	2	case	_	_
+2	статистиката	статистика	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	6	obl	_	_
+3	холандската	холандски	ADJ	Afsd	Definite=Def|Degree=Pos|Gender=Fem|Number=Sing	4	amod	_	_
+4	столица	столица	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	6	nsubj	_	_
+5	Амстердам	амстердам	PROPN	Npmsi	Definite=Ind|Gender=Masc|Number=Sing	4	nmod	_	_
+6	има	имам	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+7	750	750	NUM	Mc-pi	Definite=Ind|Number=Plur|NumType=Card	8	nummod	_	_
+8	хиляди	хиляда	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	6	obj	_	_
+9	жители	жител	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	8	nmod	_	SpaceAfter=No
+10	,	,	PUNCT	punct	_	12	punct	_	_
+11	600	шестотин	NUM	Mc-pi	Definite=Ind|Number=Plur|NumType=Card	12	nummod	_	_
+12	хиляди	хиляда	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	8	conj	_	_
+13	велосипеда	велосипед	NOUN	Ncmt	Gender=Masc|Number=Count	12	nmod	_	_
+14	и	и	CCONJ	Cp	_	16	cc	_	_
+15	400	четиристотин	NUM	Mc-pi	Definite=Ind|Number=Plur|NumType=Card	16	nummod	_	_
+16	километра	километър	NOUN	Ncmt	Gender=Masc|Number=Count	8	conj	_	_
+17	велоалеи	велоалей	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	16	nmod	_	SpaceAfter=No
+18	.	.	PUNCT	punct	_	6	punct	_	SpaceAfter=No
+

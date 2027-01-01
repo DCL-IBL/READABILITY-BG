@@ -1,0 +1,103 @@
+# newdoc id = 4klas_007
+# grade = 4
+# level = 4
+# type = editing task
+# source_set = exam
+# generator = UDPipe 2, https://lindat.mff.cuni.cz/services/udpipe
+# udpipe_model = bulgarian-btb-ud-2.17-251125
+# udpipe_model_licence = CC BY-NC-SA
+# newpar
+# sent_id = 1
+# text = Една вечер видях в нашия двор таралеш.
+1	Една	един	DET	Pfe-os-fi	Definite=Ind|Gender=Fem|Number=Sing|PronType=Ind	2	det	_	_
+2	вечер	вечер	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	3	obl	_	_
+3	видях	видя-(се)	VERB	Vpptf-o1s	Aspect=Perf|Mood=Ind|Number=Sing|Person=1|Tense=Past|VerbForm=Fin|Voice=Act	0	root	_	_
+4	в	в	ADP	R	_	6	case	_	_
+5	нашия	наш	DET	Pszl-s1mh	Definite=Def|Gender=Masc|Number=Sing|Person=1|Poss=Yes|PronType=Prs	6	det	_	_
+6	двор	двор	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	3	obl	_	_
+7	таралеш	таралеш	NOUN	Vpiif-r2s	Definite=Ind|Gender=Masc|Number=Sing	3	obj	_	SpaceAfter=No
+8	.	.	PUNCT	punct	_	3	punct	_	_
+
+# sent_id = 2
+# text = Расхождаше се покрай камената патечка и издаваше
+1	Расхождаше	расхождам-(се)	VERB	Vpitf-m3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin|Voice=Act	0	root	_	_
+2	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	1	expl	_	_
+3	покрай	покрай	ADP	R	_	5	case	_	_
+4	камената	каме	ADJ	Afsd	Definite=Def|Degree=Pos|Gender=Fem|Number=Sing	5	amod	_	_
+5	патечка	патечка	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	1	iobj	_	_
+6	и	и	CCONJ	Cp	_	7	cc	_	_
+7	издаваше	издавам-(се)	VERB	Vpitf-m3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin|Voice=Act	1	conj	_	SpacesAfter=\n\n
+
+# newpar
+# sent_id = 3
+# text = страни звуци.
+1	страни	страна	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	0	root	_	_
+2	звуци	звук	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	1	nmod	_	SpaceAfter=No
+3	.	.	PUNCT	punct	_	1	punct	_	_
+
+# sent_id = 4
+# text = Щом ме видя, се сви на будлива топка.
+1	Щом	щом	SCONJ	Cs	_	3	mark	_	_
+2	ме	аз	PRON	Ppetas1	Case=Acc|Number=Sing|Person=1|PronType=Prs	3	obj	_	_
+3	видя	видя-(се)	VERB	Vpptf-r1s	Aspect=Perf|Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin|Voice=Act	6	advcl	_	SpaceAfter=No
+4	,	,	PUNCT	punct	_	3	punct	_	_
+5	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	6	expl	_	_
+6	сви	свия-(се)	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+7	на	на	ADP	R	_	9	case	_	_
+8	будлива	будлив	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	9	amod	_	_
+9	топка	топка	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	6	iobj	_	SpaceAfter=No
+10	.	.	PUNCT	punct	_	6	punct	_	_
+
+# sent_id = 5
+# text = Не исках да го исплаша.
+1	Не	не	PART	Tn	Polarity=Neg	2	advmod	_	_
+2	исках	искам	VERB	Vpitf-m1s	Aspect=Imp|Mood=Ind|Number=Sing|Person=1|Tense=Imp|VerbForm=Fin|Voice=Act	0	root	_	_
+3	да	да	AUX	Tx	_	5	aux	_	_
+4	го	аз	PRON	Ppetas3m	Case=Acc|Gender=Masc|Number=Sing|Person=3|PronType=Prs	5	obj	_	_
+5	исплаша	исплаша	VERB	Vpptf-r1s	Aspect=Perf|Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin|Voice=Act	2	ccomp	_	SpaceAfter=No
+6	.	.	PUNCT	punct	_	2	punct	_	_
+
+# sent_id = 6
+# text = Реших да му сложа
+1	Реших	реша	VERB	Vpptf-o1s	Aspect=Perf|Mood=Ind|Number=Sing|Person=1|Tense=Past|VerbForm=Fin|Voice=Act	0	root	_	_
+2	да	да	AUX	Tx	_	4	aux	_	_
+3	му	аз	PRON	Ppetds3m	Case=Dat|Gender=Masc|Number=Sing|Person=3|PronType=Prs	4	iobj	_	_
+4	сложа	сложа-(се)	VERB	Vpptf-r1s	Aspect=Perf|Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin|Voice=Act	1	ccomp	_	SpacesAfter=\n\n
+
+# newpar
+# sent_id = 7
+# text = плот за хръна.
+1	плот	плот	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	0	root	_	_
+2	за	за	ADP	R	_	3	case	_	_
+3	хръна	хръна	NOUN	Ncmsh	Definite=Ind|Gender=Fem|Number=Sing	1	nmod	_	SpaceAfter=No
+4	.	.	PUNCT	punct	_	1	punct	_	_
+
+# sent_id = 8
+# text = Той се приближи претпазливо, готоф да избяга.
+1	Той	аз	PRON	Ppe-os3m	Case=Nom|Gender=Masc|Number=Sing|Person=3|PronType=Prs	3	nsubj	_	_
+2	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	3	expl	_	_
+3	приближи	приближа-(се)	VERB	Vpptf-o3s	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	0	root	_	_
+4	претпазливо	претпазливо	ADV	Dm	Degree=Pos	3	advmod	_	SpaceAfter=No
+5	,	,	PUNCT	punct	_	8	punct	_	_
+6	готоф	готоф	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	8	nsubj	_	_
+7	да	да	AUX	Tx	_	8	aux	_	_
+8	избяга	избягам	VERB	Vppif-r3s	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	3	advcl	_	SpaceAfter=No
+9	.	.	PUNCT	punct	_	3	punct	_	_
+
+# sent_id = 9
+# text = Похапна набързо и се скри под
+1	Похапна	похапна	VERB	Vppif-o3s	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	0	root	_	_
+2	набързо	набързо	ADV	Dm	Degree=Pos	1	advmod	_	_
+3	и	и	CCONJ	Cp	_	5	cc	_	_
+4	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	5	expl	_	_
+5	скри	скрия-(се)	VERB	Vpptf-o3s	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	1	conj	_	_
+6	под	под	ADP	R	_	1	case	_	SpacesAfter=\n\n
+
+# newpar
+# sent_id = 10
+# text = падналите есени листа.
+1	падналите	падна-(се)	ADJ	Vppicao-p-d	Aspect=Perf|Definite=Def|Degree=Pos|Number=Plur|Tense=Past|VerbForm=Part|Voice=Act	3	amod	_	_
+2	есени	есен	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	3	amod	_	_
+3	листа	листе	NOUN	Ncnpi	Definite=Ind|Gender=Neut|Number=Plur	0	root	_	SpaceAfter=No
+4	.	.	PUNCT	punct	_	3	punct	_	SpacesAfter=\n
+

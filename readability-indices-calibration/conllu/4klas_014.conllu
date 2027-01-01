@@ -1,0 +1,544 @@
+# newdoc id = 4klas_014
+# grade = 4
+# level = 4
+# type = literary
+# source_set = exam
+# generator = UDPipe 2, https://lindat.mff.cuni.cz/services/udpipe
+# udpipe_model = bulgarian-btb-ud-2.17-251125
+# udpipe_model_licence = CC BY-NC-SA
+# newdoc
+# newpar
+# sent_id = 1
+# text = Макар в стаята да беше тихо, цареше не тишина, а тревога…
+1	Макар	макар	ADP	R	_	3	case	_	_
+2	в	в	ADP	R	_	3	case	_	_
+3	стаята	стая	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	6	obl	_	_
+4	да	да	AUX	Tx	_	6	aux	_	_
+5	беше	съм	AUX	Vxitf-t3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	6	cop	_	_
+6	тихо	тих	ADJ	Ansi	Definite=Ind|Degree=Pos|Gender=Neut|Number=Sing	8	advcl	_	SpaceAfter=No
+7	,	,	PUNCT	punct	_	6	punct	_	_
+8	цареше	царя	VERB	Vpiif-m3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin|Voice=Act	0	root	_	_
+9	не	не	PART	Tn	Polarity=Neg	10	advmod	_	_
+10	тишина	тишина	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	8	obj	_	SpaceAfter=No
+11	,	,	PUNCT	punct	_	12	punct	_	_
+12	а	а	CCONJ	Cp	_	13	cc	_	_
+13	тревога	тревога	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	10	conj	_	SpaceAfter=No
+14	…	…	PUNCT	punct	_	8	punct	_	SpacesAfter=\n
+
+# sent_id = 2
+# text = Самата графиня Тревога беше дошла директно и специално от Кралството на нещастието, за да притеснява горките деца в деня на изпита.
+1	Самата	сам	ADJ	Afsd	Definite=Def|Degree=Pos|Gender=Fem|Number=Sing	2	amod	_	_
+2	графиня	графиня	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	5	nsubj	_	_
+3	Тревога	тревога	PROPN	Npfsi	Definite=Ind|Gender=Fem|Number=Sing	2	nmod	_	_
+4	беше	съм	AUX	Vxitf-t3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	5	aux	_	_
+5	дошла	дойда	VERB	Vppicao-sfi	Aspect=Perf|Definite=Ind|Gender=Fem|Number=Sing|Tense=Past|VerbForm=Part|Voice=Act	0	root	_	_
+6	директно	директно	ADV	Dm	Degree=Pos	5	advmod	_	_
+7	и	и	CCONJ	Cp	_	8	cc	_	_
+8	специално	специално	ADV	Dm	Degree=Pos	6	conj	_	_
+9	от	от	ADP	R	_	10	case	_	_
+10	Кралството	кралство	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	5	iobj	_	_
+11	на	на	ADP	R	_	12	case	_	_
+12	нещастието	нещастие	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	10	nmod	_	SpaceAfter=No
+13	,	,	PUNCT	punct	_	16	punct	_	_
+14	за	за	ADP	R	ExtPos=SCONJ	16	mark	_	_
+15	да	да	AUX	Tx	_	14	fixed	_	_
+16	притеснява	притеснявам-(се)	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	5	advcl	_	_
+17	горките	горка	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	18	amod	_	_
+18	деца	дете	NOUN	Ncnpi	Definite=Ind|Gender=Neut|Number=Plur	16	obj	_	_
+19	в	в	ADP	R	_	20	case	_	_
+20	деня	ден	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	16	obl	_	_
+21	на	на	ADP	R	_	22	case	_	_
+22	изпита	изпит	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	20	nmod	_	SpaceAfter=No
+23	.	.	PUNCT	punct	_	5	punct	_	SpacesAfter=\n
+
+# sent_id = 3
+# text = Насядали смутено зад чиновете си, четвъртокласниците не смееха нито да мръднат, нито да гъкнат.
+1	Насядали	насядам	ADJ	Vppicao-p-i	Aspect=Perf|Definite=Ind|Number=Plur|Tense=Past|VerbForm=Part|Voice=Act	9	advcl	_	_
+2	смутено	смутено	ADV	Dm	Degree=Pos	1	advmod	_	_
+3	зад	зад	ADP	R	_	4	case	_	_
+4	чиновете	чин	NOUN	Ncmpd	Definite=Def|Gender=Masc|Number=Plur	1	obl	_	_
+5	си	свой	PRON	Psxto	Case=Nom|Poss=Yes|PronType=Prs|Reflex=Yes	4	det	_	SpaceAfter=No
+6	,	,	PUNCT	punct	_	1	punct	_	_
+7	четвъртокласниците	четвъртокласник	NOUN	Ncmpd	Definite=Def|Gender=Masc|Number=Plur	9	nsubj	_	_
+8	не	не	PART	Tn	Polarity=Neg	9	advmod	_	_
+9	смееха	смея-се	VERB	Vpiif-m3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Imp|VerbForm=Fin|Voice=Act	0	root	_	_
+10	нито	нито	CCONJ	Cr	_	12	cc	_	_
+11	да	да	AUX	Tx	_	12	aux	_	_
+12	мръднат	мръдна-(се)	VERB	Vppif-r3p	Aspect=Perf|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	9	xcomp	_	SpaceAfter=No
+13	,	,	PUNCT	punct	_	14	punct	_	_
+14	нито	нито	CCONJ	Cr	_	16	cc	_	_
+15	да	да	AUX	Tx	_	16	aux	_	_
+16	гъкнат	гъкна-(се)	VERB	Vppif-r3p	Aspect=Perf|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	12	conj	_	SpaceAfter=No
+17	.	.	PUNCT	punct	_	9	punct	_	SpacesAfter=\n
+
+# sent_id = 4
+# text = Пред тях лежаха листовете с въпроси и възможни отговори.
+1	Пред	пред	ADP	R	_	2	case	_	_
+2	тях	аз	PRON	Ppelap3	Case=Acc|Number=Plur|Person=3|PronType=Prs	3	obl	_	_
+3	лежаха	лежа	VERB	Vpiif-m3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Imp|VerbForm=Fin|Voice=Act	0	root	_	_
+4	листовете	лист	NOUN	Ncmpd	Definite=Def|Gender=Masc|Number=Plur	3	nsubj	_	_
+5	с	с	ADP	R	_	6	case	_	_
+6	въпроси	въпрос	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	4	nmod	_	_
+7	и	и	CCONJ	Cp	_	9	cc	_	_
+8	възможни	възможен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	9	amod	_	_
+9	отговори	отговор	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	6	conj	_	SpaceAfter=No
+10	.	.	PUNCT	punct	_	3	punct	_	SpacesAfter=\n
+
+# sent_id = 5
+# text = – Ще сбъркаш!
+1	–	–	CCONJ	Cc	_	3	cc	_	_
+2	Ще	ще	AUX	Tx	_	3	aux	_	_
+3	сбъркаш	сбъркам-(се)	VERB	Vpptf-r2s	Aspect=Perf|Mood=Ind|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	SpaceAfter=No
+4	!	!	PUNCT	punct	_	3	punct	_	SpacesAfter=\n
+
+# sent_id = 6
+# text = – шепнеше графиня
+1	–	–	CCONJ	Cc	_	2	cc	_	_
+2	шепнеше	шепня-(се)	VERB	Vpitf-m3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin|Voice=Act	0	root	_	_
+3	графиня	графиня	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	2	obj	_	SpacesAfter=\n
+
+# sent_id = 7
+# text = Тревога на някое дете.
+1	Тревога	тревога	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	0	root	_	_
+2	на	на	ADP	R	_	4	case	_	_
+3	някое	някой	DET	Pfe-os-n	Gender=Neut|Number=Sing|PronType=Ind	4	det	_	_
+4	дете	дете	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	1	nmod	_	SpaceAfter=No
+5	.	.	PUNCT	punct	_	1	punct	_	SpacesAfter=\n
+
+# sent_id = 8
+# text = – По-добре огради „А“!
+1	–	–	CCONJ	I	_	3	cc	_	_
+2	По-добре	добре	ADV	Dm	Degree=Cmp	3	advmod	_	_
+3	огради	оградя	VERB	Vpptf-o3s	Aspect=Perf|Mood=Imp|Number=Sing|Person=2|VerbForm=Fin	0	root	_	_
+4	„	„	PUNCT	punct	_	5	punct	_	SpaceAfter=No
+5	А“	а“	INTJ	I	_	3	discourse	_	SpaceAfter=No
+6	!	!	PUNCT	punct	_	5	punct	_	SpacesAfter=\n
+
+# sent_id = 9
+# text = Не, „Б“.
+1	Не	не	PART	Tn	Polarity=Neg	4	advmod	_	SpaceAfter=No
+2	,	,	PUNCT	punct	_	1	punct	_	_
+3	„	„	PUNCT	punct	_	4	punct	_	SpaceAfter=No
+4	Б“.	б“.	NOUN	I	_	0	root	_	SpacesAfter=\n
+
+# sent_id = 10
+# text = Не, не, не.
+1	Не	не	PART	Tn	Polarity=Neg	0	root	_	SpaceAfter=No
+2	,	,	PUNCT	punct	_	3	punct	_	_
+3	не	не	PART	Tn	Polarity=Neg	1	conj	_	SpaceAfter=No
+4	,	,	PUNCT	punct	_	5	punct	_	_
+5	не	не	PART	Tn	Polarity=Neg	1	conj	_	SpaceAfter=No
+6	.	.	PUNCT	punct	_	1	punct	_	SpacesAfter=\n
+
+# sent_id = 11
+# text = Огради нещо друго.
+1	Огради	оградя	VERB	Vpptz--2s	Aspect=Perf|Mood=Imp|Number=Sing|Person=2|VerbForm=Fin	0	root	_	_
+2	нещо	някой	DET	Pfe-os-ni	Case=Nom|Definite=Ind|Gender=Neut|Number=Sing|PronType=Ind	1	obj	_	_
+3	друго	друг	ADJ	Ansi	Definite=Ind|Degree=Pos|Gender=Neut|Number=Sing	1	obj	_	SpaceAfter=No
+4	.	.	PUNCT	punct	_	1	punct	_	SpacesAfter=\n
+
+# sent_id = 12
+# text = Но каквото и да оградиш, ще сбъркаш!
+1	Но	но	CCONJ	Cc	_	8	cc	_	_
+2	каквото	какъвто	DET	Pra--s-n	Number=Sing|PronType=Rel	5	obj	_	_
+3	и	и	CCONJ	Cp	_	5	cc	_	_
+4	да	да	AUX	Tx	_	5	aux	_	_
+5	оградиш	оградя-(се)	VERB	Vpptf-r2s	Aspect=Perf|Mood=Ind|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin|Voice=Act	8	advcl	_	SpaceAfter=No
+6	,	,	PUNCT	punct	_	5	punct	_	_
+7	ще	ще	AUX	Tx	_	8	aux	_	_
+8	сбъркаш	сбъркам-(се)	VERB	Vpptf-r2s	Aspect=Perf|Mood=Ind|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	SpaceAfter=No
+9	!	!	PUNCT	punct	_	8	punct	_	SpacesAfter=\n
+
+# sent_id = 13
+# text = Графиня
+1	Графиня	графиня	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	0	root	_	SpacesAfter=\n
+
+# sent_id = 14
+# text = Тревога се рееше из помещението и сееше върху децата отровните си реплики:
+1	Тревога	тревога	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	3	nsubj	_	_
+2	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	3	expl	_	_
+3	рееше	рея	VERB	Vpitf-m3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin|Voice=Act	0	root	_	_
+4	из	из	ADP	R	_	5	case	_	_
+5	помещението	помещение	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	3	obl	_	_
+6	и	и	CCONJ	Cp	_	7	cc	_	_
+7	сееше	сея	VERB	Vpiif-m3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin|Voice=Act	3	conj	_	_
+8	върху	върху	ADP	R	_	9	case	_	_
+9	децата	дете	NOUN	Ncnpd	Definite=Def|Gender=Neut|Number=Plur	7	iobj	_	_
+10	отровните	отровен	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	12	amod	_	_
+11	си	свой	PRON	Psxto	Case=Nom|Poss=Yes|PronType=Prs|Reflex=Yes	10	det	_	_
+12	реплики	реплика	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	7	obj	_	SpaceAfter=No
+13	:	:	PUNCT	punct	_	3	punct	_	SpacesAfter=\n
+
+# sent_id = 15
+# text = „Това не си го учил!“
+1	„	„	PUNCT	punct	_	6	punct	_	SpaceAfter=No
+2	Това	този	PRON	Pde-os-n	Case=Nom|Gender=Neut|Number=Sing|PronType=Dem	6	nsubj	_	_
+3	не	не	PART	Tn	Polarity=Neg	6	advmod	_	_
+4	си	съм	AUX	Vxitf-r2s	Aspect=Imp|Mood=Ind|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin|Voice=Act	6	aux	_	_
+5	го	аз	PRON	Ppetas3m	Case=Acc|Gender=Masc|Number=Sing|Person=3|PronType=Prs	6	obj	_	_
+6	учил	уча-(се)	VERB	Vpitcao-smi	Aspect=Imp|Definite=Ind|Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part|Voice=Act	0	root	_	SpaceAfter=No
+7	!	!	PUNCT	punct	_	6	punct	_	SpaceAfter=No
+8	“	“	PUNCT	punct	_	6	punct	_	SpacesAfter=\n
+
+# sent_id = 16
+# text = „Не си го спомняш!“
+1	„	„	PUNCT	punct	_	5	punct	_	SpaceAfter=No
+2	Не	не	PART	Tn	Polarity=Neg	5	advmod	_	_
+3	си	съм	AUX	Vxitf-r2s	Aspect=Imp|Mood=Ind|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin|Voice=Act	5	aux	_	_
+4	го	аз	PRON	Ppetas3n	Case=Acc|Gender=Neut|Number=Sing|Person=3|PronType=Prs	5	obj	_	_
+5	спомняш	спомням-(се)	VERB	Vpitf-r2s	Aspect=Imp|Mood=Ind|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	SpaceAfter=No
+6	!“	!“	PUNCT	punct	_	5	punct	_	SpacesAfter=\n
+
+# sent_id = 17
+# text = „Не го знаеш!“ „Грешиш!“
+1	„	„	SCONJ	Cs	_	4	mark	_	SpaceAfter=No
+2	Не	не	PART	Tn	Polarity=Neg	4	advmod	_	_
+3	го	аз	PRON	Ppetas3m	Case=Acc|Gender=Masc|Number=Sing|Person=3|PronType=Prs	4	obj	_	_
+4	знаеш	знам	VERB	Vpiif-r2s	Aspect=Imp|Mood=Ind|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	SpaceAfter=No
+5	!	!	PUNCT	punct	_	8	punct	_	SpaceAfter=No
+6	“	“	CCONJ	Cc	_	8	cc	_	_
+7	„	„	PUNCT	punct	_	8	punct	_	SpaceAfter=No
+8	Грешиш	греша	VERB	Vpitf-r2s	Aspect=Perf|Mood=Ind|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin|Voice=Act	4	conj	_	SpaceAfter=No
+9	!“	!“	PUNCT	punct	_	4	punct	_	SpacesAfter=\n
+
+# sent_id = 18
+# text = И колкото повече децата се притесняваха, толкова повече забравяха наученото и допускаха грешки.
+1	И	и	CCONJ	Cp	_	10	cc	_	_
+2	колкото	колкото	ADV	Prq	NumType=Card|PronType=Rel	3	advmod	_	_
+3	повече	повече	ADV	Md-pi	Definite=Ind|Degree=Pos|Number=Plur|NumType=Card	6	advmod	_	_
+4	децата	дете	NOUN	Ncnpd	Definite=Def|Gender=Neut|Number=Plur	6	nsubj	_	_
+5	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	6	expl	_	_
+6	притесняваха	притеснявам-(се)	VERB	Vpitf-m3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Imp|VerbForm=Fin|Voice=Act	10	advcl	_	SpaceAfter=No
+7	,	,	PUNCT	punct	_	6	punct	_	_
+8	толкова	толкова	ADV	Pdq	NumType=Card|PronType=Dem	9	advmod	_	_
+9	повече	повече	ADV	Md-pi	Definite=Ind|Degree=Pos|Number=Plur|NumType=Card	10	advmod	_	_
+10	забравяха	забравям-(се)	VERB	Vpitf-m3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Imp|VerbForm=Fin|Voice=Act	0	root	_	_
+11	наученото	науча-(се)	ADJ	Vpptcv--snd	Aspect=Perf|Definite=Def|Degree=Pos|Gender=Neut|Number=Sing|VerbForm=Part|Voice=Pass	10	obj	_	_
+12	и	и	CCONJ	Cp	_	13	cc	_	_
+13	допускаха	допускам	VERB	Vpitf-m3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Imp|VerbForm=Fin|Voice=Act	10	conj	_	_
+14	грешки	грешка	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	13	obj	_	SpaceAfter=No
+15	.	.	PUNCT	punct	_	10	punct	_	SpacesAfter=\n
+
+# sent_id = 19
+# text = А графинята беше доволна – щеше да отведе толкова много деца в Кралството на нещастието.
+1	А	а	CCONJ	Cp	_	4	cc	_	_
+2	графинята	графиня	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	4	nsubj	_	_
+3	беше	съм	AUX	Vxitf-t3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	4	cop	_	_
+4	доволна	доволен	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	0	root	_	_
+5	–	–	CCONJ	Cc	_	6	cc	_	_
+6	щеше	ща	VERB	Vpitf-m3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin|Voice=Act	4	conj	_	_
+7	да	да	AUX	Tx	_	8	aux	_	_
+8	отведе	отведа	VERB	Vpptf-r3s	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	6	xcomp	_	_
+9	толкова	толкова	ADV	Pdq	NumType=Card|PronType=Dem	10	advmod	_	_
+10	много	много	ADV	Md-pi	Definite=Ind|Degree=Pos|Number=Plur|NumType=Card	11	advmod	_	_
+11	деца	дете	NOUN	Ncnpi	Definite=Ind|Gender=Neut|Number=Plur	8	obj	_	_
+12	в	в	ADP	R	_	13	case	_	_
+13	Кралството	кралство	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	8	iobj	_	_
+14	на	на	ADP	R	_	15	case	_	_
+15	нещастието	нещастие	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	13	nmod	_	SpaceAfter=No
+16	.	.	PUNCT	punct	_	4	punct	_	SpacesAfter=\n
+
+# sent_id = 20
+# text = Жестоко!
+1	Жестоко	жестоко	ADV	Dm	Degree=Pos	0	root	_	SpaceAfter=No
+2	!	!	PUNCT	punct	_	1	punct	_	SpacesAfter=\n
+
+# sent_id = 21
+# text = Кльощава като скелет, с черни островърхи нокти, тънки морави устни и къса рошава коса – графиня
+1	Кльощава	кльощавам	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+2	като	като	ADP	R	_	3	case	_	_
+3	скелет	скелет	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	1	obl	_	SpaceAfter=No
+4	,	,	PUNCT	punct	_	8	punct	_	_
+5	с	с	ADP	R	_	8	case	_	_
+6	черни	черен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	8	amod	_	_
+7	островърхи	островърх	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	8	amod	_	_
+8	нокти	нокът	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	3	nmod	_	SpaceAfter=No
+9	,	,	PUNCT	punct	_	12	punct	_	_
+10	тънки	тънък	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	12	amod	_	_
+11	морави	морав	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	12	amod	_	_
+12	устни	устна	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	8	conj	_	_
+13	и	и	CCONJ	Cp	_	16	cc	_	_
+14	къса	къс	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	16	amod	_	_
+15	рошава	рошав	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	16	amod	_	_
+16	коса	коса	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	8	conj	_	_
+17	–	–	ADJ	Afsi	_	18	amod	_	_
+18	графиня	графиня	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	16	nmod	_	SpacesAfter=\n
+
+# sent_id = 22
+# text = Тревога е не толкова страшна, колкото страшно неприятна!
+1	Тревога	тревога	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	5	nsubj	_	_
+2	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	5	cop	_	_
+3	не	не	PART	Tn	Polarity=Neg	5	advmod	_	_
+4	толкова	толкова	ADV	Pdq	NumType=Card|PronType=Dem	5	advmod	_	_
+5	страшна	страшен	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	0	root	_	SpaceAfter=No
+6	,	,	PUNCT	punct	_	9	punct	_	_
+7	колкото	колкото	ADV	Prq	NumType=Card|PronType=Rel	9	advmod	_	_
+8	страшно	страшно	ADV	Dm	Degree=Pos	9	advmod	_	_
+9	неприятна	неприятен	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	5	advcl	_	SpaceAfter=No
+10	!	!	PUNCT	punct	_	5	punct	_	SpacesAfter=\n
+
+# sent_id = 23
+# text = А още по- неприятна е, когато е доволна!
+1	А	а	CCONJ	Cp	_	4	cc	_	_
+2	още	още	ADV	Dq	Degree=Pos	3	advmod	_	_
+3	по-	по-	ADV	Dm	Degree=Cmp	4	advmod	_	_
+4	неприятна	неприятен	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	0	root	_	_
+5	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	4	cop	_	SpaceAfter=No
+6	,	,	PUNCT	punct	_	9	punct	_	_
+7	когато	когато	ADV	Prt	PronType=Rel	9	advmod	_	_
+8	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	9	cop	_	_
+9	доволна	доволен	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	4	advcl	_	SpaceAfter=No
+10	!	!	PUNCT	punct	_	4	punct	_	SpacesAfter=\n
+
+# sent_id = 24
+# text = Точно когато всичко изглеждаше неспасяемо, вратата на стаята се отвори…
+1	Точно	точно	ADV	Dd	Degree=Pos	2	advmod	_	_
+2	когато	когато	ADV	Prt	PronType=Rel	4	advmod	_	_
+3	всичко	всеки	PRON	Pce-os-n	Case=Nom|Gender=Neut|Number=Sing|PronType=Tot	4	nsubj	_	_
+4	изглеждаше	изглеждам	VERB	Vpitf-m3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin|Voice=Act	11	advcl	_	_
+5	неспасяемо	неспасяемо	ADV	Dm	Degree=Pos	4	advmod	_	SpaceAfter=No
+6	,	,	PUNCT	punct	_	4	punct	_	_
+7	вратата	врата	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	11	nsubj	_	_
+8	на	на	ADP	R	_	9	case	_	_
+9	стаята	стая	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	7	nmod	_	_
+10	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	11	expl	_	_
+11	отвори	отворя-(се)	VERB	Vpptf-o3s	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	0	root	_	SpaceAfter=No
+12	…	…	PUNCT	punct	_	11	punct	_	SpacesAfter=\n
+
+# sent_id = 25
+# text = А през нея се търкулна една пухкава топчица.
+1	А	а	CCONJ	Cp	_	5	cc	_	_
+2	през	през	ADP	R	_	3	case	_	_
+3	нея	аз	PRON	Ppelas3f	Case=Acc|Gender=Fem|Number=Sing|Person=3|PronType=Prs	5	obl	_	_
+4	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	5	expl	_	_
+5	търкулна	търкулна	VERB	Vpptf-o3s	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	0	root	_	_
+6	една	един	DET	Pfe-os-fi	Definite=Ind|Gender=Fem|Number=Sing|PronType=Ind	8	det	_	_
+7	пухкава	пухкав	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	8	amod	_	_
+8	топчица	топчица	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	5	nsubj	_	SpaceAfter=No
+9	.	.	PUNCT	punct	_	5	punct	_	SpacesAfter=\n
+
+# sent_id = 26
+# text = Топчицата някак се разгъна и всъщност се оказа пухкава поличка на едно нежно същество с дълги бели коси и мили светлолилави очи.
+1	Топчицата	топчица	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	4	nsubj	_	_
+2	някак	някак	ADV	Pfm	PronType=Ind	4	advmod	_	_
+3	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	4	expl	_	_
+4	разгъна	разгъна-(се)	VERB	Vpptf-o3s	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	0	root	_	_
+5	и	и	CCONJ	Cp	_	8	cc	_	_
+6	всъщност	всъщност	ADV	Dd	Degree=Pos	8	advmod	_	_
+7	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	8	expl	_	_
+8	оказа	окажа-(се)	VERB	Vpptf-o3s	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	4	conj	_	_
+9	пухкава	пухкав	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	10	amod	_	_
+10	поличка	поличка	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	8	nsubj	_	_
+11	на	на	ADP	R	_	14	case	_	_
+12	едно	един	DET	Pfe-os-ni	Case=Nom|Definite=Ind|Gender=Neut|Number=Sing|PronType=Ind	14	det	_	_
+13	нежно	нежен	ADJ	Ansi	Definite=Ind|Degree=Pos|Gender=Neut|Number=Sing	14	amod	_	_
+14	същество	същество	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	10	nmod	_	_
+15	с	с	ADP	R	_	18	case	_	_
+16	дълги	дълъг	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	18	amod	_	_
+17	бели	бял	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	18	amod	_	_
+18	коси	коса	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	14	nmod	_	_
+19	и	и	CCONJ	Cp	_	22	cc	_	_
+20	мили	мил	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	22	amod	_	_
+21	светлолилави	светлолилав	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	22	amod	_	_
+22	очи	око	NOUN	Ncnpi	Definite=Ind|Gender=Neut|Number=Plur	18	conj	_	SpaceAfter=No
+23	.	.	PUNCT	punct	_	4	punct	_	SpacesAfter=\n
+
+# sent_id = 27
+# text = Принцеса
+1	Принцеса	принцеса	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	0	root	_	SpacesAfter=\n
+
+# sent_id = 28
+# text = Спокойствие бе дошла на помощ на децата.
+1	Спокойствие	спокойствие	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	3	nsubj	_	_
+2	бе	съм	AUX	Vxitf-t3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	3	aux	_	_
+3	дошла	дойда	VERB	Vppicao-sfi	Aspect=Perf|Definite=Ind|Gender=Fem|Number=Sing|Tense=Past|VerbForm=Part|Voice=Act	0	root	_	_
+4	на	на	ADP	R	_	5	case	_	_
+5	помощ	помощ	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	3	iobj	_	_
+6	на	на	ADP	R	_	7	case	_	_
+7	децата	дете	NOUN	Ncnpd	Definite=Def|Gender=Neut|Number=Plur	3	iobj	_	SpaceAfter=No
+8	.	.	PUNCT	punct	_	3	punct	_	SpacesAfter=\n
+
+# sent_id = 29
+# text = Тя прегърна всяко от тях, а по- притеснените целуна по челото.
+1	Тя	аз	PRON	Ppe-os3f	Case=Nom|Gender=Fem|Number=Sing|Person=3|PronType=Prs	2	nsubj	_	_
+2	прегърна	прегърна-(се)	VERB	Vpptf-o3s	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	0	root	_	_
+3	всяко	всеки	DET	Pce-os-n	Case=Nom|Gender=Neut|Number=Sing|PronType=Tot	2	obj	_	_
+4	от	от	ADP	R	_	5	case	_	_
+5	тях	аз	PRON	Ppelap3	Case=Acc|Number=Plur|Person=3|PronType=Prs	3	nmod	_	SpaceAfter=No
+6	,	,	PUNCT	punct	_	7	punct	_	_
+7	а	а	CCONJ	Cp	_	10	cc	_	_
+8	по-	по-	ADV	Dm	Degree=Cmp	10	advmod	_	_
+9	притеснените	притесня-(се)	ADJ	Vpptcv--p-d	Aspect=Perf|Definite=Def|Degree=Pos|Number=Plur|VerbForm=Part|Voice=Pass	10	amod	_	_
+10	целуна	целуна	NOUN	Ncfsi	Definite=Ind|Gender=Neut|Number=Plur	2	conj	_	_
+11	по	по	ADP	R	_	12	case	_	_
+12	челото	чело	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	10	nmod	_	SpaceAfter=No
+13	.	.	PUNCT	punct	_	2	punct	_	SpacesAfter=\n
+
+# sent_id = 30
+# text = – Мили деца, независимо дали сте учили достатъчно, или не, от тревогата полза няма.
+1	–	–	CCONJ	Mc-pi	_	3	cc	_	_
+2	Мили	мил	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	3	amod	_	_
+3	деца	дете	NOUN	Ncnpi	Definite=Ind|Gender=Neut|Number=Plur	17	obj	_	SpaceAfter=No
+4	,	,	PUNCT	punct	_	8	punct	_	_
+5	независимо	независимо	ADV	Dm	Degree=Pos	8	advmod	_	_
+6	дали	дали	PART	Ti	_	8	discourse	_	_
+7	сте	съм	AUX	Vxitf-r2p	Aspect=Imp|Mood=Ind|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin|Voice=Act	8	aux	_	_
+8	учили	уча-(се)	VERB	Vpitcao-p-i	Aspect=Imp|Definite=Ind|Number=Plur|Tense=Past|VerbForm=Part|Voice=Act	3	acl	_	_
+9	достатъчно	достатъчно	ADV	Dq	Degree=Pos	8	advmod	_	SpaceAfter=No
+10	,	,	PUNCT	punct	_	11	punct	_	_
+11	или	или	CCONJ	Cp	_	12	cc	_	_
+12	не	не	PART	Tn	Polarity=Neg	9	conj	_	SpaceAfter=No
+13	,	,	PUNCT	punct	_	8	punct	_	_
+14	от	от	ADP	R	_	15	case	_	_
+15	тревогата	тревога	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	17	obl	_	_
+16	полза	полза	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	17	obj	_	_
+17	няма	нямам	VERB	Vnitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	SpaceAfter=No
+18	.	.	PUNCT	punct	_	17	punct	_	SpacesAfter=\n
+
+# sent_id = 31
+# text = Отпратете я, нека си ходи.
+1	Отпратете	отпратя-(се)	VERB	Vpptz--2p	Aspect=Perf|Mood=Imp|Number=Plur|Person=2|VerbForm=Fin	0	root	_	_
+2	я	аз	PRON	Ppetas3f	Case=Acc|Gender=Fem|Number=Sing|Person=3|PronType=Prs	1	obj	_	SpaceAfter=No
+3	,	,	PUNCT	punct	_	4	punct	_	_
+4	нека	нека	PART	Tv	_	1	advcl	_	_
+5	си	се	PRON	Ppxtd	Case=Dat|PronType=Prs|Reflex=Yes	6	expl	_	_
+6	ходи	ходя-(си)	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	4	ccomp	_	SpaceAfter=No
+7	.	.	PUNCT	punct	_	1	punct	_	SpacesAfter=\n
+
+# sent_id = 32
+# text = Ето така: вдишайте дълбоко, издишайте бавно, представете си нещо приятно като любим човек, домашен любимец, уютно място; повикайте мил спомен.
+1	Ето	ето	PART	Tv	_	0	root	_	_
+2	така	така	ADV	Pdm	PronType=Dem	1	advmod	_	SpaceAfter=No
+3	:	:	PUNCT	punct	_	4	punct	_	_
+4	вдишайте	вдишам-(се)	VERB	Vpitz--2p	Aspect=Imp|Mood=Imp|Number=Plur|Person=2|VerbForm=Fin	1	ccomp	_	_
+5	дълбоко	дълбоко	ADV	Dm	Degree=Pos	4	advmod	_	SpaceAfter=No
+6	,	,	PUNCT	punct	_	7	punct	_	_
+7	издишайте	издишам	VERB	Vpitz--2p	Aspect=Imp|Mood=Imp|Number=Plur|Person=2|VerbForm=Fin	4	conj	_	_
+8	бавно	бавно	ADV	Dm	Degree=Pos	7	advmod	_	SpaceAfter=No
+9	,	,	PUNCT	punct	_	10	punct	_	_
+10	представете	представя-(се)	VERB	Vpptz--2p	Aspect=Perf|Mood=Imp|Number=Plur|Person=2|VerbForm=Fin	4	conj	_	_
+11	си	се	PRON	Ppxtd	Case=Dat|PronType=Prs|Reflex=Yes	10	expl	_	_
+12	нещо	някой	DET	Pfe-os-ni	Case=Nom|Definite=Ind|Gender=Neut|Number=Sing|PronType=Ind	10	obj	_	_
+13	приятно	приятно	ADV	Dm	Degree=Pos	10	advmod	_	_
+14	като	като	ADP	R	_	16	case	_	_
+15	любим	любим	ADJ	Amsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	16	amod	_	_
+16	човек	човек	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	10	obl	_	SpaceAfter=No
+17	,	,	PUNCT	punct	_	19	punct	_	_
+18	домашен	домашен	ADJ	Amsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	19	amod	_	_
+19	любимец	любимец	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	16	conj	_	SpaceAfter=No
+20	,	,	PUNCT	punct	_	22	punct	_	_
+21	уютно	уютен	ADJ	Ansi	Definite=Ind|Degree=Pos|Gender=Neut|Number=Sing	22	amod	_	_
+22	място	място	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	16	conj	_	SpaceAfter=No
+23	;	;	PUNCT	punct	_	24	punct	_	_
+24	повикайте	повикам	VERB	Vpptz--2p	Aspect=Perf|Mood=Imp|Number=Plur|Person=2|VerbForm=Fin	4	conj	_	_
+25	мил	мил	ADJ	Amsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	26	amod	_	_
+26	спомен	спомен	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	24	obj	_	SpaceAfter=No
+27	.	.	PUNCT	punct	_	1	punct	_	SpacesAfter=\n
+
+# sent_id = 33
+# text = А после погледнете отново въпросите сякаш за първи път ги виждате.
+1	А	а	CCONJ	Cp	_	3	cc	_	_
+2	после	после	ADV	Dt	Degree=Pos	3	advmod	_	_
+3	погледнете	погледна	VERB	Vpptz--2p	Aspect=Perf|Mood=Imp|Number=Plur|Person=2|VerbForm=Fin	0	root	_	_
+4	отново	отново	ADV	Dt	Degree=Pos	3	advmod	_	_
+5	въпросите	въпрос	NOUN	Ncmpd	Definite=Def|Gender=Masc|Number=Plur	3	obj	_	_
+6	сякаш	сякаш	ADV	Dd	Degree=Pos	9	advmod	_	_
+7	за	за	ADP	R	_	9	case	_	_
+8	първи	първи	ADJ	Momsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing|NumType=Ord	9	amod	_	_
+9	път	път	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	11	obl	_	_
+10	ги	аз	PRON	Ppetap3	Case=Acc|Number=Plur|Person=3|PronType=Prs	11	obj	_	_
+11	виждате	виждам-(се)	VERB	Vpitf-r2p	Aspect=Imp|Mood=Ind|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin|Voice=Act	3	advcl	_	SpaceAfter=No
+12	.	.	PUNCT	punct	_	3	punct	_	SpacesAfter=\n
+
+# sent_id = 34
+# text = Ще се справите чудесно!
+1	Ще	ще	AUX	Tx	_	3	aux	_	_
+2	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	3	expl	_	_
+3	справите	справя-(се)	VERB	Vpptf-r2p	Aspect=Perf|Mood=Ind|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+4	чудесно	чудесно	ADV	Dm	Degree=Pos	3	advmod	_	SpaceAfter=No
+5	!	!	PUNCT	punct	_	3	punct	_	SpacesAfter=\n
+
+# sent_id = 35
+# text = Графиня Тревога протестираше, викаше и пищеше, но никой не я чуваше.
+1	Графиня	графиня	PROPN	Npfsi	Definite=Ind|Gender=Fem|Number=Sing	3	nsubj	_	_
+2	Тревога	тревога	PROPN	Hfsi	Definite=Ind|Gender=Fem|Number=Sing	1	nmod	_	_
+3	протестираше	протестирам-(се)	VERB	Vpitf-m3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin|Voice=Act	0	root	_	SpaceAfter=No
+4	,	,	PUNCT	punct	_	5	punct	_	_
+5	викаше	викам	VERB	Vpitf-m3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin|Voice=Act	3	conj	_	_
+6	и	и	CCONJ	Cp	_	7	cc	_	_
+7	пищеше	пищя	VERB	Vpiif-m3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin|Voice=Act	3	conj	_	SpaceAfter=No
+8	,	,	PUNCT	punct	_	9	punct	_	_
+9	но	но	CCONJ	Cc	_	13	cc	_	_
+10	никой	никой	PRON	Pne-os-m	Case=Nom|Gender=Masc|Number=Sing|PronType=Neg	13	nsubj	_	_
+11	не	не	PART	Tn	Polarity=Neg	13	advmod	_	_
+12	я	аз	PRON	Ppetas3f	Case=Acc|Gender=Fem|Number=Sing|Person=3|PronType=Prs	13	obj	_	_
+13	чуваше	чувам-(се)	VERB	Vpitf-m3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin|Voice=Act	3	conj	_	SpaceAfter=No
+14	.	.	PUNCT	punct	_	3	punct	_	SpacesAfter=\n
+
+# sent_id = 36
+# text = И сякаш като магнит
+1	И	и	CCONJ	Cp	_	4	cc	_	_
+2	сякаш	сякаш	ADV	Dd	Degree=Pos	4	advmod	_	_
+3	като	като	ADP	R	_	4	case	_	_
+4	магнит	магнит	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	0	root	_	SpacesAfter=\n
+
+# sent_id = 37
+# text = Кралството на нещастието я притегли обратно в себе си.
+1	Кралството	кралство	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	5	nsubj	_	_
+2	на	на	ADP	R	_	3	case	_	_
+3	нещастието	нещастие	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	1	nmod	_	_
+4	я	аз	PRON	Ppetas3f	Case=Acc|Gender=Fem|Number=Sing|Person=3|PronType=Prs	5	obj	_	_
+5	притегли	притегля-(се)	VERB	Vpptf-o3s	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	0	root	_	_
+6	обратно	обратно	ADV	Dm	Degree=Pos	5	advmod	_	_
+7	в	в	ADP	R	_	8	case	_	_
+8	себе	себе	PRON	Ppxla	Case=Acc|ExtPos=PRON|PronType=Prs|Reflex=Yes	5	iobj	_	_
+9	си	си	PART	T	_	8	fixed	_	SpaceAfter=No
+10	.	.	PUNCT	punct	_	5	punct	_	SpacesAfter=\n
+
+# sent_id = 38
+# text = Принцеса
+1	Принцеса	принцеса	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	0	root	_	SpacesAfter=\n
+
+# sent_id = 39
+# text = Спокойствие остана при децата по време на целия изпит.
+1	Спокойствие	спокойствие	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	2	nsubj	_	_
+2	остана	остана	VERB	Vppif-o3s	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	0	root	_	_
+3	при	при	ADP	R	_	4	case	_	_
+4	децата	дете	NOUN	Ncnpd	Definite=Def|Gender=Neut|Number=Plur	2	iobj	_	_
+5	по	по	ADP	R	ExtPos=ADP	9	case	_	_
+6	време	време	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	5	fixed	_	_
+7	на	на	ADP	R	_	5	fixed	_	_
+8	целия	цял	ADJ	Amsh	Definite=Def|Degree=Pos|Gender=Masc|Number=Sing	9	amod	_	_
+9	изпит	изпит	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	2	obl	_	SpaceAfter=No
+10	.	.	PUNCT	punct	_	2	punct	_	SpacesAfter=\n
+
+# sent_id = 40
+# text = Всички се постараха, чувстваха се уверени и бяха в чудесно настроение.
+1	Всички	всеки	PRON	Pce-op	Case=Nom|Number=Plur|PronType=Tot	3	nsubj	_	_
+2	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	3	expl	_	_
+3	постараха	постарам	VERB	Vpptf-o3p	Aspect=Perf|Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	0	root	_	SpaceAfter=No
+4	,	,	PUNCT	punct	_	5	punct	_	_
+5	чувстваха	чувствам-(се)	VERB	Vpitf-m3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Imp|VerbForm=Fin|Voice=Act	3	conj	_	_
+6	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	5	expl	_	_
+7	уверени	уверя-(се)	ADJ	Vpptcv--p-i	Aspect=Perf|Definite=Ind|Degree=Pos|Number=Plur|VerbForm=Part|Voice=Pass	5	obj	_	_
+8	и	и	CCONJ	Cp	_	12	cc	_	_
+9	бяха	съм	AUX	Vxitf-t3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	12	cop	_	_
+10	в	в	ADP	R	_	12	case	_	_
+11	чудесно	чудесен	ADJ	Ansi	Definite=Ind|Degree=Pos|Gender=Neut|Number=Sing	12	amod	_	_
+12	настроение	настроение	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	3	conj	_	SpaceAfter=No
+13	.	.	PUNCT	punct	_	3	punct	_	SpacesAfter=\n
+
+# sent_id = 41
+# text = А това е истински успех!
+1	А	а	CCONJ	Cp	_	5	cc	_	_
+2	това	този	PRON	Pde-os-n	Case=Nom|Gender=Neut|Number=Sing|PronType=Dem	5	nsubj	_	_
+3	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	5	cop	_	_
+4	истински	истински	ADJ	Amsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	5	amod	_	_
+5	успех	успех	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	0	root	_	SpaceAfter=No
+6	!	!	PUNCT	punct	_	5	punct	_	SpacesAfter=\n
+
+# sent_id = 42
+# text = Катя Антонова
+1	Катя	катя	PROPN	Npfsi	Definite=Ind|Gender=Fem|Number=Sing	0	root	_	_
+2	Антонова	антонова	PROPN	Hfsi	Definite=Ind|Gender=Fem|Number=Sing	1	flat	_	SpaceAfter=No
+

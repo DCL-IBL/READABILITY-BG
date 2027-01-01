@@ -1,0 +1,1115 @@
+# newdoc id = 4klas_s02
+# grade = 4
+# level = 4
+# type = informational
+# source_set = supplementary
+# generator = UDPipe 2, https://lindat.mff.cuni.cz/services/udpipe
+# udpipe_model = bulgarian-btb-ud-2.17-251125
+# udpipe_model_licence = CC BY-NC-SA
+# newdoc
+# newpar
+# sent_id = 1
+# text = Фосилите са останки от живи същества или растения, живели на Земята много, много отдавна.
+1	Фосилите	фосил	NOUN	Ncmpd	Definite=Def|Gender=Masc|Number=Plur	3	nsubj	_	_
+2	са	съм	AUX	Vxitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	3	cop	_	_
+3	останки	останка	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	0	root	_	_
+4	от	от	ADP	R	_	6	case	_	_
+5	живи	жив	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	6	amod	_	_
+6	същества	същество	NOUN	Ncnpi	Definite=Ind|Gender=Neut|Number=Plur	3	nmod	_	_
+7	или	или	CCONJ	Cp	_	8	cc	_	_
+8	растения	растение	NOUN	Ncnpi	Definite=Ind|Gender=Neut|Number=Plur	6	conj	_	SpaceAfter=No
+9	,	,	PUNCT	punct	_	10	punct	_	_
+10	живели	живея	VERB	Vpitcam-p-i	Aspect=Imp|Definite=Ind|Number=Plur|Tense=Past|VerbForm=Part|Voice=Act	3	amod	_	_
+11	на	на	ADP	R	_	12	case	_	_
+12	Земята	земя	PROPN	Npfsd	Definite=Def|Gender=Fem|Number=Sing	10	obl	_	_
+13	много	много	ADV	Md-pi	Definite=Ind|Degree=Pos|Number=Plur|NumType=Card	10	advmod	_	SpaceAfter=No
+14	,	,	PUNCT	punct	_	16	punct	_	_
+15	много	много	ADV	Md-pi	Definite=Ind|Degree=Pos|Number=Plur|NumType=Card	16	advmod	_	_
+16	отдавна	отдавна	ADV	Dt	Degree=Pos	13	conj	_	SpaceAfter=No
+17	.	.	PUNCT	punct	_	3	punct	_	_
+
+# sent_id = 2
+# text = От хиляди години хората намират фосили в скали и камъни и край езерата.
+1	От	от	ADP	R	_	2	case	_	_
+2	хиляди	хиляда	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	5	obl	_	_
+3	години	година	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	2	nmod	_	_
+4	хората	хора	NOUN	Nc-ld	Definite=Def|Number=Ptan	5	nsubj	_	_
+5	намират	намирам-(се)	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+6	фосили	фосил	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	5	obj	_	_
+7	в	в	ADP	R	_	8	case	_	_
+8	скали	скала	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	6	nmod	_	_
+9	и	и	CCONJ	Cp	_	10	cc	_	_
+10	камъни	камък	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	8	conj	_	_
+11	и	и	CCONJ	Cp	_	13	cc	_	_
+12	край	край	ADP	R	_	13	case	_	_
+13	езерата	езера	NOUN	Ncnpd	Definite=Def|Gender=Neut|Number=Plur	8	conj	_	SpaceAfter=No
+14	.	.	PUNCT	punct	_	5	punct	_	_
+
+# sent_id = 3
+# text = Днес ние знаем, че някои от тези фосили са от динозаври.
+1	Днес	днес	ADV	Dt	Degree=Pos	3	advmod	_	_
+2	ние	аз	PRON	Ppe-op1	Case=Nom|Number=Plur|Person=1|PronType=Prs	3	nsubj	_	_
+3	знаем	знам	VERB	Vpiif-r1p	Aspect=Imp|Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	SpaceAfter=No
+4	,	,	PUNCT	punct	_	12	punct	_	_
+5	че	че	SCONJ	Cs	_	12	mark	_	_
+6	някои	някой	DET	Pfe-op	Case=Nom|Number=Plur|PronType=Ind	12	nsubj	_	_
+7	от	от	ADP	R	_	9	case	_	_
+8	тези	този	DET	Pde-op	Number=Plur|PronType=Dem	9	det	_	_
+9	фосили	фосил	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	6	nmod	_	_
+10	са	съм	AUX	Vxitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	12	cop	_	_
+11	от	от	ADP	R	_	12	case	_	_
+12	динозаври	динозаври	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	3	ccomp	_	SpaceAfter=No
+13	.	.	PUNCT	punct	_	3	punct	_	SpacesAfter=\n
+
+# sent_id = 4
+# text = Преди много време хората, които намирали огромни фосили, не знаели какво представляват те.
+1	Преди	преди	ADP	R	_	3	case	_	_
+2	много	много	ADV	Md-pi	Definite=Ind|Degree=Pos|Number=Plur|NumType=Card	3	advmod	_	_
+3	време	време	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	12	obl	_	_
+4	хората	хора	NOUN	Nc-ld	Definite=Def|Number=Ptan	12	nsubj	_	SpaceAfter=No
+5	,	,	PUNCT	punct	_	7	punct	_	_
+6	които	който	PRON	Pre-op	Case=Nom|Number=Plur|PronType=Rel	7	nsubj	_	_
+7	намирали	намирам-(се)	VERB	Vpitcam-p-i	Aspect=Imp|Definite=Ind|Number=Plur|Tense=Imp|VerbForm=Part|Voice=Act	4	acl:relcl	_	_
+8	огромни	огромен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	9	amod	_	_
+9	фосили	фосил	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	7	obj	_	SpaceAfter=No
+10	,	,	PUNCT	punct	_	7	punct	_	_
+11	не	не	PART	Tn	Polarity=Neg	12	advmod	_	_
+12	знаели	знам	VERB	Vpiicam-p-i	Aspect=Imp|Definite=Ind|Number=Plur|Tense=Imp|VerbForm=Part|Voice=Act	0	root	_	_
+13	какво	какъв	DET	Pia--s-n	Gender=Neut|Number=Sing|PronType=Int	14	obj	_	_
+14	представляват	представлявам	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	12	ccomp	_	_
+15	те	аз	PRON	Ppe-op3	Case=Nom|Number=Plur|Person=3|PronType=Prs	14	nsubj	_	SpaceAfter=No
+16	.	.	PUNCT	punct	_	12	punct	_	_
+
+# sent_id = 5
+# text = Някои смятали, че огромните кости са от големите животни, които били виждали или за които били чели – като хипопотамите или слоновете.
+1	Някои	някой	PRON	Pfe-op	Case=Nom|Number=Plur|PronType=Ind	2	nsubj	_	_
+2	смятали	смятам	VERB	Vpitcam-p-i	Aspect=Imp|Definite=Ind|Number=Plur|Tense=Imp|VerbForm=Part|Voice=Act	0	root	_	SpaceAfter=No
+3	,	,	PUNCT	punct	_	10	punct	_	_
+4	че	че	SCONJ	Cs	_	10	mark	_	_
+5	огромните	огромен	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	6	amod	_	_
+6	кости	кост	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	10	nsubj	_	_
+7	са	съм	AUX	Vxitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	10	cop	_	_
+8	от	от	ADP	R	_	10	case	_	_
+9	големите	голям	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	10	amod	_	_
+10	животни	животно	NOUN	Ncnpi	Definite=Ind|Gender=Neut|Number=Plur	2	ccomp	_	SpaceAfter=No
+11	,	,	PUNCT	punct	_	14	punct	_	_
+12	които	който	PRON	Pre-op	Case=Nom|Number=Plur|PronType=Rel	14	nsubj	_	_
+13	били	съм	AUX	Vxitcat-p-i	Aspect=Imp|Definite=Ind|Mood=Ind|Number=Plur|VerbForm=Part|Voice=Act	14	aux	_	_
+14	виждали	виждам-(се)	VERB	Vpitcao-p-i	Aspect=Imp|Definite=Ind|Number=Plur|Tense=Past|VerbForm=Part|Voice=Act	10	acl:relcl	_	_
+15	или	или	CCONJ	Cp	_	19	cc	_	_
+16	за	за	ADP	R	_	17	case	_	_
+17	които	който	PRON	Pre-op	Case=Nom|Number=Plur|PronType=Rel	19	iobj	_	_
+18	били	съм	AUX	Vxitcat-p-i	Aspect=Imp|Definite=Ind|Mood=Ind|Number=Plur|VerbForm=Part|Voice=Act	19	aux	_	_
+19	чели	чела	VERB	Vpitcao-p-i	Aspect=Imp|Definite=Ind|Number=Plur|Tense=Past|VerbForm=Part|Voice=Act	14	conj	_	_
+20	–	–	ADV	R	_	22	case	_	_
+21	като	като	ADP	R	_	22	case	_	_
+22	хипопотамите	хипопотам	NOUN	Ncmpd	Definite=Def|Gender=Masc|Number=Plur	19	obl	_	_
+23	или	или	CCONJ	Cp	_	24	cc	_	_
+24	слоновете	слон	NOUN	Ncmpd	Definite=Def|Gender=Masc|Number=Plur	22	conj	_	SpaceAfter=No
+25	.	.	PUNCT	punct	_	2	punct	_	_
+
+# sent_id = 6
+# text = Но някои от намерените кости били твърде големи дори и за най-големия хипопотам или слон.
+1	Но	но	CCONJ	Cc	_	8	cc	_	_
+2	някои	някой	DET	Pfe-op	Case=Nom|Number=Plur|PronType=Ind	8	nsubj	_	_
+3	от	от	ADP	R	_	5	case	_	_
+4	намерените	намеря-(се)	ADJ	Vpptcv--p-d	Aspect=Perf|Definite=Def|Degree=Pos|Number=Plur|VerbForm=Part|Voice=Pass	5	amod	_	_
+5	кости	кост	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	2	nmod	_	_
+6	били	съм	AUX	Vxitcat-p-i	Aspect=Imp|Definite=Ind|Mood=Ind|Number=Plur|VerbForm=Part|Voice=Act	8	cop	_	_
+7	твърде	твърде	ADV	Dq	Degree=Pos	8	advmod	_	_
+8	големи	голям	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	0	root	_	_
+9	дори	дори	PART	Te	_	13	discourse	_	_
+10	и	и	CCONJ	Cp	_	13	cc	_	_
+11	за	за	ADP	R	_	13	case	_	_
+12	най-големия	голям	ADJ	Amsh	Definite=Def|Degree=Sup|Gender=Masc|Number=Sing	13	amod	_	_
+13	хипопотам	хипопотам	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	8	obl	_	_
+14	или	или	CCONJ	Cp	_	15	cc	_	_
+15	слон	слон	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	13	conj	_	SpaceAfter=No
+16	.	.	PUNCT	punct	_	8	punct	_	_
+
+# sent_id = 7
+# text = Тези огромни кости накарали някои хора да вярват във великаните.
+1	Тези	този	DET	Pde-op	Number=Plur|PronType=Dem	3	det	_	_
+2	огромни	огромен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	3	amod	_	_
+3	кости	кост	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	4	nsubj	_	_
+4	накарали	накарам-(се)	VERB	Vpptcao-p-i	Aspect=Perf|Definite=Ind|Number=Plur|Tense=Past|VerbForm=Part|Voice=Act	0	root	_	_
+5	някои	някой	DET	Pfe-op	Case=Nom|Number=Plur|PronType=Ind	6	det	_	_
+6	хора	хора	NOUN	Nc-li	Definite=Ind|Number=Ptan	8	nsubj	_	_
+7	да	да	AUX	Tx	_	8	aux	_	_
+8	вярват	вярвам	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	4	ccomp	_	_
+9	във	във	ADP	R	_	10	case	_	_
+10	великаните	великан	NOUN	Ncmpd	Definite=Def|Gender=Masc|Number=Plur	8	iobj	_	SpaceAfter=No
+11	.	.	PUNCT	punct	_	4	punct	_	SpacesAfter=\n
+
+# sent_id = 8
+# text = Преди стотици години във Франция на един мъж на име
+1	Преди	преди	ADP	R	_	2	case	_	_
+2	стотици	стотица	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	0	root	_	_
+3	години	година	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	2	nmod	_	_
+4	във	във	ADP	R	_	5	case	_	_
+5	Франция	франция	PROPN	Npfsi	Definite=Ind|Gender=Fem|Number=Sing	3	nmod	_	_
+6	на	на	ADP	R	_	8	case	_	_
+7	един	един	DET	Pfe-os-mi	Case=Nom|Definite=Ind|Gender=Masc|Number=Sing|PronType=Ind	8	det	_	_
+8	мъж	мъж	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	3	nmod	_	_
+9	на	на	ADP	R	_	10	case	_	_
+10	име	име	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	8	nmod	_	_
+
+# sent_id = 9
+# text = Бернар Палиси му хрумнала друга идея.
+1	Бернар	бернар	PROPN	Npmsi	Definite=Ind|Gender=Masc|Number=Sing	4	nsubj	_	_
+2	Палиси	палиси	PROPN	Hmsi	Definite=Ind|Gender=Masc|Number=Sing	1	flat	_	_
+3	му	аз	PRON	Ppetds3m	Case=Dat|Gender=Masc|Number=Sing|Person=3|PronType=Prs	4	iobj	_	_
+4	хрумнала	хрумна	VERB	Vpptcao-sfi	Aspect=Perf|Definite=Ind|Gender=Fem|Number=Sing|Tense=Past|VerbForm=Part|Voice=Act	0	root	_	_
+5	друга	друг	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	6	amod	_	_
+6	идея	идея	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	4	obj	_	SpaceAfter=No
+7	.	.	PUNCT	punct	_	4	punct	_	_
+
+# sent_id = 10
+# text = Той бил известен грънчар.
+1	Той	аз	PRON	Ppe-os3m	Case=Nom|Gender=Masc|Number=Sing|Person=3|PronType=Prs	4	nsubj	_	_
+2	бил	съм	AUX	Vxitcat-smi	Aspect=Imp|Definite=Ind|Gender=Masc|Mood=Ind|Number=Sing|VerbForm=Part|Voice=Act	4	cop	_	_
+3	известен	известен	ADJ	Amsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	4	amod	_	_
+4	грънчар	грънчар	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	0	root	_	SpaceAfter=No
+5	.	.	PUNCT	punct	_	4	punct	_	_
+
+# sent_id = 11
+# text = Докато изработвал керамични съдове, той намирал в глината миниатюрни фосили.
+1	Докато	докато	SCONJ	Cs	_	2	mark	_	_
+2	изработвал	изработвам	VERB	Vpitcao-smi	Aspect=Imp|Definite=Ind|Gender=Masc|Number=Sing|Tense=Imp|VerbForm=Part|Voice=Act	7	advcl	_	_
+3	керамични	керамичен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	4	amod	_	_
+4	съдове	съд	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	2	obj	_	SpaceAfter=No
+5	,	,	PUNCT	punct	_	2	punct	_	_
+6	той	аз	PRON	Ppe-os3m	Case=Nom|Gender=Masc|Number=Sing|Person=3|PronType=Prs	7	nsubj	_	_
+7	намирал	намирам-(се)	VERB	Vpitcam-smi	Aspect=Imp|Definite=Ind|Gender=Masc|Number=Sing|Tense=Imp|VerbForm=Part|Voice=Act	0	root	_	_
+8	в	в	ADP	R	_	9	case	_	_
+9	глината	глина	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	7	obl	_	_
+10	миниатюрни	миниатюрен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	11	amod	_	_
+11	фосили	фосил	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	7	obj	_	SpaceAfter=No
+12	.	.	PUNCT	punct	_	7	punct	_	_
+
+# sent_id = 12
+# text = Палиси изследвал фосилите и написал, че това са останки от живи същества.
+1	Палиси	палиси	PROPN	Hmsi	Definite=Ind|Gender=Masc|Number=Sing	2	nsubj	_	_
+2	изследвал	изследвам	VERB	Vpitcao-smi	Aspect=Imp|Definite=Ind|Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part|Voice=Act	0	root	_	_
+3	фосилите	фосил	NOUN	Ncmpd	Definite=Def|Gender=Masc|Number=Plur	2	obj	_	_
+4	и	и	CCONJ	Cp	_	5	cc	_	_
+5	написал	напиша	VERB	Vpptcao-smi	Aspect=Perf|Definite=Ind|Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part|Voice=Act	2	conj	_	SpaceAfter=No
+6	,	,	PUNCT	punct	_	10	punct	_	_
+7	че	че	SCONJ	Cs	_	10	mark	_	_
+8	това	този	PRON	Pde-os-n	Case=Nom|Gender=Neut|Number=Sing|PronType=Dem	10	nsubj	_	_
+9	са	съм	AUX	Vxitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	10	cop	_	_
+10	останки	останка	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	5	ccomp	_	_
+11	от	от	ADP	R	_	13	case	_	_
+12	живи	жив	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	13	amod	_	_
+13	същества	същество	NOUN	Ncnpi	Definite=Ind|Gender=Neut|Number=Plur	10	nmod	_	SpaceAfter=No
+14	.	.	PUNCT	punct	_	2	punct	_	_
+
+# sent_id = 13
+# text = Тази идея не била нова.
+1	Тази	този	DET	Pde-os-f	Case=Nom|Gender=Fem|Number=Sing|PronType=Dem	2	det	_	_
+2	идея	идея	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	5	nsubj	_	_
+3	не	не	PART	Tn	Polarity=Neg	5	advmod	_	_
+4	била	съм	AUX	Vxitcat-sfi	Aspect=Imp|Definite=Ind|Gender=Fem|Mood=Ind|Number=Sing|VerbForm=Part|Voice=Act	5	cop	_	_
+5	нова	нов	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	0	root	_	SpaceAfter=No
+6	.	.	PUNCT	punct	_	5	punct	_	_
+
+# sent_id = 14
+# text = Но Бернар Палиси написал също, че някои от тези същества вече не живеели на Земята.
+1	Но	но	CCONJ	Cc	_	4	cc	_	_
+2	Бернар	бернар	PROPN	Npmsi	Definite=Ind|Gender=Masc|Number=Sing	4	nsubj	_	_
+3	Палиси	палиси	PROPN	Hmsi	Definite=Ind|Gender=Masc|Number=Sing	2	flat	_	_
+4	написал	напиша	VERB	Vpptcao-smi	Aspect=Perf|Definite=Ind|Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part|Voice=Act	0	root	_	_
+5	също	също	ADV	Dm	Degree=Pos	4	advmod	_	SpaceAfter=No
+6	,	,	PUNCT	punct	_	14	punct	_	_
+7	че	че	SCONJ	Cs	_	14	mark	_	_
+8	някои	някой	DET	Pfe-op	Case=Nom|Number=Plur|PronType=Ind	14	nsubj	_	_
+9	от	от	ADP	R	_	11	case	_	_
+10	тези	този	DET	Pde-op	Number=Plur|PronType=Dem	11	det	_	_
+11	същества	същество	NOUN	Ncnpi	Definite=Ind|Gender=Neut|Number=Plur	8	nmod	_	_
+12	вече	вече	ADV	Dt	Degree=Pos	14	advmod	_	_
+13	не	не	PART	Tn	Polarity=Neg	14	advmod	_	_
+14	живеели	живея	VERB	Vpitcam-p-i	Aspect=Imp|Definite=Ind|Number=Plur|Tense=Imp|VerbForm=Part|Voice=Act	4	ccomp	_	_
+15	на	на	ADP	R	_	16	case	_	_
+16	Земята	земя	PROPN	Npfsd	Definite=Def|Gender=Fem|Number=Sing	14	iobj	_	SpaceAfter=No
+17	.	.	PUNCT	punct	_	4	punct	_	_
+
+# sent_id = 15
+# text = Те били изчезнали напълно.
+1	Те	аз	PRON	Ppe-op3	Case=Nom|Number=Plur|Person=3|PronType=Prs	3	nsubj	_	_
+2	били	съм	AUX	Vxitcat-p-i	Aspect=Imp|Definite=Ind|Mood=Ind|Number=Plur|VerbForm=Part|Voice=Act	3	aux	_	_
+3	изчезнали	изчезна	VERB	Vppicao-p-i	Aspect=Perf|Definite=Ind|Number=Plur|Tense=Past|VerbForm=Part|Voice=Act	0	root	_	_
+4	напълно	напълно	ADV	Dq	Degree=Pos	3	advmod	_	SpaceAfter=No
+5	.	.	PUNCT	punct	_	3	punct	_	_
+
+# sent_id = 16
+# text = Били измрели.
+1	Били	съм	AUX	Vxitcat-p-i	Aspect=Imp|Definite=Ind|Mood=Ind|Number=Plur|VerbForm=Part|Voice=Act	2	aux	_	_
+2	измрели	измрея	VERB	Vppicao-p-i	Aspect=Perf|Definite=Ind|Number=Plur|Tense=Past|VerbForm=Part|Voice=Act	0	root	_	SpaceAfter=No
+3	.	.	PUNCT	punct	_	2	punct	_	_
+
+# sent_id = 17
+# text = Дали Бернар Палиси получил награда за откритието си?
+1	Дали	дали	PART	Ti	_	4	discourse	_	_
+2	Бернар	бернар	PROPN	Npmsi	Definite=Ind|Gender=Masc|Number=Sing	4	nsubj	_	_
+3	Палиси	палиси	PROPN	Hmsi	Definite=Ind|Gender=Masc|Number=Sing	2	flat	_	_
+4	получил	получа	VERB	Vpptcao-smi	Aspect=Perf|Definite=Ind|Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part|Voice=Act	0	root	_	_
+5	награда	награда	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	4	obj	_	_
+6	за	за	ADP	R	_	7	case	_	_
+7	откритието	откритие	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	5	nmod	_	_
+8	си	свой	PRON	Psxto	Case=Nom|Poss=Yes|PronType=Prs|Reflex=Yes	7	det	_	SpaceAfter=No
+9	?	?	PUNCT	punct	_	4	punct	_	_
+
+# sent_id = 18
+# text = Не!
+1	Не	не	PART	Tn	Polarity=Neg	0	root	_	SpaceAfter=No
+2	!	!	PUNCT	punct	_	1	punct	_	_
+
+# sent_id = 19
+# text = Хвърлили го в затвора заради идеите му.
+1	Хвърлили	хвърля-(се)	VERB	Vpptcao-p-i	Aspect=Perf|Definite=Ind|Number=Plur|Tense=Past|VerbForm=Part|Voice=Act	0	root	_	_
+2	го	аз	PRON	Ppetas3m	Case=Acc|Gender=Masc|Number=Sing|Person=3|PronType=Prs	1	obj	_	_
+3	в	в	ADP	R	_	4	case	_	_
+4	затвора	затвор	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	1	iobj	_	_
+5	заради	заради	ADP	R	_	6	case	_	_
+6	идеите	идея	NOUN	Ncfpd	Definite=Def|Gender=Fem|Number=Plur	1	obl	_	_
+7	му	мой	PRON	Psot--3--m	Person=3|Poss=Yes|PronType=Prs	6	det	_	SpaceAfter=No
+8	.	.	PUNCT	punct	_	1	punct	_	_
+
+# sent_id = 20
+# text = Постепенно някои хора започнали да приемат новите идеи за това, какъв може да е бил светът преди много време.
+1	Постепенно	постепенно	ADV	Dm	Degree=Pos	4	advmod	_	_
+2	някои	някой	DET	Pfe-op	Case=Nom|Number=Plur|PronType=Ind	3	det	_	_
+3	хора	хора	NOUN	Nc-li	Definite=Ind|Number=Ptan	4	nsubj	_	_
+4	започнали	започна	VERB	Vpptcao-p-i	Aspect=Perf|Definite=Ind|Number=Plur|Tense=Past|VerbForm=Part|Voice=Act	0	root	_	_
+5	да	да	AUX	Tx	_	6	aux	_	_
+6	приемат	приема	VERB	Vpptf-r3p	Aspect=Perf|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	4	xcomp	_	_
+7	новите	нов	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	8	amod	_	_
+8	идеи	идея	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	6	obj	_	_
+9	за	за	ADP	R	_	10	case	_	_
+10	това	този	DET	Pde-os-n	Case=Nom|Gender=Neut|Number=Sing|PronType=Dem	8	nmod	_	SpaceAfter=No
+11	,	,	PUNCT	punct	_	13	punct	_	_
+12	какъв	какъв	DET	Pia--s-m	Gender=Masc|Number=Sing|PronType=Int	13	obj	_	_
+13	може	може	VERB	Vniif-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	10	acl	_	_
+14	да	да	AUX	Tx	_	17	aux	_	_
+15	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	13	aux	_	_
+16	бил	съм	AUX	Vxitcat-smi	Aspect=Imp|Definite=Ind|Gender=Masc|Mood=Ind|Number=Sing|VerbForm=Part|Voice=Act	13	cop	_	_
+17	светът	свят	NOUN	Ncmsf	Definite=Def|Gender=Masc|Number=Sing	13	nsubj	_	_
+18	преди	преди	ADP	R	_	20	case	_	_
+19	много	много	ADV	Md-pi	Definite=Ind|Degree=Pos|Number=Plur|NumType=Card	20	advmod	_	_
+20	време	време	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	13	obl	_	SpaceAfter=No
+21	.	.	PUNCT	punct	_	4	punct	_	SpacesAfter=\n
+
+# sent_id = 21
+# text = После, през двадесетте години на XIX век, в Англия бил намерен огромен фосил на зъб.
+1	После	после	ADV	Dt	Degree=Pos	13	advmod	_	SpaceAfter=No
+2	,	,	PUNCT	punct	_	5	punct	_	_
+3	през	през	ADP	R	_	5	case	_	_
+4	двадесетте	двадесет	NUM	Mo-pd	Definite=Def|Number=Plur|NumType=Card	5	nummod	_	_
+5	години	година	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	13	obl	_	_
+6	на	на	ADP	R	_	8	case	_	_
+7	XIX	деветнадесети	ADJ	Momsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing|NumType=Ord	8	amod	_	_
+8	век	век	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	5	nmod	_	SpaceAfter=No
+9	,	,	PUNCT	punct	_	5	punct	_	_
+10	в	в	ADP	R	_	11	case	_	_
+11	Англия	англия	PROPN	Npfsi	Definite=Ind|Gender=Fem|Number=Sing	13	obl	_	_
+12	бил	съм	AUX	Vxitcat-smi	Aspect=Imp|Definite=Ind|Gender=Masc|Mood=Ind|Number=Sing|VerbForm=Part|Voice=Act	13	aux:pass	_	_
+13	намерен	намеря-(се)	VERB	Vpptcv--smi	Aspect=Perf|Definite=Ind|Gender=Masc|Number=Sing|VerbForm=Part|Voice=Pass	0	root	_	_
+14	огромен	огромен	ADJ	Amsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	15	amod	_	_
+15	фосил	фосил	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	13	nsubj:pass	_	_
+16	на	на	ADP	R	_	17	case	_	_
+17	зъб	зъб	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	15	nmod	_	SpaceAfter=No
+18	.	.	PUNCT	punct	_	13	punct	_	_
+
+# sent_id = 22
+# text = Разправят, че Мери Ан Мантел, съпругата на специалиста по фосилите Гидеон Мантел, се разхождала, когато забелязала нещо, което приличало на огромен каменен зъб.
+1	Разправят	разправям-(се)	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	SpaceAfter=No
+2	,	,	PUNCT	punct	_	17	punct	_	_
+3	че	че	SCONJ	Cs	_	17	mark	_	_
+4	Мери	мери	PROPN	Npfsi	Definite=Ind|Gender=Fem|Number=Sing	17	nsubj	_	_
+5	Ан	ан	PROPN	Npfsi	Definite=Ind|Gender=Fem|Number=Sing	4	flat	_	_
+6	Мантел	мантел	PROPN	Hfsi	Definite=Ind|Gender=Fem|Number=Sing	4	flat	_	SpaceAfter=No
+7	,	,	PUNCT	punct	_	8	punct	_	_
+8	съпругата	съпруга	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	4	nmod	_	_
+9	на	на	ADP	R	_	10	case	_	_
+10	специалиста	специалист	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	8	nmod	_	_
+11	по	по	ADP	R	_	12	case	_	_
+12	фосилите	фосил	NOUN	Ncmpd	Definite=Def|Gender=Masc|Number=Plur	10	nmod	_	_
+13	Гидеон	гидеон	PROPN	Npmsi	Definite=Ind|Gender=Masc|Number=Sing	8	nmod	_	_
+14	Мантел	мантел	PROPN	Hmsi	Definite=Ind|Gender=Masc|Number=Sing	13	flat	_	SpaceAfter=No
+15	,	,	PUNCT	punct	_	8	punct	_	_
+16	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	17	expl	_	_
+17	разхождала	разхождам-(се)	VERB	Vpitcam-sfi	Aspect=Imp|Definite=Ind|Gender=Fem|Number=Sing|Tense=Imp|VerbForm=Part|Voice=Act	1	ccomp	_	SpaceAfter=No
+18	,	,	PUNCT	punct	_	20	punct	_	_
+19	когато	когато	ADV	Prt	PronType=Rel	20	advmod	_	_
+20	забелязала	забележа-(се)	VERB	Vpptcao-sfi	Aspect=Perf|Definite=Ind|Gender=Fem|Number=Sing|Tense=Past|VerbForm=Part|Voice=Act	17	advcl	_	_
+21	нещо	някой	DET	Pfe-os-ni	Case=Nom|Definite=Ind|Gender=Neut|Number=Sing|PronType=Ind	20	obj	_	SpaceAfter=No
+22	,	,	PUNCT	punct	_	24	punct	_	_
+23	което	който	PRON	Pre-os-n	Case=Nom|Gender=Neut|Number=Sing|PronType=Rel	24	nsubj	_	_
+24	приличало	приличам	VERB	Vpiicam-sni	Aspect=Imp|Definite=Ind|Gender=Neut|Number=Sing|Tense=Imp|VerbForm=Part|Voice=Act	21	acl:relcl	_	_
+25	на	на	ADP	R	_	28	case	_	_
+26	огромен	огромен	ADJ	Amsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	28	amod	_	_
+27	каменен	каменен	ADJ	Amsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	28	amod	_	_
+28	зъб	зъб	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	24	iobj	_	SpaceAfter=No
+29	.	.	PUNCT	punct	_	1	punct	_	_
+
+# sent_id = 23
+# text = Мери Ан Мантел разбрала, че огромният зъб е фосил, и го занесла у дома при съпруга си.
+1	Мери	мери	PROPN	Npfsi	Definite=Ind|Gender=Fem|Number=Sing	4	nsubj	_	_
+2	Ан	ан	PROPN	Npfsi	Definite=Ind|Gender=Fem|Number=Sing	1	flat	_	_
+3	Мантел	мантел	PROPN	Hfsi	Definite=Ind|Gender=Fem|Number=Sing	1	flat	_	_
+4	разбрала	разбера-(се)	VERB	Vpptcao-sfi	Aspect=Perf|Definite=Ind|Gender=Fem|Number=Sing|Tense=Past|VerbForm=Part|Voice=Act	0	root	_	SpaceAfter=No
+5	,	,	PUNCT	punct	_	10	punct	_	_
+6	че	че	SCONJ	Cs	_	10	mark	_	_
+7	огромният	огромен	ADJ	Amsf	Definite=Def|Degree=Pos|Gender=Masc|Number=Sing	8	amod	_	_
+8	зъб	зъб	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	10	nsubj	_	_
+9	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	10	cop	_	_
+10	фосил	фосил	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	4	ccomp	_	SpaceAfter=No
+11	,	,	PUNCT	punct	_	10	punct	_	_
+12	и	и	CCONJ	Cp	_	14	cc	_	_
+13	го	аз	PRON	Ppetas3m	Case=Acc|Gender=Masc|Number=Sing|Person=3|PronType=Prs	14	obj	_	_
+14	занесла	занеса-(се)	VERB	Vpptcao-sfi	Aspect=Perf|Definite=Ind|Gender=Fem|Number=Sing|Tense=Past|VerbForm=Part|Voice=Act	4	conj	_	_
+15	у	у	ADP	R	_	16	case	_	_
+16	дома	дом	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	14	iobj	_	_
+17	при	при	ADP	R	_	18	case	_	_
+18	съпруга	съпруг	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	14	obl	_	_
+19	си	свой	PRON	Psxto	Case=Nom|Poss=Yes|PronType=Prs|Reflex=Yes	18	det	_	SpaceAfter=No
+20	.	.	PUNCT	punct	_	4	punct	_	_
+
+# sent_id = 24
+# text = Когато погледнал фосила за първи път, Гидеон Мантел решил, че е принадлежал на тревопасно, тъй като бил плосък и имал ръбове.
+1	Когато	когато	ADV	Prt	PronType=Rel	2	advmod	_	_
+2	погледнал	погледна	VERB	Vpptcao-smi	Aspect=Perf|Definite=Ind|Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part|Voice=Act	10	advcl	_	_
+3	фосила	фосил	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	2	obj	_	_
+4	за	за	ADP	R	_	6	case	_	_
+5	първи	първи	ADJ	Momsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing|NumType=Ord	6	amod	_	_
+6	път	път	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	2	obl	_	SpaceAfter=No
+7	,	,	PUNCT	punct	_	2	punct	_	_
+8	Гидеон	гидеон	PROPN	Npmsi	Definite=Ind|Gender=Masc|Number=Sing	10	nsubj	_	_
+9	Мантел	мантел	PROPN	Hmsi	Definite=Ind|Gender=Masc|Number=Sing	8	flat	_	_
+10	решил	реша	VERB	Vpptcao-smi	Aspect=Perf|Definite=Ind|Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part|Voice=Act	0	root	_	SpaceAfter=No
+11	,	,	PUNCT	punct	_	14	punct	_	_
+12	че	че	SCONJ	Cs	_	14	mark	_	_
+13	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	14	aux	_	_
+14	принадлежал	принадлежа	VERB	Vpiicao-smi	Aspect=Imp|Definite=Ind|Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part|Voice=Act	10	ccomp	_	_
+15	на	на	ADP	R	_	16	case	_	_
+16	тревопасно	тревопасно	ADV	Dm	Degree=Pos	14	advmod	_	SpaceAfter=No
+17	,	,	PUNCT	punct	_	21	punct	_	_
+18	тъй	така	ADV	Pdm	ExtPos=SCONJ|PronType=Dem	21	mark	_	_
+19	като	като	SCONJ	Cs	_	18	fixed	_	_
+20	бил	съм	AUX	Vxitcat-smi	Aspect=Imp|Definite=Ind|Gender=Masc|Mood=Ind|Number=Sing|VerbForm=Part|Voice=Act	21	cop	_	_
+21	плосък	плосък	ADJ	Amsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	14	advcl	_	_
+22	и	и	CCONJ	Cp	_	23	cc	_	_
+23	имал	имам	VERB	Vpitcao-smi	Aspect=Imp|Definite=Ind|Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part|Voice=Act	21	conj	_	_
+24	ръбове	ръб	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	23	obj	_	SpaceAfter=No
+25	.	.	PUNCT	punct	_	10	punct	_	_
+
+# sent_id = 25
+# text = Бил износен от дъвченето на храна и почти толкова голям, колкото зъб на слон.
+1	Бил	съм	AUX	Vxitcat-smi	Aspect=Imp|Definite=Ind|Gender=Masc|Mood=Ind|Number=Sing|VerbForm=Part|Voice=Act	2	aux:pass	_	_
+2	износен	износя-(се)	VERB	Vpptcv--smi	Aspect=Perf|Definite=Ind|Gender=Masc|Number=Sing|VerbForm=Part|Voice=Pass	0	root	_	_
+3	от	от	ADP	R	_	4	case	_	_
+4	дъвченето	дъвчене	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	2	iobj	_	_
+5	на	на	ADP	R	_	6	case	_	_
+6	храна	храна	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	4	nmod	_	_
+7	и	и	CCONJ	Cp	_	10	cc	_	_
+8	почти	почти	ADV	Dq	Degree=Pos	9	advmod	_	_
+9	толкова	толкова	ADV	Pdq	NumType=Card|PronType=Dem	10	advmod	_	_
+10	голям	голям	ADJ	Amsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	2	conj	_	SpaceAfter=No
+11	,	,	PUNCT	punct	_	13	punct	_	_
+12	колкото	колкото	ADV	Prq	NumType=Card|PronType=Rel	13	advmod	_	_
+13	зъб	зъб	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	10	obl	_	_
+14	на	на	ADP	R	_	15	case	_	_
+15	слон	слон	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	13	nmod	_	SpaceAfter=No
+16	.	.	PUNCT	punct	_	2	punct	_	_
+
+# sent_id = 26
+# text = Но изобщо не приличал на слонски зъб.
+1	Но	но	CCONJ	Cc	_	4	cc	_	_
+2	изобщо	изобщо	ADV	Dd	Degree=Pos	4	advmod	_	_
+3	не	не	PART	Tn	Polarity=Neg	4	advmod	_	_
+4	приличал	приличам	VERB	Vpiicao-smi	Aspect=Imp|Definite=Ind|Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part|Voice=Act	0	root	_	_
+5	на	на	ADP	R	_	7	case	_	_
+6	слонски	слонски	ADJ	Amsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	7	amod	_	_
+7	зъб	зъб	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	4	iobj	_	SpaceAfter=No
+8	.	.	PUNCT	punct	_	4	punct	_	SpacesAfter=\n
+
+# sent_id = 27
+# text = Гидеон Мантел успял да определи, че полепналите по зъба парченца скала са много стари.
+1	Гидеон	гидеон	PROPN	Npmsi	Definite=Ind|Gender=Masc|Number=Sing	3	nsubj	_	_
+2	Мантел	мантел	PROPN	Hmsi	Definite=Ind|Gender=Masc|Number=Sing	1	flat	_	_
+3	успял	успея	VERB	Vppicao-smi	Aspect=Perf|Definite=Ind|Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part|Voice=Act	0	root	_	_
+4	да	да	AUX	Tx	_	5	aux	_	_
+5	определи	определя-(се)	VERB	Vpptf-r3s	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	3	xcomp	_	SpaceAfter=No
+6	,	,	PUNCT	punct	_	15	punct	_	_
+7	че	че	SCONJ	Cs	_	15	mark	_	_
+8	полепналите	полепна	ADJ	Vppicao-p-d	Aspect=Perf|Definite=Def|Degree=Pos|Number=Plur|Tense=Past|VerbForm=Part|Voice=Act	11	amod	_	_
+9	по	по	ADP	R	_	10	case	_	_
+10	зъба	зъб	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	8	obl	_	_
+11	парченца	парченца	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	15	nsubj	_	_
+12	скала	скала	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	11	nmod	_	_
+13	са	съм	AUX	Vxitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	15	cop	_	_
+14	много	много	ADV	Md-pi	Definite=Ind|Degree=Pos|Number=Plur|NumType=Card	15	advmod	_	_
+15	стари	стар	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	5	ccomp	_	SpaceAfter=No
+16	.	.	PUNCT	punct	_	3	punct	_	_
+
+# sent_id = 28
+# text = Той знаел, че в този вид скали се намирали фосили от влечуги.
+1	Той	аз	PRON	Ppe-os3m	Case=Nom|Gender=Masc|Number=Sing|Person=3|PronType=Prs	2	nsubj	_	_
+2	знаел	знам	VERB	Vpiicam-smi	Aspect=Imp|Definite=Ind|Gender=Masc|Number=Sing|Tense=Imp|VerbForm=Part|Voice=Act	0	root	_	SpaceAfter=No
+3	,	,	PUNCT	punct	_	10	punct	_	_
+4	че	че	SCONJ	Cs	_	10	mark	_	_
+5	в	в	ADP	R	_	7	case	_	_
+6	този	този	DET	Pde-os-m	Gender=Masc|Number=Sing|PronType=Dem	7	det	_	_
+7	вид	вид	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	10	obl	_	_
+8	скали	скала	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	7	nmod	_	_
+9	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	10	expl	_	_
+10	намирали	намирам-(се)	VERB	Vpitcam-p-i	Aspect=Imp|Definite=Ind|Number=Plur|Tense=Imp|VerbForm=Part|Voice=Act	2	ccomp	_	_
+11	фосили	фосил	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	10	nsubj	_	_
+12	от	от	ADP	R	_	13	case	_	_
+13	влечуги	влечуг	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	11	nmod	_	SpaceAfter=No
+14	.	.	PUNCT	punct	_	2	punct	_	_
+
+# sent_id = 29
+# text = Дали зъбът можел да е на гигантско тревопасно влечуго, което дъвчело храната си?
+1	Дали	дали	PART	Ti	_	3	discourse	_	_
+2	зъбът	зъб	NOUN	Ncmsf	Definite=Def|Gender=Masc|Number=Sing	3	nsubj	_	_
+3	можел	мога	VERB	Vpiicam-smi	Aspect=Imp|Definite=Ind|Gender=Masc|Number=Sing|Tense=Imp|VerbForm=Part|Voice=Act	0	root	_	_
+4	да	да	AUX	Tx	_	9	aux	_	_
+5	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	9	cop	_	_
+6	на	на	ADP	R	_	9	case	_	_
+7	гигантско	гигантски	ADJ	Ansi	Definite=Ind|Degree=Pos|Gender=Neut|Number=Sing	9	amod	_	_
+8	тревопасно	тревопасен	ADJ	Ansi	Definite=Ind|Degree=Pos|Gender=Neut|Number=Sing	9	amod	_	_
+9	влечуго	влечуго	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	3	xcomp	_	SpaceAfter=No
+10	,	,	PUNCT	punct	_	12	punct	_	_
+11	което	който	PRON	Pre-os-n	Case=Nom|Gender=Neut|Number=Sing|PronType=Rel	12	nsubj	_	_
+12	дъвчело	дъвча	VERB	Vpitcam-sni	Aspect=Imp|Definite=Ind|Gender=Neut|Number=Sing|Tense=Imp|VerbForm=Part|Voice=Act	9	acl:relcl	_	_
+13	храната	храна	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	12	obj	_	_
+14	си	свой	PRON	Psxto	Case=Nom|Poss=Yes|PronType=Prs|Reflex=Yes	13	det	_	SpaceAfter=No
+15	?	?	PUNCT	punct	_	3	punct	_	_
+
+# sent_id = 30
+# text = Влечуго, което вече не живеело на Земята?
+1	Влечуго	влечуго	ADJ	Ansi	Definite=Ind|Degree=Pos|Gender=Neut|Number=Sing	0	root	_	SpaceAfter=No
+2	,	,	PUNCT	punct	_	6	punct	_	_
+3	което	който	PRON	Pre-os-n	Case=Nom|Gender=Neut|Number=Sing|PronType=Rel	6	nsubj	_	_
+4	вече	вече	ADV	Dt	Degree=Pos	6	advmod	_	_
+5	не	не	PART	Tn	Polarity=Neg	6	advmod	_	_
+6	живеело	живея	VERB	Vpitcam-sni	Aspect=Imp|Definite=Ind|Gender=Neut|Number=Sing|Tense=Imp|VerbForm=Part|Voice=Act	1	acl:relcl	_	_
+7	на	на	ADP	R	_	8	case	_	_
+8	Земята	земя	PROPN	Npfsd	Definite=Def|Gender=Fem|Number=Sing	6	iobj	_	SpaceAfter=No
+9	?	?	PUNCT	punct	_	1	punct	_	_
+
+# sent_id = 31
+# text = Гигантският зъб наистина озадачил Гидеон Мантел.
+1	Гигантският	гигантски	ADJ	Amsf	Definite=Def|Degree=Pos|Gender=Masc|Number=Sing	2	amod	_	_
+2	зъб	зъб	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	4	nsubj	_	_
+3	наистина	наистина	ADV	Dm	Degree=Pos	4	advmod	_	_
+4	озадачил	озадача-(се)	VERB	Vpptcao-smi	Aspect=Perf|Definite=Ind|Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part|Voice=Act	0	root	_	_
+5	Гидеон	гидеон	PROPN	Npmsi	Definite=Ind|Gender=Masc|Number=Sing	4	obj	_	_
+6	Мантел	мантел	PROPN	Hmsi	Definite=Ind|Gender=Masc|Number=Sing	5	flat	_	SpaceAfter=No
+7	.	.	PUNCT	punct	_	4	punct	_	_
+
+# sent_id = 32
+# text = Никое влечуго, което познавал, не дъвчело храната си.
+1	Никое	никой	DET	Pne-os-m	Case=Nom|Gender=Masc|Number=Sing|PronType=Neg	2	det	_	_
+2	влечуго	влечуг	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	8	nsubj	_	SpaceAfter=No
+3	,	,	PUNCT	punct	_	5	punct	_	_
+4	което	който	PRON	Pre-os-n	Case=Nom|Gender=Neut|Number=Sing|PronType=Rel	5	obj	_	_
+5	познавал	познавам	VERB	Vpitcao-smi	Aspect=Imp|Definite=Ind|Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part|Voice=Act	2	acl:relcl	_	SpaceAfter=No
+6	,	,	PUNCT	punct	_	5	punct	_	_
+7	не	не	PART	Tn	Polarity=Neg	8	advmod	_	_
+8	дъвчело	дъвча	VERB	Vpitcam-sni	Aspect=Imp|Definite=Ind|Gender=Neut|Number=Sing|Tense=Imp|VerbForm=Part|Voice=Act	0	root	_	_
+9	храната	храна	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	8	obj	_	_
+10	си	свой	PRON	Psxto	Case=Nom|Poss=Yes|PronType=Prs|Reflex=Yes	9	det	_	SpaceAfter=No
+11	.	.	PUNCT	punct	_	8	punct	_	_
+
+# sent_id = 33
+# text = Влечугите гълтали храната си, затова зъбите им не се износвали.
+1	Влечугите	влечуг	NOUN	Ncfpd	Definite=Def|Gender=Fem|Number=Plur	2	nsubj	_	_
+2	гълтали	гълтам-(се)	VERB	Vpitcao-p-i	Aspect=Imp|Definite=Ind|Number=Plur|Tense=Past|VerbForm=Part|Voice=Act	0	root	_	_
+3	храната	храна	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	2	obj	_	_
+4	си	свой	PRON	Psxto	Case=Nom|Poss=Yes|PronType=Prs|Reflex=Yes	3	det	_	SpaceAfter=No
+5	,	,	PUNCT	punct	_	11	punct	_	_
+6	затова	затова	ADV	Pds	_	11	advmod	_	_
+7	зъбите	зъб	NOUN	Ncmpd	Definite=Def|Gender=Masc|Number=Plur	11	nsubj	_	_
+8	им	техен	PRON	Pszt--3	Person=3|Poss=Yes|PronType=Prs	7	det	_	_
+9	не	не	PART	Tn	Polarity=Neg	11	advmod	_	_
+10	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	11	expl	_	_
+11	износвали	износвам-(се)	VERB	Vpitcam-p-i	Aspect=Imp|Definite=Ind|Number=Plur|Tense=Imp|VerbForm=Part|Voice=Act	2	advcl	_	SpaceAfter=No
+12	.	.	PUNCT	punct	_	2	punct	_	_
+
+# sent_id = 34
+# text = Това било загадка.
+1	Това	този	PRON	Pde-os-n	Case=Nom|Gender=Neut|Number=Sing|PronType=Dem	3	nsubj	_	_
+2	било	съм	AUX	Vxitcat-sni	Aspect=Imp|Definite=Ind|Gender=Neut|Mood=Ind|Number=Sing|VerbForm=Part|Voice=Act	3	cop	_	_
+3	загадка	загадка	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	0	root	_	SpaceAfter=No
+4	.	.	PUNCT	punct	_	3	punct	_	SpacesAfter=\n
+
+# sent_id = 35
+# text = Гидеон Мантел отнесъл зъба в един лондонски музей и го показал на учените.
+1	Гидеон	гидеон	PROPN	Npmsi	Definite=Ind|Gender=Masc|Number=Sing	3	nsubj	_	_
+2	Мантел	мантел	PROPN	Hmsi	Definite=Ind|Gender=Masc|Number=Sing	1	flat	_	_
+3	отнесъл	отнеса-(се)	VERB	Vpptcao-smi	Aspect=Perf|Definite=Ind|Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part|Voice=Act	0	root	_	_
+4	зъба	зъб	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	3	obj	_	_
+5	в	в	ADP	R	_	8	case	_	_
+6	един	един	DET	Pfe-os-mi	Case=Nom|Definite=Ind|Gender=Masc|Number=Sing|PronType=Ind	8	det	_	_
+7	лондонски	лондонски	ADJ	Amsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	8	amod	_	_
+8	музей	музей	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	3	iobj	_	_
+9	и	и	CCONJ	Cp	_	11	cc	_	_
+10	го	аз	PRON	Ppetas3m	Case=Acc|Gender=Masc|Number=Sing|Person=3|PronType=Prs	11	obj	_	_
+11	показал	покажа-(се)	VERB	Vpptcao-smi	Aspect=Perf|Definite=Ind|Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part|Voice=Act	3	conj	_	_
+12	на	на	ADP	R	_	13	case	_	_
+13	учените	уча-(се)	NOUN	Ncmpd	Definite=Def|Gender=Masc|Number=Plur	11	iobj	_	SpaceAfter=No
+14	.	.	PUNCT	punct	_	3	punct	_	_
+
+# sent_id = 36
+# text = Никой от тях не се съгласил с Гидеон Мантел, че това можело да е зъб на гигантско влечуго.
+1	Никой	никой	DET	Pne-os-m	Case=Nom|Gender=Masc|Number=Sing|PronType=Neg	6	nsubj	_	_
+2	от	от	ADP	R	_	3	case	_	_
+3	тях	аз	PRON	Ppelap3	Case=Acc|Number=Plur|Person=3|PronType=Prs	1	nmod	_	_
+4	не	не	PART	Tn	Polarity=Neg	6	advmod	_	_
+5	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	6	expl	_	_
+6	съгласил	съглася-се	VERB	Vppicao-smi	Aspect=Perf|Definite=Ind|Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part|Voice=Act	0	root	_	_
+7	с	с	ADP	R	_	8	case	_	_
+8	Гидеон	гидеон	PROPN	Npmsi	Definite=Ind|Gender=Masc|Number=Sing	6	iobj	_	_
+9	Мантел	мантел	PROPN	Hmsi	Definite=Ind|Gender=Masc|Number=Sing	8	flat	_	SpaceAfter=No
+10	,	,	PUNCT	punct	_	13	punct	_	_
+11	че	че	SCONJ	Cs	_	13	mark	_	_
+12	това	този	PRON	Pde-os-n	Case=Nom|Gender=Neut|Number=Sing|PronType=Dem	13	nsubj	_	_
+13	можело	мога	VERB	Vpiicam-sni	Aspect=Imp|Definite=Ind|Gender=Neut|Number=Sing|Tense=Imp|VerbForm=Part|Voice=Act	8	acl	_	_
+14	да	да	AUX	Tx	_	16	aux	_	_
+15	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	16	cop	_	_
+16	зъб	зъб	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	13	xcomp	_	_
+17	на	на	ADP	R	_	19	case	_	_
+18	гигантско	гигантски	ADJ	Ansi	Definite=Ind|Degree=Pos|Gender=Neut|Number=Sing	19	amod	_	_
+19	влечуго	влечуго	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	16	nmod	_	SpaceAfter=No
+20	.	.	PUNCT	punct	_	6	punct	_	_
+
+# sent_id = 37
+# text = Гидеон Мантел се опитал да намери влечуго, което имало зъб, подобен на гигантския.
+1	Гидеон	гидеон	PROPN	Npmsi	Definite=Ind|Gender=Masc|Number=Sing	4	nsubj	_	_
+2	Мантел	мантел	PROPN	Hmsi	Definite=Ind|Gender=Masc|Number=Sing	1	flat	_	_
+3	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	4	expl	_	_
+4	опитал	опитам-(се)	VERB	Vpptcao-smi	Aspect=Perf|Definite=Ind|Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part|Voice=Act	0	root	_	_
+5	да	да	AUX	Tx	_	6	aux	_	_
+6	намери	намеря-(се)	VERB	Vpptf-r3s	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	4	xcomp	_	_
+7	влечуго	влечуго	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	6	obj	_	SpaceAfter=No
+8	,	,	PUNCT	punct	_	10	punct	_	_
+9	което	който	PRON	Pre-os-n	Case=Nom|Gender=Neut|Number=Sing|PronType=Rel	10	nsubj	_	_
+10	имало	имам	VERB	Vpitcam-sni	Aspect=Imp|Definite=Ind|Gender=Neut|Number=Sing|Tense=Imp|VerbForm=Part|Voice=Act	7	acl:relcl	_	_
+11	зъб	зъб	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	10	obj	_	SpaceAfter=No
+12	,	,	PUNCT	punct	_	13	punct	_	_
+13	подобен	подобен	ADJ	Amsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	11	amod	_	_
+14	на	на	ADP	R	_	15	case	_	_
+15	гигантския	гигантски	ADJ	Amsh	Definite=Def|Degree=Pos|Gender=Masc|Number=Sing	13	obl	_	SpaceAfter=No
+16	.	.	PUNCT	punct	_	4	punct	_	_
+
+# sent_id = 38
+# text = Дълго време не успял да открие нищо.
+1	Дълго	дълъг	ADJ	Ansi	Definite=Ind|Degree=Pos|Gender=Neut|Number=Sing	2	amod	_	_
+2	време	време	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	4	obl	_	_
+3	не	не	PART	Tn	Polarity=Neg	4	advmod	_	_
+4	успял	успея	VERB	Vppicao-smi	Aspect=Perf|Definite=Ind|Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part|Voice=Act	0	root	_	_
+5	да	да	AUX	Tx	_	6	aux	_	_
+6	открие	открия-(се)	VERB	Vpptf-r3s	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	4	xcomp	_	_
+7	нищо	никой	PRON	Pne-os-ni	Case=Nom|Definite=Ind|Gender=Neut|Number=Sing|PronType=Neg	6	obj	_	SpaceAfter=No
+8	.	.	PUNCT	punct	_	4	punct	_	_
+
+# sent_id = 39
+# text = После един ден се запознал с учен, изучаващ игуаните.
+1	После	после	ADV	Dt	Degree=Pos	3	advmod	_	_
+2	един	един	NUM	Mcmsi	Definite=Ind|Gender=Masc|Number=Sing|NumType=Card	3	nummod	_	_
+3	ден	ден	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	5	obl	_	_
+4	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	5	expl	_	_
+5	запознал	запозная-(се)	VERB	Vpptcao-smi	Aspect=Perf|Definite=Ind|Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part|Voice=Act	0	root	_	_
+6	с	с	ADP	R	_	7	case	_	_
+7	учен	учен	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	5	iobj	_	SpaceAfter=No
+8	,	,	PUNCT	punct	_	9	punct	_	_
+9	изучаващ	изучавам-(се)	ADJ	Vpitcar-smi	Aspect=Imp|Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing|Tense=Pres|VerbForm=Part|Voice=Act	7	amod	_	_
+10	игуаните	игуанин	NOUN	Ncmpd	Definite=Def|Gender=Masc|Number=Plur	9	obj	_	SpaceAfter=No
+11	.	.	PUNCT	punct	_	5	punct	_	_
+
+# sent_id = 40
+# text = Игуаната е голямо тревопасно влечуго, обитаващо Централна и Южна Америка.
+1	Игуаната	игуана	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	5	nsubj	_	_
+2	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	5	cop	_	_
+3	голямо	голям	ADJ	Ansi	Definite=Ind|Degree=Pos|Gender=Neut|Number=Sing	5	amod	_	_
+4	тревопасно	тревопасен	ADJ	Ansi	Definite=Ind|Degree=Pos|Gender=Neut|Number=Sing	5	amod	_	_
+5	влечуго	влечуго	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	0	root	_	SpaceAfter=No
+6	,	,	PUNCT	punct	_	7	punct	_	_
+7	обитаващо	обитавам	ADJ	Vpitcar-sni	Aspect=Imp|Definite=Ind|Degree=Pos|Gender=Neut|Number=Sing|Tense=Pres|VerbForm=Part|Voice=Act	5	amod	_	_
+8	Централна	централен	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	11	amod	_	_
+9	и	и	CCONJ	Cp	_	10	cc	_	_
+10	Южна	южен	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	8	conj	_	_
+11	Америка	америка	PROPN	Npfsi	Definite=Ind|Gender=Fem|Number=Sing	7	obj	_	SpaceAfter=No
+12	.	.	PUNCT	punct	_	5	punct	_	_
+
+# sent_id = 41
+# text = То може да достигне метър и половина на дължина.
+1	То	аз	PRON	Ppe-os3n	Case=Nom|Gender=Neut|Number=Sing|Person=3|PronType=Prs	2	nsubj	_	_
+2	може	мога	VERB	Vpiif-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+3	да	да	AUX	Tx	_	4	aux	_	_
+4	достигне	достигна	VERB	Vpptf-r3s	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	2	xcomp	_	_
+5	метър	метър	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	4	obj	_	_
+6	и	и	CCONJ	Cp	_	7	cc	_	_
+7	половина	половина	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	5	conj	_	_
+8	на	на	ADP	R	_	9	case	_	_
+9	дължина	дължина	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	5	nmod	_	SpaceAfter=No
+10	.	.	PUNCT	punct	_	2	punct	_	_
+
+# sent_id = 42
+# text = Ученият показал на Гидеон Мантел зъб на игуана.
+1	Ученият	учен	NOUN	Ncmsf	Definite=Def|Gender=Masc|Number=Sing	2	nsubj	_	_
+2	показал	покажа-(се)	VERB	Vpptcao-smi	Aspect=Perf|Definite=Ind|Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part|Voice=Act	0	root	_	_
+3	на	на	ADP	R	_	4	case	_	_
+4	Гидеон	гидеон	PROPN	Npmsi	Definite=Ind|Gender=Masc|Number=Sing	2	iobj	_	_
+5	Мантел	мантел	PROPN	Hmsi	Definite=Ind|Gender=Masc|Number=Sing	4	flat	_	_
+6	зъб	зъб	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	2	obj	_	_
+7	на	на	ADP	R	_	8	case	_	_
+8	игуана	игуан	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	6	nmod	_	SpaceAfter=No
+9	.	.	PUNCT	punct	_	2	punct	_	_
+
+# sent_id = 43
+# text = Най-после!
+1	Най-после	после	ADV	Dt	Degree=Sup	0	root	_	SpaceAfter=No
+2	!	!	PUNCT	punct	_	1	punct	_	_
+
+# sent_id = 44
+# text = Този зъб на съществуващо влечуго приличал на загадъчния зъб.
+1	Този	този	DET	Pde-os-m	Gender=Masc|Number=Sing|PronType=Dem	2	det	_	_
+2	зъб	зъб	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	6	nsubj	_	_
+3	на	на	ADP	R	_	5	case	_	_
+4	съществуващо	съществувам	ADJ	Vpitcar-sni	Aspect=Imp|Definite=Ind|Degree=Pos|Gender=Neut|Number=Sing|Tense=Pres|VerbForm=Part|Voice=Act	5	amod	_	_
+5	влечуго	влечуго	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	2	nmod	_	_
+6	приличал	приличам	VERB	Vpiicao-smi	Aspect=Imp|Definite=Ind|Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part|Voice=Act	0	root	_	_
+7	на	на	ADP	R	_	9	case	_	_
+8	загадъчния	загадъчен	ADJ	Amsh	Definite=Def|Degree=Pos|Gender=Masc|Number=Sing	9	amod	_	_
+9	зъб	зъб	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	6	iobj	_	SpaceAfter=No
+10	.	.	PUNCT	punct	_	6	punct	_	_
+
+# sent_id = 45
+# text = Само че вкаменелият зъб бил много, много по-голям.
+1	Само	само	ADV	Dd	Degree=Pos	9	mark	_	_
+2	че	че	SCONJ	Cs	_	1	fixed	_	_
+3	вкаменелият	вкаменелия	ADJ	Amsf	Definite=Def|Degree=Pos|Gender=Masc|Number=Sing	4	amod	_	_
+4	зъб	зъб	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	9	nsubj	_	_
+5	бил	съм	AUX	Vxitcat-smi	Aspect=Imp|Definite=Ind|Gender=Masc|Mood=Ind|Number=Sing|VerbForm=Part|Voice=Act	9	cop	_	_
+6	много	много	ADV	Md--i	Definite=Ind|Degree=Pos|Number=Plur|NumType=Card	9	advmod	_	SpaceAfter=No
+7	,	,	PUNCT	punct	_	9	punct	_	_
+8	много	много	ADV	Md-pi	Definite=Ind|Degree=Pos|Number=Plur|NumType=Card	9	advmod	_	_
+9	по-голям	голям	ADJ	Amsi	Definite=Ind|Degree=Cmp|Gender=Masc|Number=Sing	0	root	_	SpaceAfter=No
+10	.	.	PUNCT	punct	_	9	punct	_	SpacesAfter=\n
+
+# sent_id = 46
+# text = Тогава Гидеон Мантел решил, че вкаменелият зъб е принадлежал на животно, което е приличало на игуана.
+1	Тогава	тогава	ADV	Pdt	PronType=Dem	4	advmod	_	_
+2	Гидеон	гидеон	PROPN	Npmsi	Definite=Ind|Gender=Masc|Number=Sing	4	nsubj	_	_
+3	Мантел	мантел	PROPN	Hmsi	Definite=Ind|Gender=Masc|Number=Sing	2	flat	_	_
+4	решил	реша	VERB	Vpptcao-smi	Aspect=Perf|Definite=Ind|Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part|Voice=Act	0	root	_	SpaceAfter=No
+5	,	,	PUNCT	punct	_	10	punct	_	_
+6	че	че	SCONJ	Cs	_	10	mark	_	_
+7	вкаменелият	вкаменял	ADJ	Amsf	Definite=Def|Degree=Pos|Gender=Masc|Number=Sing	8	amod	_	_
+8	зъб	зъб	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	10	nsubj	_	_
+9	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	10	aux	_	_
+10	принадлежал	принадлежа	VERB	Vpiicao-smi	Aspect=Imp|Definite=Ind|Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part|Voice=Act	4	ccomp	_	_
+11	на	на	ADP	R	_	12	case	_	_
+12	животно	животно	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	10	iobj	_	SpaceAfter=No
+13	,	,	PUNCT	punct	_	16	punct	_	_
+14	което	който	PRON	Pre-os-n	Case=Nom|Gender=Neut|Number=Sing|PronType=Rel	16	nsubj	_	_
+15	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	16	aux	_	_
+16	приличало	приличам	VERB	Vpiicam-sni	Aspect=Imp|Definite=Ind|Gender=Neut|Number=Sing|Tense=Past|VerbForm=Part|Voice=Act	12	acl:relcl	_	_
+17	на	на	ADP	R	_	18	case	_	_
+18	игуана	игуан	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	16	iobj	_	SpaceAfter=No
+19	.	.	PUNCT	punct	_	4	punct	_	_
+
+# sent_id = 47
+# text = Само че животното не било дълго метър и половина.
+1	Само	само	ADV	Dd	Degree=Pos	7	mark	_	_
+2	че	че	SCONJ	Cs	_	1	fixed	_	_
+3	животното	животно	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	7	nsubj	_	_
+4	не	не	PART	Tn	Polarity=Neg	7	advmod	_	_
+5	било	съм	AUX	Vxitcat-sni	Aspect=Imp|Definite=Ind|Gender=Neut|Mood=Ind|Number=Sing|VerbForm=Part|Voice=Act	7	cop	_	_
+6	дълго	дълго	ADJ	Dq	Definite=Ind|Degree=Pos|Gender=Neut|Number=Sing	7	advmod	_	_
+7	метър	метър	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	0	root	_	_
+8	и	и	CCONJ	Cp	_	9	cc	_	_
+9	половина	половина	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	7	conj	_	SpaceAfter=No
+10	.	.	PUNCT	punct	_	7	punct	_	_
+
+# sent_id = 48
+# text = Гидеон Мантел смятал, че дължината му е достигала тридесет метра!
+1	Гидеон	гидеон	PROPN	Npmsi	Definite=Ind|Gender=Masc|Number=Sing	3	nsubj	_	_
+2	Мантел	мантел	PROPN	Hmsi	Definite=Ind|Gender=Masc|Number=Sing	1	flat	_	_
+3	смятал	смятам	VERB	Vpitcao-smi	Aspect=Imp|Definite=Ind|Gender=Masc|Number=Sing|Tense=Imp|VerbForm=Part|Voice=Act	0	root	_	SpaceAfter=No
+4	,	,	PUNCT	punct	_	9	punct	_	_
+5	че	че	SCONJ	Cs	_	9	mark	_	_
+6	дължината	дължина	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	9	nsubj	_	_
+7	му	мой	PRON	Psot--3--m	Person=3|Poss=Yes|PronType=Prs	6	det	_	_
+8	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	9	aux	_	_
+9	достигала	достигам	VERB	Vpitcao-sfi	Aspect=Imp|Definite=Ind|Gender=Fem|Number=Sing|Tense=Past|VerbForm=Part|Voice=Act	3	ccomp	_	_
+10	тридесет	тридесет	NUM	Mc--i	Definite=Ind|Number=Plur|NumType=Card	11	nummod	_	_
+11	метра	метър	NOUN	Ncmt	Gender=Masc|Number=Count	9	obj	_	SpaceAfter=No
+12	!	!	PUNCT	punct	_	3	punct	_	_
+
+# sent_id = 49
+# text = Той нарекъл животното игуанодон, което означава „зъб на игуана“.
+1	Той	аз	PRON	Ppe-os3m	Case=Nom|Gender=Masc|Number=Sing|Person=3|PronType=Prs	2	nsubj	_	_
+2	нарекъл	нарека	VERB	Vpptcao-smi	Aspect=Perf|Definite=Ind|Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part|Voice=Act	0	root	_	_
+3	животното	животно	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	2	obj	_	_
+4	игуанодон	игуанодон	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	2	obj	_	SpaceAfter=No
+5	,	,	PUNCT	punct	_	7	punct	_	_
+6	което	който	PRON	Pre-os-n	Case=Nom|Gender=Neut|Number=Sing|PronType=Rel	7	nsubj	_	_
+7	означава	означавам	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	4	acl:relcl	_	_
+8	„	„	PUNCT	punct	_	9	punct	_	SpaceAfter=No
+9	зъб	зъб	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	7	obj	_	_
+10	на	на	ADP	R	_	11	case	_	_
+11	игуана“	игуана“	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	9	nmod	_	SpaceAfter=No
+12	.	.	PUNCT	punct	_	2	punct	_	_
+
+# sent_id = 50
+# text = Гидеон Мантел не разполагал с цял скелет на игуанодон.
+1	Гидеон	гидеон	PROPN	Npmsi	Definite=Ind|Gender=Masc|Number=Sing	4	nsubj	_	_
+2	Мантел	мантел	PROPN	Hmsi	Definite=Ind|Gender=Masc|Number=Sing	1	flat	_	_
+3	не	не	PART	Tn	Polarity=Neg	4	advmod	_	_
+4	разполагал	разполагам	VERB	Vpiicao-smi	Aspect=Imp|Definite=Ind|Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part|Voice=Act	0	root	_	_
+5	с	с	ADP	R	_	7	case	_	_
+6	цял	цял	ADJ	Amsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	7	amod	_	_
+7	скелет	скелет	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	4	iobj	_	_
+8	на	на	ADP	R	_	9	case	_	_
+9	игуанодон	игуанодон	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	4	obl	_	SpaceAfter=No
+10	.	.	PUNCT	punct	_	4	punct	_	_
+
+# sent_id = 51
+# text = Но по костите, които бил събрал през годините, се опитал да прецени как би трябвало да е изглеждал.
+1	Но	но	CCONJ	Cc	_	12	cc	_	_
+2	по	по	ADP	R	_	3	case	_	_
+3	костите	кост	NOUN	Ncfpd	Definite=Def|Gender=Fem|Number=Plur	12	obl	_	SpaceAfter=No
+4	,	,	PUNCT	punct	_	7	punct	_	_
+5	които	който	PRON	Pre-op	Case=Nom|Number=Plur|PronType=Rel	7	obj	_	_
+6	бил	съм	AUX	Vxitcat-smi	Aspect=Imp|Definite=Ind|Gender=Masc|Mood=Ind|Number=Sing|VerbForm=Part|Voice=Act	7	aux	_	_
+7	събрал	събера-(се)	VERB	Vpptcao-smi	Aspect=Perf|Definite=Ind|Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part|Voice=Act	3	acl:relcl	_	_
+8	през	през	ADP	R	_	9	case	_	_
+9	годините	година	NOUN	Ncfpd	Definite=Def|Gender=Fem|Number=Plur	7	obl	_	SpaceAfter=No
+10	,	,	PUNCT	punct	_	7	punct	_	_
+11	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	12	expl	_	_
+12	опитал	опитам-(се)	VERB	Vpptcao-smi	Aspect=Perf|Definite=Ind|Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part|Voice=Act	0	root	_	_
+13	да	да	AUX	Tx	_	14	aux	_	_
+14	прецени	преценя	VERB	Vpptf-r3s	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	12	xcomp	_	_
+15	как	как	ADV	Pim	PronType=Int	20	advmod	_	_
+16	би	съм	AUX	Vxitu-o3s	Aspect=Imp|Mood=Cnd|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	17	aux	_	_
+17	трябвало	трябва	VERB	Vniicam-sni	Aspect=Imp|Definite=Ind|Gender=Neut|Number=Sing|Tense=Past|VerbForm=Part|Voice=Act	14	ccomp	_	_
+18	да	да	AUX	Tx	_	20	aux	_	_
+19	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	20	aux	_	_
+20	изглеждал	изглеждам	VERB	Vpitcao-smi	Aspect=Imp|Definite=Ind|Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part|Voice=Act	17	ccomp	_	SpaceAfter=No
+21	.	.	PUNCT	punct	_	12	punct	_	_
+
+# sent_id = 52
+# text = Според него костите показвали, че създанието е ходело на четири крака.
+1	Според	според	ADP	R	_	2	case	_	_
+2	него	аз	PRON	Ppelas3m	Case=Acc|Gender=Masc|Number=Sing|Person=3|PronType=Prs	4	obl	_	_
+3	костите	кост	NOUN	Ncfpd	Definite=Def|Gender=Fem|Number=Plur	4	nsubj	_	_
+4	показвали	показвам-(се)	VERB	Vpitcam-p-i	Aspect=Imp|Definite=Ind|Number=Plur|Tense=Past|VerbForm=Part|Voice=Act	0	root	_	SpaceAfter=No
+5	,	,	PUNCT	punct	_	9	punct	_	_
+6	че	че	SCONJ	Cs	_	9	mark	_	_
+7	създанието	създание	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	9	nsubj	_	_
+8	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	9	aux	_	_
+9	ходело	ходя-(се)	VERB	Vpitcao-sni	Aspect=Imp|Definite=Ind|Gender=Neut|Number=Sing|Tense=Past|VerbForm=Part|Voice=Act	4	ccomp	_	_
+10	на	на	ADP	R	_	12	case	_	_
+11	четири	четири	NUM	Mc-pi	Definite=Ind|Number=Plur|NumType=Card	12	nummod	_	_
+12	крака	крак	NOUN	Ncmt	Gender=Masc|Number=Count	9	obl	_	SpaceAfter=No
+13	.	.	PUNCT	punct	_	4	punct	_	_
+
+# sent_id = 53
+# text = Приел, че една заострена кост е била рог и нарисувал игуанодона с рог на носа.
+1	Приел	приема	VERB	Vpptcao-smi	Aspect=Perf|Definite=Ind|Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part|Voice=Act	0	root	_	SpaceAfter=No
+2	,	,	PUNCT	punct	_	9	punct	_	_
+3	че	че	SCONJ	Cs	_	9	mark	_	_
+4	една	един	DET	Pfe-os-fi	Definite=Ind|Gender=Fem|Number=Sing|PronType=Ind	6	det	_	_
+5	заострена	заостря-(се)	ADJ	Vpptcv--sfi	Aspect=Perf|Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing|VerbForm=Part|Voice=Pass	6	amod	_	_
+6	кост	кост	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	9	nsubj	_	_
+7	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	9	aux	_	_
+8	била	съм	AUX	Vxitcat-sfi	Aspect=Imp|Definite=Ind|Gender=Fem|Mood=Ind|Number=Sing|VerbForm=Part|Voice=Act	9	cop	_	_
+9	рог	рог	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	1	ccomp	_	_
+10	и	и	CCONJ	Cp	_	11	cc	_	_
+11	нарисувал	нарисувам	VERB	Vpitcao-smi	Aspect=Imp|Definite=Ind|Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part|Voice=Act	9	conj	_	_
+12	игуанодона	игуанодон	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	11	obj	_	_
+13	с	с	ADP	R	_	14	case	_	_
+14	рог	рог	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	11	obl	_	_
+15	на	на	ADP	R	_	16	case	_	_
+16	носа	нос	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	14	nmod	_	SpaceAfter=No
+17	.	.	PUNCT	punct	_	1	punct	_	SpacesAfter=\n
+
+# sent_id = 54
+# text = Години по-късно били открити няколко цели скелета на игуанодони.
+1	Години	година	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	4	obl	_	_
+2	по-късно	късно	ADV	Dt	Degree=Cmp	1	advmod	_	_
+3	били	съм	AUX	Vxitcat-p-i	Aspect=Imp|Definite=Ind|Mood=Ind|Number=Plur|VerbForm=Part|Voice=Act	4	aux:pass	_	_
+4	открити	открия-(се)	VERB	Vpptcv--p-i	Aspect=Perf|Definite=Ind|Number=Plur|VerbForm=Part|Voice=Pass	0	root	_	_
+5	няколко	няколко	NUM	Md-pi	Definite=Ind|Gender=Masc|Number=Sing|NumType=Card	7	det	_	_
+6	цели	цел	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	7	amod	_	_
+7	скелета	скелет	NOUN	Ncnpi	Definite=Ind|Gender=Neut|Number=Plur	4	nsubj:pass	_	_
+8	на	на	ADP	R	_	9	case	_	_
+9	игуанодони	игуанодон	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	7	nmod	_	SpaceAfter=No
+10	.	.	PUNCT	punct	_	4	punct	_	_
+
+# sent_id = 55
+# text = Те били дълги само около девет метра.
+1	Те	аз	PRON	Ppe-op3	Case=Nom|Number=Plur|Person=3|PronType=Prs	3	nsubj	_	_
+2	били	съм	AUX	Vxitcat-p-i	Aspect=Imp|Definite=Ind|Mood=Ind|Number=Plur|VerbForm=Part|Voice=Act	3	cop	_	_
+3	дълги	дълъг	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	0	root	_	_
+4	само	само	ADV	Dd	Degree=Pos	7	advmod	_	_
+5	около	около	ADP	R	_	7	case	_	_
+6	девет	девет	NUM	Mc-pi	Definite=Ind|Number=Plur|NumType=Card	7	nummod	_	_
+7	метра	метър	NOUN	Ncmt	Gender=Masc|Number=Count	3	obl	_	SpaceAfter=No
+8	.	.	PUNCT	punct	_	3	punct	_	_
+
+# sent_id = 56
+# text = Костите показвали, че през част от времето игуанодонът е ходел на задните си крака.
+1	Костите	кост	NOUN	Ncmpd	Definite=Def|Gender=Masc|Number=Plur	2	nsubj	_	_
+2	показвали	показвам-(се)	VERB	Vpitcao-p-i	Aspect=Imp|Definite=Ind|Number=Plur|Tense=Past|VerbForm=Part|Voice=Act	0	root	_	SpaceAfter=No
+3	,	,	PUNCT	punct	_	11	punct	_	_
+4	че	че	SCONJ	Cs	_	11	mark	_	_
+5	през	през	ADP	R	_	6	case	_	_
+6	част	част	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	11	obl	_	_
+7	от	от	ADP	R	_	8	case	_	_
+8	времето	време	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	6	nmod	_	_
+9	игуанодонът	игуанодон	NOUN	Ncmsf	Definite=Def|Gender=Masc|Number=Sing	11	nsubj	_	_
+10	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	11	aux	_	_
+11	ходел	хоя-(си)	VERB	Vpitcao-smi	Aspect=Imp|Definite=Ind|Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part|Voice=Act	2	ccomp	_	_
+12	на	на	ADP	R	_	15	case	_	_
+13	задните	заден	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	15	amod	_	_
+14	си	свой	PRON	Psxto	Case=Nom|Poss=Yes|PronType=Prs|Reflex=Yes	13	det	_	_
+15	крака	крак	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	11	obl	_	SpaceAfter=No
+16	.	.	PUNCT	punct	_	2	punct	_	_
+
+# sent_id = 57
+# text = А онова, което Гидеон Мантел мислил за рог на носа, всъщност било шип на „палеца“ на игуанодона!
+1	А	а	CCONJ	Cp	_	15	cc	_	_
+2	онова	този	DET	Pde-os-n	Case=Nom|Gender=Neut|Number=Sing|PronType=Dem	15	nsubj	_	SpaceAfter=No
+3	,	,	PUNCT	punct	_	7	punct	_	_
+4	което	който	PRON	Pre-os-n	Case=Nom|Gender=Neut|Number=Sing|PronType=Rel	7	obj	_	_
+5	Гидеон	гидеон	PROPN	Npmsi	Definite=Ind|Gender=Masc|Number=Sing	7	nsubj	_	_
+6	Мантел	мантел	PROPN	Hmsi	Definite=Ind|Gender=Masc|Number=Sing	5	flat	_	_
+7	мислил	мисля	VERB	Vpitcao-smi	Aspect=Imp|Definite=Ind|Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part|Voice=Act	2	acl:relcl	_	_
+8	за	за	ADP	R	_	9	case	_	_
+9	рог	рог	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	7	iobj	_	_
+10	на	на	ADP	R	_	11	case	_	_
+11	носа	нос	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	9	nmod	_	SpaceAfter=No
+12	,	,	PUNCT	punct	_	7	punct	_	_
+13	всъщност	всъщност	ADV	Dd	Degree=Pos	15	advmod	_	_
+14	било	съм	AUX	Vxitcat-sni	Aspect=Imp|Definite=Ind|Gender=Neut|Mood=Ind|Number=Sing|VerbForm=Part|Voice=Act	15	cop	_	_
+15	шип	шип	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	0	root	_	_
+16	на	на	ADP	R	_	18	case	_	_
+17	„	„	PUNCT	punct	_	18	punct	_	SpaceAfter=No
+18	палеца“	палеца“	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	15	nmod	_	_
+19	на	на	ADP	R	_	20	case	_	_
+20	игуанодона	игуанодон	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	18	nmod	_	SpaceAfter=No
+21	!	!	PUNCT	punct	_	15	punct	_	_
+
+# sent_id = 58
+# text = Въз основа на тези открития, учените променили представите си за това как е изглеждал игуанадонът.
+1	Въз	въз	ADP	R	ExtPos=ADP	5	case	_	_
+2	основа	основа	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	1	fixed	_	_
+3	на	на	ADP	R	_	1	fixed	_	_
+4	тези	този	DET	Pde-op	Number=Plur|PronType=Dem	5	det	_	_
+5	открития	откритие	NOUN	Ncnpi	Definite=Ind|Gender=Neut|Number=Plur	8	obl	_	SpaceAfter=No
+6	,	,	PUNCT	punct	_	5	punct	_	_
+7	учените	уча-(се)	NOUN	Ncmpd	Definite=Def|Gender=Masc|Number=Plur	8	nsubj	_	_
+8	променили	променя-(се)	VERB	Vpptcao-p-i	Aspect=Perf|Definite=Ind|Number=Plur|Tense=Past|VerbForm=Part|Voice=Act	0	root	_	_
+9	представите	представа	NOUN	Ncfpd	Definite=Def|Gender=Fem|Number=Plur	8	obj	_	_
+10	си	свой	PRON	Psxto	Case=Nom|Poss=Yes|PronType=Prs|Reflex=Yes	9	det	_	_
+11	за	за	ADP	R	_	12	case	_	_
+12	това	този	DET	Pde-os-n	Case=Nom|Gender=Neut|Number=Sing|PronType=Dem	8	iobj	_	_
+13	как	как	ADV	Pim	PronType=Int	15	advmod	_	_
+14	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	15	aux	_	_
+15	изглеждал	изглеждам	VERB	Vpitcao-smi	Aspect=Imp|Definite=Ind|Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part|Voice=Act	12	acl	_	_
+16	игуанадонът	игуанадон	NOUN	Ncmsf	Definite=Def|Gender=Masc|Number=Sing	15	nsubj	_	SpaceAfter=No
+17	.	.	PUNCT	punct	_	8	punct	_	SpacesAfter=\n
+
+# sent_id = 59
+# text = Гидеон Мантел допуснал грешки.
+1	Гидеон	гидеон	PROPN	Npmsi	Definite=Ind|Gender=Masc|Number=Sing	3	nsubj	_	_
+2	Мантел	мантел	PROPN	Hmsi	Definite=Ind|Gender=Masc|Number=Sing	1	flat	_	_
+3	допуснал	допусна	VERB	Vpptcao-smi	Aspect=Perf|Definite=Ind|Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part|Voice=Act	0	root	_	_
+4	грешки	грешка	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	3	obj	_	SpaceAfter=No
+5	.	.	PUNCT	punct	_	3	punct	_	_
+
+# sent_id = 60
+# text = Но направил и важно откритие.
+1	Но	но	CCONJ	Cc	_	2	cc	_	_
+2	направил	направя-(се)	VERB	Vpptcao-smi	Aspect=Perf|Definite=Ind|Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part|Voice=Act	0	root	_	_
+3	и	и	CCONJ	Cp	_	5	cc	_	_
+4	важно	важен	ADJ	Ansi	Definite=Ind|Degree=Pos|Gender=Neut|Number=Sing	5	amod	_	_
+5	откритие	откритие	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	2	obj	_	SpaceAfter=No
+6	.	.	PUNCT	punct	_	2	punct	_	_
+
+# sent_id = 61
+# text = След първоначалната си идея, че вкаменелият зъб е принадлежал на тревопасно животно, той прекарал много години, събирайки факти и доказателства, за да потвърди правилността на идеите си.
+1	След	след	ADP	R	_	4	case	_	_
+2	първоначалната	първоначален	ADJ	Afsd	Definite=Def|Degree=Pos|Gender=Fem|Number=Sing	4	amod	_	_
+3	си	свой	PRON	Psxto	Case=Nom|Poss=Yes|PronType=Prs|Reflex=Yes	2	det	_	_
+4	идея	идея	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	16	obl	_	SpaceAfter=No
+5	,	,	PUNCT	punct	_	10	punct	_	_
+6	че	че	SCONJ	Cs	_	10	mark	_	_
+7	вкаменелият	вкаменял	ADJ	Amsf	Definite=Def|Degree=Pos|Gender=Masc|Number=Sing	8	amod	_	_
+8	зъб	зъб	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	10	nsubj	_	_
+9	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	10	aux	_	_
+10	принадлежал	принадлежа	VERB	Vpiicao-smi	Aspect=Imp|Definite=Ind|Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part|Voice=Act	4	acl	_	_
+11	на	на	ADP	R	_	13	case	_	_
+12	тревопасно	тревопасен	ADJ	Ansi	Definite=Ind|Degree=Pos|Gender=Neut|Number=Sing	13	amod	_	_
+13	животно	животно	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	10	iobj	_	SpaceAfter=No
+14	,	,	PUNCT	punct	_	10	punct	_	_
+15	той	аз	PRON	Ppe-os3m	Case=Nom|Gender=Masc|Number=Sing|Person=3|PronType=Prs	16	nsubj	_	_
+16	прекарал	прекарам-(се)	VERB	Vpptcao-smi	Aspect=Perf|Definite=Ind|Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part|Voice=Act	0	root	_	_
+17	много	много	ADV	Md-pi	Definite=Ind|Degree=Pos|Number=Plur|NumType=Card	18	advmod	_	_
+18	години	година	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	16	obj	_	SpaceAfter=No
+19	,	,	PUNCT	punct	_	20	punct	_	_
+20	събирайки	събирам-(се)	ADJ	Vpitcv--p-i	_	18	amod	_	_
+21	факти	факт	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	20	obj	_	_
+22	и	и	CCONJ	Cp	_	23	cc	_	_
+23	доказателства	доказателство	NOUN	Ncnpi	Definite=Ind|Gender=Neut|Number=Plur	21	conj	_	SpaceAfter=No
+24	,	,	PUNCT	punct	_	27	punct	_	_
+25	за	за	ADP	R	ExtPos=SCONJ	27	mark	_	_
+26	да	да	AUX	Tx	_	25	fixed	_	_
+27	потвърди	потвърдя	VERB	Vpptf-r3s	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	16	advcl	_	_
+28	правилността	правилност	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	27	obj	_	_
+29	на	на	ADP	R	_	30	case	_	_
+30	идеите	идея	NOUN	Ncfpd	Definite=Def|Gender=Fem|Number=Plur	28	nmod	_	_
+31	си	свой	PRON	Psxto	Case=Nom|Poss=Yes|PronType=Prs|Reflex=Yes	30	det	_	SpaceAfter=No
+32	.	.	PUNCT	punct	_	16	punct	_	_
+
+# sent_id = 62
+# text = Правейки внимателни догадки в хода на работата си, Гидеон Мантел бил сред първите хора, доказали, че преди много време на Земята са живели гигантски влечуги.
+1	Правейки	правейка	ADJ	A-pi	_	3	amod	_	_
+2	внимателни	внимателен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	3	amod	_	_
+3	догадки	догадка	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	15	nmod	_	_
+4	в	в	ADP	R	_	5	case	_	_
+5	хода	ход	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	3	nmod	_	_
+6	на	на	ADP	R	_	7	case	_	_
+7	работата	работа	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	5	nmod	_	_
+8	си	свой	PRON	Psxto	Case=Nom|Poss=Yes|PronType=Prs|Reflex=Yes	7	det	_	SpaceAfter=No
+9	,	,	PUNCT	punct	_	1	punct	_	_
+10	Гидеон	гидеон	PROPN	Npmsi	Definite=Ind|Gender=Masc|Number=Sing	15	nsubj	_	_
+11	Мантел	мантел	PROPN	Hmsi	Definite=Ind|Gender=Masc|Number=Sing	10	flat	_	_
+12	бил	съм	AUX	Vxitcat-smi	Aspect=Imp|Definite=Ind|Gender=Masc|Mood=Ind|Number=Sing|VerbForm=Part|Voice=Act	15	cop	_	_
+13	сред	сред	ADP	R	_	15	case	_	_
+14	първите	пръв	ADJ	Mo-pd	Definite=Def|Degree=Pos|Number=Plur|NumType=Ord	15	amod	_	_
+15	хора	хора	NOUN	Nc-li	Definite=Ind|Number=Ptan	0	root	_	SpaceAfter=No
+16	,	,	PUNCT	punct	_	17	punct	_	_
+17	доказали	докажа	VERB	Vpptcao-p-i	Aspect=Perf|Definite=Ind|Number=Plur|Tense=Past|VerbForm=Part|Voice=Act	15	conj	_	SpaceAfter=No
+18	,	,	PUNCT	punct	_	26	punct	_	_
+19	че	че	SCONJ	Cs	_	26	mark	_	_
+20	преди	преди	ADP	R	_	22	case	_	_
+21	много	много	ADV	Md-pi	Definite=Ind|Degree=Pos|Number=Plur|NumType=Card	22	advmod	_	_
+22	време	време	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	26	obl	_	_
+23	на	на	ADP	R	_	24	case	_	_
+24	Земята	земя	PROPN	Npfsd	Definite=Def|Gender=Fem|Number=Sing	22	nmod	_	_
+25	са	съм	AUX	Vxitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	26	aux	_	_
+26	живели	живея	VERB	Vpitcam-p-i	Aspect=Imp|Definite=Ind|Number=Plur|Tense=Past|VerbForm=Part|Voice=Act	17	ccomp	_	_
+27	гигантски	гигантски	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	28	amod	_	_
+28	влечуги	влечуг	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	26	nsubj	_	SpaceAfter=No
+29	.	.	PUNCT	punct	_	15	punct	_	_
+
+# sent_id = 63
+# text = И после са измрели.
+1	И	и	CCONJ	Cp	_	4	cc	_	_
+2	после	после	ADV	Dt	Degree=Pos	4	advmod	_	_
+3	са	съм	AUX	Vxitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	4	aux	_	_
+4	измрели	измрея	VERB	Vppicao-p-i	Aspect=Perf|Definite=Ind|Number=Plur|Tense=Past|VerbForm=Part|Voice=Act	0	root	_	SpaceAfter=No
+5	.	.	PUNCT	punct	_	4	punct	_	_
+
+# sent_id = 64
+# text = Преди стотици години Бернар Пасили бил хвърлен в затвора, защото казал почти същото нещо.
+1	Преди	преди	ADP	R	_	2	case	_	_
+2	стотици	стотица	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	7	obl	_	_
+3	години	година	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	2	nmod	_	_
+4	Бернар	бернар	PROPN	Npmsi	Definite=Ind|Gender=Masc|Number=Sing	7	nsubj:pass	_	_
+5	Пасили	пасили	PROPN	Hmsi	Definite=Ind|Gender=Masc|Number=Sing	4	flat	_	_
+6	бил	съм	AUX	Vxitcat-smi	Aspect=Imp|Definite=Ind|Gender=Masc|Mood=Ind|Number=Sing|VerbForm=Part|Voice=Act	7	aux:pass	_	_
+7	хвърлен	хвърля-(се)	VERB	Vpptcv--smi	Aspect=Perf|Definite=Ind|Gender=Masc|Number=Sing|VerbForm=Part|Voice=Pass	0	root	_	_
+8	в	в	ADP	R	_	9	case	_	_
+9	затвора	затвор	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	7	iobj	_	SpaceAfter=No
+10	,	,	PUNCT	punct	_	12	punct	_	_
+11	защото	защото	ADV	Prc	_	12	advmod	_	_
+12	казал	кажа	VERB	Vpptcao-smi	Aspect=Perf|Definite=Ind|Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part|Voice=Act	7	advcl	_	_
+13	почти	почти	ADV	Dq	Degree=Pos	14	advmod	_	_
+14	същото	същ	ADJ	Ansd	Definite=Def|Degree=Pos|Gender=Neut|Number=Sing	15	amod	_	_
+15	нещо	някой	PRON	Pfe-os-ni	Case=Nom|Definite=Ind|Gender=Neut|Number=Sing|PronType=Ind	12	obj	_	SpaceAfter=No
+16	.	.	PUNCT	punct	_	7	punct	_	_
+
+# sent_id = 65
+# text = Но Гидеон Мантел се прочул.
+1	Но	но	CCONJ	Cc	_	5	cc	_	_
+2	Гидеон	гидеон	PROPN	Npmsi	Definite=Ind|Gender=Masc|Number=Sing	5	nsubj	_	_
+3	Мантел	мантел	PROPN	Hmsi	Definite=Ind|Gender=Masc|Number=Sing	2	flat	_	_
+4	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	5	expl	_	_
+5	прочул	прочуя-(се)	VERB	Vpptcao-smi	Aspect=Perf|Definite=Ind|Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part|Voice=Act	0	root	_	SpaceAfter=No
+6	.	.	PUNCT	punct	_	5	punct	_	_
+
+# sent_id = 66
+# text = Откритието му накарало хората да искат да научат повече за тези огромни влечуги.
+1	Откритието	откритие	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	3	nsubj	_	_
+2	му	мой	PRON	Psot--3--m	Person=3|Poss=Yes|PronType=Prs	1	det	_	_
+3	накарало	накарам-(се)	VERB	Vpptcao-sni	Aspect=Perf|Definite=Ind|Gender=Neut|Number=Sing|Tense=Past|VerbForm=Part|Voice=Act	0	root	_	_
+4	хората	хора	NOUN	Nc-ld	Definite=Def|Number=Ptan	6	nsubj	_	_
+5	да	да	AUX	Tx	_	6	aux	_	_
+6	искат	искам	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	3	ccomp	_	_
+7	да	да	AUX	Tx	_	8	aux	_	_
+8	научат	науча-(се)	VERB	Vpptf-r3p	Aspect=Perf|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	6	ccomp	_	_
+9	повече	повече	ADV	Md-pi	Definite=Ind|Degree=Pos|Number=Plur|NumType=Card	8	advmod	_	_
+10	за	за	ADP	R	_	13	case	_	_
+11	тези	този	DET	Pde-op	Number=Plur|PronType=Dem	13	det	_	_
+12	огромни	огромен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	13	amod	_	_
+13	влечуги	влечуг	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	8	iobj	_	SpaceAfter=No
+14	.	.	PUNCT	punct	_	3	punct	_	SpacesAfter=\n
+
+# sent_id = 67
+# text = През 1842 г. един учен на име Ричард Оуен решил, че тези изчезнали влечуги трябва да имат свое собствено име.
+1	През	през	ADP	R	_	3	case	_	_
+2	1842	1842	ADJ	Mofsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing|NumType=Ord	3	amod	_	_
+3	г.	година	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	10	obl	_	_
+4	един	един	DET	Pfe-os-mi	Case=Nom|Definite=Ind|Gender=Masc|Number=Sing|PronType=Ind	5	det	_	_
+5	учен	учен	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	10	nsubj	_	_
+6	на	на	ADP	R	_	7	case	_	_
+7	име	име	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	5	nmod	_	_
+8	Ричард	ричард	PROPN	Npmsi	Definite=Ind|Gender=Masc|Number=Sing	5	nmod	_	_
+9	Оуен	оуен	PROPN	Hmsi	Definite=Ind|Gender=Masc|Number=Sing	8	flat	_	_
+10	решил	реша	VERB	Vpptcao-smi	Aspect=Perf|Definite=Ind|Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part|Voice=Act	0	root	_	SpaceAfter=No
+11	,	,	PUNCT	punct	_	16	punct	_	_
+12	че	че	SCONJ	Cs	_	16	mark	_	_
+13	тези	този	DET	Pde-op	Number=Plur|PronType=Dem	15	det	_	_
+14	изчезнали	изчезна	ADJ	Vppicao-p-i	Aspect=Perf|Definite=Ind|Number=Plur|Tense=Past|VerbForm=Part|Voice=Act	15	amod	_	_
+15	влечуги	влечуг	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	18	nsubj	_	_
+16	трябва	трябва	VERB	Vniif-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	10	ccomp	_	_
+17	да	да	AUX	Tx	_	18	aux	_	_
+18	имат	имам	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	16	ccomp	_	_
+19	свое	свой	DET	Psxlos-ni	Definite=Ind|Gender=Neut|Number=Sing|Poss=Yes|PronType=Prs|Reflex=Yes	21	det	_	_
+20	собствено	собствен	ADJ	Ansi	Definite=Ind|Degree=Pos|Gender=Neut|Number=Sing	21	amod	_	_
+21	име	име	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	18	obj	_	SpaceAfter=No
+22	.	.	PUNCT	punct	_	10	punct	_	_
+
+# sent_id = 68
+# text = Той ги нарекъл диносавра.
+1	Той	аз	PRON	Ppe-os3m	Case=Nom|Gender=Masc|Number=Sing|Person=3|PronType=Prs	3	nsubj	_	_
+2	ги	аз	PRON	Ppetap3	Case=Acc|Number=Plur|Person=3|PronType=Prs	3	obj	_	_
+3	нарекъл	нарека-(се)	VERB	Vpptcao-smi	Aspect=Perf|Definite=Ind|Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part|Voice=Act	0	root	_	_
+4	диносавра	диносавра	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	3	obj	_	SpaceAfter=No
+5	.	.	PUNCT	punct	_	3	punct	_	_
+
+# sent_id = 69
+# text = Това означава „страшен гущер“.
+1	Това	този	PRON	Pde-os-n	Case=Nom|Gender=Neut|Number=Sing|PronType=Dem	2	nsubj	_	_
+2	означава	означавам	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+3	„	„	PUNCT	punct	_	5	punct	_	SpaceAfter=No
+4	страшен	страшен	ADJ	Amsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	5	amod	_	_
+5	гущер“	гущер“	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	2	obj	_	SpaceAfter=No
+6	.	.	PUNCT	punct	_	2	punct	_	_
+
+# sent_id = 70
+# text = Днес ние ги наричаме динозаври.
+1	Днес	днес	ADV	Dt	Degree=Pos	4	advmod	_	_
+2	ние	аз	PRON	Ppe-op1	Case=Nom|Number=Plur|Person=1|PronType=Prs	4	nsubj	_	_
+3	ги	аз	PRON	Ppetap3	Case=Acc|Number=Plur|Person=3|PronType=Prs	4	obj	_	_
+4	наричаме	наричам-(се)	VERB	Vpitf-r1p	Aspect=Imp|Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+5	динозаври	динозавър	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	4	obj	_	SpaceAfter=No
+6	.	.	PUNCT	punct	_	4	punct	_	SpaceAfter=No
+

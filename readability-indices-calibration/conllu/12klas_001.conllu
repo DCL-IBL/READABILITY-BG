@@ -1,0 +1,536 @@
+# newdoc id = 12klas_001
+# grade = 12
+# level = 10
+# type = informational
+# source_set = exam
+# generator = UDPipe 2, https://lindat.mff.cuni.cz/services/udpipe
+# udpipe_model = bulgarian-btb-ud-2.17-251125
+# udpipe_model_licence = CC BY-NC-SA
+# newdoc
+# newpar
+# sent_id = 1
+# text = – Как можем да мотивираме децата да четат самостоятелно в дигиталната ера?
+1	–	–	CCONJ	Cc	_	3	cc	_	_
+2	Как	как	ADV	Pim	PronType=Int	3	advmod	_	_
+3	можем	мога	VERB	Vpiif-r1p	Aspect=Imp|Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+4	да	да	AUX	Tx	_	5	aux	_	_
+5	мотивираме	мотивирам	VERB	Vpptf-r1p	Aspect=Perf|Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin|Voice=Act	3	xcomp	_	_
+6	децата	дете	NOUN	Ncnpd	Definite=Def|Gender=Neut|Number=Plur	8	nsubj	_	_
+7	да	да	AUX	Tx	_	8	aux	_	_
+8	четат	чета	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	5	ccomp	_	_
+9	самостоятелно	самостоятелно	ADV	Dm	Degree=Pos	8	advmod	_	_
+10	в	в	ADP	R	_	12	case	_	_
+11	дигиталната	дигитален	ADJ	Afsd	Definite=Def|Degree=Pos|Gender=Fem|Number=Sing	12	amod	_	_
+12	ера	ера	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	8	obl	_	SpaceAfter=No
+13	?	?	PUNCT	punct	_	3	punct	_	SpacesAfter=\n
+
+# sent_id = 2
+# text = – На първо място бих препоръчала да започнем да четем на децата от най-ранна възраст.
+1	–	–	CCONJ	Cc	_	6	cc	_	_
+2	На	на	ADP	R	_	4	case	_	_
+3	първо	пръв	ADJ	Monsi	Definite=Ind|Degree=Pos|Gender=Neut|Number=Sing|NumType=Ord	4	amod	_	_
+4	място	място	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	6	obl	_	_
+5	бих	съм	AUX	Vxitu-o1s	Aspect=Imp|Mood=Cnd|Number=Sing|Person=1|VerbForm=Fin	6	aux	_	_
+6	препоръчала	препоръчам-(се)	VERB	Vpptcao-sfi	Aspect=Perf|Definite=Ind|Gender=Fem|Number=Sing|Tense=Past|VerbForm=Part|Voice=Act	0	root	_	_
+7	да	да	AUX	Tx	_	8	aux	_	_
+8	започнем	започна	VERB	Vpptf-r1p	Aspect=Perf|Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin|Voice=Act	6	ccomp	_	_
+9	да	да	AUX	Tx	_	10	aux	_	_
+10	четем	чета	VERB	Vpitf-r1p	Aspect=Imp|Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin|Voice=Act	8	xcomp	_	_
+11	на	на	ADP	R	_	12	case	_	_
+12	децата	дете	NOUN	Ncnpd	Definite=Def|Gender=Neut|Number=Plur	10	iobj	_	_
+13	от	от	ADP	R	_	15	case	_	_
+14	най-ранна	ранен	ADJ	Afsi	Definite=Ind|Degree=Sup|Gender=Fem|Number=Sing	15	amod	_	_
+15	възраст	възраст	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	12	nmod	_	SpaceAfter=No
+16	.	.	PUNCT	punct	_	6	punct	_	SpacesAfter=\n
+
+# sent_id = 3
+# text = Аз съм дълбоко убедена, че това е важно – не в смисъла на научаване или усвояване на знания, а най-вече за укрепване на връзката между родител и дете и след това за превръщането на книгата в естествена част от ежедневието на детето.
+1	Аз	аз	PRON	Ppe-os1	Case=Nom|Number=Sing|Person=1|PronType=Prs	4	nsubj:pass	_	_
+2	съм	съм	AUX	Vxitf-r1s	Aspect=Imp|Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin|Voice=Act	4	aux:pass	_	_
+3	дълбоко	дълбоко	ADV	Dm	Degree=Pos	4	advmod	_	_
+4	убедена	убедя-(се)	VERB	Vpptcv--sfi	Aspect=Perf|Definite=Ind|Gender=Fem|Number=Sing|VerbForm=Part|Voice=Pass	0	root	_	SpaceAfter=No
+5	,	,	PUNCT	punct	_	9	punct	_	_
+6	че	че	SCONJ	Cs	_	9	mark	_	_
+7	това	този	PRON	Pde-os-n	Case=Nom|Gender=Neut|Number=Sing|PronType=Dem	9	nsubj	_	_
+8	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	9	cop	_	_
+9	важно	важен	ADJ	Ansi	Definite=Ind|Degree=Pos|Gender=Neut|Number=Sing	4	ccomp	_	_
+10	–	–	CCONJ	punct	_	9	cc	_	_
+11	не	не	PART	Tn	Polarity=Neg	13	advmod	_	_
+12	в	в	ADP	R	_	13	case	_	_
+13	смисъла	смисъл	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	9	obl	_	_
+14	на	на	ADP	R	_	15	case	_	_
+15	научаване	научаване	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	13	nmod	_	_
+16	или	или	CCONJ	Cp	_	17	cc	_	_
+17	усвояване	усвояване	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	15	conj	_	_
+18	на	на	ADP	R	_	19	case	_	_
+19	знания	знание	NOUN	Ncnpi	Definite=Ind|Gender=Neut|Number=Plur	15	nmod	_	SpaceAfter=No
+20	,	,	PUNCT	punct	_	21	punct	_	_
+21	а	а	CCONJ	Cp	_	24	cc	_	_
+22	най-вече	вече	ADV	Dd	Degree=Sup	24	advmod	_	_
+23	за	за	ADP	R	_	24	case	_	_
+24	укрепване	укрепване	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	9	conj	_	_
+25	на	на	ADP	R	_	26	case	_	_
+26	връзката	връзка	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	24	nmod	_	_
+27	между	между	ADP	R	_	28	case	_	_
+28	родител	родител	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	26	nmod	_	_
+29	и	и	CCONJ	Cp	_	30	cc	_	_
+30	дете	дете	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	28	conj	_	_
+31	и	и	CCONJ	Cp	_	33	cc	_	_
+32	след	след	ADP	R	_	33	case	_	_
+33	това	този	PRON	Pde-os-n	Case=Nom|Gender=Neut|Number=Sing|PronType=Dem	24	nmod	_	_
+34	за	за	ADP	R	_	35	case	_	_
+35	превръщането	превръщане	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	24	nmod	_	_
+36	на	на	ADP	R	_	37	case	_	_
+37	книгата	книга	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	35	nmod	_	_
+38	в	в	ADP	R	_	40	case	_	_
+39	естествена	естествен	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	40	amod	_	_
+40	част	част	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	35	nmod	_	_
+41	от	от	ADP	R	_	42	case	_	_
+42	ежедневието	ежедневие	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	40	nmod	_	_
+43	на	на	ADP	R	_	44	case	_	_
+44	детето	дете	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	42	nmod	_	SpaceAfter=No
+45	.	.	PUNCT	punct	_	4	punct	_	SpacesAfter=\n
+
+# sent_id = 4
+# text = На по-следващ етап е важно да четем на детето с артистичен и изразителен глас – особено когато то започне да разбира повече.
+1	На	на	ADP	R	_	3	case	_	_
+2	по-следващ	по-следвам	ADJ	Amsi	Definite=Ind|Degree=Cmp|Gender=Masc|Number=Sing	3	amod	_	_
+3	етап	етап	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	5	obl	_	_
+4	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	5	cop	_	_
+5	важно	важно	ADV	Dm	Degree=Pos	0	root	_	_
+6	да	да	AUX	Tx	_	7	aux	_	_
+7	четем	чета	VERB	Vpitf-r1p	Aspect=Imp|Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin|Voice=Act	5	csubj	_	_
+8	на	на	ADP	R	_	9	case	_	_
+9	детето	дете	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	7	iobj	_	_
+10	с	с	ADP	R	_	14	case	_	_
+11	артистичен	артистичен	ADJ	Amsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	14	amod	_	_
+12	и	и	CCONJ	Cp	_	13	cc	_	_
+13	изразителен	изразителен	ADJ	Amsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	11	conj	_	_
+14	глас	глас	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	7	obl	_	_
+15	–	–	NOUN	Cc	_	14	nmod	_	_
+16	особено	особено	ADV	Dd	Degree=Pos	19	advmod	_	_
+17	когато	когато	ADV	Prt	PronType=Rel	19	advmod	_	_
+18	то	аз	PRON	Ppe-os3n	Case=Nom|Gender=Neut|Number=Sing|Person=3|PronType=Prs	19	nsubj	_	_
+19	започне	започна	VERB	Vpptf-r3s	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	5	advcl	_	_
+20	да	да	AUX	Tx	_	21	aux	_	_
+21	разбира	разбирам-(се)	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	19	xcomp	_	_
+22	повече	повече	ADV	Md-pi	Definite=Ind|Degree=Pos|Number=Plur|NumType=Card	21	advmod	_	SpaceAfter=No
+23	.	.	PUNCT	punct	_	5	punct	_	SpacesAfter=\n
+
+# sent_id = 5
+# text = И последното нещо – но не и на последно място – е личният пример.
+1	И	и	CCONJ	Cp	_	3	cc	_	_
+2	последното	последен	ADJ	Ansd	Definite=Def|Degree=Pos|Gender=Neut|Number=Sing	3	amod	_	_
+3	нещо	някой	DET	Pfe-os-ni	Case=Nom|Definite=Ind|Gender=Neut|Number=Sing|PronType=Ind	14	nsubj	_	_
+4	–	–	PUNCT	punct	_	3	nummod	_	_
+5	но	но	CCONJ	Cc	_	10	cc	_	_
+6	не	не	PART	Tn	Polarity=Neg	10	advmod	_	_
+7	и	и	CCONJ	Cp	_	10	cc	_	_
+8	на	на	ADP	R	_	10	case	_	_
+9	последно	последен	ADJ	Ansi	Definite=Ind|Degree=Pos|Gender=Neut|Number=Sing	10	amod	_	_
+10	място	място	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	3	conj	_	_
+11	–	–	PROPN	Npnsi	Definite=Ind|Gender=Neut|Number=Sing	10	nmod	_	_
+12	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	14	cop	_	_
+13	личният	личен	ADJ	Amsf	Definite=Def|Degree=Pos|Gender=Masc|Number=Sing	14	amod	_	_
+14	пример	пример	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	0	root	_	SpaceAfter=No
+15	.	.	PUNCT	punct	_	14	punct	_	SpacesAfter=\n
+
+# sent_id = 6
+# text = Когато детето вижда родителите си да четат не по задължение, а защото това им е приятно и им носи положителни емоции, е по-вероятно и то самото да прояви по-голям интерес към четенето.
+1	Когато	когато	ADV	Prt	PronType=Rel	3	advmod	_	_
+2	детето	дете	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	3	nsubj	_	_
+3	вижда	виждам-(се)	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	25	advcl	_	_
+4	родителите	родител	NOUN	Ncmpd	Definite=Def|Gender=Masc|Number=Plur	3	obj	_	_
+5	си	свой	PRON	Psxto	Case=Nom|Poss=Yes|PronType=Prs|Reflex=Yes	4	det	_	_
+6	да	да	AUX	Tx	_	7	aux	_	_
+7	четат	чета	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	4	acl	_	_
+8	не	не	PART	Tn	Polarity=Neg	10	advmod	_	_
+9	по	по	ADP	R	_	10	case	_	_
+10	задължение	задължение	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	7	obl	_	SpaceAfter=No
+11	,	,	PUNCT	punct	_	12	punct	_	_
+12	а	а	CCONJ	Cp	_	17	cc	_	_
+13	защото	защото	ADV	Prc	_	17	advmod	_	_
+14	това	този	PRON	Pde-os-n	Case=Nom|Gender=Neut|Number=Sing|PronType=Dem	17	nsubj	_	_
+15	им	аз	PRON	Ppetdp3	Case=Dat|Number=Plur|Person=3|PronType=Prs	17	iobj	_	_
+16	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	17	cop	_	_
+17	приятно	приятен	ADJ	Ansi	Definite=Ind|Degree=Pos|Gender=Neut|Number=Sing	25	advcl	_	_
+18	и	и	CCONJ	Cp	_	20	cc	_	_
+19	им	аз	PRON	Ppetdp3	Case=Dat|Number=Plur|Person=3|PronType=Prs	20	expl	_	_
+20	носи	нося-(се)	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	17	conj	_	_
+21	положителни	положителен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	22	amod	_	_
+22	емоции	емоция	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	20	obj	_	SpaceAfter=No
+23	,	,	PUNCT	punct	_	3	punct	_	_
+24	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	25	cop	_	_
+25	по-вероятно	вероятно	ADV	Dd	Degree=Cmp	0	root	_	_
+26	и	и	CCONJ	Cp	_	30	cc	_	_
+27	то	аз	PRON	Ppe-os3n	Case=Nom|Gender=Neut|Number=Sing|Person=3|PronType=Prs	30	nsubj	_	_
+28	самото	сам	ADJ	Ansd	Definite=Def|Degree=Pos|Gender=Neut|Number=Sing	30	nsubj	_	_
+29	да	да	AUX	Tx	_	30	aux	_	_
+30	прояви	проявя-(се)	VERB	Vpptf-r3s	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	25	csubj	_	_
+31	по-голям	голям	ADJ	Amsi	Definite=Ind|Degree=Cmp|Gender=Masc|Number=Sing	32	amod	_	_
+32	интерес	интерес	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	30	obj	_	_
+33	към	към	ADP	R	_	34	case	_	_
+34	четенето	четене	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	32	nmod	_	SpaceAfter=No
+35	.	.	PUNCT	punct	_	25	punct	_	SpacesAfter=\n
+
+# sent_id = 7
+# text = Според мен не е добра идея да насилваме децата да четат нещо, към което нямат интерес.
+1	Според	според	ADP	R	_	2	case	_	_
+2	мен	аз	PRON	Ppelas1	Case=Acc|Number=Sing|Person=1|PronType=Prs	6	nmod	_	_
+3	не	не	PART	Tn	Polarity=Neg	6	advmod	_	_
+4	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	6	cop	_	_
+5	добра	добър	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	6	amod	_	_
+6	идея	идея	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	0	root	_	_
+7	да	да	AUX	Tx	_	8	aux	_	_
+8	насилваме	насилвам	VERB	Vpitf-r1p	Aspect=Imp|Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin|Voice=Act	6	acl	_	_
+9	децата	дете	NOUN	Ncnpd	Definite=Def|Gender=Neut|Number=Plur	11	nsubj	_	_
+10	да	да	AUX	Tx	_	11	aux	_	_
+11	четат	чета	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	8	ccomp	_	_
+12	нещо	някой	DET	Pfe-os-ni	Case=Nom|Definite=Ind|Gender=Neut|Number=Sing|PronType=Ind	11	obj	_	SpaceAfter=No
+13	,	,	PUNCT	punct	_	16	punct	_	_
+14	към	към	ADP	R	_	15	case	_	_
+15	което	който	PRON	Pre-os-n	Case=Nom|Gender=Neut|Number=Sing|PronType=Rel	16	iobj	_	_
+16	нямат	нямам	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	12	acl:relcl	_	_
+17	интерес	интерес	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	16	obj	_	SpaceAfter=No
+18	.	.	PUNCT	punct	_	6	punct	_	SpacesAfter=\n
+
+# sent_id = 8
+# text = Това важи най-вече за периода, когато самостоятелно започват да четат.
+1	Това	този	PRON	Pde-os-n	Case=Nom|Gender=Neut|Number=Sing|PronType=Dem	2	nsubj	_	_
+2	важи	важа	VERB	Vpiif-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+3	най-вече	вече	ADV	Dd	Degree=Sup	2	advmod	_	_
+4	за	за	ADP	R	_	5	case	_	_
+5	периода	период	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	2	iobj	_	SpaceAfter=No
+6	,	,	PUNCT	punct	_	9	punct	_	_
+7	когато	когато	ADV	Prt	PronType=Rel	9	advmod	_	_
+8	самостоятелно	самостоятелно	ADV	Dm	Degree=Pos	9	advmod	_	_
+9	започват	започвам-(се)	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	5	acl:relcl	_	_
+10	да	да	AUX	Tx	_	11	aux	_	_
+11	четат	чета	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	9	xcomp	_	SpaceAfter=No
+12	.	.	PUNCT	punct	_	2	punct	_	SpacesAfter=\n
+
+# sent_id = 9
+# text = Тогава е много важно да ги оставим сами да избират това, което е интересно за тях.
+1	Тогава	тогава	ADV	Pdt	PronType=Dem	4	advmod	_	_
+2	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	4	cop	_	_
+3	много	много	ADV	Md-pi	Definite=Ind|Degree=Pos|Number=Plur|NumType=Card	4	advmod	_	_
+4	важно	важно	ADV	Dm	Degree=Pos	0	root	_	_
+5	да	да	AUX	Tx	_	7	aux	_	_
+6	ги	аз	PRON	Ppetap3	Case=Acc|Number=Plur|Person=3|PronType=Prs	7	obj	_	_
+7	оставим	оставя-(се)	VERB	Vpptf-r1p	Aspect=Perf|Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin|Voice=Act	4	csubj	_	_
+8	сами	сам	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	10	nsubj	_	_
+9	да	да	AUX	Tx	_	10	aux	_	_
+10	избират	избирам	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	7	ccomp	_	_
+11	това	този	DET	Pde-os-n	Case=Nom|Gender=Neut|Number=Sing|PronType=Dem	10	obj	_	SpaceAfter=No
+12	,	,	PUNCT	punct	_	15	punct	_	_
+13	което	който	PRON	Pre-os-n	Case=Nom|Gender=Neut|Number=Sing|PronType=Rel	15	nsubj	_	_
+14	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	15	cop	_	_
+15	интересно	интересен	ADJ	Ansi	Definite=Ind|Degree=Pos|Gender=Neut|Number=Sing	11	acl:relcl	_	_
+16	за	за	ADP	R	_	17	case	_	_
+17	тях	аз	PRON	Ppelap3	Case=Acc|Number=Plur|Person=3|PronType=Prs	15	obl	_	SpaceAfter=No
+18	.	.	PUNCT	punct	_	4	punct	_	SpacesAfter=\n
+
+# sent_id = 10
+# text = – Какви според Вас са основните ползи от четенето за развитието на децата?
+1	–	–	CCONJ	I	_	2	discourse	_	_
+2	Какви	какъв	DET	Pia--p	Number=Plur|PronType=Int	0	root	_	_
+3	според	според	ADP	R	_	4	case	_	_
+4	Вас	аз	PRON	Pphlas2	Case=Acc|Number=Sing|Person=2|PronType=Prs	2	obl	_	_
+5	са	съм	AUX	Vxitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	2	cop	_	_
+6	основните	основен	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	7	amod	_	_
+7	ползи	полза	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	2	nsubj	_	_
+8	от	от	ADP	R	_	9	case	_	_
+9	четенето	четене	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	7	nmod	_	_
+10	за	за	ADP	R	_	11	case	_	_
+11	развитието	развитие	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	9	nmod	_	_
+12	на	на	ADP	R	_	13	case	_	_
+13	децата	дете	NOUN	Ncnpd	Definite=Def|Gender=Neut|Number=Plur	11	nmod	_	SpaceAfter=No
+14	?	?	PUNCT	punct	_	2	punct	_	SpacesAfter=\n
+
+# sent_id = 11
+# text = – Често си мисля какво пък толкова ще стане, ако децата не четат.
+1	–	–	CCONJ	Tm	_	4	cc	_	_
+2	Често	често	ADV	Dm	Degree=Pos	4	advmod	_	_
+3	си	се	PRON	Ppxtd	Case=Dat|PronType=Prs|Reflex=Yes	4	expl	_	_
+4	мисля	мисля	VERB	Vpitf-r1s	Aspect=Imp|Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+5	какво	какъв	DET	Pia--s-n	Gender=Neut|Number=Sing|PronType=Int	9	obj	_	_
+6	пък	пък	PART	Te	_	9	discourse	_	_
+7	толкова	толкова	ADV	Pdq	NumType=Card|PronType=Dem	9	advmod	_	_
+8	ще	ще	AUX	Tx	_	9	aux	_	_
+9	стане	стана	VERB	Vppif-r3s	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	4	ccomp	_	SpaceAfter=No
+10	,	,	PUNCT	punct	_	14	punct	_	_
+11	ако	ако	SCONJ	Cs	_	14	mark	_	_
+12	децата	дете	NOUN	Ncnpd	Definite=Def|Gender=Neut|Number=Plur	14	nsubj	_	_
+13	не	не	PART	Tn	Polarity=Neg	14	advmod	_	_
+14	четат	чета	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	9	advcl	_	SpaceAfter=No
+15	.	.	PUNCT	punct	_	4	punct	_	SpacesAfter=\n
+
+# sent_id = 12
+# text = Преди време се е казвало:
+1	Преди	преди	ADP	R	_	2	case	_	_
+2	време	време	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	5	obl	_	_
+3	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	5	expl	_	_
+4	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	5	aux	_	_
+5	казвало	казвам-(се)	VERB	Vpitcao-sni	Aspect=Imp|Definite=Ind|Gender=Neut|Number=Sing|Tense=Past|VerbForm=Part|Voice=Act	0	root	_	SpaceAfter=No
+6	:	:	PUNCT	punct	_	5	punct	_	SpacesAfter=\n
+
+# sent_id = 13
+# text = „Хайде, вземи свърши малко работа, само четеш“, което ми напомня на днешното:
+1	„	„	PUNCT	punct	_	4	punct	_	SpaceAfter=No
+2	Хайде	хайде	PART	Tm	_	4	discourse	_	SpaceAfter=No
+3	,	,	PUNCT	punct	_	2	punct	_	_
+4	вземи	взема	VERB	Vpptz--2s	Aspect=Perf|Mood=Imp|Number=Sing|Person=2|VerbForm=Fin	0	root	_	_
+5	свърши	свърша-(се)	VERB	Vpptz--2s	Aspect=Perf|Mood=Imp|Number=Sing|Person=2|VerbForm=Fin	4	obj	_	_
+6	малко	малко	ADV	Md--i	Definite=Ind|Degree=Pos|Number=Plur|NumType=Card	7	advmod	_	_
+7	работа	работа	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	4	obj	_	SpaceAfter=No
+8	,	,	PUNCT	punct	_	10	punct	_	_
+9	само	само	ADV	Dd	Degree=Pos	10	advmod	_	_
+10	четеш“	чета	VERB	Vpitf-r2s	Aspect=Imp|Mood=Ind|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin|Voice=Act	4	conj	_	SpaceAfter=No
+11	,	,	PUNCT	punct	_	14	punct	_	_
+12	което	който	PRON	Pre-os-n	Case=Nom|Gender=Neut|Number=Sing|PronType=Rel	14	nsubj	_	_
+13	ми	аз	PRON	Ppetds1	Case=Dat|Number=Sing|Person=1|PronType=Prs	14	iobj	_	_
+14	напомня	напомням	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	10	advcl	_	_
+15	на	на	ADP	R	_	16	case	_	_
+16	днешното	днешен	ADJ	Ansd	Definite=Def|Degree=Pos|Gender=Neut|Number=Sing	14	iobj	_	SpaceAfter=No
+17	:	:	PUNCT	punct	_	4	punct	_	SpacesAfter=\n
+
+# sent_id = 14
+# text = „Хайде, вземи прочети нещо, само гледаш в този таблет“.
+1	„	„	PUNCT	punct	_	4	punct	_	SpaceAfter=No
+2	Хайде	хайде	PART	Tm	_	4	discourse	_	SpaceAfter=No
+3	,	,	PUNCT	punct	_	2	punct	_	_
+4	вземи	взема	VERB	Vpptz--2s	Aspect=Perf|Mood=Imp|Number=Sing|Person=2|VerbForm=Fin	0	root	_	_
+5	прочети	прочета	NOUN	Vpptz--2s	Definite=Ind|Gender=Fem|Number=Plur	4	obj	_	_
+6	нещо	някой	PRON	Pfe-os-ni	Case=Nom|Definite=Ind|Gender=Neut|Number=Sing|PronType=Ind	4	obj	_	SpaceAfter=No
+7	,	,	PUNCT	punct	_	9	punct	_	_
+8	само	само	ADV	Dd	Degree=Pos	9	advmod	_	_
+9	гледаш	гледам	VERB	Vpitf-r2s	Aspect=Imp|Mood=Ind|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin|Voice=Act	4	advcl	_	_
+10	в	в	ADP	R	_	12	case	_	_
+11	този	този	DET	Pde-os-m	Gender=Masc|Number=Sing|PronType=Dem	12	det	_	_
+12	таблет“	таблет“	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	9	iobj	_	SpaceAfter=No
+13	.	.	PUNCT	punct	_	4	punct	_	SpacesAfter=\n
+
+# sent_id = 15
+# text = Четенето има много достойнства, но на мен най-вече ми харесва това, че докато четеш, се превръщаш в съавтор и активен участник в този процес.
+1	Четенето	четене	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	2	nsubj	_	_
+2	има	имам	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+3	много	много	ADV	Md-pi	Definite=Ind|Degree=Pos|Number=Plur|NumType=Card	4	advmod	_	_
+4	достойнства	достойнство	NOUN	Ncnpi	Definite=Ind|Gender=Neut|Number=Plur	2	obj	_	SpaceAfter=No
+5	,	,	PUNCT	punct	_	6	punct	_	_
+6	но	но	CCONJ	Cc	_	11	cc	_	_
+7	на	на	ADP	R	_	8	case	_	_
+8	мен	аз	PRON	Ppelas1	Case=Acc|Number=Sing|Person=1|PronType=Prs	11	iobj	_	_
+9	най-вече	вече	ADV	Dd	Degree=Sup	11	advmod	_	_
+10	ми	аз	PRON	Ppetds1	Case=Dat|Number=Sing|Person=1|PronType=Prs	11	iobj	_	_
+11	харесва	харесвам-(се)	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	2	conj	_	_
+12	това	този	DET	Pde-os-n	Case=Nom|Gender=Neut|Number=Sing|PronType=Dem	11	nsubj	_	SpaceAfter=No
+13	,	,	PUNCT	punct	_	19	punct	_	_
+14	че	че	SCONJ	Cs	_	19	mark	_	_
+15	докато	докато	SCONJ	Cs	_	16	mark	_	_
+16	четеш	чета	VERB	Vpitf-r2s	Aspect=Imp|Mood=Ind|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin|Voice=Act	19	advcl	_	SpaceAfter=No
+17	,	,	PUNCT	punct	_	16	punct	_	_
+18	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	19	expl	_	_
+19	превръщаш	превръщам-(се)	VERB	Vpitf-r2s	Aspect=Imp|Mood=Ind|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin|Voice=Act	12	acl	_	_
+20	в	в	ADP	R	_	21	case	_	_
+21	съавтор	съавтор	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	19	iobj	_	_
+22	и	и	CCONJ	Cp	_	24	cc	_	_
+23	активен	активен	ADJ	Amsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	24	amod	_	_
+24	участник	участник	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	21	conj	_	_
+25	в	в	ADP	R	_	27	case	_	_
+26	този	този	DET	Pde-os-m	Gender=Masc|Number=Sing|PronType=Dem	27	det	_	_
+27	процес	процес	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	24	nmod	_	SpaceAfter=No
+28	.	.	PUNCT	punct	_	2	punct	_	SpacesAfter=\n
+
+# sent_id = 16
+# text = Тоест не си само пасивен получател на информация.
+1	Тоест	тоест	CCONJ	Cc	_	6	cc	_	_
+2	не	не	PART	Tn	Polarity=Neg	6	advmod	_	_
+3	си	съм	AUX	Vxitf-r2s	Aspect=Imp|Mood=Ind|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin|Voice=Act	6	cop	_	_
+4	само	само	ADV	Dd	Degree=Pos	6	advmod	_	_
+5	пасивен	пасивен	ADJ	Amsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	6	amod	_	_
+6	получател	получател	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	0	root	_	_
+7	на	на	ADP	R	_	8	case	_	_
+8	информация	информация	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	6	nmod	_	SpaceAfter=No
+9	.	.	PUNCT	punct	_	6	punct	_	SpacesAfter=\n
+
+# sent_id = 17
+# text = Аз съм напълно убедена, че ако има един милион души, които четат един и същ роман, всеки от тях в съзнанието си вижда различна картина.
+1	Аз	аз	PRON	Ppe-os1	Case=Nom|Number=Sing|Person=1|PronType=Prs	4	nsubj:pass	_	_
+2	съм	съм	AUX	Vxitf-r1s	Aspect=Imp|Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin|Voice=Act	4	aux:pass	_	_
+3	напълно	напълно	ADV	Dq	Degree=Pos	4	advmod	_	_
+4	убедена	убедя-(се)	ADJ	Vpptcv--sfi	Aspect=Perf|Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing|VerbForm=Part|Voice=Pass	0	root	_	SpaceAfter=No
+5	,	,	PUNCT	punct	_	26	punct	_	_
+6	че	че	SCONJ	Cs	_	26	mark	_	_
+7	ако	ако	SCONJ	Cs	_	8	mark	_	_
+8	има	има	VERB	Vnitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	4	advcl	_	_
+9	един	един	NUM	Mcmsi	Definite=Ind|Gender=Masc|Number=Sing|NumType=Card	10	nummod	_	_
+10	милион	милион	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	8	obj	_	_
+11	души	души	NOUN	Nc-li	Definite=Ind|Number=Ptan	10	nmod	_	SpaceAfter=No
+12	,	,	PUNCT	punct	_	14	punct	_	_
+13	които	който	PRON	Pre-op	Case=Nom|Number=Plur|PronType=Rel	14	nsubj	_	_
+14	четат	чета	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	10	acl:relcl	_	_
+15	един	един	DET	Pfe-os-mi	Case=Nom|Definite=Ind|Gender=Masc|Number=Sing|PronType=Ind	18	det	_	_
+16	и	и	CCONJ	Cp	_	17	cc	_	_
+17	същ	същ	ADJ	Amsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	15	conj	_	_
+18	роман	роман	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	14	obj	_	SpaceAfter=No
+19	,	,	PUNCT	punct	_	14	punct	_	_
+20	всеки	всеки	DET	Pce-os-m	Case=Nom|Gender=Masc|Number=Sing|PronType=Tot	26	nsubj	_	_
+21	от	от	ADP	R	_	22	case	_	_
+22	тях	аз	PRON	Ppelap3	Case=Acc|Number=Plur|Person=3|PronType=Prs	20	nmod	_	_
+23	в	в	ADP	R	_	24	case	_	_
+24	съзнанието	съзнание	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	26	obl	_	_
+25	си	свой	PRON	Psxto	Case=Nom|Poss=Yes|PronType=Prs|Reflex=Yes	24	det	_	_
+26	вижда	виждам-(се)	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	4	ccomp	_	_
+27	различна	различен	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	28	amod	_	_
+28	картина	картина	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	26	obj	_	SpaceAfter=No
+29	.	.	PUNCT	punct	_	4	punct	_	SpacesAfter=\n
+
+# sent_id = 18
+# text = Докато очите четат, мозъкът преработва информацията, фантазията рисува по неповторим начин.
+1	Докато	докато	SCONJ	Cs	_	3	mark	_	_
+2	очите	око	NOUN	Ncnpd	Definite=Def|Gender=Neut|Number=Plur	3	nsubj	_	_
+3	четат	чета	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	6	advcl	_	SpaceAfter=No
+4	,	,	PUNCT	punct	_	3	punct	_	_
+5	мозъкът	мозък	NOUN	Ncmsf	Definite=Def|Gender=Masc|Number=Sing	6	nsubj	_	_
+6	преработва	преработвам-(се)	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+7	информацията	информация	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	6	obj	_	SpaceAfter=No
+8	,	,	PUNCT	punct	_	10	punct	_	_
+9	фантазията	фантазия	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	10	nsubj	_	_
+10	рисува	рисувам	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	6	conj	_	_
+11	по	по	ADP	R	_	13	case	_	_
+12	неповторим	неповторим	ADJ	Amsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	13	amod	_	_
+13	начин	начин	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	10	obl	_	SpaceAfter=No
+14	.	.	PUNCT	punct	_	6	punct	_	SpacesAfter=\n
+
+# sent_id = 19
+# text = За мен това е страхотна тренировка за ума и за въображението.
+1	За	за	ADP	R	_	2	case	_	_
+2	мен	аз	PRON	Ppelas1	Case=Acc|Number=Sing|Person=1|PronType=Prs	6	nmod	_	_
+3	това	този	PRON	Pde-os-n	Case=Nom|Gender=Neut|Number=Sing|PronType=Dem	6	nsubj	_	_
+4	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	6	cop	_	_
+5	страхотна	страхотен	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	6	amod	_	_
+6	тренировка	тренировка	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	0	root	_	_
+7	за	за	ADP	R	_	8	case	_	_
+8	ума	ум	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	6	nmod	_	_
+9	и	и	CCONJ	Cp	_	11	cc	_	_
+10	за	за	ADP	R	_	11	case	_	_
+11	въображението	въображение	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	8	conj	_	SpaceAfter=No
+12	.	.	PUNCT	punct	_	6	punct	_	SpacesAfter=\n
+
+# sent_id = 20
+# text = Аз харесвам също и филмите, те са прекрасен вид творчество, но там виждаш как изглежда даден герой, а при четенето всеки може да си го представи различно.
+1	Аз	аз	PRON	Ppe-os1	Case=Nom|Number=Sing|Person=1|PronType=Prs	2	nsubj	_	_
+2	харесвам	харесвам-(се)	VERB	Vpitf-r1s	Aspect=Imp|Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+3	също	също	ADV	Dm	Degree=Pos	2	advmod	_	_
+4	и	и	CCONJ	Cp	_	5	cc	_	_
+5	филмите	филм	NOUN	Ncmpd	Definite=Def|Gender=Masc|Number=Plur	2	obj	_	SpaceAfter=No
+6	,	,	PUNCT	punct	_	10	punct	_	_
+7	те	аз	PRON	Ppe-op3	Case=Nom|Number=Plur|Person=3|PronType=Prs	10	nsubj	_	_
+8	са	съм	AUX	Vxitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	10	cop	_	_
+9	прекрасен	прекрасен	ADJ	Amsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	10	amod	_	_
+10	вид	вид	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	2	conj	_	_
+11	творчество	творчество	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	10	nmod	_	SpaceAfter=No
+12	,	,	PUNCT	punct	_	13	punct	_	_
+13	но	но	CCONJ	Cc	_	15	cc	_	_
+14	там	там	ADV	Pdl	PronType=Dem	15	advmod	_	_
+15	виждаш	виждам-(се)	VERB	Vpitf-r2s	Aspect=Imp|Mood=Ind|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin|Voice=Act	2	conj	_	_
+16	как	как	ADV	Pim	PronType=Int	17	advmod	_	_
+17	изглежда	изглеждам	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	15	ccomp	_	_
+18	даден	даден	ADJ	Amsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	19	amod	_	_
+19	герой	герой	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	17	nsubj	_	SpaceAfter=No
+20	,	,	PUNCT	punct	_	21	punct	_	_
+21	а	а	CCONJ	Cp	_	25	cc	_	_
+22	при	при	ADP	R	_	23	case	_	_
+23	четенето	четене	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	25	obl	_	_
+24	всеки	всеки	PRON	Pce-os-m	Case=Nom|Gender=Masc|Number=Sing|PronType=Tot	25	nsubj	_	_
+25	може	мога	VERB	Vpiif-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	2	conj	_	_
+26	да	да	AUX	Tx	_	29	aux	_	_
+27	си	се	PRON	Ppxtd	Case=Dat|PronType=Prs|Reflex=Yes	29	expl	_	_
+28	го	аз	PRON	Ppetas3m	Case=Acc|Gender=Masc|Number=Sing|Person=3|PronType=Prs	29	obj	_	_
+29	представи	представя-(се)	VERB	Vpptf-r3s	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	25	xcomp	_	_
+30	различно	различно	ADV	Dm	Degree=Pos	29	advmod	_	SpaceAfter=No
+31	.	.	PUNCT	punct	_	2	punct	_	SpacesAfter=\n
+
+# sent_id = 21
+# text = Четенето вече не е просто източник на информация, дори вече не смятам, че то има основна роля за подобряването на правописа и правоговора.
+1	Четенето	четене	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	6	nsubj	_	_
+2	вече	вече	ADV	Dt	Degree=Pos	6	advmod	_	_
+3	не	не	PART	Tn	Polarity=Neg	6	advmod	_	_
+4	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	6	cop	_	_
+5	просто	просто	ADV	Dd	Degree=Pos	6	advmod	_	_
+6	източник	източник	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	0	root	_	_
+7	на	на	ADP	R	_	8	case	_	_
+8	информация	информация	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	6	nmod	_	SpaceAfter=No
+9	,	,	PUNCT	punct	_	13	punct	_	_
+10	дори	дори	PART	Te	_	13	discourse	_	_
+11	вече	вече	ADV	Dt	Degree=Pos	13	advmod	_	_
+12	не	не	PART	Tn	Polarity=Neg	13	advmod	_	_
+13	смятам	смятам	VERB	Vpitf-r1s	Aspect=Imp|Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin|Voice=Act	6	conj	_	SpaceAfter=No
+14	,	,	PUNCT	punct	_	17	punct	_	_
+15	че	че	SCONJ	Cs	_	17	mark	_	_
+16	то	аз	PRON	Ppe-os3n	Case=Nom|Gender=Neut|Number=Sing|Person=3|PronType=Prs	17	nsubj	_	_
+17	има	имам	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	13	ccomp	_	_
+18	основна	основен	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	19	amod	_	_
+19	роля	роля	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	17	obj	_	_
+20	за	за	ADP	R	_	21	case	_	_
+21	подобряването	подобряване	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	19	nmod	_	_
+22	на	на	ADP	R	_	23	case	_	_
+23	правописа	правопис	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	21	nmod	_	_
+24	и	и	CCONJ	Cp	_	25	cc	_	_
+25	правоговора	правоговор	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	23	conj	_	SpaceAfter=No
+26	.	.	PUNCT	punct	_	6	punct	_	SpacesAfter=\n
+
+# sent_id = 22
+# text = То е преди всичко инструмент, с който запазваме и развиваме въображението си.
+1	То	аз	PRON	Ppe-os3n	Case=Nom|Gender=Neut|Number=Sing|Person=3|PronType=Prs	5	nsubj	_	_
+2	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	5	cop	_	_
+3	преди	преди	ADP	R	_	4	case	_	_
+4	всичко	всеки	PRON	Pce-os-n	Case=Nom|Gender=Neut|Number=Sing|PronType=Tot	5	nmod	_	_
+5	инструмент	инструмент	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	0	root	_	SpaceAfter=No
+6	,	,	PUNCT	punct	_	9	punct	_	_
+7	с	с	ADP	R	_	8	case	_	_
+8	който	който	PRON	Pre-os-m	Case=Nom|Gender=Masc|Number=Sing|PronType=Rel	9	obl	_	_
+9	запазваме	запазвам-(се)	VERB	Vpitf-r1p	Aspect=Imp|Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin|Voice=Act	5	acl:relcl	_	_
+10	и	и	CCONJ	Cp	_	11	cc	_	_
+11	развиваме	развивам-(се)	VERB	Vpitf-r1p	Aspect=Imp|Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin|Voice=Act	9	conj	_	_
+12	въображението	въображение	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	11	obj	_	_
+13	си	свой	PRON	Psxto	Case=Nom|Poss=Yes|PronType=Prs|Reflex=Yes	12	det	_	SpaceAfter=No
+14	.	.	PUNCT	punct	_	5	punct	_	SpacesAfter=\n
+
+# sent_id = 23
+# text = И нещо изключително важно – особено що се отнася до деца – четенето не изморява, не изтощава и не насилва сетивата по начина, по който го правят филмите или компютърните игри.
+1	И	и	CCONJ	Cp	_	4	cc	_	_
+2	нещо	някой	PRON	Pfe-os-ni	Case=Nom|Definite=Ind|Gender=Neut|Number=Sing|PronType=Ind	4	nsubj	_	_
+3	изключително	изключително	ADV	Dq	Degree=Pos	4	advmod	_	_
+4	важно	важен	ADJ	Ansi	Definite=Ind|Degree=Pos|Gender=Neut|Number=Sing	0	root	_	_
+5	–	–	PUNCT	punct	_	15	cc	_	_
+6	особено	особено	ADV	Dd	Degree=Pos	9	advmod	_	_
+7	що	що	SCONJ	Cs	_	9	mark	_	_
+8	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	9	expl	_	_
+9	отнася	отнасям-(се)	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	4	advcl	_	_
+10	до	до	ADP	R	_	11	case	_	_
+11	деца	дете	NOUN	Ncnpi	Definite=Ind|Gender=Neut|Number=Plur	9	iobj	_	_
+12	–	–	PRON	Cc	_	15	nsubj	_	_
+13	четенето	четене	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	15	nsubj	_	_
+14	не	не	PART	Tn	Polarity=Neg	15	advmod	_	_
+15	изморява	изморявам	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	4	conj	_	SpaceAfter=No
+16	,	,	PUNCT	punct	_	18	punct	_	_
+17	не	не	PART	Tn	Polarity=Neg	18	advmod	_	_
+18	изтощава	изтощавам	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	15	conj	_	_
+19	и	и	CCONJ	Cp	_	21	cc	_	_
+20	не	не	PART	Tn	Polarity=Neg	21	advmod	_	_
+21	насилва	насилвам-(се)	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	15	conj	_	_
+22	сетивата	сетива	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	21	obj	_	_
+23	по	по	ADP	R	_	24	case	_	_
+24	начина	начин	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	21	obl	_	SpaceAfter=No
+25	,	,	PUNCT	punct	_	29	punct	_	_
+26	по	по	ADP	R	_	27	case	_	_
+27	който	който	PRON	Pre-os-m	Case=Nom|Gender=Masc|Number=Sing|PronType=Rel	29	obl	_	_
+28	го	аз	PRON	Ppetas3n	Case=Acc|Gender=Neut|Number=Sing|Person=3|PronType=Prs	29	expl	_	_
+29	правят	правя-(се)	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	24	acl:relcl	_	_
+30	филмите	филм	NOUN	Ncmpd	Definite=Def|Gender=Masc|Number=Plur	29	nsubj	_	_
+31	или	или	CCONJ	Cp	_	33	cc	_	_
+32	компютърните	компютърен	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	33	amod	_	_
+33	игри	игра	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	30	conj	_	SpaceAfter=No
+34	.	.	PUNCT	punct	_	4	punct	_	SpaceAfter=No
+

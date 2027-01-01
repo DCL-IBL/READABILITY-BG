@@ -1,0 +1,611 @@
+# newdoc id = 4klas_s03
+# grade = 4
+# level = 4
+# type = informational
+# source_set = supplementary
+# generator = UDPipe 2, https://lindat.mff.cuni.cz/services/udpipe
+# udpipe_model = bulgarian-btb-ud-2.17-251125
+# udpipe_model_licence = CC BY-NC-SA
+# newdoc
+# newpar
+# sent_id = 1
+# text = Слонът обитава гористата савана (обширно пространство в субекваториалния пояс, покрито с тревиста растителност, с рядко срещащи се дървета и храсти).
+1	Слонът	слон	NOUN	Ncmsf	Definite=Def|Gender=Masc|Number=Sing	2	nsubj	_	_
+2	обитава	обитавам	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+3	гористата	горист	ADJ	Afsd	Definite=Def|Degree=Pos|Gender=Fem|Number=Sing	4	amod	_	_
+4	савана	савана	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	2	obj	_	_
+5	(	(	PUNCT	punct	_	7	punct	_	SpaceAfter=No
+6	обширно	обширен	ADJ	Ansi	Definite=Ind|Degree=Pos|Gender=Neut|Number=Sing	7	amod	_	_
+7	пространство	пространство	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	4	nmod	_	_
+8	в	в	ADP	R	_	10	case	_	_
+9	субекваториалния	субекваториален	ADJ	Amsh	Definite=Def|Degree=Pos|Gender=Masc|Number=Sing	10	amod	_	_
+10	пояс	пояс	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	7	nmod	_	SpaceAfter=No
+11	,	,	PUNCT	punct	_	12	punct	_	_
+12	покрито	покрия-(се)	ADJ	Vpptcv--sni	Aspect=Perf|Definite=Ind|Gender=Neut|Number=Sing|VerbForm=Part|Voice=Pass	7	amod	_	_
+13	с	с	ADP	R	_	15	case	_	_
+14	тревиста	тревист	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	15	amod	_	_
+15	растителност	растителност	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	12	obl	_	SpaceAfter=No
+16	,	,	PUNCT	punct	_	21	punct	_	_
+17	с	с	ADP	R	_	21	case	_	_
+18	рядко	рядко	ADV	Dm	Degree=Pos	19	advmod	_	_
+19	срещащи	срещам-(се)	ADJ	Vpitcar-p-i	Aspect=Imp|Definite=Ind|Degree=Pos|Number=Plur|Tense=Pres|VerbForm=Part|Voice=Act	21	amod	_	_
+20	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	19	expl	_	_
+21	дървета	дърво	NOUN	Ncnpi	Definite=Ind|Gender=Neut|Number=Plur	12	obl	_	_
+22	и	и	CCONJ	Cp	_	23	cc	_	_
+23	храсти	храст	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	21	conj	_	SpaceAfter=No
+24	)	)	PUNCT	punct	_	7	punct	_	SpaceAfter=No
+25	.	.	PUNCT	punct	_	2	punct	_	_
+
+# sent_id = 2
+# text = Днес действителният брой на африканските слонове е 300 000 животни.
+1	Днес	днес	ADV	Dt	Degree=Pos	10	advmod	_	_
+2	действителният	действителен	ADJ	Amsf	Definite=Def|Degree=Pos|Gender=Masc|Number=Sing	3	amod	_	_
+3	брой	брой	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	10	nsubj	_	_
+4	на	на	ADP	R	_	6	case	_	_
+5	африканските	африкански	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	6	amod	_	_
+6	слонове	слон	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	3	nmod	_	_
+7	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	10	cop	_	_
+8	300	триста	NUM	Mc-pi	Definite=Ind|Number=Plur|NumType=Card	10	nummod	_	_
+9	000	000	NUM	Mc-pi	Definite=Ind|Number=Plur|NumType=Card	8	flat	_	_
+10	животни	животно	NOUN	Ncnpi	Definite=Ind|Gender=Neut|Number=Plur	0	root	_	SpaceAfter=No
+11	.	.	PUNCT	punct	_	10	punct	_	_
+
+# sent_id = 3
+# text = Шампион, гигант сред сухоземните животни, тялото му е дълго 7,50 м (включително с хобота), а височината му е 3,30 м.
+1	Шампион	шампион	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	13	nsubj	_	SpaceAfter=No
+2	,	,	PUNCT	punct	_	3	punct	_	_
+3	гигант	гигант	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	1	conj	_	_
+4	сред	сред	ADP	R	_	6	case	_	_
+5	сухоземните	сухоземен	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	6	amod	_	_
+6	животни	животно	NOUN	Ncnpi	Definite=Ind|Gender=Neut|Number=Plur	3	nmod	_	SpaceAfter=No
+7	,	,	PUNCT	punct	_	3	punct	_	_
+8	тялото	тяло	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	13	nsubj	_	_
+9	му	мой	PRON	Psot--3--m	Person=3|Poss=Yes|PronType=Prs	8	det	_	_
+10	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	13	cop	_	_
+11	дълго	дълго	ADJ	Dq	Definite=Ind|Degree=Pos|Gender=Neut|Number=Sing	13	advmod	_	_
+12	7,50	7,50	NUM	Mc-pi	Definite=Ind|Number=Plur|NumType=Card	13	nummod	_	_
+13	м	метър	NOUN	Ncmt	Gender=Masc|Number=Count	0	root	_	_
+14	(	(	PUNCT	punct	_	15	punct	_	SpaceAfter=No
+15	включително	включително	ADV	Dd	Degree=Pos	13	advmod	_	_
+16	с	с	ADP	R	_	17	case	_	_
+17	хобота	хобот	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	15	obl	_	SpaceAfter=No
+18	)	)	PUNCT	punct	_	15	punct	_	SpaceAfter=No
+19	,	,	PUNCT	punct	_	20	punct	_	_
+20	а	а	CCONJ	Cp	_	25	cc	_	_
+21	височината	височина	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	25	nsubj	_	_
+22	му	мой	PRON	Psot--3--m	Person=3|Poss=Yes|PronType=Prs	21	det	_	_
+23	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	25	cop	_	_
+24	3,30	3,30	NUM	Mc-pi	Definite=Ind|Number=Plur|NumType=Card	25	nummod	_	_
+25	м	метър	NOUN	Ncmt	Gender=Masc|Number=Count	13	conj	_	SpaceAfter=No
+26	.	.	PUNCT	punct	_	13	punct	_	_
+
+# sent_id = 4
+# text = Теглото на мъжките слонове достига 7 тона, а при женските – 4 тона.
+1	Теглото	тегло	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	5	nsubj	_	_
+2	на	на	ADP	R	_	4	case	_	_
+3	мъжките	мъжък	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	4	amod	_	_
+4	слонове	слон	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	1	nmod	_	_
+5	достига	достигам	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+6	7	седем	NUM	Mc-pi	Definite=Ind|Number=Plur|NumType=Card	7	nummod	_	_
+7	тона	тон	NOUN	Ncmt	Gender=Masc|Number=Count	5	obj	_	SpaceAfter=No
+8	,	,	PUNCT	punct	_	9	punct	_	_
+9	а	а	CCONJ	Cp	_	14	cc	_	_
+10	при	при	ADP	R	_	11	case	_	_
+11	женските	женски	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	14	amod	_	_
+12	–	–	ADP	R	_	14	case	_	_
+13	4	четири	NUM	Mc-pi	Definite=Ind|Number=Plur|NumType=Card	14	nummod	_	_
+14	тона	тон	NOUN	Ncmt	Gender=Masc|Number=Count	5	obl	_	SpaceAfter=No
+15	.	.	PUNCT	punct	_	5	punct	_	_
+
+# sent_id = 5
+# text = Когато атакува, този колос препуска с 30 – 40 км в час.
+1	Когато	когато	ADV	Prt	PronType=Rel	2	advmod	_	_
+2	атакува	атакувам	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	6	advcl	_	SpaceAfter=No
+3	,	,	PUNCT	punct	_	2	punct	_	_
+4	този	този	DET	Pde-os-m	Gender=Masc|Number=Sing|PronType=Dem	5	det	_	_
+5	колос	колос	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	6	nsubj	_	_
+6	препуска	препускам	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+7	с	с	ADP	R	_	11	case	_	_
+8	30	тридесет	NUM	Mc-pi	Definite=Ind|Number=Plur|NumType=Card	11	nummod	_	_
+9	–	–	CCONJ	Ncmt	_	10	cc	_	_
+10	40	четиридесет	NUM	Mc-pi	Definite=Ind|Number=Plur|NumType=Card	8	conj	_	_
+11	км	километър	NOUN	Ncmt	Gender=Masc|Number=Count	6	obl	_	_
+12	в	в	ADP	R	_	13	case	_	_
+13	час	час	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	11	nmod	_	SpaceAfter=No
+14	.	.	PUNCT	punct	_	6	punct	_	_
+
+# sent_id = 6
+# text = Притежава само четири зъба, но те са огромни.
+1	Притежава	притежавам	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+2	само	само	ADV	Dd	Degree=Pos	4	advmod	_	_
+3	четири	четири	NUM	Mc-pi	Definite=Ind|Number=Plur|NumType=Card	4	nummod	_	_
+4	зъба	зъб	NOUN	Ncmt	Gender=Masc|Number=Count	1	obj	_	SpaceAfter=No
+5	,	,	PUNCT	punct	_	6	punct	_	_
+6	но	но	CCONJ	Cc	_	9	cc	_	_
+7	те	аз	PRON	Ppe-op3	Case=Nom|Number=Plur|Person=3|PronType=Prs	9	nsubj	_	_
+8	са	съм	AUX	Vxitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	9	cop	_	_
+9	огромни	огромен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	1	conj	_	SpaceAfter=No
+10	.	.	PUNCT	punct	_	1	punct	_	_
+
+# sent_id = 7
+# text = Всеки един от кътниците е дълъг 30 см, широк е 7 см и тежи няколко килограма.
+1	Всеки	всеки	DET	Pce-os-m	Case=Nom|Gender=Masc|Number=Sing|PronType=Tot	2	det	_	_
+2	един	един	NUM	Mcmsi	Definite=Ind|Gender=Masc|Number=Sing|NumType=Card	6	nsubj	_	_
+3	от	от	ADP	R	_	4	case	_	_
+4	кътниците	кътник	NOUN	Ncmpd	Definite=Def|Gender=Masc|Number=Plur	2	nmod	_	_
+5	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	6	cop	_	_
+6	дълъг	дълъг	ADJ	Amsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	0	root	_	_
+7	30	тридесет	NUM	Mc-pi	Definite=Ind|Number=Plur|NumType=Card	8	nummod	_	_
+8	см	сантиметър	NOUN	Ncmt	Gender=Masc|Number=Count	6	obl	_	SpaceAfter=No
+9	,	,	PUNCT	punct	_	10	punct	_	_
+10	широк	широк	ADJ	Amsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	8	amod	_	_
+11	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	10	cop	_	_
+12	7	седем	NUM	Mc-pi	Definite=Ind|Number=Plur|NumType=Card	13	nummod	_	_
+13	см	сантиметър	NOUN	Ncmt	Gender=Masc|Number=Count	10	conj	_	_
+14	и	и	CCONJ	Cp	_	15	cc	_	_
+15	тежи	тежа	VERB	Vpiif-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	6	conj	_	_
+16	няколко	няколко	NUM	Md-pi	Definite=Ind|Gender=Masc|Number=Sing|NumType=Card	17	nummod	_	_
+17	килограма	килограм	NOUN	Ncmt	Gender=Masc|Number=Count	15	obj	_	SpaceAfter=No
+18	.	.	PUNCT	punct	_	6	punct	_	_
+
+# sent_id = 8
+# text = Двата най-дълги силно развити и стърчащи извън устата му зъби, бивни, измерени досега, са с дължина 3,33 м, а най-тежките са 101,7 кг.
+1	Двата	два	NUM	Mcmpd	Definite=Def|Gender=Masc|Number=Plur|NumType=Card	10	nummod	_	_
+2	най-дълги	-дълъг	ADJ	A-pi	Definite=Ind|Degree=Sup|Number=Plur	10	amod	_	_
+3	силно	силно	ADV	Dm	Degree=Pos	4	advmod	_	_
+4	развити	развия-(се)	ADJ	Vpptcv--p-i	Aspect=Perf|Definite=Ind|Degree=Pos|Number=Plur|VerbForm=Part|Voice=Pass	10	amod	_	_
+5	и	и	CCONJ	Cp	_	6	cc	_	_
+6	стърчащи	стърчам	ADJ	Vpiicar-p-i	Aspect=Imp|Definite=Ind|Degree=Pos|Number=Plur|Tense=Pres|VerbForm=Part|Voice=Act	4	conj	_	_
+7	извън	извън	ADP	R	_	8	case	_	_
+8	устата	уста	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	6	obl	_	_
+9	му	мой	PRON	Psot--3--m	Person=3|Poss=Yes|PronType=Prs	8	det	_	_
+10	зъби	зъб	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	19	nmod	_	SpaceAfter=No
+11	,	,	PUNCT	punct	_	12	punct	_	_
+12	бивни	бивен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	10	amod	_	SpaceAfter=No
+13	,	,	PUNCT	punct	_	14	punct	_	_
+14	измерени	измеря	ADJ	Vpptcv--p-i	Aspect=Perf|Definite=Ind|Degree=Pos|Number=Plur|VerbForm=Part|Voice=Pass	12	amod	_	_
+15	досега	досега	ADV	Dt	Degree=Pos	14	advmod	_	SpaceAfter=No
+16	,	,	PUNCT	punct	_	14	punct	_	_
+17	са	съм	AUX	Vxitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	19	cop	_	_
+18	с	с	ADP	R	_	19	case	_	_
+19	дължина	дължина	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	0	root	_	_
+20	3,33	3,33	NUM	Mc-pi	Definite=Ind|Number=Plur|NumType=Card	21	nummod	_	_
+21	м	метър	NOUN	Ncmt	Gender=Masc|Number=Count	19	nmod	_	SpaceAfter=No
+22	,	,	PUNCT	punct	_	23	punct	_	_
+23	а	а	CCONJ	Cp	_	27	cc	_	_
+24	най-тежките	тежък	ADJ	A-pd	Definite=Def|Degree=Sup|Number=Plur	27	nsubj	_	_
+25	са	съм	AUX	Vxitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	27	cop	_	_
+26	101,7	101,7	NUM	Mc-pi	Definite=Ind|Number=Plur|NumType=Card	27	nummod	_	_
+27	кг.	килограм	NOUN	Ncmt	Gender=Masc|Number=Count	19	conj	_	SpacesAfter=\n
+
+# sent_id = 9
+# text = Хоботът на слона е много подвижен орган, снабден с два израстъка, действащи като две части на щипка.
+1	Хоботът	хобот	NOUN	Ncmsf	Definite=Def|Gender=Masc|Number=Sing	7	nsubj	_	_
+2	на	на	ADP	R	_	3	case	_	_
+3	слона	слон	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	1	nmod	_	_
+4	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	7	cop	_	_
+5	много	много	ADV	Md-pi	Definite=Ind|Degree=Pos|Number=Plur|NumType=Card	6	advmod	_	_
+6	подвижен	подвижен	ADJ	Amsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	7	amod	_	_
+7	орган	орган	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	0	root	_	SpaceAfter=No
+8	,	,	PUNCT	punct	_	9	punct	_	_
+9	снабден	снабден	ADJ	Vpptcv--smi	Aspect=Perf|Definite=Ind|Gender=Masc|Number=Sing|VerbForm=Part|Voice=Pass	7	amod	_	_
+10	с	с	ADP	R	_	12	case	_	_
+11	два	два	NUM	Mcmpi	Definite=Ind|Gender=Masc|Number=Plur|NumType=Card	12	nummod	_	_
+12	израстъка	израстък	NOUN	Ncmt	Gender=Masc|Number=Count	9	obl	_	SpaceAfter=No
+13	,	,	PUNCT	punct	_	14	punct	_	_
+14	действащи	действам	ADJ	Vpiicar-p-i	Aspect=Imp|Definite=Ind|Degree=Pos|Number=Plur|Tense=Pres|VerbForm=Part|Voice=Act	12	amod	_	_
+15	като	като	ADP	R	_	17	case	_	_
+16	две	два	NUM	Mcfpi	Definite=Ind|Gender=Fem|Number=Plur|NumType=Card	17	nummod	_	_
+17	части	част	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	14	obl	_	_
+18	на	на	ADP	R	_	19	case	_	_
+19	щипка	щипка	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	17	nmod	_	SpaceAfter=No
+20	.	.	PUNCT	punct	_	7	punct	_	_
+
+# sent_id = 10
+# text = С него животното улавя клонки, пие вода, пръска пясък по тялото си.
+1	С	с	ADP	R	_	2	case	_	_
+2	него	аз	PRON	Ppelas3m	Case=Acc|Gender=Masc|Number=Sing|Person=3|PronType=Prs	4	obl	_	_
+3	животното	животно	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	4	nsubj	_	_
+4	улавя	улавям	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+5	клонки	клонка	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	4	obj	_	SpaceAfter=No
+6	,	,	PUNCT	punct	_	7	punct	_	_
+7	пие	пия	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	4	conj	_	_
+8	вода	вода	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	7	obj	_	SpaceAfter=No
+9	,	,	PUNCT	punct	_	10	punct	_	_
+10	пръска	пръскам-(се)	VERB	Vpptf-o3s	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	4	conj	_	_
+11	пясък	пясък	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	10	obj	_	_
+12	по	по	ADP	R	_	13	case	_	_
+13	тялото	тяло	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	10	obl	_	_
+14	си	свой	PRON	Psxto	Case=Nom|Poss=Yes|PronType=Prs|Reflex=Yes	13	det	_	SpaceAfter=No
+15	.	.	PUNCT	punct	_	4	punct	_	_
+
+# sent_id = 11
+# text = Краката на слона са като истински колони.
+1	Краката	крак	NOUN	Ncmpd	Definite=Def|Gender=Masc|Number=Plur	7	nsubj	_	_
+2	на	на	ADP	R	_	3	case	_	_
+3	слона	слон	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	1	nmod	_	_
+4	са	съм	AUX	Vxitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	7	cop	_	_
+5	като	като	ADP	R	_	7	case	_	_
+6	истински	истински	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	7	amod	_	_
+7	колони	колона	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	0	root	_	SpaceAfter=No
+8	.	.	PUNCT	punct	_	7	punct	_	_
+
+# sent_id = 12
+# text = Завършват с нещо като копитца, чийто брой е променлив.
+1	Завършват	завършвам	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+2	с	с	ADP	R	_	3	case	_	_
+3	нещо	някой	DET	Pfe-os-ni	Case=Nom|Definite=Ind|Gender=Neut|Number=Sing|PronType=Ind	1	iobj	_	_
+4	като	като	ADP	R	_	5	case	_	_
+5	копитца	копитца	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	1	obl	_	SpaceAfter=No
+6	,	,	PUNCT	punct	_	10	punct	_	_
+7	чийто	чийто	DET	Prp--s-m	Gender=Masc|Number=Sing|PronType=Rel	8	det	_	_
+8	брой	брой	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	10	nsubj	_	_
+9	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	10	cop	_	_
+10	променлив	променлив	ADJ	Amsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	5	acl:relcl	_	SpaceAfter=No
+11	.	.	PUNCT	punct	_	1	punct	_	SpacesAfter=\n
+
+# sent_id = 13
+# text = Продължителността на живота му е като при човека.
+1	Продължителността	продължителност	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	8	nsubj	_	_
+2	на	на	ADP	R	_	3	case	_	_
+3	живота	живот	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	1	nmod	_	_
+4	му	мой	PRON	Psot--3--m	Person=3|Poss=Yes|PronType=Prs	3	det	_	_
+5	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	8	cop	_	_
+6	като	като	ADP	R	_	8	case	_	_
+7	при	при	ADP	R	_	8	case	_	_
+8	човека	човек	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	0	root	_	SpaceAfter=No
+9	.	.	PUNCT	punct	_	8	punct	_	_
+
+# sent_id = 14
+# text = Най-възрастните достигат 80 – 85 години.
+1	Най-възрастните	възрастен	ADJ	A-pd	Definite=Def|Degree=Sup|Number=Plur	2	nsubj	_	_
+2	достигат	достигам	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+3	80	осемдесет	NUM	Mc-pi	Definite=Ind|Number=Plur|NumType=Card	6	nummod	_	_
+4	–	–	CCONJ	Cp	_	5	cc	_	_
+5	85	85	NUM	Mc-pi	Definite=Ind|Number=Plur|NumType=Card	3	conj	_	_
+6	години	година	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	2	obj	_	SpaceAfter=No
+7	.	.	PUNCT	punct	_	2	punct	_	_
+
+# sent_id = 15
+# text = Женските и мъжките животни живеят на отделни стада.
+1	Женските	женски	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	4	amod	_	_
+2	и	и	CCONJ	Cp	_	3	cc	_	_
+3	мъжките	мъжък	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	1	conj	_	_
+4	животни	животно	NOUN	Ncnpi	Definite=Ind|Gender=Neut|Number=Plur	5	nsubj	_	_
+5	живеят	живея	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+6	на	на	ADP	R	_	8	case	_	_
+7	отделни	отделен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	8	amod	_	_
+8	стада	стад	NOUN	Ncnpi	Definite=Ind|Gender=Neut|Number=Plur	5	iobj	_	SpaceAfter=No
+9	.	.	PUNCT	punct	_	5	punct	_	_
+
+# sent_id = 16
+# text = Водач на женското стадо е най-старата слоница.
+1	Водач	водач	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	0	root	_	_
+2	на	на	ADP	R	_	4	case	_	_
+3	женското	женски	ADJ	Ansd	Definite=Def|Degree=Pos|Gender=Neut|Number=Sing	4	amod	_	_
+4	стадо	стадо	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	1	nmod	_	_
+5	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	1	cop	_	_
+6	най-старата	стар	ADJ	Afsd	Definite=Def|Degree=Sup|Gender=Fem|Number=Sing	7	amod	_	_
+7	слоница	слоница	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	1	nsubj	_	SpaceAfter=No
+8	.	.	PUNCT	punct	_	1	punct	_	_
+
+# sent_id = 17
+# text = До 12-годишна възраст малките слончета следват майките си.
+1	До	до	ADP	R	_	3	case	_	_
+2	12-годишна	петнадесетгодишен	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	3	amod	_	_
+3	възраст	възраст	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	6	obl	_	_
+4	малките	малък	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	5	amod	_	_
+5	слончета	слонче	NOUN	Ncnpi	Definite=Ind|Gender=Neut|Number=Plur	6	nsubj	_	_
+6	следват	следвам	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+7	майките	майка	NOUN	Ncfpd	Definite=Def|Gender=Fem|Number=Plur	6	obj	_	_
+8	си	свой	PRON	Psxto	Case=Nom|Poss=Yes|PronType=Prs|Reflex=Yes	7	det	_	SpaceAfter=No
+9	.	.	PUNCT	punct	_	6	punct	_	_
+
+# sent_id = 18
+# text = Мъжките стада са по-малобройни.
+1	Мъжките	мъжък	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	2	amod	_	_
+2	стада	стад	NOUN	Ncnpi	Definite=Ind|Gender=Neut|Number=Plur	4	nsubj	_	_
+3	са	съм	AUX	Vxitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	4	cop	_	_
+4	по-малобройни	малобройн	ADJ	A-pi	Definite=Ind|Degree=Cmp|Number=Plur	0	root	_	SpaceAfter=No
+5	.	.	PUNCT	punct	_	4	punct	_	_
+
+# sent_id = 19
+# text = Младите слонове се бият помежду си, като първо клатят глава, после се бутат и удрят главата на противника си с хобота.
+1	Младите	млад	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	2	amod	_	_
+2	слонове	слон	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	4	nsubj	_	_
+3	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	4	expl	_	_
+4	бият	бия-(се)	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+5	помежду	помежду	ADP	R	_	6	case	_	_
+6	си	се	PRON	Ppxtd	Case=Dat|PronType=Prs|Reflex=Yes	4	obl	_	SpaceAfter=No
+7	,	,	PUNCT	punct	_	10	punct	_	_
+8	като	като	SCONJ	Cs	_	10	mark	_	_
+9	първо	първо	ADV	Dt	Degree=Pos	10	advmod	_	_
+10	клатят	клатя	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	4	advcl	_	_
+11	глава	глава	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	10	obj	_	SpaceAfter=No
+12	,	,	PUNCT	punct	_	15	punct	_	_
+13	после	после	ADV	Dt	Degree=Pos	15	advmod	_	_
+14	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	15	expl	_	_
+15	бутат	бутам-се	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	10	conj	_	_
+16	и	и	CCONJ	Cp	_	17	cc	_	_
+17	удрят	удря-(се)	VERB	Vpptf-r3p	Aspect=Perf|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	15	conj	_	_
+18	главата	глава	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	17	obj	_	_
+19	на	на	ADP	R	_	20	case	_	_
+20	противника	противник	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	18	nmod	_	_
+21	си	свой	PRON	Psxto	Case=Nom|Poss=Yes|PronType=Prs|Reflex=Yes	20	det	_	_
+22	с	с	ADP	R	_	23	case	_	_
+23	хобота	хобот	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	17	obl	_	SpaceAfter=No
+24	.	.	PUNCT	punct	_	4	punct	_	SpacesAfter=\n
+
+# sent_id = 20
+# text = Слонът има добър апетит.
+1	Слонът	слон	NOUN	Ncmsf	Definite=Def|Gender=Masc|Number=Sing	2	nsubj	_	_
+2	има	имам	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+3	добър	добър	ADJ	Amsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	4	amod	_	_
+4	апетит	апетит	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	2	obj	_	SpaceAfter=No
+5	.	.	PUNCT	punct	_	2	punct	_	_
+
+# sent_id = 21
+# text = Всеки ден са му необходими от 150 до 400 кг растителна храна.
+1	Всеки	всеки	DET	Pce-os-m	Case=Nom|Gender=Masc|Number=Sing|PronType=Tot	2	det	_	_
+2	ден	ден	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	5	obl	_	_
+3	са	съм	AUX	Vxitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	5	cop	_	_
+4	му	аз	PRON	Ppetds3m	Case=Dat|Gender=Masc|Number=Sing|Person=3|PronType=Prs	5	iobj	_	_
+5	необходими	необходим	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	0	root	_	_
+6	от	от	ADP	R	_	10	case	_	_
+7	150	150	NUM	Mc-pi	Definite=Ind|Number=Plur|NumType=Card	10	nummod	_	_
+8	до	до	ADP	R	_	9	case	_	_
+9	400	четиристотин	NUM	Mc-pi	Definite=Ind|Number=Plur|NumType=Card	7	nmod	_	_
+10	кг	килограм	NOUN	Ncmt	Gender=Masc|Number=Count	5	obl	_	_
+11	растителна	растителен	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	12	amod	_	_
+12	храна	храна	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	10	nmod	_	SpaceAfter=No
+13	.	.	PUNCT	punct	_	5	punct	_	_
+
+# sent_id = 22
+# text = Поглъща дневно и десетки литри вода.
+1	Поглъща	поглъщам	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+2	дневно	дневно	ADV	Dt	Degree=Pos	1	advmod	_	_
+3	и	и	CCONJ	Cp	_	4	cc	_	_
+4	десетки	десятка	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	1	obj	_	_
+5	литри	литра	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	4	nmod	_	_
+6	вода	вода	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	4	nmod	_	SpaceAfter=No
+7	.	.	PUNCT	punct	_	1	punct	_	_
+
+# sent_id = 23
+# text = С бивните си слонът бели корите на дърветата и от тях извлича лечебни вещества.
+1	С	с	ADP	R	_	4	case	_	_
+2	бивните	бивен	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	4	amod	_	_
+3	си	свой	PRON	Psxto	Case=Nom|Poss=Yes|PronType=Prs|Reflex=Yes	2	det	_	_
+4	слонът	слон	NOUN	Ncmsf	Definite=Def|Gender=Masc|Number=Sing	5	nsubj	_	_
+5	бели	беля-(се)	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+6	корите	кора	NOUN	Ncfpd	Definite=Def|Gender=Fem|Number=Plur	5	obj	_	_
+7	на	на	ADP	R	_	8	case	_	_
+8	дърветата	дърво	NOUN	Ncnpd	Definite=Def|Gender=Neut|Number=Plur	6	nmod	_	_
+9	и	и	CCONJ	Cp	_	12	cc	_	_
+10	от	от	ADP	R	_	11	case	_	_
+11	тях	аз	PRON	Ppelap3	Case=Acc|Number=Plur|Person=3|PronType=Prs	12	iobj	_	_
+12	извлича	извличам	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	5	conj	_	_
+13	лечебни	лечебен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	14	amod	_	_
+14	вещества	вещество	NOUN	Ncnpi	Definite=Ind|Gender=Neut|Number=Plur	12	obj	_	SpaceAfter=No
+15	.	.	PUNCT	punct	_	5	punct	_	_
+
+# sent_id = 24
+# text = С хобота къса трева, листа, клонки, а плодове си сваля, като клати стволовете на дърветата.
+1	С	с	ADP	R	_	2	case	_	_
+2	хобота	хобот	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	3	obl	_	_
+3	къса	къс	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+4	трева	трева	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	3	nsubj	_	SpaceAfter=No
+5	,	,	PUNCT	punct	_	6	punct	_	_
+6	листа	листа	NOUN	Ncnpi	Definite=Ind|Gender=Neut|Number=Plur	4	conj	_	SpaceAfter=No
+7	,	,	PUNCT	punct	_	8	punct	_	_
+8	клонки	клонка	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	4	conj	_	SpaceAfter=No
+9	,	,	PUNCT	punct	_	10	punct	_	_
+10	а	а	CCONJ	Cp	_	13	cc	_	_
+11	плодове	плод	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	13	nsubj	_	_
+12	си	се	PRON	Ppxtd	Case=Dat|PronType=Prs|Reflex=Yes	13	expl	_	_
+13	сваля	свалям	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	3	conj	_	SpaceAfter=No
+14	,	,	PUNCT	punct	_	16	punct	_	_
+15	като	като	SCONJ	Cs	_	16	mark	_	_
+16	клати	клатя-(се)	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	13	advcl	_	_
+17	стволовете	ствол	NOUN	Ncmpd	Definite=Def|Gender=Masc|Number=Plur	16	obj	_	_
+18	на	на	ADP	R	_	19	case	_	_
+19	дърветата	дърво	NOUN	Ncnpd	Definite=Def|Gender=Neut|Number=Plur	17	nmod	_	SpaceAfter=No
+20	.	.	PUNCT	punct	_	3	punct	_	SpacesAfter=\n
+
+# sent_id = 25
+# text = Слонът започва да се размножава на десетгодишна възраст.
+1	Слонът	слон	NOUN	Ncmsf	Definite=Def|Gender=Masc|Number=Sing	2	nsubj	_	_
+2	започва	започвам-(се)	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+3	да	да	AUX	Tx	_	5	aux	_	_
+4	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	5	expl	_	_
+5	размножава	размножавам-(се)	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	2	xcomp	_	_
+6	на	на	ADP	R	_	8	case	_	_
+7	десетгодишна	десетгодишен	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	8	amod	_	_
+8	възраст	възраст	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	5	obl	_	SpaceAfter=No
+9	.	.	PUNCT	punct	_	2	punct	_	_
+
+# sent_id = 26
+# text = Женската ражда по едно слонче на четири години.
+1	Женската	женски	ADJ	Afsd	Definite=Def|Degree=Pos|Gender=Fem|Number=Sing	2	nsubj	_	_
+2	ражда	раждам-(се)	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+3	по	по	ADP	R	_	5	case	_	_
+4	едно	един	NUM	Mcnsi	Definite=Ind|Gender=Neut|Number=Sing|NumType=Card	5	nummod	_	_
+5	слонче	слонче	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	2	iobj	_	_
+6	на	на	ADP	R	_	8	case	_	_
+7	четири	четири	NUM	Mc-pi	Definite=Ind|Number=Plur|NumType=Card	8	nummod	_	_
+8	години	година	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	2	obl	_	SpaceAfter=No
+9	.	.	PUNCT	punct	_	2	punct	_	_
+
+# sent_id = 27
+# text = Покрито с черни косми, то тежи от 120 кг до 130 кг, високо е до 1 м.
+1	Покрито	покрия-(се)	ADJ	Vpptcv--sni	Aspect=Perf|Definite=Ind|Gender=Neut|Number=Sing|VerbForm=Part|Voice=Pass	7	amod	_	_
+2	с	с	ADP	R	_	4	case	_	_
+3	черни	черен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	4	amod	_	_
+4	косми	косма	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	1	obl	_	SpaceAfter=No
+5	,	,	PUNCT	punct	_	1	punct	_	_
+6	то	аз	PRON	Ppe-os3n	Case=Nom|Gender=Neut|Number=Sing|Person=3|PronType=Prs	7	nsubj	_	_
+7	тежи	тежа	VERB	Vpiif-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+8	от	от	ADP	R	_	10	case	_	_
+9	120	120	NUM	Mc-pi	Definite=Ind|Number=Plur|NumType=Card	10	nummod	_	_
+10	кг	килограм	NOUN	Ncmt	Gender=Masc|Number=Count	7	iobj	_	_
+11	до	до	ADP	R	_	13	case	_	_
+12	130	130	NUM	Mc-pi	Definite=Ind|Number=Plur|NumType=Card	13	nummod	_	_
+13	кг	килограм	NOUN	Ncmt	Gender=Masc|Number=Count	10	nmod	_	SpaceAfter=No
+14	,	,	PUNCT	punct	_	15	punct	_	_
+15	високо	високо	ADV	Dm	Degree=Pos	7	conj	_	_
+16	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	15	cop	_	_
+17	до	до	ADP	R	_	19	case	_	_
+18	1	един	NUM	Mcmsi	Definite=Ind|Gender=Masc|Number=Sing|NumType=Card	19	nummod	_	_
+19	м	м	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	15	obl	_	SpaceAfter=No
+20	.	.	PUNCT	punct	_	7	punct	_	_
+
+# sent_id = 28
+# text = Майката го кърми 2 – 3 години, то бозае с устата си.
+1	Майката	майка	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	3	nsubj	_	_
+2	го	аз	PRON	Ppetas3m	Case=Acc|Gender=Masc|Number=Sing|Person=3|PronType=Prs	3	obj	_	_
+3	кърми	кърмя	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+4	2	два	NUM	Mcmpi	Definite=Ind|Gender=Masc|Number=Plur|NumType=Card	5	nummod	_	_
+5	–	–	NOUN	Ncmt	Gender=Masc|Number=Count	3	obl	_	_
+6	3	три	NUM	Mc-pi	Definite=Ind|Number=Plur|NumType=Card	7	nummod	_	_
+7	години	година	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	3	obl	_	SpaceAfter=No
+8	,	,	PUNCT	punct	_	10	punct	_	_
+9	то	аз	PRON	Ppe-os3n	Case=Nom|Gender=Neut|Number=Sing|Person=3|PronType=Prs	10	nsubj	_	_
+10	бозае	бозая	VERB	Vpiif-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	3	conj	_	_
+11	с	с	ADP	R	_	12	case	_	_
+12	устата	уста	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	10	obl	_	_
+13	си	свой	PRON	Psxto	Case=Nom|Poss=Yes|PronType=Prs|Reflex=Yes	12	det	_	SpaceAfter=No
+14	.	.	PUNCT	punct	_	3	punct	_	_
+
+# sent_id = 29
+# text = Единствените хищници, които биха могли да убият слончето, са лъвове и хиени.
+1	Единствените	единствен	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	2	amod	_	_
+2	хищници	хищница	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	12	nsubj	_	SpaceAfter=No
+3	,	,	PUNCT	punct	_	6	punct	_	_
+4	които	който	PRON	Pre-op	Case=Nom|Number=Plur|PronType=Rel	6	nsubj	_	_
+5	биха	съм	AUX	Vxitu-o3p	Aspect=Imp|Mood=Cnd|Number=Plur|Person=3|VerbForm=Fin	6	aux	_	_
+6	могли	мога	VERB	Vpiicao-p-i	Aspect=Imp|Definite=Ind|Number=Plur|Tense=Past|VerbForm=Part|Voice=Act	2	acl:relcl	_	_
+7	да	да	AUX	Tx	_	8	aux	_	_
+8	убият	убия	VERB	Vpptf-r3p	Aspect=Perf|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	6	xcomp	_	_
+9	слончето	слонче	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	8	obj	_	SpaceAfter=No
+10	,	,	PUNCT	punct	_	6	punct	_	_
+11	са	съм	AUX	Vxitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	12	cop	_	_
+12	лъвове	лъв	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	0	root	_	_
+13	и	и	CCONJ	Cp	_	14	cc	_	_
+14	хиени	хиена	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	12	conj	_	SpaceAfter=No
+15	.	.	PUNCT	punct	_	12	punct	_	_
+
+# sent_id = 30
+# text = От тях майката слоница го пази решително.
+1	От	от	ADP	R	_	2	case	_	_
+2	тях	аз	PRON	Ppelap3	Case=Acc|Number=Plur|Person=3|PronType=Prs	6	obl	_	_
+3	майката	майка	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	6	nsubj	_	_
+4	слоница	слоница	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	3	nmod	_	_
+5	го	аз	PRON	Ppetas3m	Case=Acc|Gender=Masc|Number=Sing|Person=3|PronType=Prs	6	obj	_	_
+6	пази	пазя-(се)	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+7	решително	решително	ADV	Dm	Degree=Pos	6	advmod	_	SpaceAfter=No
+8	.	.	PUNCT	punct	_	6	punct	_	_
+
+# sent_id = 31
+# text = Като истинска майка никога не губи малкото от погледа си, силно го обича.
+1	Като	като	ADP	R	_	3	case	_	_
+2	истинска	истински	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	3	amod	_	_
+3	майка	майка	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	6	obl	_	_
+4	никога	никога	ADV	Pnt	PronType=Neg	6	advmod	_	_
+5	не	не	PART	Tn	Polarity=Neg	6	advmod	_	_
+6	губи	губя-(се)	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+7	малкото	малко	ADV	Md-pd	Definite=Def|Degree=Pos|Number=Plur|NumType=Card	6	obj	_	_
+8	от	от	ADP	R	_	9	case	_	_
+9	погледа	поглед	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	7	obl	_	_
+10	си	свой	PRON	Psxto	Case=Nom|Poss=Yes|PronType=Prs|Reflex=Yes	9	det	_	SpaceAfter=No
+11	,	,	PUNCT	punct	_	14	punct	_	_
+12	силно	силно	ADV	Dm	Degree=Pos	14	advmod	_	_
+13	го	аз	PRON	Ppetas3m	Case=Acc|Gender=Masc|Number=Sing|Person=3|PronType=Prs	14	obj	_	_
+14	обича	обичам	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	6	conj	_	SpaceAfter=No
+15	.	.	PUNCT	punct	_	6	punct	_	_
+
+# sent_id = 32
+# text = Когато малкото е в беда, всички женски слонове от стадото са готови да помогнат.
+1	Когато	когато	ADV	Prt	PronType=Rel	5	advmod	_	_
+2	малкото	малко	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	5	nsubj	_	_
+3	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	5	cop	_	_
+4	в	в	ADP	R	_	5	case	_	_
+5	беда	беда	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	13	advcl	_	SpaceAfter=No
+6	,	,	PUNCT	punct	_	5	punct	_	_
+7	всички	всеки	DET	Pce-op	Case=Nom|Number=Plur|PronType=Tot	9	det	_	_
+8	женски	женски	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	9	amod	_	_
+9	слонове	слон	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	13	nsubj	_	_
+10	от	от	ADP	R	_	11	case	_	_
+11	стадото	стадо	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	9	nmod	_	_
+12	са	съм	AUX	Vxitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	13	cop	_	_
+13	готови	готов	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	0	root	_	_
+14	да	да	AUX	Tx	_	15	aux	_	_
+15	помогнат	помогна	VERB	Vppif-r3p	Aspect=Perf|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	13	csubj	_	SpaceAfter=No
+16	.	.	PUNCT	punct	_	13	punct	_	_
+
+# sent_id = 33
+# text = Цялото стадо се движи със скоростта на движение на малките.
+1	Цялото	цял	ADJ	Ansd	Definite=Def|Degree=Pos|Gender=Neut|Number=Sing	2	amod	_	_
+2	стадо	стадо	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	4	nsubj	_	_
+3	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	4	expl	_	_
+4	движи	движа-(се)	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+5	със	със	ADP	R	_	6	case	_	_
+6	скоростта	скорост	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	4	iobj	_	_
+7	на	на	ADP	R	_	8	case	_	_
+8	движение	движение	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	6	nmod	_	_
+9	на	на	ADP	R	_	10	case	_	_
+10	малките	малък	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	8	nmod	_	SpaceAfter=No
+11	.	.	PUNCT	punct	_	4	punct	_	SpacesAfter=\n
+
+# sent_id = 34
+# text = Слоновете общуват помежду си дори когато са се пръснали да пасат на обширна територия (до 10 км).
+1	Слоновете	слон	NOUN	Ncmpd	Definite=Def|Gender=Masc|Number=Plur	2	nsubj	_	_
+2	общуват	общувам	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+3	помежду	помежду	ADP	R	_	4	case	_	_
+4	си	се	PRON	Ppxtd	Case=Dat|PronType=Prs|Reflex=Yes	2	obl	_	_
+5	дори	дори	PART	Te	_	9	discourse	_	_
+6	когато	когато	ADV	Prt	PronType=Rel	9	advmod	_	_
+7	са	съм	AUX	Vxitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	9	aux	_	_
+8	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	9	expl	_	_
+9	пръснали	пръсна-(се)	VERB	Vpptcao-p-i	Aspect=Perf|Definite=Ind|Number=Plur|Tense=Past|VerbForm=Part|Voice=Act	2	advcl	_	_
+10	да	да	AUX	Tx	_	11	aux	_	_
+11	пасат	пасам	VERB	Vpiif-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	9	xcomp	_	_
+12	на	на	ADP	R	_	14	case	_	_
+13	обширна	обширен	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	14	amod	_	_
+14	територия	територия	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	11	iobj	_	_
+15	(	(	PUNCT	punct	_	18	punct	_	SpaceAfter=No
+16	до	до	ADP	R	_	18	case	_	_
+17	10	10	NUM	Mc-pi	Definite=Ind|Number=Plur|NumType=Card	18	nummod	_	_
+18	км	километър	NOUN	Ncmt	Gender=Masc|Number=Count	14	nmod	_	SpaceAfter=No
+19	)	)	PUNCT	punct	_	18	punct	_	SpaceAfter=No
+20	.	.	PUNCT	punct	_	2	punct	_	_
+
+# sent_id = 35
+# text = Поддържат връзка с инфразвуци (звуци, които не могат да бъдат чути от хората), а когато са близо един до друг, издават характерен рев.
+1	Поддържат	поддържам	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+2	връзка	връзка	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	1	obj	_	_
+3	с	с	ADP	R	_	4	case	_	_
+4	инфразвуци	инфразвук	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	2	nmod	_	_
+5	(	(	PUNCT	punct	_	6	punct	_	SpaceAfter=No
+6	звуци	звук	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	4	appos	_	SpaceAfter=No
+7	,	,	PUNCT	punct	_	10	punct	_	_
+8	които	който	PRON	Pre-op	Case=Nom|Number=Plur|PronType=Rel	10	nsubj	_	_
+9	не	не	PART	Tn	Polarity=Neg	10	advmod	_	_
+10	могат	мога	VERB	Vpiif-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	4	acl:relcl	_	_
+11	да	да	AUX	Tx	_	13	aux	_	_
+12	бъдат	бъда	AUX	Vyptf-r3p	Aspect=Perf|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	13	aux:pass	_	_
+13	чути	чут	VERB	Vpptcv--p-i	Aspect=Perf|Definite=Ind|Number=Plur|VerbForm=Part|Voice=Pass	10	xcomp	_	_
+14	от	от	ADP	R	_	15	case	_	_
+15	хората	хора	NOUN	Nc-ld	Definite=Def|Number=Ptan	13	iobj	_	SpaceAfter=No
+16	)	)	PUNCT	punct	_	6	punct	_	SpaceAfter=No
+17	,	,	PUNCT	punct	_	18	punct	_	_
+18	а	а	CCONJ	Cp	_	26	cc	_	_
+19	когато	когато	ADV	Prt	PronType=Rel	21	advmod	_	_
+20	са	съм	AUX	Vxitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	21	cop	_	_
+21	близо	близо	ADV	Dl	Degree=Pos	26	advcl	_	_
+22	един	един	DET	Mcmsi	Case=Nom|Definite=Ind|Gender=Masc|Number=Sing|PronType=Ind	21	nsubj	_	_
+23	до	до	ADP	R	_	24	case	_	_
+24	друг	друг	ADJ	Amsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	22	nmod	_	SpaceAfter=No
+25	,	,	PUNCT	punct	_	21	punct	_	_
+26	издават	издавам-(се)	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	1	conj	_	_
+27	характерен	характерен	ADJ	Amsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	28	amod	_	_
+28	рев.	рев.	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	26	obj	_	SpaceAfter=No
+

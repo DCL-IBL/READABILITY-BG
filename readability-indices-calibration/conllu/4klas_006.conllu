@@ -1,0 +1,93 @@
+# newdoc id = 4klas_006
+# grade = 4
+# level = 4
+# type = literary
+# source_set = exam
+# generator = UDPipe 2, https://lindat.mff.cuni.cz/services/udpipe
+# udpipe_model = bulgarian-btb-ud-2.17-251125
+# udpipe_model_licence = CC BY-NC-SA
+# newdoc
+# newpar
+# sent_id = 1
+# text = Костенурка и заек спорели кой е по-бърз.
+1	Костенурка	костенурка	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	4	nsubj	_	_
+2	и	и	CCONJ	Cp	_	3	cc	_	_
+3	заек	заек	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	1	conj	_	_
+4	спорели	спореля	VERB	Vpptcao-p-i	Aspect=Perf|Definite=Ind|Number=Plur|Tense=Past|VerbForm=Part|Voice=Act	0	root	_	_
+5	кой	кой	PRON	Pie-os-m	Case=Nom|Gender=Masc|Number=Sing|PronType=Int	7	nsubj	_	_
+6	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	7	cop	_	_
+7	по-бърз	бърз	ADJ	Amsi	Definite=Ind|Degree=Cmp|Gender=Masc|Number=Sing	4	ccomp	_	SpaceAfter=No
+8	.	.	PUNCT	punct	_	4	punct	_	SpacesAfter=\n
+
+# sent_id = 2
+# text = Решили да се състезават.
+1	Решили	реша	VERB	Vpptcao-p-i	Aspect=Perf|Definite=Ind|Number=Plur|Tense=Past|VerbForm=Part|Voice=Act	0	root	_	_
+2	да	да	AUX	Tx	_	4	aux	_	_
+3	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	4	expl	_	_
+4	състезават	състезавам-се	VERB	Vpiif-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	1	ccomp	_	SpaceAfter=No
+5	.	.	PUNCT	punct	_	1	punct	_	SpacesAfter=\n
+
+# sent_id = 3
+# text = Те определили мястото и разстоянието и се разделили.
+1	Те	аз	PRON	Ppe-op3	Case=Nom|Number=Plur|Person=3|PronType=Prs	2	nsubj	_	_
+2	определили	определя-(се)	VERB	Vpptcao-p-i	Aspect=Perf|Definite=Ind|Number=Plur|Tense=Past|VerbForm=Part|Voice=Act	0	root	_	_
+3	мястото	място	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	2	obj	_	_
+4	и	и	CCONJ	Cp	_	5	cc	_	_
+5	разстоянието	разстояние	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	3	conj	_	_
+6	и	и	CCONJ	Cp	_	8	cc	_	_
+7	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	8	expl	_	_
+8	разделили	разделя-(се)	VERB	Vpptcao-p-i	Aspect=Perf|Definite=Ind|Number=Plur|Tense=Past|VerbForm=Part|Voice=Act	2	conj	_	SpaceAfter=No
+9	.	.	PUNCT	punct	_	2	punct	_	SpacesAfter=\n
+
+# sent_id = 4
+# text = Заекът се осланял на вродената си пъргавина и не се постарал да бяга бързо, а легнал край пътя и заспал.
+1	Заекът	заек	NOUN	Ncmsf	Definite=Def|Gender=Masc|Number=Sing	3	nsubj	_	_
+2	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	3	expl	_	_
+3	осланял	осланя-(се)	VERB	Vpptcao-smi	Aspect=Perf|Definite=Ind|Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part|Voice=Act	0	root	_	_
+4	на	на	ADP	R	_	7	case	_	_
+5	вродената	вроден	ADJ	Afsd	Definite=Def|Degree=Pos|Gender=Fem|Number=Sing	7	amod	_	_
+6	си	свой	PRON	Psxto	Case=Nom|Poss=Yes|PronType=Prs|Reflex=Yes	5	det	_	_
+7	пъргавина	пъргавина	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	3	iobj	_	_
+8	и	и	CCONJ	Cp	_	11	cc	_	_
+9	не	не	PART	Tn	Polarity=Neg	11	advmod	_	_
+10	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	11	expl	_	_
+11	постарал	постарам	VERB	Vpptcao-smi	Aspect=Perf|Definite=Ind|Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part|Voice=Act	3	conj	_	_
+12	да	да	AUX	Tx	_	13	aux	_	_
+13	бяга	бягам	VERB	Vpiif-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	11	xcomp	_	_
+14	бързо	бързо	ADV	Dm	Degree=Pos	13	advmod	_	SpaceAfter=No
+15	,	,	PUNCT	punct	_	16	punct	_	_
+16	а	а	CCONJ	Cp	_	17	cc	_	_
+17	легнал	легна	VERB	Vppicao-smi	Aspect=Perf|Definite=Ind|Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part|Voice=Act	3	conj	_	_
+18	край	край	ADP	R	_	19	case	_	_
+19	пътя	път	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	17	iobj	_	_
+20	и	и	CCONJ	Cp	_	21	cc	_	_
+21	заспал	заспя	VERB	Vppicao-smi	Aspect=Perf|Definite=Ind|Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part|Voice=Act	17	conj	_	SpaceAfter=No
+22	.	.	PUNCT	punct	_	3	punct	_	SpacesAfter=\n
+
+# sent_id = 5
+# text = Костенурката била наясно, че се движи бавно, затова тичала без почивка.
+1	Костенурката	костенурка	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	3	nsubj	_	_
+2	била	съм	AUX	Vxitcat-sfi	Aspect=Imp|Definite=Ind|Gender=Fem|Mood=Ind|Number=Sing|VerbForm=Part|Voice=Act	3	cop	_	_
+3	наясно	наясно	ADV	Dm	Degree=Pos	0	root	_	SpaceAfter=No
+4	,	,	PUNCT	punct	_	7	punct	_	_
+5	че	че	SCONJ	Cs	_	7	mark	_	_
+6	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	7	expl	_	_
+7	движи	движа-(се)	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	3	csubj	_	_
+8	бавно	бавно	ADV	Dm	Degree=Pos	7	advmod	_	SpaceAfter=No
+9	,	,	PUNCT	punct	_	11	punct	_	_
+10	затова	затова	ADV	Pds	_	11	advmod	_	_
+11	тичала	тичам	VERB	Vpitcam-sfi	Aspect=Imp|Definite=Ind|Gender=Fem|Number=Sing|Tense=Imp|VerbForm=Part|Voice=Act	7	advcl	_	_
+12	без	без	ADP	R	_	13	case	_	_
+13	почивка	почивка	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	11	obl	_	SpaceAfter=No
+14	.	.	PUNCT	punct	_	3	punct	_	SpacesAfter=\n
+
+# sent_id = 6
+# text = Така надминала спящия заек и победила.
+1	Така	така	ADV	Pdm	PronType=Dem	2	advmod	_	_
+2	надминала	надмина	VERB	Vpptcao-sfi	Aspect=Perf|Definite=Ind|Gender=Fem|Number=Sing|Tense=Past|VerbForm=Part|Voice=Act	0	root	_	_
+3	спящия	спящ	ADJ	Amsh	Definite=Def|Degree=Pos|Gender=Masc|Number=Sing	4	amod	_	_
+4	заек	заек	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	2	obj	_	_
+5	и	и	CCONJ	Cp	_	6	cc	_	_
+6	победила	победя	VERB	Vpptcao-sfi	Aspect=Perf|Definite=Ind|Gender=Fem|Number=Sing|Tense=Past|VerbForm=Part|Voice=Act	2	conj	_	SpaceAfter=No
+7	.	.	PUNCT	punct	_	2	punct	_	SpaceAfter=No
+

@@ -1,0 +1,345 @@
+# newdoc id = 10klas_010
+# grade = 10
+# level = 10
+# type = informational
+# source_set = exam
+# generator = UDPipe 2, https://lindat.mff.cuni.cz/services/udpipe
+# udpipe_model = bulgarian-btb-ud-2.17-251125
+# udpipe_model_licence = CC BY-NC-SA
+# newdoc
+# newpar
+# sent_id = 1
+# text = В ерата на дигиталната трансформация образованието преминава през фундаментална промяна.
+1	В	в	ADP	R	_	2	case	_	_
+2	ерата	ера	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	7	obl	_	_
+3	на	на	ADP	R	_	5	case	_	_
+4	дигиталната	дигитален	ADJ	Afsd	Definite=Def|Degree=Pos|Gender=Fem|Number=Sing	5	amod	_	_
+5	трансформация	трансформация	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	2	nmod	_	_
+6	образованието	образование	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	7	nsubj	_	_
+7	преминава	преминавам	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+8	през	през	ADP	R	_	10	case	_	_
+9	фундаментална	фундаментален	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	10	amod	_	_
+10	промяна	промяна	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	7	iobj	_	SpaceAfter=No
+11	.	.	PUNCT	punct	_	7	punct	_	SpacesAfter=\n
+
+# sent_id = 2
+# text = Навлизането на таблети и лаптопи в класните стаи постави началото на дебат за това как мозъкът усвоява информация най-ефективно.
+1	Навлизането	навлизане	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	9	nsubj	_	_
+2	на	на	ADP	R	_	3	case	_	_
+3	таблети	таблет	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	1	nmod	_	_
+4	и	и	CCONJ	Cp	_	5	cc	_	_
+5	лаптопи	лаптоп	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	3	conj	_	_
+6	в	в	ADP	R	_	8	case	_	_
+7	класните	класен	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	8	amod	_	_
+8	стаи	стая	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	3	nmod	_	_
+9	постави	поставя-(се)	VERB	Vpptf-o3s	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	0	root	_	_
+10	началото	начало	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	9	obj	_	_
+11	на	на	ADP	R	_	12	case	_	_
+12	дебат	дебат	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	10	nmod	_	_
+13	за	за	ADP	R	_	14	case	_	_
+14	това	този	DET	Pde-os-n	Case=Nom|Gender=Neut|Number=Sing|PronType=Dem	10	nmod	_	_
+15	как	как	ADV	Pim	PronType=Int	17	advmod	_	_
+16	мозъкът	мозък	NOUN	Ncmsf	Definite=Def|Gender=Masc|Number=Sing	17	nsubj	_	_
+17	усвоява	усвоявам	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	14	acl	_	_
+18	информация	информация	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	17	obj	_	_
+19	най-ефективно	ефективно	ADV	Dm	Degree=Sup	17	advmod	_	SpaceAfter=No
+20	.	.	PUNCT	punct	_	9	punct	_	SpacesAfter=\n
+
+# sent_id = 3
+# text = Тезата на привържениците на дигитализацията е, че технологиите подобряват учебния процес, осигурявайки по-висока интерактивност и достъпност.
+1	Тезата	теза	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	6	nsubj	_	_
+2	на	на	ADP	R	_	3	case	_	_
+3	привържениците	привърженик	NOUN	Ncmpd	Definite=Def|Gender=Masc|Number=Plur	1	nmod	_	_
+4	на	на	ADP	R	_	5	case	_	_
+5	дигитализацията	дигитализация	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	3	nmod	_	_
+6	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	SpaceAfter=No
+7	,	,	PUNCT	punct	_	10	punct	_	_
+8	че	че	SCONJ	Cs	_	10	mark	_	_
+9	технологиите	технология	NOUN	Ncfpd	Definite=Def|Gender=Fem|Number=Plur	10	nsubj	_	_
+10	подобряват	подобрявам	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	6	ccomp	_	_
+11	учебния	учебен	ADJ	Amsh	Definite=Def|Degree=Pos|Gender=Masc|Number=Sing	12	amod	_	_
+12	процес	процес	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	10	obj	_	SpaceAfter=No
+13	,	,	PUNCT	punct	_	14	punct	_	_
+14	осигурявайки	осигурявам-(се)	ADV	Vpitg	_	10	advmod	_	_
+15	по-висока	висок	ADJ	Afsi	Definite=Ind|Degree=Cmp|Gender=Fem|Number=Sing	16	amod	_	_
+16	интерактивност	интерактивност	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	10	obj	_	_
+17	и	и	CCONJ	Cp	_	18	cc	_	_
+18	достъпност	достъпност	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	16	conj	_	SpaceAfter=No
+19	.	.	PUNCT	punct	_	6	punct	_	SpacesAfter=\n
+
+# sent_id = 4
+# text = Според редица изследвания в областта на образователните технологии мултимедийното съдържание стимулира едновременно визуалните и слуховите рецептори, което води до по-бързо разбиране на сложни концепции.
+1	Според	според	ADP	R	_	2	case	_	_
+2	редица	редица	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	11	obl	_	_
+3	изследвания	изследване	NOUN	Ncnpi	Definite=Ind|Gender=Neut|Number=Plur	2	nmod	_	_
+4	в	в	ADP	R	_	5	case	_	_
+5	областта	област	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	3	nmod	_	_
+6	на	на	ADP	R	_	8	case	_	_
+7	образователните	образователен	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	8	amod	_	_
+8	технологии	технология	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	5	nmod	_	_
+9	мултимедийното	мултимедиен	ADJ	Ansd	Definite=Def|Degree=Pos|Gender=Neut|Number=Sing	10	amod	_	_
+10	съдържание	съдържание	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	11	nsubj	_	_
+11	стимулира	стимулирам	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+12	едновременно	едновременно	ADV	Dm	Degree=Pos	11	advmod	_	_
+13	визуалните	визуален	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	16	amod	_	_
+14	и	и	CCONJ	Cp	_	15	cc	_	_
+15	слуховите	слухов	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	13	conj	_	_
+16	рецептори	рецептор	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	11	obj	_	SpaceAfter=No
+17	,	,	PUNCT	punct	_	19	punct	_	_
+18	което	който	PRON	Pre-os-n	Case=Nom|Gender=Neut|Number=Sing|PronType=Rel	19	nsubj	_	_
+19	води	водя	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	11	advcl	_	_
+20	до	до	ADP	R	_	22	case	_	_
+21	по-бързо	бърз	ADJ	Ansi	Definite=Ind|Degree=Cmp|Gender=Neut|Number=Sing	22	amod	_	_
+22	разбиране	разбиране	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	19	iobj	_	_
+23	на	на	ADP	R	_	25	case	_	_
+24	сложни	сложен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	25	amod	_	_
+25	концепции	концепция	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	22	nmod	_	SpaceAfter=No
+26	.	.	PUNCT	punct	_	11	punct	_	SpacesAfter=\n
+
+# sent_id = 5
+# text = Дигиталните платформи позволяват учене, при което учениците напредват със собствено темпо.
+1	Дигиталните	дигитален	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	2	amod	_	_
+2	платформи	платформа	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	3	nsubj	_	_
+3	позволяват	позволявам-(си)	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+4	учене	учене	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	3	obj	_	SpaceAfter=No
+5	,	,	PUNCT	punct	_	9	punct	_	_
+6	при	при	ADP	R	_	7	case	_	_
+7	което	който	PRON	Pre-os-n	Case=Nom|Gender=Neut|Number=Sing|PronType=Rel	9	obl	_	_
+8	учениците	ученик	NOUN	Ncmpd	Definite=Def|Gender=Masc|Number=Plur	9	nsubj	_	_
+9	напредват	напредвам	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	4	acl:relcl	_	_
+10	със	със	ADP	R	_	12	case	_	_
+11	собствено	собствен	ADJ	Ansi	Definite=Ind|Degree=Pos|Gender=Neut|Number=Sing	12	amod	_	_
+12	темпо	темпо	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	9	obl	_	SpaceAfter=No
+13	.	.	PUNCT	punct	_	3	punct	_	SpacesAfter=\n
+
+# sent_id = 6
+# text = Освен това възможността за мигновен достъп до огромни бази данни развива уменията за търсене и подбор на информация – ключов компонент от функционалната грамотност в 21. век.
+1	Освен	освен	ADP	R	_	2	case	_	_
+2	това	този	PRON	Pde-os-n	Case=Nom|Gender=Neut|Number=Sing|PronType=Dem	11	obl	_	_
+3	възможността	възможност	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	11	nsubj	_	_
+4	за	за	ADP	R	_	6	case	_	_
+5	мигновен	мигновен	ADJ	Amsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	6	amod	_	_
+6	достъп	достъп	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	3	nmod	_	_
+7	до	до	ADP	R	_	9	case	_	_
+8	огромни	огромен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	9	amod	_	_
+9	бази	база	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	6	nmod	_	_
+10	данни	данна	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	9	nmod	_	_
+11	развива	развивам-(се)	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+12	уменията	умение	NOUN	Ncnpd	Definite=Def|Gender=Neut|Number=Plur	11	obj	_	_
+13	за	за	ADP	R	_	14	case	_	_
+14	търсене	търсене	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	12	nmod	_	_
+15	и	и	CCONJ	Cp	_	16	cc	_	_
+16	подбор	подбор	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	14	conj	_	_
+17	на	на	ADP	R	_	18	case	_	_
+18	информация	информация	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	16	nmod	_	_
+19	–	–	PRON	A	_	21	cc	_	_
+20	ключов	ключов	ADJ	Amsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	21	amod	_	_
+21	компонент	компонент	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	11	obj	_	_
+22	от	от	ADP	R	_	24	case	_	_
+23	функционалната	функционален	ADJ	Afsd	Definite=Def|Degree=Pos|Gender=Fem|Number=Sing	24	amod	_	_
+24	грамотност	грамотност	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	21	nmod	_	_
+25	в	в	ADP	R	_	27	case	_	_
+26	21.	21.	ADJ	Momsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing|NumType=Ord	27	amod	_	_
+27	век	век	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	24	nmod	_	SpaceAfter=No
+28	.	.	PUNCT	punct	_	11	punct	_	SpacesAfter=\n
+
+# sent_id = 7
+# text = От друга страна, психолозите, които изследват познавателните способности, и невробиолозите предупреждават за негативните последици от дигиталното четене.
+1	От	от	ADP	R	_	3	case	_	_
+2	друга	друг	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	3	amod	_	_
+3	страна	страна	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	14	obl	_	SpaceAfter=No
+4	,	,	PUNCT	punct	_	3	punct	_	_
+5	психолозите	психолог	NOUN	Ncmpd	Definite=Def|Gender=Masc|Number=Plur	14	nsubj	_	SpaceAfter=No
+6	,	,	PUNCT	punct	_	8	punct	_	_
+7	които	който	PRON	Pre-op	Case=Nom|Number=Plur|PronType=Rel	8	nsubj	_	_
+8	изследват	изследвам	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	5	acl:relcl	_	_
+9	познавателните	познавателен	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	10	amod	_	_
+10	способности	способност	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	8	obj	_	SpaceAfter=No
+11	,	,	PUNCT	punct	_	8	punct	_	_
+12	и	и	CCONJ	Cp	_	13	cc	_	_
+13	невробиолозите	невробиолог	NOUN	Ncmpd	Definite=Def|Gender=Masc|Number=Plur	5	conj	_	_
+14	предупреждават	предупреждавам	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+15	за	за	ADP	R	_	17	case	_	_
+16	негативните	негативен	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	17	amod	_	_
+17	последици	последица	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	14	iobj	_	_
+18	от	от	ADP	R	_	20	case	_	_
+19	дигиталното	дигитален	ADJ	Ansd	Definite=Def|Degree=Pos|Gender=Neut|Number=Sing	20	amod	_	_
+20	четене	четене	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	17	nmod	_	SpaceAfter=No
+21	.	.	PUNCT	punct	_	14	punct	_	SpacesAfter=\n
+
+# sent_id = 8
+# text = Проучвания сочат, че при четене от екран се появява така нареченият „ефект на повърхностното прелистване“.
+1	Проучвания	проучване	NOUN	Ncnpi	Definite=Ind|Gender=Neut|Number=Plur	2	nsubj	_	_
+2	сочат	соча	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	SpaceAfter=No
+3	,	,	PUNCT	punct	_	10	punct	_	_
+4	че	че	SCONJ	Cs	_	10	mark	_	_
+5	при	при	ADP	R	_	6	case	_	_
+6	четене	четене	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	10	obl	_	_
+7	от	от	ADP	R	_	8	case	_	_
+8	екран	екран	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	6	nmod	_	_
+9	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	10	expl	_	_
+10	появява	появявам-се	VERB	Vpiif-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	2	ccomp	_	_
+11	така	така	ADV	Pdm	PronType=Dem	10	advmod	_	_
+12	нареченият	наречен	ADJ	Vpptcv--smf	Aspect=Perf|Definite=Def|Degree=Pos|Gender=Masc|Number=Sing|VerbForm=Part|Voice=Pass	14	amod	_	_
+13	„	„	PUNCT	punct	_	14	punct	_	SpaceAfter=No
+14	ефект	ефект	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	10	nsubj	_	_
+15	на	на	ADP	R	_	17	case	_	_
+16	повърхностното	повърхностен	ADJ	Ansd	Definite=Def|Degree=Pos|Gender=Neut|Number=Sing	17	amod	_	_
+17	прелистване“	прелистване“	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	14	nmod	_	SpaceAfter=No
+18	.	.	PUNCT	punct	_	2	punct	_	SpacesAfter=\n
+
+# sent_id = 9
+# text = Мозъкът свиква да сканира текста в търсене на ключови думи, вместо да се задълбочава в линейно разположеното съдържание.
+1	Мозъкът	мозък	NOUN	Ncmsf	Definite=Def|Gender=Masc|Number=Sing	2	nsubj	_	_
+2	свиква	свиквам	VERB	Vpiif-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+3	да	да	AUX	Tx	_	4	aux	_	_
+4	сканира	сканирам	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	2	ccomp	_	_
+5	текста	текст	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	4	obj	_	_
+6	в	в	ADP	R	_	7	case	_	_
+7	търсене	търсене	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	4	obl	_	_
+8	на	на	ADP	R	_	10	case	_	_
+9	ключови	ключов	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	10	amod	_	_
+10	думи	дума	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	7	nmod	_	SpaceAfter=No
+11	,	,	PUNCT	punct	_	15	punct	_	_
+12	вместо	вместо	ADP	R	_	15	case	_	_
+13	да	да	AUX	Tx	_	15	aux	_	_
+14	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	15	expl	_	_
+15	задълбочава	задълбочавам	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	2	advcl	_	_
+16	в	в	ADP	R	_	19	case	_	_
+17	линейно	линейно	ADV	Dm	Degree=Pos	18	advmod	_	_
+18	разположеното	разположа	ADJ	Vpptcv--snd	Aspect=Perf|Definite=Def|Degree=Pos|Gender=Neut|Number=Sing|VerbForm=Part|Voice=Pass	19	amod	_	_
+19	съдържание	съдържание	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	15	iobj	_	SpaceAfter=No
+20	.	.	PUNCT	punct	_	2	punct	_	SpacesAfter=\n
+
+# sent_id = 10
+# text = Синята светлина и постоянните известия разсейват вниманието и това пречи на преминаването на информацията от кратковременната в дълговременната памет.
+1	Синята	син	ADJ	Afsd	Definite=Def|Degree=Pos|Gender=Fem|Number=Sing	2	amod	_	_
+2	светлина	светлина	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	6	nsubj	_	_
+3	и	и	CCONJ	Cp	_	5	cc	_	_
+4	постоянните	постоянен	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	5	amod	_	_
+5	известия	известие	NOUN	Ncnpi	Definite=Ind|Gender=Neut|Number=Plur	2	conj	_	_
+6	разсейват	разсейвам-(се)	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+7	вниманието	внимание	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	6	obj	_	_
+8	и	и	CCONJ	Cp	_	10	cc	_	_
+9	това	този	PRON	Pde-os-n	Case=Nom|Gender=Neut|Number=Sing|PronType=Dem	10	nsubj	_	_
+10	пречи	преча-(се)	VERB	Vpiif-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	6	conj	_	_
+11	на	на	ADP	R	_	12	case	_	_
+12	преминаването	преминаване	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	10	iobj	_	_
+13	на	на	ADP	R	_	14	case	_	_
+14	информацията	информация	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	12	nmod	_	_
+15	от	от	ADP	R	_	16	case	_	_
+16	кратковременната	кратковременен	ADJ	Afsd	Definite=Def|Degree=Pos|Gender=Fem|Number=Sing	12	nmod	_	_
+17	в	в	ADP	R	_	19	case	_	_
+18	дълговременната	дълговременен	ADJ	Afsd	Definite=Def|Degree=Pos|Gender=Fem|Number=Sing	19	amod	_	_
+19	памет	памет	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	16	obl	_	SpaceAfter=No
+20	.	.	PUNCT	punct	_	6	punct	_	SpacesAfter=\n
+
+# sent_id = 11
+# text = За разлика от екрана хартията осигурява пространствени ориентири.
+1	За	за	ADP	R	ExtPos=ADP	4	case	_	_
+2	разлика	разлика	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	1	fixed	_	_
+3	от	от	ADP	R	_	1	fixed	_	_
+4	екрана	екран	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	6	obl	_	_
+5	хартията	хартия	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	6	nsubj	_	_
+6	осигурява	осигурявам	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+7	пространствени	пространствен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	8	amod	_	_
+8	ориентири	ориентир	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	6	obj	_	SpaceAfter=No
+9	.	.	PUNCT	punct	_	6	punct	_	SpacesAfter=\n
+
+# sent_id = 12
+# text = Фиксираното място на думите и физическото усещане за страниците помагат на паметта да изгради по-стабилни мисловни карти.
+1	Фиксираното	фиксирам	ADJ	Vpptcv--snd	Aspect=Perf|Definite=Def|Degree=Pos|Gender=Neut|Number=Sing|VerbForm=Part|Voice=Pass	2	amod	_	_
+2	място	място	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	10	nsubj	_	_
+3	на	на	ADP	R	_	4	case	_	_
+4	думите	дума	NOUN	Ncfpd	Definite=Def|Gender=Fem|Number=Plur	2	nmod	_	_
+5	и	и	CCONJ	Cp	_	7	cc	_	_
+6	физическото	физически	ADJ	Ansd	Definite=Def|Degree=Pos|Gender=Neut|Number=Sing	7	amod	_	_
+7	усещане	усещане	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	2	conj	_	_
+8	за	за	ADP	R	_	9	case	_	_
+9	страниците	страница	NOUN	Ncfpd	Definite=Def|Gender=Fem|Number=Plur	7	nmod	_	_
+10	помагат	помагам	VERB	Vpiif-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+11	на	на	ADP	R	_	12	case	_	_
+12	паметта	памет	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	14	iobj	_	_
+13	да	да	AUX	Tx	_	14	aux	_	_
+14	изгради	изградя	VERB	Vpptf-r3s	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	10	ccomp	_	_
+15	по-стабилни	стабилен	ADJ	A-pi	Definite=Ind|Degree=Cmp|Number=Plur	17	amod	_	_
+16	мисловни	мисловен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	17	amod	_	_
+17	карти	карта	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	14	obj	_	SpaceAfter=No
+18	.	.	PUNCT	punct	_	10	punct	_	SpacesAfter=\n
+
+# sent_id = 13
+# text = Въпросът не е в избора между един от двата начина на четене, а в тяхното съчетаване.
+1	Въпросът	въпрос	NOUN	Ncmsf	Definite=Def|Gender=Masc|Number=Sing	5	nsubj	_	_
+2	не	не	PART	Tn	Polarity=Neg	5	advmod	_	_
+3	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	5	cop	_	_
+4	в	в	ADP	R	_	5	case	_	_
+5	избора	избор	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	0	root	_	_
+6	между	между	ADP	R	_	7	case	_	_
+7	един	един	NUM	Mcmsi	Definite=Ind|Gender=Masc|Number=Sing|NumType=Card	5	nmod	_	_
+8	от	от	ADP	R	_	10	case	_	_
+9	двата	два	NUM	Mcmpd	Definite=Def|Gender=Masc|Number=Plur|NumType=Card	10	nummod	_	_
+10	начина	начин	NOUN	Ncmt	Gender=Masc|Number=Count	7	nmod	_	_
+11	на	на	ADP	R	_	12	case	_	_
+12	четене	четене	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	10	nmod	_	SpaceAfter=No
+13	,	,	PUNCT	punct	_	14	punct	_	_
+14	а	а	CCONJ	Cp	_	17	cc	_	_
+15	в	в	ADP	R	_	17	case	_	_
+16	тяхното	наш	DET	Pszl-s3nd	Definite=Def|Gender=Neut|Number=Sing|Person=3|Poss=Yes|PronType=Prs	17	det	_	_
+17	съчетаване	съчетаване	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	7	conj	_	SpaceAfter=No
+18	.	.	PUNCT	punct	_	5	punct	_	SpacesAfter=\n
+
+# sent_id = 14
+# text = Дигиталните инструменти са незаменими за бърза справка.
+1	Дигиталните	дигитален	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	2	amod	_	_
+2	инструменти	инструмент	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	4	nsubj	_	_
+3	са	съм	AUX	Vxitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	4	cop	_	_
+4	незаменими	незаменим	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	0	root	_	_
+5	за	за	ADP	R	_	7	case	_	_
+6	бърза	бърз	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	7	amod	_	_
+7	справка	справка	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	4	obl	_	SpaceAfter=No
+8	.	.	PUNCT	punct	_	4	punct	_	SpacesAfter=\n
+
+# sent_id = 15
+# text = Класическото четене на хартиен носител – т.е. аналоговото четене, създава предпоставки за критически анализ и дълбоко осмисляне на информацията.
+1	Класическото	класически	ADJ	Ansd	Definite=Def|Degree=Pos|Gender=Neut|Number=Sing	2	amod	_	_
+2	четене	четене	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	11	nsubj	_	_
+3	на	на	ADP	R	_	5	case	_	_
+4	хартиен	хартиен	ADJ	Amsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	5	amod	_	_
+5	носител	носител	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	2	nmod	_	_
+6	–	–	PART	punct	_	7	cc	_	_
+7	т.е.	тоест	NOUN	D	_	5	conj	_	_
+8	аналоговото	аналогов	ADJ	Ansd	Definite=Def|Degree=Pos|Gender=Neut|Number=Sing	9	amod	_	_
+9	четене	четене	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	5	nmod	_	SpaceAfter=No
+10	,	,	PUNCT	punct	_	9	punct	_	_
+11	създава	създавам	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+12	предпоставки	предпоставка	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	11	obj	_	_
+13	за	за	ADP	R	_	15	case	_	_
+14	критически	критически	ADJ	Amsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	15	amod	_	_
+15	анализ	анализ	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	12	nmod	_	_
+16	и	и	CCONJ	Cp	_	18	cc	_	_
+17	дълбоко	дълбок	ADJ	Ansi	Definite=Ind|Degree=Pos|Gender=Neut|Number=Sing	18	amod	_	_
+18	осмисляне	осмисляне	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	15	conj	_	_
+19	на	на	ADP	R	_	20	case	_	_
+20	информацията	информация	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	18	nmod	_	SpaceAfter=No
+21	.	.	PUNCT	punct	_	11	punct	_	SpacesAfter=\n
+
+# sent_id = 16
+# text = Ето защо балансът между иновация и традиция е ключът към успешното изграждане на умения за учене.
+1	Ето	ето	PART	Tv	ExtPos=SCONJ	0	root	_	_
+2	защо	защо	PRON	Pic	PronType=Int	1	fixed	_	_
+3	балансът	баланс	NOUN	Ncmsf	Definite=Def|Gender=Masc|Number=Sing	9	nsubj	_	_
+4	между	между	ADP	R	_	5	case	_	_
+5	иновация	иновация	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	3	nmod	_	_
+6	и	и	CCONJ	Cp	_	7	cc	_	_
+7	традиция	традиция	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	5	conj	_	_
+8	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	9	cop	_	_
+9	ключът	ключ	NOUN	Ncmsf	Definite=Def|Gender=Masc|Number=Sing	1	ccomp	_	_
+10	към	към	ADP	R	_	12	case	_	_
+11	успешното	успешен	ADJ	Ansd	Definite=Def|Degree=Pos|Gender=Neut|Number=Sing	12	amod	_	_
+12	изграждане	изграждане	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	9	nmod	_	_
+13	на	на	ADP	R	_	14	case	_	_
+14	умения	умение	NOUN	Ncnpi	Definite=Ind|Gender=Neut|Number=Plur	12	nmod	_	_
+15	за	за	ADP	R	_	16	case	_	_
+16	учене	учене	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	14	nmod	_	SpaceAfter=No
+17	.	.	PUNCT	punct	_	1	punct	_	SpaceAfter=No
+

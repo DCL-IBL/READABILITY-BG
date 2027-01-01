@@ -1,0 +1,211 @@
+# newdoc id = 12klas_002
+# grade = 12
+# level = 10
+# type = poem
+# source_set = exam
+# generator = UDPipe 2, https://lindat.mff.cuni.cz/services/udpipe
+# udpipe_model = bulgarian-btb-ud-2.17-251125
+# udpipe_model_licence = CC BY-NC-SA
+# newpar
+# sent_id = 1
+# text = Аз искам да те помня все така: бездомна, безнадеждна и унила, в ръка ми вплела пламнала ръка и до сърце ми скръбен лик склонила.
+1	Аз	аз	PRON	Ppe-os1	Case=Nom|Number=Sing|Person=1|PronType=Prs	2	nsubj	_	_
+2	искам	искам	VERB	Vpitf-r1s	Aspect=Imp|Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+3	да	да	AUX	Tx	_	5	aux	_	_
+4	те	аз	PRON	Ppetas2	Case=Acc|Number=Sing|Person=2|PronType=Prs	5	obj	_	_
+5	помня	помня	VERB	Vpitf-r1s	Aspect=Imp|Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin|Voice=Act	2	ccomp	_	_
+6	все	все	ADV	Dq	Degree=Pos	7	advmod	_	_
+7	така	така	ADV	Pdm	PronType=Dem	5	advmod	_	SpaceAfter=No
+8	:	:	PUNCT	punct	_	9	punct	_	_
+9	бездомна	бездомен	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	18	obj	_	SpaceAfter=No
+10	,	,	PUNCT	punct	_	11	punct	_	_
+11	безнадеждна	безнадежден	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	9	conj	_	_
+12	и	и	CCONJ	Cp	_	13	cc	_	_
+13	унила	унил	ADJ	Vppicao-sfi	Aspect=Perf|Definite=Ind|Gender=Fem|Number=Sing|Tense=Past|VerbForm=Part|Voice=Act	9	conj	_	SpaceAfter=No
+14	,	,	PUNCT	punct	_	18	punct	_	_
+15	в	в	ADP	R	_	16	case	_	_
+16	ръка	ръка	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	18	obl	_	_
+17	ми	мой	PRON	Psot--1	Person=1|Poss=Yes|PronType=Prs	16	det	_	_
+18	вплела	вплета	VERB	Vppicao-sfi	Aspect=Perf|Definite=Ind|Gender=Fem|Number=Sing|Tense=Past|VerbForm=Part|Voice=Act	2	conj	_	_
+19	пламнала	пламна	ADJ	Vppicao-sfi	Aspect=Perf|Definite=Ind|Gender=Fem|Number=Sing|Tense=Past|VerbForm=Part|Voice=Act	20	amod	_	_
+20	ръка	ръка	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	18	nsubj	_	_
+21	и	и	CCONJ	Cp	_	27	cc	_	_
+22	до	до	ADP	R	_	23	case	_	_
+23	сърце	сърце	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	27	obl	_	_
+24	ми	мой	PRON	Psot--1	Person=1|Poss=Yes|PronType=Prs	23	det	_	_
+25	скръбен	скръбен	ADJ	Amsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	26	amod	_	_
+26	лик	лик	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	27	nsubj	_	_
+27	склонила	склоня	VERB	Vpptcao-sfi	Aspect=Perf|Definite=Ind|Gender=Fem|Number=Sing|Tense=Past|VerbForm=Part|Voice=Act	18	conj	_	SpaceAfter=No
+28	.	.	PUNCT	punct	_	2	punct	_	_
+
+# sent_id = 2
+# text = Градът далече тръпне в мътен дим, край нас, на хълма, тръпнат дървесата и любовта ни сякаш пò е свята, защото трябва да се разделим.
+1	Градът	град	NOUN	Ncmsf	Definite=Def|Gender=Masc|Number=Sing	3	nsubj	_	_
+2	далече	далече	ADV	Dl	Degree=Pos	3	advmod	_	_
+3	тръпне	тръпна	VERB	Vppif-o3s	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	0	root	_	_
+4	в	в	ADP	R	_	6	case	_	_
+5	мътен	мътен	ADJ	Amsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	6	amod	_	_
+6	дим	дим	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	3	iobj	_	SpaceAfter=No
+7	,	,	PUNCT	punct	_	9	punct	_	_
+8	край	край	ADP	R	_	9	case	_	_
+9	нас	аз	PRON	Ppelap1	Case=Acc|Number=Plur|Person=1|PronType=Prs	6	conj	_	SpaceAfter=No
+10	,	,	PUNCT	punct	_	12	punct	_	_
+11	на	на	ADP	R	_	12	case	_	_
+12	хълма	хълм	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	9	conj	_	SpaceAfter=No
+13	,	,	PUNCT	punct	_	14	punct	_	_
+14	тръпнат	тръпна-(се)	VERB	Vpptf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	3	conj	_	_
+15	дървесата	дървес	NOUN	Ncnpd	Definite=Def|Gender=Neut|Number=Plur	14	obj	_	_
+16	и	и	CCONJ	Cp	_	22	cc	_	_
+17	любовта	любов	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	22	nsubj	_	_
+18	ни	наш	PRON	Pszt--1	Person=1|Poss=Yes|PronType=Prs	17	det	_	_
+19	сякаш	сякаш	ADV	Dd	Degree=Pos	22	advmod	_	_
+20	пò	пò	ADV	Dm	Degree=Pos	22	advmod	_	_
+21	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	22	cop	_	_
+22	свята	свят	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	14	conj	_	SpaceAfter=No
+23	,	,	PUNCT	punct	_	25	punct	_	_
+24	защото	защото	ADV	Prc	_	25	advmod	_	_
+25	трябва	трябва	VERB	Vniif-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	22	advcl	_	_
+26	да	да	AUX	Tx	_	28	aux	_	_
+27	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	28	expl	_	_
+28	разделим	разделя-(се)	VERB	Vpptf-r1p	Aspect=Perf|Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin|Voice=Act	25	ccomp	_	SpaceAfter=No
+29	.	.	PUNCT	punct	_	3	punct	_	SpacesAfter=\n\n
+
+# newpar
+# sent_id = 3
+# text = „В зори ще тръгна, ти в зори дойди и донеси ми своя взор прощален – да го припомня верен и печален в часа, когато Тя ще победи!“
+1	„	„	PUNCT	punct	_	5	punct	_	SpaceAfter=No
+2	В	в	ADP	R	_	3	case	_	_
+3	зори	зора	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	5	obl	_	_
+4	ще	ще	AUX	Tx	_	5	aux	_	_
+5	тръгна	тръгна-(си)	VERB	Vppif-r1s	Aspect=Perf|Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	SpaceAfter=No
+6	,	,	PUNCT	punct	_	10	punct	_	_
+7	ти	аз	PRON	Ppe-os2	Case=Nom|Number=Sing|Person=2|PronType=Prs	10	nsubj	_	_
+8	в	в	ADP	R	_	9	case	_	_
+9	зори	зора	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	10	obl	_	_
+10	дойди	дойда	VERB	Vppif-o3s	Aspect=Perf|Mood=Imp|Number=Sing|Person=2|VerbForm=Fin	5	conj	_	_
+11	и	и	CCONJ	Cp	_	12	cc	_	_
+12	донеси	донеса	VERB	Vpptz--2s	Aspect=Perf|Mood=Imp|Number=Sing|Person=2|VerbForm=Fin	5	conj	_	_
+13	ми	аз	PRON	Ppetds1	Case=Dat|Number=Sing|Person=1|PronType=Prs	12	iobj	_	_
+14	своя	свой	DET	Psxlos-mh	Definite=Def|Gender=Masc|Number=Sing|Poss=Yes|PronType=Prs|Reflex=Yes	15	det	_	_
+15	взор	взор	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	12	obj	_	_
+16	прощален	прощален	ADJ	Amsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	15	amod	_	_
+17	–	–	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	20	nsubj	_	_
+18	да	да	AUX	Tx	_	20	aux	_	_
+19	го	аз	PRON	Ppetas3n	Case=Acc|Gender=Masc|Number=Sing|Person=3|PronType=Prs	20	obj	_	_
+20	припомня	припомням-(си)	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	12	ccomp	_	_
+21	верен	верен	ADJ	Amsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	20	obj	_	_
+22	и	и	CCONJ	Cp	_	23	cc	_	_
+23	печален	печален	ADJ	Amsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	21	conj	_	_
+24	в	в	ADP	R	_	25	case	_	_
+25	часа	час	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	20	obl	_	SpaceAfter=No
+26	,	,	PUNCT	punct	_	30	punct	_	_
+27	когато	когато	ADV	Prt	PronType=Rel	30	advmod	_	_
+28	Тя	аз	PRON	Ppe-os3f	Case=Nom|Gender=Fem|Number=Sing|Person=3|PronType=Prs	30	nsubj	_	_
+29	ще	ще	AUX	Tx	_	30	aux	_	_
+30	победи	победя	VERB	Vpptf-r3s	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	25	acl:relcl	_	SpaceAfter=No
+31	!	!	PUNCT	punct	_	5	punct	_	SpaceAfter=No
+32	“	“	PUNCT	punct	_	5	punct	_	_
+
+# sent_id = 4
+# text = – О, Морна, Морна, в буря скършен злак, укрий молбите, вярвай – пролетта ни недосънуван сън не ще остане и ти при мене ще се върнеш пак!
+1	–	–	INTJ	I	_	13	discourse	_	_
+2	О	о	INTJ	I	_	13	discourse	_	SpaceAfter=No
+3	,	,	PUNCT	punct	_	4	punct	_	_
+4	Морна	морен	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	2	amod	_	SpaceAfter=No
+5	,	,	PUNCT	punct	_	6	punct	_	_
+6	Морна	морен	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	2	conj	_	SpaceAfter=No
+7	,	,	PUNCT	punct	_	9	punct	_	_
+8	в	в	ADP	R	_	9	case	_	_
+9	буря	буря	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	2	conj	_	_
+10	скършен	скършен	ADJ	Amsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	11	amod	_	_
+11	злак	злак	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	13	nsubj	_	SpaceAfter=No
+12	,	,	PUNCT	punct	_	13	punct	_	_
+13	укрий	укрия-(се)	VERB	Vpptz--2s	Aspect=Perf|Mood=Imp|Number=Sing|Person=2|VerbForm=Fin	0	root	_	_
+14	молбите	молба	NOUN	Ncfpd	Definite=Def|Gender=Fem|Number=Plur	13	obj	_	SpaceAfter=No
+15	,	,	PUNCT	punct	_	16	punct	_	_
+16	вярвай	вярвам	VERB	Vpitz--2s	Aspect=Imp|Mood=Imp|Number=Sing|Person=2|VerbForm=Fin	13	conj	_	_
+17	–	–	PUNCT	punct	_	18	punct	_	_
+18	пролетта	пролет	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	16	nsubj	_	_
+19	ни	наш	PRON	Pszt--1	Person=1|Poss=Yes|PronType=Prs	18	det	_	_
+20	недосънуван	недосънуван	ADJ	Amsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	21	amod	_	_
+21	сън	сън	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	24	nsubj	_	_
+22	не	не	PART	Tn	Polarity=Neg	24	advmod	_	_
+23	ще	ще	AUX	Tx	_	24	aux	_	_
+24	остане	остана	VERB	Vppif-r3s	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	16	conj	_	_
+25	и	и	CCONJ	Cp	_	31	cc	_	_
+26	ти	аз	PRON	Ppe-os2	Case=Nom|Number=Sing|Person=2|PronType=Prs	31	nsubj	_	_
+27	при	при	ADP	R	_	28	case	_	_
+28	мене	аз	PRON	Ppelas1	Case=Acc|Number=Sing|Person=1|PronType=Prs	31	obl	_	_
+29	ще	ще	AUX	Tx	_	31	aux	_	_
+30	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	31	expl	_	_
+31	върнеш	върна-(се)	VERB	Vpptf-r2s	Aspect=Perf|Mood=Ind|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin|Voice=Act	24	conj	_	_
+32	пак	пак	ADV	Dt	Degree=Pos	31	advmod	_	SpaceAfter=No
+33	!	!	PUNCT	punct	_	13	punct	_	SpacesAfter=\n\n
+
+# newpar
+# sent_id = 5
+# text = А все по-страшно пада нощ над нас, чертаят мрежа прилепите в мрака, утеха сетна твойта немощ чака, а в свойта вяра сам не вярвам аз.
+1	А	а	CCONJ	Cp	_	4	cc	_	_
+2	все	все	ADV	Dq	Degree=Pos	3	advmod	_	_
+3	по-страшно	страшно	ADV	Dm	Degree=Cmp	4	advmod	_	_
+4	пада	падам-(се)	VERB	Vpiif-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+5	нощ	нощ	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	4	nsubj	_	_
+6	над	над	ADP	R	_	7	case	_	_
+7	нас	аз	PRON	Ppelap1	Case=Acc|Number=Plur|Person=1|PronType=Prs	4	obl	_	SpaceAfter=No
+8	,	,	PUNCT	punct	_	9	punct	_	_
+9	чертаят	чертая	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	4	conj	_	_
+10	мрежа	мрежа	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	9	obj	_	_
+11	прилепите	прилеп	NOUN	Ncmpd	Definite=Def|Gender=Masc|Number=Plur	9	nsubj	_	_
+12	в	в	ADP	R	_	13	case	_	_
+13	мрака	мрак	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	11	nmod	_	SpaceAfter=No
+14	,	,	PUNCT	punct	_	15	punct	_	_
+15	утеха	ута	VERB	Vppif-o3p	Aspect=Perf|Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	4	conj	_	_
+16	сетна	сетен	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	18	amod	_	_
+17	твойта	твойт	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	18	amod	_	_
+18	немощ	немощ	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	15	nsubj	_	_
+19	чака	чакам	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	4	conj	_	SpaceAfter=No
+20	,	,	PUNCT	punct	_	21	punct	_	_
+21	а	а	CCONJ	Cp	_	27	cc	_	_
+22	в	в	ADP	R	_	24	case	_	_
+23	свойта	свойт	DET	Afsi	Definite=Ind|Gender=Fem|Number=Sing|Poss=Yes|PronType=Prs|Reflex=Yes	24	det	_	_
+24	вяра	вяра	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	27	obl	_	_
+25	сам	сам	ADV	Vxitf-r1s	Degree=Pos	27	advmod	_	_
+26	не	не	PART	Tn	Polarity=Neg	27	advmod	_	_
+27	вярвам	вярвам	VERB	Vpitf-r1s	Aspect=Imp|Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin|Voice=Act	4	conj	_	_
+28	аз	аз	PRON	Ppe-os1	Case=Nom|Number=Sing|Person=1|PronType=Prs	27	nsubj	_	SpaceAfter=No
+29	.	.	PUNCT	punct	_	4	punct	_	_
+
+# sent_id = 6
+# text = И ти отпущаш пламнала ръка и тръгваш, поглед в тъмнината впила, изгубила дори за сълзи сила.
+1	И	и	CCONJ	Cp	_	3	cc	_	_
+2	ти	аз	PRON	Ppe-os2	Case=Nom|Number=Sing|Person=2|PronType=Prs	3	nsubj	_	_
+3	отпущаш	отпущам	VERB	Vpitf-r2s	Aspect=Imp|Mood=Ind|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+4	пламнала	пламна	ADJ	Vppicao-sfi	Aspect=Perf|Definite=Ind|Gender=Fem|Number=Sing|Tense=Past|VerbForm=Part|Voice=Act	5	amod	_	_
+5	ръка	ръка	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	3	obj	_	_
+6	и	и	CCONJ	Cp	_	7	cc	_	_
+7	тръгваш	тръгвам-(си)	VERB	Vpiif-r2s	Aspect=Imp|Mood=Ind|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin|Voice=Act	3	conj	_	SpaceAfter=No
+8	,	,	PUNCT	punct	_	9	punct	_	_
+9	поглед	поглед	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	12	obl	_	_
+10	в	в	ADP	R	_	11	case	_	_
+11	тъмнината	тъмнина	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	9	nmod	_	_
+12	впила	впия-(се)	VERB	Vpptcao-sfi	Aspect=Perf|Definite=Ind|Gender=Fem|Number=Sing|Tense=Past|VerbForm=Part|Voice=Act	3	conj	_	SpaceAfter=No
+13	,	,	PUNCT	punct	_	14	punct	_	_
+14	изгубила	изгубя-(се)	VERB	Vpptcao-sfi	Aspect=Perf|Definite=Ind|Gender=Fem|Number=Sing|Tense=Past|VerbForm=Part|Voice=Act	3	conj	_	_
+15	дори	дори	PART	Te	_	14	discourse	_	_
+16	за	за	ADP	R	_	18	case	_	_
+17	сълзи	сълза	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	14	obl	_	_
+18	сила	сила	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	14	obj	_	SpaceAfter=No
+19	.	.	PUNCT	punct	_	3	punct	_	_
+
+# sent_id = 7
+# text = – Аз искам да те помня все така...
+1	–	–	CCONJ	Cc	_	3	discourse	_	_
+2	Аз	аз	PRON	Ppe-os1	Case=Nom|Number=Sing|Person=1|PronType=Prs	3	nsubj	_	_
+3	искам	искам	VERB	Vpitf-r1s	Aspect=Imp|Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+4	да	да	AUX	Tx	_	6	aux	_	_
+5	те	аз	PRON	Ppetas2	Case=Acc|Number=Sing|Person=2|PronType=Prs	6	obj	_	_
+6	помня	помня	VERB	Vpitf-r1s	Aspect=Imp|Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin|Voice=Act	3	ccomp	_	_
+7	все	все	ADV	Dq	Degree=Pos	8	advmod	_	_
+8	така	така	ADV	Pdm	PronType=Dem	6	advmod	_	SpaceAfter=No
+9	...	...	PUNCT	punct	_	3	punct	_	SpacesAfter=\n
+

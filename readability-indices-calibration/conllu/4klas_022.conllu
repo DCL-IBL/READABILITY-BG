@@ -1,0 +1,234 @@
+# newdoc id = 4klas_022
+# grade = 4
+# level = 4
+# type = informational
+# source_set = exam
+# generator = UDPipe 2, https://lindat.mff.cuni.cz/services/udpipe
+# udpipe_model = bulgarian-btb-ud-2.17-251125
+# udpipe_model_licence = CC BY-NC-SA
+# newdoc
+# newpar
+# sent_id = 1
+# text = Огънят е особено важен за оцеляването на първите хора.
+1	Огънят	огън	NOUN	Ncmsf	Definite=Def|Gender=Masc|Number=Sing	4	nsubj	_	_
+2	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	4	cop	_	_
+3	особено	особено	ADV	Dd	Degree=Pos	4	advmod	_	_
+4	важен	важен	ADJ	Amsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	0	root	_	_
+5	за	за	ADP	R	_	6	case	_	_
+6	оцеляването	оцеляване	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	4	obl	_	_
+7	на	на	ADP	R	_	9	case	_	_
+8	първите	пръв	ADJ	Mo-pd	Definite=Def|Degree=Pos|Number=Plur|NumType=Ord	9	amod	_	_
+9	хора	хора	NOUN	Nc-li	Definite=Ind|Number=Ptan	6	nmod	_	SpaceAfter=No
+10	.	.	PUNCT	punct	_	4	punct	_	SpacesAfter=\n
+
+# sent_id = 2
+# text = Смята се, че те започват да го използват преди около 600 000 години.
+1	Смята	смятам	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+2	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	1	expl	_	SpaceAfter=No
+3	,	,	PUNCT	punct	_	6	punct	_	_
+4	че	че	SCONJ	Cs	_	6	mark	_	_
+5	те	аз	PRON	Ppe-op3	Case=Nom|Number=Plur|Person=3|PronType=Prs	6	nsubj	_	_
+6	започват	започвам-(се)	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	1	csubj:pass	_	_
+7	да	да	AUX	Tx	_	9	aux	_	_
+8	го	аз	PRON	Ppetas3n	Case=Acc|Gender=Masc|Number=Sing|Person=3|PronType=Prs	9	obj	_	_
+9	използват	използвам	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	6	xcomp	_	_
+10	преди	преди	ADP	R	_	14	case	_	_
+11	около	около	ADP	R	_	14	case	_	_
+12	600	шестотин	NUM	Mc-pi	Definite=Ind|Number=Plur|NumType=Card	14	nummod	_	_
+13	000	000	NUM	Mc-pi	Definite=Ind|Number=Plur|NumType=Card	12	flat	_	_
+14	години	година	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	9	obl	_	SpaceAfter=No
+15	.	.	PUNCT	punct	_	1	punct	_	SpacesAfter=\n
+
+# sent_id = 3
+# text = В началото го получават от горските пожари, а след това дълго и грижливо го поддържат.
+1	В	в	ADP	R	_	2	case	_	_
+2	началото	начало	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	4	obl	_	_
+3	го	аз	PRON	Ppetas3n	Case=Acc|Gender=Neut|Number=Sing|Person=3|PronType=Prs	4	obj	_	_
+4	получават	получавам	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+5	от	от	ADP	R	_	7	case	_	_
+6	горските	горски	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	7	amod	_	_
+7	пожари	пожар	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	4	iobj	_	SpaceAfter=No
+8	,	,	PUNCT	punct	_	9	punct	_	_
+9	а	а	CCONJ	Cp	_	16	cc	_	_
+10	след	след	ADP	R	_	11	case	_	_
+11	това	този	PRON	Pde-os-n	Case=Nom|Gender=Neut|Number=Sing|PronType=Dem	16	obl	_	_
+12	дълго	дълго	ADV	Dq	Degree=Pos	16	advmod	_	_
+13	и	и	CCONJ	Cp	_	14	cc	_	_
+14	грижливо	грижливо	ADV	Dm	Degree=Pos	12	conj	_	_
+15	го	аз	PRON	Ppetas3m	Case=Acc|Gender=Masc|Number=Sing|Person=3|PronType=Prs	16	obj	_	_
+16	поддържат	поддържам	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	4	conj	_	SpaceAfter=No
+17	.	.	PUNCT	punct	_	4	punct	_	SpacesAfter=\n
+
+# sent_id = 4
+# text = Постепенно хората се научават и сами да палят огън, като трият две сухи парчета дърво едно в друго.
+1	Постепенно	постепенно	ADV	Dm	Degree=Pos	4	advmod	_	_
+2	хората	хора	NOUN	Nc-ld	Definite=Def|Number=Ptan	4	nsubj	_	_
+3	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	4	expl	_	_
+4	научават	научавам-(се)	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+5	и	и	CCONJ	Cp	_	6	cc	_	_
+6	сами	сам	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	4	obj	_	_
+7	да	да	AUX	Tx	_	8	aux	_	_
+8	палят	паля-(се)	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	4	xcomp	_	_
+9	огън	огън	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	8	obj	_	SpaceAfter=No
+10	,	,	PUNCT	punct	_	12	punct	_	_
+11	като	като	SCONJ	Cs	_	12	mark	_	_
+12	трият	трия-(се)	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	4	advcl	_	_
+13	две	два	NUM	Mcnpi	Definite=Ind|Gender=Neut|Number=Plur|NumType=Card	15	nummod	_	_
+14	сухи	сух	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	15	amod	_	_
+15	парчета	парче	NOUN	Ncnpi	Definite=Ind|Gender=Neut|Number=Plur	12	obj	_	_
+16	дърво	дърво	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	15	nmod	_	_
+17	едно	един	NUM	Mcnsi	Definite=Ind|Gender=Neut|Number=Sing|NumType=Card	15	nummod	_	_
+18	в	в	ADP	R	_	19	case	_	_
+19	друго	друг	ADJ	Ansi	Definite=Ind|Degree=Pos|Gender=Neut|Number=Sing	17	nmod	_	SpaceAfter=No
+20	.	.	PUNCT	punct	_	4	punct	_	SpacesAfter=\n
+
+# sent_id = 5
+# text = Огънят ги топли в студените нощи, защитава ги от хищници и им служи за приготвяне на храна.
+1	Огънят	огън	NOUN	Ncmsf	Definite=Def|Gender=Masc|Number=Sing	3	nsubj	_	_
+2	ги	аз	PRON	Ppetap3	Case=Acc|Number=Plur|Person=3|PronType=Prs	3	obj	_	_
+3	топли	топля-(се)	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+4	в	в	ADP	R	_	6	case	_	_
+5	студените	студен	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	6	amod	_	_
+6	нощи	нощ	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	3	obl	_	SpaceAfter=No
+7	,	,	PUNCT	punct	_	8	punct	_	_
+8	защитава	защитавам	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	3	conj	_	_
+9	ги	аз	PRON	Ppetap3	Case=Acc|Number=Plur|Person=3|PronType=Prs	8	obj	_	_
+10	от	от	ADP	R	_	11	case	_	_
+11	хищници	хищница	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	8	iobj	_	_
+12	и	и	CCONJ	Cp	_	14	cc	_	_
+13	им	аз	PRON	Ppetdp3	Case=Dat|Number=Plur|Person=3|PronType=Prs	14	iobj	_	_
+14	служи	служа	VERB	Vpiif-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	3	conj	_	_
+15	за	за	ADP	R	_	16	case	_	_
+16	приготвяне	приготвяне	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	14	iobj	_	_
+17	на	на	ADP	R	_	18	case	_	_
+18	храна	храна	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	16	nmod	_	SpaceAfter=No
+19	.	.	PUNCT	punct	_	3	punct	_	SpacesAfter=\n
+
+# sent_id = 6
+# text = Хората се събират около него и общуват помежду си.
+1	Хората	хора	NOUN	Nc-ld	Definite=Def|Number=Ptan	3	nsubj	_	_
+2	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	3	expl	_	_
+3	събират	събирам-(се)	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+4	около	около	ADP	R	_	5	case	_	_
+5	него	аз	PRON	Ppelas3m	Case=Acc|Gender=Masc|Number=Sing|Person=3|PronType=Prs	3	iobj	_	_
+6	и	и	CCONJ	Cp	_	7	cc	_	_
+7	общуват	общувам	VERB	Vpiif-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	3	conj	_	_
+8	помежду	помежду	ADP	R	_	9	case	_	_
+9	си	се	PRON	Ppxtd	Case=Dat|PronType=Prs|Reflex=Yes	7	obl	_	SpaceAfter=No
+10	.	.	PUNCT	punct	_	3	punct	_	SpacesAfter=\n
+
+# sent_id = 7
+# text = Често обаче огънят е опасен за хората, защото е причина за пожар.
+1	Често	често	ADV	Dm	Degree=Pos	5	advmod	_	_
+2	обаче	обаче	ADV	Dd	Degree=Pos	5	advmod	_	_
+3	огънят	огън	NOUN	Ncmsf	Definite=Def|Gender=Masc|Number=Sing	5	nsubj	_	_
+4	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	5	cop	_	_
+5	опасен	опасен	ADJ	Amsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	0	root	_	_
+6	за	за	ADP	R	_	7	case	_	_
+7	хората	хора	NOUN	Nc-ld	Definite=Def|Number=Ptan	5	obl	_	SpaceAfter=No
+8	,	,	PUNCT	punct	_	11	punct	_	_
+9	защото	защото	ADV	Prc	_	11	advmod	_	_
+10	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	11	cop	_	_
+11	причина	причина	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	5	advcl	_	_
+12	за	за	ADP	R	_	13	case	_	_
+13	пожар	пожар	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	11	nmod	_	SpaceAfter=No
+14	.	.	PUNCT	punct	_	5	punct	_	SpacesAfter=\n
+
+# sent_id = 8
+# text = По данни от последните години средно на ден възниква по един пожар, причинен от детска игра с огън.
+1	По	по	ADP	R	_	2	case	_	_
+2	данни	данна	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	9	obl	_	_
+3	от	от	ADP	R	_	5	case	_	_
+4	последните	последен	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	5	amod	_	_
+5	години	година	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	2	nmod	_	_
+6	средно	средно	ADV	Dm	Degree=Pos	9	advmod	_	_
+7	на	на	ADP	R	_	8	case	_	_
+8	ден	ден	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	9	obl	_	_
+9	възниква	възниквам	VERB	Vpiif-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+10	по	по	ADP	R	_	12	case	_	_
+11	един	един	NUM	Mcmsi	Definite=Ind|Gender=Masc|Number=Sing|NumType=Card	12	nummod	_	_
+12	пожар	пожар	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	9	iobj	_	SpaceAfter=No
+13	,	,	PUNCT	punct	_	14	punct	_	_
+14	причинен	причиня	ADJ	Vpptcv--smi	Aspect=Perf|Definite=Ind|Gender=Masc|Number=Sing|VerbForm=Part|Voice=Pass	12	amod	_	_
+15	от	от	ADP	R	_	17	case	_	_
+16	детска	детски	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	17	amod	_	_
+17	игра	игра	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	14	obl	_	_
+18	с	с	ADP	R	_	19	case	_	_
+19	огън	огън	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	17	nmod	_	SpaceAfter=No
+20	.	.	PUNCT	punct	_	9	punct	_	SpacesAfter=\n
+
+# sent_id = 9
+# text = Пожар може да бъде предизвикан и от неправилно използване на електрически уреди, претоварване на електрическата мрежа или по други причини.
+1	Пожар	пожар	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	5	nsubj:pass	_	_
+2	може	може	VERB	Vniif-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+3	да	да	AUX	Tx	_	5	aux	_	_
+4	бъде	бъда	AUX	Vyptf-r3s	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	5	aux:pass	_	_
+5	предизвикан	предизвикам	VERB	Vpptcv--smi	Aspect=Perf|Definite=Ind|Gender=Masc|Number=Sing|VerbForm=Part|Voice=Pass	2	ccomp	_	_
+6	и	и	CCONJ	Cp	_	9	cc	_	_
+7	от	от	ADP	R	_	9	case	_	_
+8	неправилно	неправилен	ADJ	Ansi	Definite=Ind|Degree=Pos|Gender=Neut|Number=Sing	9	amod	_	_
+9	използване	използване	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	5	iobj	_	_
+10	на	на	ADP	R	_	12	case	_	_
+11	електрически	електрически	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	12	amod	_	_
+12	уреди	уред	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	9	nmod	_	SpaceAfter=No
+13	,	,	PUNCT	punct	_	14	punct	_	_
+14	претоварване	претоварване	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	9	conj	_	_
+15	на	на	ADP	R	_	17	case	_	_
+16	електрическата	електрически	ADJ	Afsd	Definite=Def|Degree=Pos|Gender=Fem|Number=Sing	17	amod	_	_
+17	мрежа	мрежа	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	14	nmod	_	_
+18	или	или	CCONJ	Cp	_	21	cc	_	_
+19	по	по	ADP	R	_	21	case	_	_
+20	други	друг	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	21	amod	_	_
+21	причини	причина	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	9	conj	_	SpaceAfter=No
+22	.	.	PUNCT	punct	_	2	punct	_	SpacesAfter=\n
+
+# sent_id = 10
+# text = При пожар се развива висока температура и се отделят силно отровни вещества.
+1	При	при	ADP	R	_	2	case	_	_
+2	пожар	пожар	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	4	obl	_	_
+3	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	4	expl	_	_
+4	развива	развивам-(се)	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+5	висока	висок	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	6	amod	_	_
+6	температура	температура	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	4	nsubj	_	_
+7	и	и	CCONJ	Cp	_	9	cc	_	_
+8	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	9	expl	_	_
+9	отделят	отделям-(се)	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	4	conj	_	_
+10	силно	силно	ADV	Dm	Degree=Pos	9	advmod	_	_
+11	отровни	отровен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	12	amod	_	_
+12	вещества	вещество	NOUN	Ncnpi	Definite=Ind|Gender=Neut|Number=Plur	9	nsubj:pass	_	SpaceAfter=No
+13	.	.	PUNCT	punct	_	4	punct	_	SpacesAfter=\n
+
+# sent_id = 11
+# text = Те оказват вредно влияние върху човешкия организъм.
+1	Те	аз	PRON	Ppe-op3	Case=Nom|Number=Plur|Person=3|PronType=Prs	2	nsubj	_	_
+2	оказват	оказвам-(се)	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+3	вредно	вреден	ADJ	Ansi	Definite=Ind|Degree=Pos|Gender=Neut|Number=Sing	4	amod	_	_
+4	влияние	влияние	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	2	obj	_	_
+5	върху	върху	ADP	R	_	7	case	_	_
+6	човешкия	човешки	ADJ	Amsh	Definite=Def|Degree=Pos|Gender=Masc|Number=Sing	7	amod	_	_
+7	организъм	организъм	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	4	nmod	_	SpaceAfter=No
+8	.	.	PUNCT	punct	_	2	punct	_	SpacesAfter=\n
+
+# sent_id = 12
+# text = При пожар бързо трябва да се позвъни на телефонния номер за спешни повиквания 112, за да дойдат пожарникарите.
+1	При	при	ADP	R	_	2	case	_	_
+2	пожар	пожар	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	4	obl	_	_
+3	бързо	бързо	ADV	Dm	Degree=Pos	4	advmod	_	_
+4	трябва	трябва	VERB	Vniif-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+5	да	да	AUX	Tx	_	7	aux	_	_
+6	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	7	expl	_	_
+7	позвъни	позвъня	VERB	Vpptf-r3s	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	4	ccomp	_	_
+8	на	на	ADP	R	_	10	case	_	_
+9	телефонния	телефонен	ADJ	Amsh	Definite=Def|Degree=Pos|Gender=Masc|Number=Sing	10	amod	_	_
+10	номер	номер	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	7	iobj	_	_
+11	за	за	ADP	R	_	13	case	_	_
+12	спешни	спешен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	13	amod	_	_
+13	повиквания	повикване	NOUN	Ncnpi	Definite=Ind|Gender=Neut|Number=Plur	10	nmod	_	_
+14	112	112	NUM	Mc-pi	Definite=Ind|Number=Plur|NumType=Card	13	nummod	_	SpaceAfter=No
+15	,	,	PUNCT	punct	_	18	punct	_	_
+16	за	за	ADP	R	ExtPos=SCONJ	18	mark	_	_
+17	да	да	AUX	Tx	_	16	fixed	_	_
+18	дойдат	дойда	VERB	Vppif-r3p	Aspect=Perf|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	4	advcl	_	_
+19	пожарникарите	пожарникар	NOUN	Ncmpd	Definite=Def|Gender=Masc|Number=Plur	18	nsubj	_	SpaceAfter=No
+20	.	.	PUNCT	punct	_	4	punct	_	SpaceAfter=No
+

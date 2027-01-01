@@ -1,0 +1,92 @@
+# newdoc id = 4klas_003
+# grade = 4
+# level = 4
+# type = literary
+# source_set = exam
+# generator = UDPipe 2, https://lindat.mff.cuni.cz/services/udpipe
+# udpipe_model = bulgarian-btb-ud-2.17-251125
+# udpipe_model_licence = CC BY-NC-SA
+# newdoc
+# newpar
+# sent_id = 1
+# text = Един глиган застанал до един дъб и започнал да трие зъбите си в кората му, за да ги направи по-остри.
+1	Един	един	DET	Pfe-os-mi	Case=Nom|Definite=Ind|Gender=Masc|Number=Sing|PronType=Ind	2	det	_	_
+2	глиган	глиган	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	3	nsubj	_	_
+3	застанал	застана	VERB	Vppicao-smi	Aspect=Perf|Definite=Ind|Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part|Voice=Act	0	root	_	_
+4	до	до	ADP	R	_	6	case	_	_
+5	един	един	NUM	Pfe-os-mi	Definite=Ind|Gender=Masc|Number=Sing|NumType=Card	6	det	_	_
+6	дъб	дъб	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	3	iobj	_	_
+7	и	и	CCONJ	Cp	_	8	cc	_	_
+8	започнал	започна	VERB	Vpptcao-smi	Aspect=Perf|Definite=Ind|Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part|Voice=Act	3	conj	_	_
+9	да	да	AUX	Tx	_	10	aux	_	_
+10	трие	трия-(се)	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	8	xcomp	_	_
+11	зъбите	зъб	NOUN	Ncmpd	Definite=Def|Gender=Masc|Number=Plur	10	obj	_	_
+12	си	свой	PRON	Psxto	Case=Nom|Poss=Yes|PronType=Prs|Reflex=Yes	11	det	_	_
+13	в	в	ADP	R	_	14	case	_	_
+14	кората	кора	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	10	obl	_	_
+15	му	мой	PRON	Psot--3--m	Person=3|Poss=Yes|PronType=Prs	14	det	_	SpaceAfter=No
+16	,	,	PUNCT	punct	_	20	punct	_	_
+17	за	за	ADP	R	ExtPos=SCONJ	20	mark	_	_
+18	да	да	AUX	Tx	_	17	fixed	_	_
+19	ги	аз	PRON	Ppetap3	Case=Acc|Number=Plur|Person=3|PronType=Prs	20	obj	_	_
+20	направи	направя-(се)	VERB	Vpptf-r3s	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	8	advcl	_	_
+21	по-остри	остри	ADJ	A-pi	Definite=Ind|Degree=Cmp|Number=Plur	20	obj	_	SpaceAfter=No
+22	.	.	PUNCT	punct	_	3	punct	_	SpacesAfter=\n
+
+# sent_id = 2
+# text = Лисицата го видяла и го запитала защо си остри зъбите, щом наоколо няма ловци и не го дебне опасност.
+1	Лисицата	лисица	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	3	nsubj	_	_
+2	го	аз	PRON	Ppetas3m	Case=Acc|Gender=Masc|Number=Sing|Person=3|PronType=Prs	3	obj	_	_
+3	видяла	видя-(се)	VERB	Vpptcao-sfi	Aspect=Perf|Definite=Ind|Gender=Fem|Number=Sing|Tense=Past|VerbForm=Part|Voice=Act	0	root	_	_
+4	и	и	CCONJ	Cp	_	6	cc	_	_
+5	го	аз	PRON	Ppetas3m	Case=Acc|Gender=Masc|Number=Sing|Person=3|PronType=Prs	6	obj	_	_
+6	запитала	запитам	VERB	Vpptcao-sfi	Aspect=Perf|Definite=Ind|Gender=Fem|Number=Sing|Tense=Past|VerbForm=Part|Voice=Act	3	conj	_	_
+7	защо	защо	PRON	Pic	PronType=Int	9	advmod	_	_
+8	си	си	PRON	Ppxts	Case=Dat|Poss=Yes|PronType=Prs|Reflex=Yes	9	expl	_	_
+9	остри	остря	VERB	Vpptf-o3s	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	6	ccomp	_	_
+10	зъбите	зъб	NOUN	Ncmpd	Definite=Def|Gender=Masc|Number=Plur	9	obj	_	SpaceAfter=No
+11	,	,	PUNCT	punct	_	14	punct	_	_
+12	щом	щом	SCONJ	Cs	_	14	mark	_	_
+13	наоколо	наоколо	ADV	Dl	Degree=Pos	14	advmod	_	_
+14	няма	нямам	VERB	Vnitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	9	advcl	_	_
+15	ловци	ловец	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	14	obj	_	_
+16	и	и	CCONJ	Cp	_	19	cc	_	_
+17	не	не	PART	Tn	Polarity=Neg	19	advmod	_	_
+18	го	аз	PRON	Ppetas3m	Case=Acc|Gender=Masc|Number=Sing|Person=3|PronType=Prs	19	obj	_	_
+19	дебне	дебна	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	14	conj	_	_
+20	опасност	опасност	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	19	nsubj	_	SpaceAfter=No
+21	.	.	PUNCT	punct	_	3	punct	_	SpacesAfter=\n
+
+# sent_id = 3
+# text = Глиганът отговорил: „За да съм готов, ако ме изненада някоя опасност.
+1	Глиганът	глиган	NOUN	Ncmsf	Definite=Def|Gender=Masc|Number=Sing	2	nsubj	_	_
+2	отговорил	отговоря	VERB	Vpptcao-smi	Aspect=Perf|Definite=Ind|Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part|Voice=Act	0	root	_	SpaceAfter=No
+3	:	:	PUNCT	punct	_	8	punct	_	_
+4	„	„	PUNCT	punct	_	8	punct	_	SpaceAfter=No
+5	За	за	ADP	R	ExtPos=SCONJ	8	mark	_	_
+6	да	да	AUX	Tx	_	5	fixed	_	_
+7	съм	съм	AUX	Vxitf-r1s	Aspect=Imp|Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin|Voice=Act	8	cop	_	_
+8	готов	готов	ADJ	Amsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	2	advcl	_	SpaceAfter=No
+9	,	,	PUNCT	punct	_	12	punct	_	_
+10	ако	ако	SCONJ	Cs	_	12	mark	_	_
+11	ме	аз	PRON	Ppetas1	Case=Acc|Number=Sing|Person=1|PronType=Prs	12	obj	_	_
+12	изненада	изненадам-(се)	VERB	Vpptf-r3s	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	2	advcl	_	_
+13	някоя	някой	DET	Pfe-os-f	Gender=Fem|Number=Sing|PronType=Ind	14	det	_	_
+14	опасност	опасност	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	12	nsubj	_	SpaceAfter=No
+15	.	.	PUNCT	punct	_	2	punct	_	SpacesAfter=\n
+
+# sent_id = 4
+# text = Тогава вместо да остря зъби, ще се браня с тях”.
+1	Тогава	тогава	ADV	Pdt	PronType=Dem	9	advmod	_	_
+2	вместо	вместо	ADP	R	_	4	case	_	_
+3	да	да	AUX	Tx	_	4	aux	_	_
+4	остря	остря	VERB	Vpptf-r1s	Aspect=Perf|Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin|Voice=Act	9	advcl	_	_
+5	зъби	зъб	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	4	obj	_	SpaceAfter=No
+6	,	,	PUNCT	punct	_	4	punct	_	_
+7	ще	ще	AUX	Tx	_	9	aux	_	_
+8	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	9	expl	_	_
+9	браня	браня-(се)	VERB	Vpitf-r1s	Aspect=Imp|Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+10	с	с	ADP	R	_	11	case	_	_
+11	тях”	аз	PRON	Ppelap3	Case=Acc|Number=Plur|Person=3|PronType=Prs	9	iobj	_	SpaceAfter=No
+12	.	.	PUNCT	punct	_	9	punct	_	SpaceAfter=No
+

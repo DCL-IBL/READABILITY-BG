@@ -1,0 +1,432 @@
+# newdoc id = 7klas_021
+# grade = 7
+# level = 7
+# type = informational
+# source_set = exam
+# generator = UDPipe 2, https://lindat.mff.cuni.cz/services/udpipe
+# udpipe_model = bulgarian-btb-ud-2.17-251125
+# udpipe_model_licence = CC BY-NC-SA
+# newdoc
+# newpar
+# sent_id = 1
+# text = Йордан Йовков прекарва седем години от живота си в Букурещ, столицата на Румъния.
+1	Йордан	йордан	PROPN	Npmsi	Definite=Ind|Gender=Masc|Number=Sing	3	nsubj	_	_
+2	Йовков	йовков	PROPN	Hmsi	Definite=Ind|Gender=Masc|Number=Sing	1	flat	_	_
+3	прекарва	прекарвам-(се)	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+4	седем	седем	NUM	Mc-pi	Definite=Ind|Number=Plur|NumType=Card	5	nummod	_	_
+5	години	година	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	3	obl	_	_
+6	от	от	ADP	R	_	7	case	_	_
+7	живота	живот	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	5	nmod	_	_
+8	си	свой	PRON	Psxto	Case=Nom|Poss=Yes|PronType=Prs|Reflex=Yes	7	det	_	_
+9	в	в	ADP	R	_	10	case	_	_
+10	Букурещ	букурещ	PROPN	Npmsi	Definite=Ind|Gender=Masc|Number=Sing	3	obl	_	SpaceAfter=No
+11	,	,	PUNCT	punct	_	12	punct	_	_
+12	столицата	столица	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	10	nmod	_	_
+13	на	на	ADP	R	_	14	case	_	_
+14	Румъния	румъния	PROPN	Npfsi	Definite=Ind|Gender=Fem|Number=Sing	12	nmod	_	SpaceAfter=No
+15	.	.	PUNCT	punct	_	3	punct	_	SpacesAfter=\n
+
+# sent_id = 2
+# text = През есента на 1920 г. той е назначен за сътрудник по печата при българската легация1 в града, където пристига в края на септември.
+1	През	през	ADP	R	_	2	case	_	_
+2	есента	есен	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	8	obl	_	_
+3	на	на	ADP	R	_	5	case	_	_
+4	1920	1920	ADJ	Mofsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing|NumType=Ord	5	amod	_	_
+5	г.	година	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	2	nmod	_	_
+6	той	аз	PRON	Ppe-os3m	Case=Nom|Gender=Masc|Number=Sing|Person=3|PronType=Prs	8	nsubj:pass	_	_
+7	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	8	aux:pass	_	_
+8	назначен	назнача	VERB	Vpptcv--smi	Aspect=Perf|Definite=Ind|Gender=Masc|Number=Sing|VerbForm=Part|Voice=Pass	0	root	_	_
+9	за	за	ADP	R	_	10	case	_	_
+10	сътрудник	сътрудник	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	8	iobj	_	_
+11	по	по	ADP	R	_	12	case	_	_
+12	печата	печат	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	10	nmod	_	_
+13	при	при	ADP	R	_	15	case	_	_
+14	българската	български	ADJ	Afsd	Definite=Def|Degree=Pos|Gender=Fem|Number=Sing	15	amod	_	_
+15	легация1	легация1	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	10	nmod	_	_
+16	в	в	ADP	R	_	17	case	_	_
+17	града	град	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	15	nmod	_	SpaceAfter=No
+18	,	,	PUNCT	punct	_	20	punct	_	_
+19	където	където	ADV	Prl	PronType=Rel	20	advmod	_	_
+20	пристига	пристигам	VERB	Vpiif-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	17	acl:relcl	_	_
+21	в	в	ADP	R	_	22	case	_	_
+22	края	край	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	20	obl	_	_
+23	на	на	ADP	R	_	24	case	_	_
+24	септември	септември	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	22	nmod	_	SpaceAfter=No
+25	.	.	PUNCT	punct	_	8	punct	_	SpacesAfter=\n
+
+# sent_id = 3
+# text = Два месеца по-късно при него идва жена му Деспина с дъщеря им Елка.
+1	Два	два	NUM	Mcmpi	Definite=Ind|Gender=Masc|Number=Plur|NumType=Card	2	nummod	_	_
+2	месеца	месец	NOUN	Ncmt	Gender=Masc|Number=Count	6	obl	_	_
+3	по-късно	късно	ADV	Dt	Degree=Cmp	2	advmod	_	_
+4	при	при	ADP	R	_	5	case	_	_
+5	него	аз	PRON	Ppelas3m	Case=Acc|Gender=Masc|Number=Sing|Person=3|PronType=Prs	6	iobj	_	_
+6	идва	идвам	VERB	Vpiif-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+7	жена	жена	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	6	nsubj	_	_
+8	му	мой	PRON	Psot--3--m	Person=3|Poss=Yes|PronType=Prs	7	det	_	_
+9	Деспина	деспина	PROPN	Npfsi	Definite=Ind|Gender=Fem|Number=Sing	7	nmod	_	_
+10	с	с	ADP	R	_	11	case	_	_
+11	дъщеря	дъщеря	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	6	obl	_	_
+12	им	техен	PRON	Pszt--3	Person=3|Poss=Yes|PronType=Prs	11	det	_	_
+13	Елка	елка	PROPN	Npfsi	Definite=Ind|Gender=Fem|Number=Sing	11	nmod	_	SpaceAfter=No
+14	.	.	PUNCT	punct	_	6	punct	_	SpacesAfter=\n
+
+# sent_id = 4
+# text = По време на престоя си в румънската столица семейството сменя няколко квартири.
+1	По	по	ADP	R	ExtPos=ADP	4	case	_	_
+2	време	време	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	1	fixed	_	_
+3	на	на	ADP	R	_	1	fixed	_	_
+4	престоя	престой	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	10	obl	_	_
+5	си	свой	PRON	Psxto	Case=Nom|Poss=Yes|PronType=Prs|Reflex=Yes	4	det	_	_
+6	в	в	ADP	R	_	8	case	_	_
+7	румънската	румънски	ADJ	Afsd	Definite=Def|Degree=Pos|Gender=Fem|Number=Sing	8	amod	_	_
+8	столица	столица	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	4	nmod	_	_
+9	семейството	семейство	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	10	nsubj	_	_
+10	сменя	сменям-(се)	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+11	няколко	няколко	PRON	Md-pi	Definite=Ind|PronType=Ind	12	det	_	_
+12	квартири	квартира	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	10	obj	_	SpaceAfter=No
+13	.	.	PUNCT	punct	_	10	punct	_	SpacesAfter=\n
+
+# sent_id = 5
+# text = През есента на 1921 г.
+1	През	през	ADP	R	_	2	case	_	_
+2	есента	есен	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	0	root	_	_
+3	на	на	ADP	R	_	5	case	_	_
+4	1921	1921	ADJ	Mofsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing|NumType=Ord	5	amod	_	_
+5	г.	година	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	2	nmod	_	SpacesAfter=\n
+
+# sent_id = 6
+# text = Деспина Йовкова става учителка в българското училище в Букурещ и Йовкови получават една стая на първия етаж в сградата на училището.
+1	Деспина	деспина	PROPN	Npfsi	Definite=Ind|Gender=Fem|Number=Sing	3	nsubj	_	_
+2	Йовкова	йовкова	PROPN	Hfsi	Definite=Ind|Gender=Fem|Number=Sing	1	flat	_	_
+3	става	ставам	VERB	Vpiif-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+4	учителка	учителка	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	3	obj	_	_
+5	в	в	ADP	R	_	7	case	_	_
+6	българското	български	ADJ	Ansd	Definite=Def|Degree=Pos|Gender=Neut|Number=Sing	7	amod	_	_
+7	училище	училище	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	4	nmod	_	_
+8	в	в	ADP	R	_	9	case	_	_
+9	Букурещ	букурещ	PROPN	Npmsi	Definite=Ind|Gender=Masc|Number=Sing	7	nmod	_	_
+10	и	и	CCONJ	Cp	_	12	cc	_	_
+11	Йовкови	йовкови	PROPN	Hmsi	Definite=Ind|Number=Plur	12	nsubj	_	_
+12	получават	получавам	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	3	conj	_	_
+13	една	един	DET	Pfe-os-fi	Definite=Ind|Gender=Fem|Number=Sing|PronType=Ind	14	det	_	_
+14	стая	стая	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	12	obj	_	_
+15	на	на	ADP	R	_	17	case	_	_
+16	първия	пръв	ADJ	Momsh	Definite=Def|Degree=Pos|Gender=Masc|Number=Sing|NumType=Ord	17	amod	_	_
+17	етаж	етаж	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	12	iobj	_	_
+18	в	в	ADP	R	_	19	case	_	_
+19	сградата	сграда	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	17	nmod	_	_
+20	на	на	ADP	R	_	21	case	_	_
+21	училището	училище	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	19	nmod	_	SpaceAfter=No
+22	.	.	PUNCT	punct	_	3	punct	_	SpacesAfter=\n
+
+# sent_id = 7
+# text = Любопитен факт е, че в същата сграда е живял и преподавал Христо Ботев, но близо половин век по-рано.
+1	Любопитен	любопитен	ADJ	Amsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	2	amod	_	_
+2	факт	факт	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	0	root	_	_
+3	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	2	cop	_	SpaceAfter=No
+4	,	,	PUNCT	punct	_	10	punct	_	_
+5	че	че	SCONJ	Cs	_	10	mark	_	_
+6	в	в	ADP	R	_	8	case	_	_
+7	същата	същ	ADJ	Afsd	Definite=Def|Degree=Pos|Gender=Fem|Number=Sing	8	amod	_	_
+8	сграда	сграда	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	10	obl	_	_
+9	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	10	aux	_	_
+10	живял	живея	VERB	Vpitcao-smi	Aspect=Imp|Definite=Ind|Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part|Voice=Act	2	csubj	_	_
+11	и	и	CCONJ	Cp	_	12	cc	_	_
+12	преподавал	преподавам	VERB	Vpitcao-smi	Aspect=Imp|Definite=Ind|Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part|Voice=Act	10	conj	_	_
+13	Христо	христо	PROPN	Npmsi	Definite=Ind|Gender=Masc|Number=Sing	10	nsubj	_	_
+14	Ботев	ботев	PROPN	Hmsi	Definite=Ind|Gender=Masc|Number=Sing	13	flat	_	SpaceAfter=No
+15	,	,	PUNCT	punct	_	16	punct	_	_
+16	но	но	CCONJ	Cc	_	19	cc	_	_
+17	близо	близо	ADV	Dl	Degree=Pos	19	advmod	_	_
+18	половин	половин	NUM	Mc-si	Definite=Ind|Number=Sing|NumType=Card	19	nummod	_	_
+19	век	век	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	10	obl	_	_
+20	по-рано	рано	ADV	Dt	Degree=Cmp	19	advmod	_	SpaceAfter=No
+21	.	.	PUNCT	punct	_	2	punct	_	SpacesAfter=\n
+
+# sent_id = 8
+# text = По този повод Йовков споделя:
+1	По	по	ADP	R	_	3	case	_	_
+2	този	този	DET	Pde-os-m	Gender=Masc|Number=Sing|PronType=Dem	3	det	_	_
+3	повод	повод	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	5	obl	_	_
+4	Йовков	йовков	PROPN	Hmsi	Definite=Ind|Gender=Masc|Number=Sing	5	nsubj	_	_
+5	споделя	споделям	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	SpaceAfter=No
+6	:	:	PUNCT	punct	_	5	punct	_	SpacesAfter=\n
+
+# sent_id = 9
+# text = „Ето тук се падна и мен честта да живея, гдето все още бродят сенките на великите родолюбци“.
+1	„	„	PUNCT	punct	_	2	punct	_	SpaceAfter=No
+2	Ето	ето	PART	Tv	_	0	root	_	_
+3	тук	там	ADV	Pdl	PronType=Dem	5	advmod	_	_
+4	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	5	expl	_	_
+5	падна	падна-(се)	VERB	Vppif-o3s	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	2	ccomp	_	_
+6	и	и	CCONJ	Cp	_	7	cc	_	_
+7	мен	аз	PRON	Ppelas1	Case=Acc|Number=Sing|Person=1|PronType=Prs	5	nsubj	_	_
+8	честта	чест	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	5	nsubj	_	_
+9	да	да	AUX	Tx	_	10	aux	_	_
+10	живея	живея	VERB	Vpitf-r1s	Aspect=Imp|Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin|Voice=Act	8	acl	_	SpaceAfter=No
+11	,	,	PUNCT	punct	_	15	punct	_	_
+12	гдето	където	ADV	Prl	PronType=Rel	15	advmod	_	_
+13	все	все	ADV	Dq	Degree=Pos	14	advmod	_	_
+14	още	още	ADV	Dq	Degree=Pos	15	advmod	_	_
+15	бродят	бродя	VERB	Vpiif-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	10	advcl	_	_
+16	сенките	сенка	NOUN	Ncfpd	Definite=Def|Gender=Fem|Number=Plur	15	nsubj	_	_
+17	на	на	ADP	R	_	19	case	_	_
+18	великите	велик	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	19	amod	_	_
+19	родолюбци“	родолюбци“	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	16	nmod	_	SpaceAfter=No
+20	.	.	PUNCT	punct	_	2	punct	_	SpacesAfter=\n
+
+# sent_id = 10
+# text = След много тревоги, свързани с уволнения и преназначения, в Букурещ за Йовков настъпва значително по-спокоен период.
+1	След	след	ADP	R	_	3	case	_	_
+2	много	много	ADV	Md-pi	Definite=Ind|Degree=Pos|Number=Plur|NumType=Card	3	advmod	_	_
+3	тревоги	тревога	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	15	obl	_	SpaceAfter=No
+4	,	,	PUNCT	punct	_	5	punct	_	_
+5	свързани	свържа	ADJ	Vpptcv--p-i	Aspect=Perf|Definite=Ind|Degree=Pos|Number=Plur|VerbForm=Part|Voice=Pass	3	amod	_	_
+6	с	с	ADP	R	_	7	case	_	_
+7	уволнения	уволнение	NOUN	Ncnpi	Definite=Ind|Gender=Neut|Number=Plur	5	obl	_	_
+8	и	и	CCONJ	Cp	_	9	cc	_	_
+9	преназначения	преназначение	NOUN	Ncnpi	Definite=Ind|Gender=Neut|Number=Plur	7	conj	_	SpaceAfter=No
+10	,	,	PUNCT	punct	_	5	punct	_	_
+11	в	в	ADP	R	_	12	case	_	_
+12	Букурещ	букурещ	PROPN	Npmsi	Definite=Ind|Gender=Masc|Number=Sing	15	obl	_	_
+13	за	за	ADP	R	_	14	case	_	_
+14	Йовков	йовков	PROPN	Hmsi	Definite=Ind|Gender=Masc|Number=Sing	15	iobj	_	_
+15	настъпва	настъпвам	VERB	Vpiif-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+16	значително	значително	ADV	Dq	Degree=Pos	18	advmod	_	_
+17	по-спокоен	спокоен	ADJ	Amsi	Definite=Ind|Degree=Cmp|Gender=Masc|Number=Sing	18	amod	_	_
+18	период	период	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	15	nsubj	_	SpaceAfter=No
+19	.	.	PUNCT	punct	_	15	punct	_	SpacesAfter=\n
+
+# sent_id = 11
+# text = Той е назначен за втори секретар на легацията и през 1923 г. заедно с жена си и дъщеря си се премества в последната си букурещка квартира, където остава до заминаването си от Румъния.
+1	Той	аз	PRON	Ppe-os3m	Case=Nom|Gender=Masc|Number=Sing|Person=3|PronType=Prs	3	nsubj:pass	_	_
+2	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	3	aux:pass	_	_
+3	назначен	назнача	VERB	Vpptcv--smi	Aspect=Perf|Definite=Ind|Gender=Masc|Number=Sing|VerbForm=Part|Voice=Pass	0	root	_	_
+4	за	за	ADP	R	_	6	case	_	_
+5	втори	втори	ADJ	Momsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing|NumType=Ord	6	amod	_	_
+6	секретар	секретар	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	3	iobj	_	_
+7	на	на	ADP	R	_	8	case	_	_
+8	легацията	легация	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	6	nmod	_	_
+9	и	и	CCONJ	Cp	_	21	cc	_	_
+10	през	през	ADP	R	_	12	case	_	_
+11	1923	1923	ADJ	Mofsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing|NumType=Ord	12	amod	_	_
+12	г.	година	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	13	obl	_	_
+13	заедно	заедно	ADV	Dm	Degree=Pos	21	advmod	_	_
+14	с	с	ADP	R	_	15	case	_	_
+15	жена	жена	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	13	obl	_	_
+16	си	свой	PRON	Psxto	Case=Nom|Poss=Yes|PronType=Prs|Reflex=Yes	15	det	_	_
+17	и	и	CCONJ	Cp	_	18	cc	_	_
+18	дъщеря	дъщеря	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	15	conj	_	_
+19	си	свой	PRON	Psxto	Case=Nom|Poss=Yes|PronType=Prs|Reflex=Yes	18	det	_	_
+20	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	21	expl	_	_
+21	премества	премествам-(се)	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	3	conj	_	_
+22	в	в	ADP	R	_	25	case	_	_
+23	последната	последен	ADJ	Afsd	Definite=Def|Degree=Pos|Gender=Fem|Number=Sing	25	amod	_	_
+24	си	свой	PRON	Psxto	Case=Nom|Poss=Yes|PronType=Prs|Reflex=Yes	23	det	_	_
+25	букурещка	букурещка	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	21	iobj	_	_
+26	квартира	квартира	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	25	nmod	_	SpaceAfter=No
+27	,	,	PUNCT	punct	_	29	punct	_	_
+28	където	където	ADV	Prl	PronType=Rel	29	advmod	_	_
+29	остава	оставам	VERB	Vpiif-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	26	acl:relcl	_	_
+30	до	до	ADP	R	_	31	case	_	_
+31	заминаването	заминаване	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	29	iobj	_	_
+32	си	свой	PRON	Psxto	Case=Nom|Poss=Yes|PronType=Prs|Reflex=Yes	31	det	_	_
+33	от	от	ADP	R	_	34	case	_	_
+34	Румъния	румъния	PROPN	Npfsi	Definite=Ind|Gender=Fem|Number=Sing	31	nmod	_	SpaceAfter=No
+35	.	.	PUNCT	punct	_	3	punct	_	SpacesAfter=\n
+
+# sent_id = 12
+# text = Именно тук Йовков е създал някои от най-известните си разкази – „Песента на колелетата“, „Съд“, „Дядо Давид“, „Дрямката на Калмука“, „Частният учител“.
+1	Именно	именно	ADV	Dd	Degree=Pos	2	advmod	_	_
+2	тук	там	ADV	Pdl	PronType=Dem	5	advmod	_	_
+3	Йовков	йовков	PROPN	Hmsi	Definite=Ind|Gender=Masc|Number=Sing	5	nsubj	_	_
+4	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	5	aux	_	_
+5	създал	създам	VERB	Vpptcao-smi	Aspect=Perf|Definite=Ind|Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part|Voice=Act	0	root	_	_
+6	някои	някой	DET	Pfe-op	Case=Nom|Number=Plur|PronType=Ind	5	obj	_	_
+7	от	от	ADP	R	_	10	case	_	_
+8	най-известните	известен	ADJ	A-pd	Definite=Def|Degree=Sup|Number=Plur	10	amod	_	_
+9	си	свой	PRON	Psxto	Case=Nom|Poss=Yes|PronType=Prs|Reflex=Yes	8	det	_	_
+10	разкази	разказ	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	6	nmod	_	_
+11	–	–	PRON	Dd	_	13	cc	_	_
+12	„	„	PUNCT	punct	_	13	punct	_	SpaceAfter=No
+13	Песента	песен	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	10	nmod	_	_
+14	на	на	ADP	R	_	15	case	_	_
+15	колелетата“	колелетата“	NOUN	Ncnpd	Definite=Def|Gender=Neut|Number=Plur	13	nmod	_	SpaceAfter=No
+16	,	,	PUNCT	punct	_	18	punct	_	_
+17	„	„	PUNCT	punct	_	18	punct	_	SpaceAfter=No
+18	Съд“	съд“	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	13	conj	_	SpaceAfter=No
+19	,	,	PUNCT	punct	_	21	punct	_	_
+20	„	„	PUNCT	punct	_	21	punct	_	SpaceAfter=No
+21	Дядо	дядо	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	13	conj	_	_
+22	Давид“	давид“	PROPN	Npmsi	Definite=Ind|Gender=Masc|Number=Sing	21	nmod	_	SpaceAfter=No
+23	,	,	PUNCT	punct	_	25	punct	_	_
+24	„	„	PUNCT	punct	_	25	punct	_	SpaceAfter=No
+25	Дрямката	дрямка	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	13	conj	_	_
+26	на	на	ADP	R	_	27	case	_	_
+27	Калмука“	калмука“	PROPN	Npmsi	Definite=Ind|Gender=Masc|Number=Sing	25	nmod	_	SpaceAfter=No
+28	,	,	PUNCT	punct	_	31	punct	_	_
+29	„	„	PUNCT	punct	_	31	cc	_	SpaceAfter=No
+30	Частният	частен	ADJ	Amsf	Definite=Def|Degree=Pos|Gender=Masc|Number=Sing	31	amod	_	_
+31	учител“	учител“	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	13	conj	_	SpaceAfter=No
+32	.	.	PUNCT	punct	_	5	punct	_	SpacesAfter=\n
+
+# sent_id = 13
+# text = Но може би най-забележителното творческо постижение от букурещкия му период е цикълът разкази „Старопланински легенди“.
+1	Но	но	CCONJ	Cc	_	6	cc	_	_
+2	може	може	VERB	Vniif-r3s	Aspect=Imp|ExtPos=ADV|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	6	advcl	_	_
+3	би	съм	AUX	Vxitu-o3s	Aspect=Imp|Mood=Cnd|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	2	fixed	_	_
+4	най-забележителното	забележителен	ADJ	Ansd	Definite=Def|Degree=Sup|Gender=Neut|Number=Sing	6	amod	_	_
+5	творческо	творчески	ADJ	Ansi	Definite=Ind|Degree=Pos|Gender=Neut|Number=Sing	6	amod	_	_
+6	постижение	постижение	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	0	root	_	_
+7	от	от	ADP	R	_	10	case	_	_
+8	букурещкия	букурещки	ADJ	Amsh	Definite=Def|Degree=Pos|Gender=Masc|Number=Sing	10	amod	_	_
+9	му	мой	PRON	Psot--3--m	Person=3|Poss=Yes|PronType=Prs	8	det	_	_
+10	период	период	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	6	nmod	_	_
+11	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	6	cop	_	_
+12	цикълът	цикъл	NOUN	Ncmsf	Definite=Def|Gender=Masc|Number=Sing	6	nsubj	_	_
+13	разкази	разказ	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	12	nmod	_	_
+14	„	„	PUNCT	punct	_	16	punct	_	SpaceAfter=No
+15	Старопланински	старопланински	ADJ	Amsi	Definite=Ind|Degree=Pos|Number=Plur	16	amod	_	_
+16	легенди“	легенди“	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	12	nmod	_	SpaceAfter=No
+17	.	.	PUNCT	punct	_	6	punct	_	SpacesAfter=\n
+
+# sent_id = 14
+# text = За него Йовков се вдъхновява от спомени от детството си в Жеравна и използва фолклорни мотиви от легенди и народни песни.
+1	За	за	ADP	R	_	2	case	_	_
+2	него	аз	PRON	Ppelas3m	Case=Acc|Gender=Masc|Number=Sing|Person=3|PronType=Prs	5	obl	_	_
+3	Йовков	йовков	PROPN	Hmsi	Definite=Ind|Gender=Masc|Number=Sing	5	nsubj	_	_
+4	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	5	expl	_	_
+5	вдъхновява	вдъхновявам-(се)	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+6	от	от	ADP	R	_	7	case	_	_
+7	спомени	спомен	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	5	iobj	_	_
+8	от	от	ADP	R	_	9	case	_	_
+9	детството	детство	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	7	nmod	_	_
+10	си	свой	PRON	Psxto	Case=Nom|Poss=Yes|PronType=Prs|Reflex=Yes	9	det	_	_
+11	в	в	ADP	R	_	12	case	_	_
+12	Жеравна	жеравна	PROPN	Npfsi	Definite=Ind|Gender=Fem|Number=Sing	9	nmod	_	_
+13	и	и	CCONJ	Cp	_	14	cc	_	_
+14	използва	използвам	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	5	conj	_	_
+15	фолклорни	фолклорен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	16	amod	_	_
+16	мотиви	мотив	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	14	obj	_	_
+17	от	от	ADP	R	_	18	case	_	_
+18	легенди	легенда	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	16	nmod	_	_
+19	и	и	CCONJ	Cp	_	21	cc	_	_
+20	народни	народен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	21	amod	_	_
+21	песни	песен	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	18	conj	_	SpaceAfter=No
+22	.	.	PUNCT	punct	_	5	punct	_	SpacesAfter=\n
+
+# sent_id = 15
+# text = „Старопланински легенди“ включва творби, които първоначално писателят започва да публикува като самостоятелни произведения, а покъсно ги обединява в цикъл.
+1	„	„	PUNCT	punct	_	3	punct	_	SpaceAfter=No
+2	Старопланински	старопланински	ADJ	Amsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	3	amod	_	_
+3	легенди“	легенди“	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	4	nsubj	_	_
+4	включва	включвам-(се)	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+5	творби	творба	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	4	obj	_	SpaceAfter=No
+6	,	,	PUNCT	punct	_	10	punct	_	_
+7	които	който	PRON	Pre-op	Case=Nom|Number=Plur|PronType=Rel	10	obj	_	_
+8	първоначално	първоначално	ADV	Dt	Degree=Pos	10	advmod	_	_
+9	писателят	писател	NOUN	Ncmsf	Definite=Def|Gender=Masc|Number=Sing	10	nsubj	_	_
+10	започва	започвам-(се)	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	5	acl:relcl	_	_
+11	да	да	AUX	Tx	_	12	aux	_	_
+12	публикува	публикувам	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	10	xcomp	_	_
+13	като	като	ADP	R	_	15	case	_	_
+14	самостоятелни	самостоятелен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	15	amod	_	_
+15	произведения	произведение	NOUN	Ncnpi	Definite=Ind|Gender=Neut|Number=Plur	12	obl	_	SpaceAfter=No
+16	,	,	PUNCT	punct	_	17	punct	_	_
+17	а	а	CCONJ	Cp	_	20	cc	_	_
+18	покъсно	покъсно	ADV	Dt	Degree=Pos	20	advmod	_	_
+19	ги	аз	PRON	Ppetap3	Case=Acc|Number=Plur|Person=3|PronType=Prs	20	obj	_	_
+20	обединява	обединявам-(се)	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	4	conj	_	_
+21	в	в	ADP	R	_	22	case	_	_
+22	цикъл	цикъл	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	20	iobj	_	SpaceAfter=No
+23	.	.	PUNCT	punct	_	4	punct	_	SpacesAfter=\n
+
+# sent_id = 16
+# text = Той е отпечатан през 1927 г. в София.
+1	Той	аз	PRON	Ppe-os3m	Case=Nom|Gender=Masc|Number=Sing|Person=3|PronType=Prs	3	nsubj:pass	_	_
+2	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	3	aux:pass	_	_
+3	отпечатан	отпечатам-(се)	VERB	Vpptcv--smi	Aspect=Perf|Definite=Ind|Gender=Masc|Number=Sing|VerbForm=Part|Voice=Pass	0	root	_	_
+4	през	през	ADP	R	_	6	case	_	_
+5	1927	1927	ADJ	Mofsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing|NumType=Ord	6	amod	_	_
+6	г.	година	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	3	obl	_	_
+7	в	в	ADP	R	_	8	case	_	_
+8	София	софия	PROPN	Npfsi	Definite=Ind|Gender=Fem|Number=Sing	3	obl	_	SpaceAfter=No
+9	.	.	PUNCT	punct	_	3	punct	_	SpacesAfter=\n
+
+# sent_id = 17
+# text = Паметта за Йовков се пази в румънската столица и днес.
+1	Паметта	памет	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	5	nsubj	_	_
+2	за	за	ADP	R	_	3	case	_	_
+3	Йовков	йовков	PROPN	Hmsi	Definite=Ind|Gender=Masc|Number=Sing	1	nmod	_	_
+4	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	5	expl	_	_
+5	пази	пазя-(се)	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+6	в	в	ADP	R	_	8	case	_	_
+7	румънската	румънски	ADJ	Afsd	Definite=Def|Degree=Pos|Gender=Fem|Number=Sing	8	amod	_	_
+8	столица	столица	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	5	obl	_	_
+9	и	и	CCONJ	Cp	_	10	cc	_	_
+10	днес	днес	ADV	Dt	Degree=Pos	8	advmod	_	SpaceAfter=No
+11	.	.	PUNCT	punct	_	5	punct	_	SpacesAfter=\n
+
+# sent_id = 18
+# text = От 1998 г. училището към българското посолство в Букурещ носи неговото име, като всяка година учениците изразяват почитта си към големия писател чрез различни инициативи.
+1	От	от	ADP	R	_	3	case	_	_
+2	1998	1998	ADJ	Mofsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing|NumType=Ord	3	amod	_	_
+3	г.	година	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	10	obl	_	_
+4	училището	училище	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	10	nsubj	_	_
+5	към	към	ADP	R	_	7	case	_	_
+6	българското	български	ADJ	Ansd	Definite=Def|Degree=Pos|Gender=Neut|Number=Sing	7	amod	_	_
+7	посолство	посолство	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	4	nmod	_	_
+8	в	в	ADP	R	_	9	case	_	_
+9	Букурещ	букурещ	PROPN	Npmsi	Definite=Ind|Gender=Masc|Number=Sing	7	nmod	_	_
+10	носи	нося-(се)	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+11	неговото	мой	DET	Psol-s3ndm	Definite=Def|Gender=Neut|Number=Sing|Person=3|Poss=Yes|PronType=Prs	12	det	_	_
+12	име	име	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	10	obj	_	SpaceAfter=No
+13	,	,	PUNCT	punct	_	18	punct	_	_
+14	като	като	SCONJ	Cs	_	18	mark	_	_
+15	всяка	всеки	DET	Pce-os-f	Gender=Fem|Number=Sing|PronType=Tot	16	det	_	_
+16	година	година	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	18	obl	_	_
+17	учениците	ученик	NOUN	Ncmpd	Definite=Def|Gender=Masc|Number=Plur	18	nsubj	_	_
+18	изразяват	изразявам-(се)	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	10	advcl	_	_
+19	почитта	почит	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	18	obj	_	_
+20	си	свой	PRON	Psxto	Case=Nom|Poss=Yes|PronType=Prs|Reflex=Yes	19	det	_	_
+21	към	към	ADP	R	_	23	case	_	_
+22	големия	голям	ADJ	Amsh	Definite=Def|Degree=Pos|Gender=Masc|Number=Sing	23	amod	_	_
+23	писател	писател	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	19	nmod	_	_
+24	чрез	чрез	ADP	R	_	26	case	_	_
+25	различни	различен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	26	amod	_	_
+26	инициативи	инициатива	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	18	obl	_	SpaceAfter=No
+27	.	.	PUNCT	punct	_	10	punct	_	SpacesAfter=\n
+
+# sent_id = 19
+# text = А през 2024 г., когато български екип снима документален филм, посветен на живота на Йовков в Букурещ, мнозина от тях участват с радост в снимките.
+1	А	а	CCONJ	Cp	_	24	cc	_	_
+2	през	през	ADP	R	_	4	case	_	_
+3	2024	2024	ADJ	Mofsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing|NumType=Ord	4	amod	_	_
+4	г.	година	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	24	obl	_	SpaceAfter=No
+5	,	,	PUNCT	punct	_	9	punct	_	_
+6	когато	когато	ADV	Prt	PronType=Rel	9	advmod	_	_
+7	български	български	ADJ	Amsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	8	amod	_	_
+8	екип	екип	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	9	nsubj	_	_
+9	снима	снимам	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	4	acl:relcl	_	_
+10	документален	документален	ADJ	Amsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	11	amod	_	_
+11	филм	филм	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	9	obj	_	SpaceAfter=No
+12	,	,	PUNCT	punct	_	13	punct	_	_
+13	посветен	посветя-(се)	ADJ	Vpptcv--smi	Aspect=Perf|Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing|VerbForm=Part|Voice=Pass	11	amod	_	_
+14	на	на	ADP	R	_	15	case	_	_
+15	живота	живот	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	13	obl	_	_
+16	на	на	ADP	R	_	17	case	_	_
+17	Йовков	йовков	PROPN	Hmsi	Definite=Ind|Gender=Masc|Number=Sing	15	nmod	_	_
+18	в	в	ADP	R	_	19	case	_	_
+19	Букурещ	букурещ	PROPN	Npmsi	Definite=Ind|Gender=Masc|Number=Sing	15	nmod	_	SpaceAfter=No
+20	,	,	PUNCT	punct	_	9	punct	_	_
+21	мнозина	мнозина	NUM	My-pi	Animacy=Anim|Definite=Ind|Number=Plur|NumType=Card	24	nsubj	_	_
+22	от	от	ADP	R	_	23	case	_	_
+23	тях	аз	PRON	Ppelap3	Case=Acc|Number=Plur|Person=3|PronType=Prs	21	nmod	_	_
+24	участват	участвам	VERB	Vpiif-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+25	с	с	ADP	R	_	26	case	_	_
+26	радост	радост	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	24	obl	_	_
+27	в	в	ADP	R	_	28	case	_	_
+28	снимките	снимка	NOUN	Ncfpd	Definite=Def|Gender=Fem|Number=Plur	24	iobj	_	SpaceAfter=No
+29	.	.	PUNCT	punct	_	24	punct	_	SpaceAfter=No
+

@@ -1,0 +1,833 @@
+# newdoc id = 7klas_006
+# grade = 7
+# level = 7
+# type = literary
+# source_set = exam
+# generator = UDPipe 2, https://lindat.mff.cuni.cz/services/udpipe
+# udpipe_model = bulgarian-btb-ud-2.17-251125
+# udpipe_model_licence = CC BY-NC-SA
+# newdoc
+# newpar
+# sent_id = 1
+# text = Децата вървяха по алеята сломени, обидени и унизени.
+1	Децата	дете	NOUN	Ncnpd	Definite=Def|Gender=Neut|Number=Plur	2	nsubj	_	_
+2	вървяха	вървя	VERB	Vpiif-m3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Imp|VerbForm=Fin|Voice=Act	0	root	_	_
+3	по	по	ADP	R	_	4	case	_	_
+4	алеята	алея	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	2	iobj	_	_
+5	сломени	сломен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	2	obj	_	SpaceAfter=No
+6	,	,	PUNCT	punct	_	7	punct	_	_
+7	обидени	обида	ADJ	Vpptcv--p-i	Aspect=Perf|Definite=Ind|Degree=Pos|Number=Plur|VerbForm=Part|Voice=Pass	5	conj	_	_
+8	и	и	CCONJ	Cp	_	9	cc	_	_
+9	унизени	унизя-(се)	ADJ	Vpptcv--p-i	Aspect=Perf|Definite=Ind|Degree=Pos|Number=Plur|VerbForm=Part|Voice=Pass	5	conj	_	SpaceAfter=No
+10	.	.	PUNCT	punct	_	2	punct	_	SpacesAfter=\n
+
+# sent_id = 2
+# text = Рухнаха надеждите им за олимпийска и световна слава.
+1	Рухнаха	рухна-(се)	VERB	Vpptf-o3p	Aspect=Perf|Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	0	root	_	_
+2	надеждите	надежда	NOUN	Ncfpd	Definite=Def|Gender=Fem|Number=Plur	1	obj	_	_
+3	им	техен	PRON	Pszt--3	Person=3|Poss=Yes|PronType=Prs	2	det	_	_
+4	за	за	ADP	R	_	8	case	_	_
+5	олимпийска	олимпийски	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	8	amod	_	_
+6	и	и	CCONJ	Cp	_	7	cc	_	_
+7	световна	световен	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	5	conj	_	_
+8	слава	слава	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	2	nmod	_	SpaceAfter=No
+9	.	.	PUNCT	punct	_	1	punct	_	SpacesAfter=\n
+
+# sent_id = 3
+# text = Изчезнаха розовите перспективи, романтиката на далечните пътувания, мечтите им за изпълнени с драматизъм моменти, в които всяко едно от тях се виждаше как с последни сили вкарва победния кош.
+1	Изчезнаха	изчезна	VERB	Vppif-o3p	Aspect=Perf|Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	0	root	_	_
+2	розовите	розов	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	3	amod	_	_
+3	перспективи	перспектива	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	1	nsubj	_	SpaceAfter=No
+4	,	,	PUNCT	punct	_	5	punct	_	_
+5	романтиката	романтика	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	3	conj	_	_
+6	на	на	ADP	R	_	8	case	_	_
+7	далечните	далечен	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	8	amod	_	_
+8	пътувания	пътуване	NOUN	Ncnpi	Definite=Ind|Gender=Neut|Number=Plur	5	nmod	_	SpaceAfter=No
+9	,	,	PUNCT	punct	_	10	punct	_	_
+10	мечтите	мечта	NOUN	Ncfpd	Definite=Def|Gender=Fem|Number=Plur	3	conj	_	_
+11	им	техен	PRON	Pszt--3	Person=3|Poss=Yes|PronType=Prs	10	det	_	_
+12	за	за	ADP	R	_	16	case	_	_
+13	изпълнени	изпълня-(се)	ADJ	Vpptcv--p-i	Aspect=Perf|Definite=Ind|Degree=Pos|Number=Plur|VerbForm=Part|Voice=Pass	16	amod	_	_
+14	с	с	ADP	R	_	15	case	_	_
+15	драматизъм	драматизъм	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	13	obl	_	_
+16	моменти	момент	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	10	nmod	_	SpaceAfter=No
+17	,	,	PUNCT	punct	_	25	punct	_	_
+18	в	в	ADP	R	_	19	case	_	_
+19	които	който	PRON	Pre-op	Case=Nom|Number=Plur|PronType=Rel	25	obl	_	_
+20	всяко	всеки	DET	Pce-os-n	Case=Nom|Gender=Neut|Number=Sing|PronType=Tot	25	nsubj	_	_
+21	едно	един	NUM	Mcnsi	Definite=Ind|Gender=Neut|Number=Sing|NumType=Card	25	nsubj	_	_
+22	от	от	ADP	R	_	23	case	_	_
+23	тях	аз	PRON	Ppelap3	Case=Acc|Number=Plur|Person=3|PronType=Prs	21	nmod	_	_
+24	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	25	expl	_	_
+25	виждаше	виждам-(се)	VERB	Vpitf-m3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin|Voice=Act	16	acl:relcl	_	_
+26	как	как	ADV	Pim	PronType=Int	30	advmod	_	_
+27	с	с	ADP	R	_	29	case	_	_
+28	последни	последен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	29	amod	_	_
+29	сили	сила	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	30	obl	_	_
+30	вкарва	вкарвам	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	25	ccomp	_	_
+31	победния	победен	ADJ	Amsh	Definite=Def|Degree=Pos|Gender=Masc|Number=Sing	32	amod	_	_
+32	кош	кош	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	30	obj	_	SpaceAfter=No
+33	.	.	PUNCT	punct	_	1	punct	_	SpacesAfter=\n
+
+# sent_id = 4
+# text = Сега за тези момчета, седем на брой, животът нямаше никакъв смисъл.
+1	Сега	сега	ADV	Dt	Degree=Pos	11	advmod	_	_
+2	за	за	ADP	R	_	4	case	_	_
+3	тези	този	DET	Pde-op	Number=Plur|PronType=Dem	4	det	_	_
+4	момчета	момче	NOUN	Ncnpi	Definite=Ind|Gender=Neut|Number=Plur	11	obl	_	SpaceAfter=No
+5	,	,	PUNCT	punct	_	6	punct	_	_
+6	седем	седем	NUM	Mc-pi	Definite=Ind|Number=Plur|NumType=Card	4	nummod	_	_
+7	на	на	ADP	R	_	8	case	_	_
+8	брой	брой	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	6	nmod	_	SpaceAfter=No
+9	,	,	PUNCT	punct	_	6	punct	_	_
+10	животът	живот	NOUN	Ncmsf	Definite=Def|Gender=Masc|Number=Sing	11	nsubj	_	_
+11	нямаше	нямам	VERB	Vpitf-m3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin|Voice=Act	0	root	_	_
+12	никакъв	никакъв	DET	Pna--s-m	Gender=Masc|Number=Sing|PronType=Neg	13	det	_	_
+13	смисъл	смисъл	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	11	obj	_	SpaceAfter=No
+14	.	.	PUNCT	punct	_	11	punct	_	SpacesAfter=\n
+
+# sent_id = 5
+# text = Какво им предлагаше той: труд и учение, учение и труд, за да станат някой ден най-много инженери, химици, научни работници, хайде, професори да е, за които никой нищо няма да знае.
+1	Какво	какъв	DET	Pia--s-n	Gender=Neut|Number=Sing|PronType=Int	3	obj	_	_
+2	им	аз	PRON	Ppetdp3	Case=Dat|Number=Plur|Person=3|PronType=Prs	3	iobj	_	_
+3	предлагаше	предлагам	VERB	Vpitf-m3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin|Voice=Act	0	root	_	_
+4	той	аз	PRON	Ppe-os3m	Case=Nom|Gender=Masc|Number=Sing|Person=3|PronType=Prs	3	nsubj	_	SpaceAfter=No
+5	:	:	PUNCT	punct	_	6	punct	_	_
+6	труд	труд	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	3	nsubj	_	_
+7	и	и	CCONJ	Cp	_	8	cc	_	_
+8	учение	учение	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	6	conj	_	SpaceAfter=No
+9	,	,	PUNCT	punct	_	10	punct	_	_
+10	учение	учение	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	6	conj	_	_
+11	и	и	CCONJ	Cp	_	12	cc	_	_
+12	труд	труд	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	6	conj	_	SpaceAfter=No
+13	,	,	PUNCT	punct	_	16	punct	_	_
+14	за	за	ADP	R	ExtPos=SCONJ	16	mark	_	_
+15	да	да	AUX	Tx	_	14	fixed	_	_
+16	станат	стана	VERB	Vppif-r3p	Aspect=Perf|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	3	advcl	_	_
+17	някой	някой	DET	Pfe-os-m	Case=Nom|Gender=Masc|Number=Sing|PronType=Ind	18	det	_	_
+18	ден	ден	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	16	obl	_	_
+19	най-много	много	ADV	Md-pi	Definite=Ind|Degree=Sup|Number=Plur|NumType=Card	20	advmod	_	_
+20	инженери	инженер	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	16	nsubj	_	SpaceAfter=No
+21	,	,	PUNCT	punct	_	22	punct	_	_
+22	химици	химик	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	20	conj	_	SpaceAfter=No
+23	,	,	PUNCT	punct	_	25	punct	_	_
+24	научни	научен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	25	amod	_	_
+25	работници	работник	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	20	conj	_	SpaceAfter=No
+26	,	,	PUNCT	punct	_	27	punct	_	_
+27	хайде	хайде	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	20	conj	_	SpaceAfter=No
+28	,	,	PUNCT	punct	_	29	punct	_	_
+29	професори	професор	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	20	conj	_	_
+30	да	да	AUX	Tx	_	31	aux	_	_
+31	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	3	ccomp	_	SpaceAfter=No
+32	,	,	PUNCT	punct	_	37	punct	_	_
+33	за	за	ADP	R	_	34	case	_	_
+34	които	който	PRON	Pre-op	Case=Nom|Number=Plur|PronType=Rel	37	obl	_	_
+35	никой	никой	PRON	Pne-os-m	Case=Nom|Gender=Masc|Number=Sing|PronType=Neg	39	nsubj	_	_
+36	нищо	никой	PRON	Pne-os-ni	Case=Nom|Definite=Ind|Gender=Neut|Number=Sing|PronType=Neg	39	obj	_	_
+37	няма	нямам	VERB	Vnitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	20	acl:relcl	_	_
+38	да	да	AUX	Tx	_	39	aux	_	_
+39	знае	знам	VERB	Vpiif-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	37	ccomp	_	SpaceAfter=No
+40	.	.	PUNCT	punct	_	3	punct	_	SpacesAfter=\n
+
+# sent_id = 6
+# text = Във фантазията си Маляка лесно се виждаше и професор, но какво от това?
+1	Във	във	ADP	R	_	2	case	_	_
+2	фантазията	фантазия	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	7	obl	_	_
+3	си	свой	PRON	Psxto	Case=Nom|Poss=Yes|PronType=Prs|Reflex=Yes	2	det	_	_
+4	Маляка	маляка	PROPN	Npfsi	Definite=Ind|Gender=Fem|Number=Sing	7	nsubj	_	_
+5	лесно	лесно	ADV	Dm	Degree=Pos	7	advmod	_	_
+6	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	7	expl	_	_
+7	виждаше	виждам-(се)	VERB	Vpitf-m3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin|Voice=Act	0	root	_	_
+8	и	и	CCONJ	Cp	_	9	cc	_	_
+9	професор	професор	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	7	obj	_	SpaceAfter=No
+10	,	,	PUNCT	punct	_	11	punct	_	_
+11	но	но	CCONJ	Cc	_	12	cc	_	_
+12	какво	какъв	DET	Pia--s-n	Gender=Neut|Number=Sing|PronType=Int	7	conj	_	_
+13	от	от	ADP	R	_	14	case	_	_
+14	това	този	PRON	Pde-os-n	Case=Nom|Gender=Neut|Number=Sing|PronType=Dem	12	nmod	_	SpaceAfter=No
+15	?	?	PUNCT	punct	_	7	punct	_	SpacesAfter=\n
+
+# sent_id = 7
+# text = Кой професор в световната история е бил посрещан с духова музика?
+1	Кой	кой	DET	Pie-os-m	Case=Nom|Gender=Masc|Number=Sing|PronType=Int	2	det	_	_
+2	професор	професор	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	8	nsubj:pass	_	_
+3	в	в	ADP	R	_	5	case	_	_
+4	световната	световен	ADJ	Afsd	Definite=Def|Degree=Pos|Gender=Fem|Number=Sing	5	amod	_	_
+5	история	история	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	2	nmod	_	_
+6	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	8	aux:pass	_	_
+7	бил	съм	AUX	Vxitcat-smi	Aspect=Imp|Definite=Ind|Gender=Masc|Mood=Ind|Number=Sing|VerbForm=Part|Voice=Act	8	aux:pass	_	_
+8	посрещан	посрещам	VERB	Vpitcv--smi	Aspect=Imp|Definite=Ind|Gender=Masc|Number=Sing|VerbForm=Part|Voice=Pass	0	root	_	_
+9	с	с	ADP	R	_	11	case	_	_
+10	духова	духов	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	11	amod	_	_
+11	музика	музика	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	8	iobj	_	SpaceAfter=No
+12	?	?	PUNCT	punct	_	8	punct	_	SpacesAfter=\n
+
+# sent_id = 8
+# text = Никой!
+1	Никой	никой	PRON	Pne-os-m	Case=Nom|Gender=Masc|Number=Sing|PronType=Neg	0	root	_	SpaceAfter=No
+2	!	!	PUNCT	punct	_	1	punct	_	SpacesAfter=\n
+
+# sent_id = 9
+# text = Не бяха минали и сто метра, когато ги настигна Камен.
+1	Не	не	PART	Tn	Polarity=Neg	3	advmod	_	_
+2	бяха	съм	AUX	Vxitf-t3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	3	aux	_	_
+3	минали	мина-(се)	VERB	Vpptcao-p-i	Aspect=Perf|Definite=Ind|Number=Plur|Tense=Past|VerbForm=Part|Voice=Act	0	root	_	_
+4	и	и	CCONJ	Cp	_	6	cc	_	_
+5	сто	сто	NUM	Mc-pi	Definite=Ind|Number=Plur|NumType=Card	6	nummod	_	_
+6	метра	метър	NOUN	Ncmt	Gender=Masc|Number=Count	3	obj	_	SpaceAfter=No
+7	,	,	PUNCT	punct	_	10	punct	_	_
+8	когато	когато	ADV	Prt	PronType=Rel	10	advmod	_	_
+9	ги	аз	PRON	Ppetap3	Case=Acc|Number=Plur|Person=3|PronType=Prs	10	obj	_	_
+10	настигна	настигна	VERB	Vpptf-o3s	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	6	acl:relcl	_	_
+11	Камен	камен	PROPN	Npmsi	Definite=Ind|Gender=Masc|Number=Sing	10	nsubj	_	SpaceAfter=No
+12	.	.	PUNCT	punct	_	3	punct	_	SpacesAfter=\n
+
+# sent_id = 10
+# text = — И тебе ли?
+1	—	—	INTJ	I	_	0	root	_	_
+2	И	и	CCONJ	Cp	_	3	cc	_	_
+3	тебе	аз	PRON	Ppelas2	Case=Acc|Number=Sing|Person=2|PronType=Prs	1	conj	_	_
+4	ли	ли	PART	Ti	_	3	discourse	_	SpaceAfter=No
+5	?	?	PUNCT	punct	_	1	punct	_	SpacesAfter=\n
+
+# sent_id = 11
+# text = — попита го Маляка.
+1	—	—	CCONJ	Tm	_	2	cc	_	_
+2	попита	попитам	VERB	Vpptf-o3s	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	0	root	_	_
+3	го	аз	PRON	Ppetas3m	Case=Acc|Gender=Masc|Number=Sing|Person=3|PronType=Prs	2	obj	_	_
+4	Маляка	маляка	PROPN	Npmsi	Definite=Ind|Gender=Masc|Number=Sing	2	nsubj	_	SpaceAfter=No
+5	.	.	PUNCT	punct	_	2	punct	_	SpacesAfter=\n
+
+# sent_id = 12
+# text = Зарадва се, че в края на краищата ще са заедно, но не искаше Камен погрешно да изтълкува радостта му.
+1	Зарадва	зарадвам-(се)	VERB	Vpptf-o3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+2	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	1	expl	_	SpaceAfter=No
+3	,	,	PUNCT	punct	_	11	punct	_	_
+4	че	че	SCONJ	Cs	_	11	mark	_	_
+5	в	в	ADP	R	_	6	case	_	_
+6	края	край	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	11	obl	_	_
+7	на	на	ADP	R	_	8	case	_	_
+8	краищата	край	NOUN	Ncmpd	Definite=Def|Gender=Masc|Number=Plur	6	nmod	_	_
+9	ще	ще	AUX	Tx	_	11	aux	_	_
+10	са	съм	AUX	Vxitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	11	cop	_	_
+11	заедно	заедно	ADV	Dm	Degree=Pos	1	csubj:pass	_	SpaceAfter=No
+12	,	,	PUNCT	punct	_	13	punct	_	_
+13	но	но	CCONJ	Cc	_	15	cc	_	_
+14	не	не	PART	Tn	Polarity=Neg	15	advmod	_	_
+15	искаше	искам	VERB	Vpitf-m3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin|Voice=Act	1	conj	_	_
+16	Камен	камен	PROPN	Npmsi	Definite=Ind|Gender=Masc|Number=Sing	19	nsubj	_	_
+17	погрешно	погрешно	ADV	Dm	Degree=Pos	19	advmod	_	_
+18	да	да	AUX	Tx	_	19	aux	_	_
+19	изтълкува	изтълкувам	VERB	Vpptf-r3s	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	15	ccomp	_	_
+20	радостта	радост	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	19	obj	_	_
+21	му	мой	PRON	Psot--3--m	Person=3|Poss=Yes|PronType=Prs	20	det	_	SpaceAfter=No
+22	.	.	PUNCT	punct	_	1	punct	_	SpacesAfter=\n
+
+# sent_id = 13
+# text = — Аз сам! — отвърна Камен.
+1	—	—	CCONJ	Cc	_	3	discourse	_	_
+2	Аз	аз	PRON	Ppe-os1	Case=Nom|Number=Sing|Person=1|PronType=Prs	3	nsubj	_	_
+3	сам	сам	AUX	Vpitf-r1s	Aspect=Imp|Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	SpaceAfter=No
+4	!	!	PUNCT	punct	_	6	punct	_	_
+5	—	—	CCONJ	Cc	_	6	cc	_	_
+6	отвърна	отвърна-(се)	VERB	Vpptf-o3s	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	3	conj	_	_
+7	Камен	камен	PROPN	Npmsi	Definite=Ind|Gender=Masc|Number=Sing	6	obj	_	SpaceAfter=No
+8	.	.	PUNCT	punct	_	3	punct	_	SpacesAfter=\n
+
+# sent_id = 14
+# text = Децата се спряха.
+1	Децата	дете	NOUN	Ncnpd	Definite=Def|Gender=Neut|Number=Plur	3	nsubj	_	_
+2	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	3	expl	_	_
+3	спряха	спра-(се)	VERB	Vpptf-o3p	Aspect=Perf|Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	0	root	_	SpaceAfter=No
+4	.	.	PUNCT	punct	_	3	punct	_	SpacesAfter=\n
+
+# sent_id = 15
+# text = Не им се вярваше.
+1	Не	не	PART	Tn	Polarity=Neg	4	advmod	_	_
+2	им	аз	PRON	Ppetdp3	Case=Dat|Number=Plur|Person=3|PronType=Prs	4	iobj	_	_
+3	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	4	expl	_	_
+4	вярваше	вярвам	VERB	Vpitf-m3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin|Voice=Act	0	root	_	SpaceAfter=No
+5	.	.	PUNCT	punct	_	4	punct	_	SpacesAfter=\n
+
+# sent_id = 16
+# text = Но разбраха, че Камен не лъже — беше напуснал отбора в знак на протест срещу обидното държане на Пангаров.
+1	Но	но	CCONJ	Cc	_	2	cc	_	_
+2	разбраха	разбера-(се)	VERB	Vpptf-o3p	Aspect=Perf|Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	0	root	_	SpaceAfter=No
+3	,	,	PUNCT	punct	_	7	punct	_	_
+4	че	че	SCONJ	Cs	_	7	mark	_	_
+5	Камен	камен	PROPN	Hmsi	Definite=Ind|Gender=Masc|Number=Sing	7	nsubj	_	_
+6	не	не	PART	Tn	Polarity=Neg	7	advmod	_	_
+7	лъже	лъжа-(се)	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	2	ccomp	_	_
+8	—	—	PROPN	Npmsi	Definite=Ind|Gender=Masc|Number=Sing	7	nsubj	_	_
+9	беше	съм	AUX	Vxitf-t3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	10	aux	_	_
+10	напуснал	напусна	VERB	Vpptcao-smi	Aspect=Perf|Definite=Ind|Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part|Voice=Act	2	ccomp	_	_
+11	отбора	отбор	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	10	obj	_	_
+12	в	в	ADP	R	_	13	case	_	_
+13	знак	знак	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	10	obl	_	_
+14	на	на	ADP	R	_	15	case	_	_
+15	протест	протест	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	13	nmod	_	_
+16	срещу	срещу	ADP	R	_	18	case	_	_
+17	обидното	обиден	ADJ	Ansd	Definite=Def|Degree=Pos|Gender=Neut|Number=Sing	18	amod	_	_
+18	държане	държане	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	15	nmod	_	_
+19	на	на	ADP	R	_	20	case	_	_
+20	Пангаров	пангаров	PROPN	Hmsi	Definite=Ind|Gender=Masc|Number=Sing	18	nmod	_	SpaceAfter=No
+21	.	.	PUNCT	punct	_	2	punct	_	SpacesAfter=\n
+
+# sent_id = 17
+# text = Камен вървеше мълчалив, заобиколен от приятелите си.
+1	Камен	камен	PROPN	Npmsi	Definite=Ind|Gender=Masc|Number=Sing	2	nsubj	_	_
+2	вървеше	вървя	VERB	Vpiif-m3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin|Voice=Act	0	root	_	_
+3	мълчалив	мълчалив	ADJ	Amsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	2	obj	_	SpaceAfter=No
+4	,	,	PUNCT	punct	_	5	punct	_	_
+5	заобиколен	заобиколя	ADJ	Vpptcv--smi	Aspect=Perf|Definite=Ind|Gender=Masc|Number=Sing|VerbForm=Part|Voice=Pass	3	conj	_	_
+6	от	от	ADP	R	_	7	case	_	_
+7	приятелите	приятел	NOUN	Ncmpd	Definite=Def|Gender=Masc|Number=Plur	5	obl	_	_
+8	си	свой	PRON	Psxto	Case=Nom|Poss=Yes|PronType=Prs|Reflex=Yes	7	det	_	SpaceAfter=No
+9	.	.	PUNCT	punct	_	2	punct	_	SpacesAfter=\n
+
+# sent_id = 18
+# text = Чувстваше тяхната признателност и тя го изпълваше с гордост.
+1	Чувстваше	чувствам-(се)	VERB	Vpitf-m3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin|Voice=Act	0	root	_	_
+2	тяхната	наш	DET	Pszl-s3fd	Definite=Def|Gender=Fem|Number=Sing|Person=3|Poss=Yes|PronType=Prs	3	det	_	_
+3	признателност	признателност	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	1	obj	_	_
+4	и	и	CCONJ	Cp	_	7	cc	_	_
+5	тя	аз	PRON	Ppe-os3f	Case=Nom|Gender=Fem|Number=Sing|Person=3|PronType=Prs	7	nsubj	_	_
+6	го	аз	PRON	Ppetas3m	Case=Acc|Gender=Masc|Number=Sing|Person=3|PronType=Prs	7	obj	_	_
+7	изпълваше	изпълвам-(се)	VERB	Vpitf-m3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin|Voice=Act	1	conj	_	_
+8	с	с	ADP	R	_	9	case	_	_
+9	гордост	гордост	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	7	obl	_	SpaceAfter=No
+10	.	.	PUNCT	punct	_	1	punct	_	SpacesAfter=\n
+
+# sent_id = 19
+# text = Групата на изгонените мълчаливо стигна блока, в който живееха Камен и Маляка.
+1	Групата	група	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	5	nsubj	_	_
+2	на	на	ADP	R	_	3	case	_	_
+3	изгонените	изгоня-(се)	ADJ	Vpptcv--p-d	Aspect=Perf|Definite=Def|Degree=Pos|Number=Plur|VerbForm=Part|Voice=Pass	1	nmod	_	_
+4	мълчаливо	мълчаливо	ADV	Dm	Degree=Pos	5	advmod	_	_
+5	стигна	стигна	VERB	Vpptf-o3s	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	0	root	_	_
+6	блока	блок	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	5	obj	_	SpaceAfter=No
+7	,	,	PUNCT	punct	_	10	punct	_	_
+8	в	в	ADP	R	_	9	case	_	_
+9	който	който	PRON	Pre-os-m	Case=Nom|Gender=Masc|Number=Sing|PronType=Rel	10	iobj	_	_
+10	живееха	живея	VERB	Vpitf-m3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Imp|VerbForm=Fin|Voice=Act	6	acl:relcl	_	_
+11	Камен	камен	PROPN	Npmsi	Definite=Ind|Gender=Masc|Number=Sing	10	nsubj	_	_
+12	и	и	CCONJ	Cp	_	13	cc	_	_
+13	Маляка	маляка	PROPN	Npfsi	Definite=Ind|Gender=Fem|Number=Sing	11	conj	_	SpaceAfter=No
+14	.	.	PUNCT	punct	_	5	punct	_	SpacesAfter=\n
+
+# sent_id = 20
+# text = Никой не си тръгваше, просто не им се искаше да се разделят.
+1	Никой	никой	PRON	Pne-os-m	Case=Nom|Gender=Masc|Number=Sing|PronType=Neg	4	nsubj	_	_
+2	не	не	PART	Tn	Polarity=Neg	4	advmod	_	_
+3	си	се	PRON	Ppxtd	Case=Dat|PronType=Prs|Reflex=Yes	4	expl	_	_
+4	тръгваше	тръгвам-(си)	VERB	Vpiif-m3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin|Voice=Act	0	root	_	SpaceAfter=No
+5	,	,	PUNCT	punct	_	10	punct	_	_
+6	просто	просто	ADV	Dd	Degree=Pos	10	advmod	_	_
+7	не	не	PART	Tn	Polarity=Neg	10	advmod	_	_
+8	им	аз	PRON	Ppetdp3	Case=Dat|Number=Plur|Person=3|PronType=Prs	10	iobj	_	_
+9	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	10	expl	_	_
+10	искаше	искам	VERB	Vpitf-m3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin|Voice=Act	4	conj	_	_
+11	да	да	AUX	Tx	_	13	aux	_	_
+12	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	13	expl	_	_
+13	разделят	разделя-(се)	VERB	Vpptf-r3p	Aspect=Perf|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	10	csubj	_	SpaceAfter=No
+14	.	.	PUNCT	punct	_	4	punct	_	SpacesAfter=\n
+
+# sent_id = 21
+# text = Нещастието сближава хората, така казват.
+1	Нещастието	нещастие	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	2	nsubj	_	_
+2	сближава	сближавам-(се)	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+3	хората	хора	NOUN	Nc-ld	Definite=Def|Number=Ptan	2	obj	_	SpaceAfter=No
+4	,	,	PUNCT	punct	_	6	punct	_	_
+5	така	така	ADV	Pdm	PronType=Dem	6	advmod	_	_
+6	казват	казвам-(се)	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	2	advcl	_	SpaceAfter=No
+7	.	.	PUNCT	punct	_	2	punct	_	SpacesAfter=\n
+
+# sent_id = 22
+# text = Седнаха на тревата край оградата, която разделяше празното място зад блока от стара двуетажна къща.
+1	Седнаха	седна	VERB	Vppif-o3p	Aspect=Perf|Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	0	root	_	_
+2	на	на	ADP	R	_	3	case	_	_
+3	тревата	трева	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	1	iobj	_	_
+4	край	край	ADP	R	_	5	case	_	_
+5	оградата	ограда	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	1	obl	_	SpaceAfter=No
+6	,	,	PUNCT	punct	_	8	punct	_	_
+7	която	който	PRON	Pre-os-f	Case=Nom|Gender=Fem|Number=Sing|PronType=Rel	8	nsubj	_	_
+8	разделяше	разделям-(се)	VERB	Vpitf-m3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin|Voice=Act	5	acl:relcl	_	_
+9	празното	празен	ADJ	Ansd	Definite=Def|Degree=Pos|Gender=Neut|Number=Sing	10	amod	_	_
+10	място	място	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	8	obj	_	_
+11	зад	зад	ADP	R	_	12	case	_	_
+12	блока	блок	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	10	nmod	_	_
+13	от	от	ADP	R	_	16	case	_	_
+14	стара	стар	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	16	amod	_	_
+15	двуетажна	двуетажен	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	16	amod	_	_
+16	къща	къща	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	8	iobj	_	SpaceAfter=No
+17	.	.	PUNCT	punct	_	1	punct	_	SpacesAfter=\n
+
+# sent_id = 23
+# text = Празното място или дворът, както му викаха децата, бе доста добре поддържано.
+1	Празното	празен	ADJ	Ansd	Definite=Def|Degree=Pos|Gender=Neut|Number=Sing	2	amod	_	_
+2	място	място	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	14	nsubj:pass	_	_
+3	или	или	CCONJ	Cp	_	4	cc	_	_
+4	дворът	двор	NOUN	Ncmsf	Definite=Def|Gender=Masc|Number=Sing	2	conj	_	SpaceAfter=No
+5	,	,	PUNCT	punct	_	8	punct	_	_
+6	както	както	ADV	Prm	PronType=Rel	8	advmod	_	_
+7	му	аз	PRON	Ppetds3m	Case=Dat|Gender=Masc|Number=Sing|Person=3|PronType=Prs	8	iobj	_	_
+8	викаха	викам	VERB	Vpitf-m3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Imp|VerbForm=Fin|Voice=Act	14	advcl	_	_
+9	децата	дете	NOUN	Ncnpd	Definite=Def|Gender=Neut|Number=Plur	8	nsubj	_	SpaceAfter=No
+10	,	,	PUNCT	punct	_	8	punct	_	_
+11	бе	съм	AUX	Vxitf-t3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	14	aux:pass	_	_
+12	доста	доста	ADV	Dq	Degree=Pos	13	advmod	_	_
+13	добре	добре	ADV	Dm	Degree=Pos	14	advmod	_	_
+14	поддържано	поддържам	ADJ	Vpitcv--sni	Aspect=Imp|Definite=Ind|Gender=Neut|Number=Sing|VerbForm=Part|Voice=Pass	0	root	_	SpaceAfter=No
+15	.	.	PUNCT	punct	_	14	punct	_	SpacesAfter=\n
+
+# sent_id = 24
+# text = Имаше зелени площи и лехи с градински цветя.
+1	Имаше	имам	VERB	Vnitf-m3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin|Voice=Act	0	root	_	_
+2	зелени	зелен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	3	amod	_	_
+3	площи	площ	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	1	obj	_	_
+4	и	и	CCONJ	Cp	_	5	cc	_	_
+5	лехи	леха	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	3	conj	_	_
+6	с	с	ADP	R	_	8	case	_	_
+7	градински	градински	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	8	amod	_	_
+8	цветя	цвете	NOUN	Ncnpi	Definite=Ind|Gender=Neut|Number=Plur	3	nmod	_	SpaceAfter=No
+9	.	.	PUNCT	punct	_	1	punct	_	SpacesAfter=\n
+
+# sent_id = 25
+# text = — Той пък какво си въобразява толкова?
+1	—	—	CCONJ	Cc	_	6	cc	_	_
+2	Той	аз	PRON	Ppe-os3m	Case=Nom|Gender=Masc|Number=Sing|Person=3|PronType=Prs	6	nsubj	_	_
+3	пък	пък	PART	Te	_	6	discourse	_	_
+4	какво	какъв	DET	Pia--s-n	Gender=Neut|Number=Sing|PronType=Int	6	obj	_	_
+5	си	се	PRON	Ppxtd	Case=Dat|PronType=Prs|Reflex=Yes	6	expl	_	_
+6	въобразява	въобразявам-(се)	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+7	толкова	толкова	ADV	Pdq	NumType=Card|PronType=Dem	6	advmod	_	SpaceAfter=No
+8	?	?	PUNCT	punct	_	6	punct	_	SpacesAfter=\n
+
+# sent_id = 26
+# text = — каза Маляка.
+1	—	—	PART	Tm	_	2	discourse	_	_
+2	каза	кажа	VERB	Vpptf-o3s	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	0	root	_	_
+3	Маляка	маляка	PROPN	Hfsi	Definite=Ind|Gender=Fem|Number=Sing	2	nsubj	_	SpaceAfter=No
+4	.	.	PUNCT	punct	_	2	punct	_	SpacesAfter=\n
+
+# sent_id = 27
+# text = Никой не го попита за кого става дума, всички си мислеха за треньора Пангаров.
+1	Никой	никой	PRON	Pne-os-m	Case=Nom|Gender=Masc|Number=Sing|PronType=Neg	4	nsubj	_	_
+2	не	не	PART	Tn	Polarity=Neg	4	advmod	_	_
+3	го	аз	PRON	Ppetas3m	Case=Acc|Gender=Masc|Number=Sing|Person=3|PronType=Prs	4	obj	_	_
+4	попита	попитам	VERB	Vpptf-o3s	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	0	root	_	_
+5	за	за	ADP	R	_	6	case	_	_
+6	кого	кой	PRON	Pie-as-m	Animacy=Anim|Case=Acc|Gender=Masc|Number=Sing|PronType=Int	7	iobj	_	_
+7	става	ставам	VERB	Vpiif-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	4	ccomp	_	_
+8	дума	дума	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	7	obj	_	SpaceAfter=No
+9	,	,	PUNCT	punct	_	12	punct	_	_
+10	всички	всеки	PRON	Pce-op	Case=Nom|Number=Plur|PronType=Tot	12	nsubj	_	_
+11	си	се	PRON	Ppxtd	Case=Dat|PronType=Prs|Reflex=Yes	12	expl	_	_
+12	мислеха	мисля	VERB	Vpitf-m3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Imp|VerbForm=Fin|Voice=Act	4	conj	_	_
+13	за	за	ADP	R	_	14	case	_	_
+14	треньора	треньор	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	12	iobj	_	_
+15	Пангаров	пангаров	PROPN	Hmsi	Definite=Ind|Gender=Masc|Number=Sing	14	nmod	_	SpaceAfter=No
+16	.	.	PUNCT	punct	_	4	punct	_	SpacesAfter=\n
+
+# sent_id = 28
+# text = Мразеха го.
+1	Мразеха	мразема	VERB	Vpptf-o3p	Aspect=Perf|Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	0	root	_	_
+2	го	аз	PRON	Ppetas3m	Case=Acc|Gender=Masc|Number=Sing|Person=3|PronType=Prs	1	obj	_	SpaceAfter=No
+3	.	.	PUNCT	punct	_	1	punct	_	SpacesAfter=\n
+
+# sent_id = 29
+# text = Маляка направи няколко язвителни забележки за тези, които Пангаров остави в тима.
+1	Маляка	маляка	PROPN	Hmsi	Definite=Ind|Gender=Fem|Number=Sing	2	nsubj	_	_
+2	направи	направя-(се)	VERB	Vpptf-o3s	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	0	root	_	_
+3	няколко	няколко	DET	Md-pi	Definite=Ind|PronType=Ind	5	det	_	_
+4	язвителни	язвителен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	5	amod	_	_
+5	забележки	забележка	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	2	obj	_	_
+6	за	за	ADP	R	_	7	case	_	_
+7	тези	този	DET	Pde-op	Number=Plur|PronType=Dem	5	nmod	_	SpaceAfter=No
+8	,	,	PUNCT	punct	_	11	punct	_	_
+9	които	който	PRON	Pre-op	Case=Nom|Number=Plur|PronType=Rel	11	obj	_	_
+10	Пангаров	пангаров	PROPN	Hmsi	Definite=Ind|Gender=Masc|Number=Sing	11	nsubj	_	_
+11	остави	оставя-(се)	VERB	Vpptf-o3s	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	7	acl:relcl	_	_
+12	в	в	ADP	R	_	13	case	_	_
+13	тима	тим	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	11	iobj	_	SpaceAfter=No
+14	.	.	PUNCT	punct	_	2	punct	_	SpacesAfter=\n
+
+# sent_id = 30
+# text = Повечето от тях, според Маляка, бяха дупки, с по два леви крака и с ръце, вързани на фльонги.
+1	Повечето	повече	ADV	Md-pd	Definite=Def|Degree=Pos|Number=Plur|NumType=Card	9	nsubj	_	_
+2	от	от	ADP	R	_	3	case	_	_
+3	тях	аз	PRON	Ppelap3	Case=Acc|Number=Plur|Person=3|PronType=Prs	1	obl	_	SpaceAfter=No
+4	,	,	PUNCT	punct	_	6	punct	_	_
+5	според	според	ADP	R	_	6	case	_	_
+6	Маляка	маляка	PROPN	Hmsi	Definite=Ind|Gender=Fem|Number=Sing	9	nmod	_	SpaceAfter=No
+7	,	,	PUNCT	punct	_	6	punct	_	_
+8	бяха	съм	AUX	Vxitf-t3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	9	cop	_	_
+9	дупки	дупка	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	0	root	_	SpaceAfter=No
+10	,	,	PUNCT	punct	_	15	punct	_	_
+11	с	с	ADP	R	_	15	case	_	_
+12	по	по	ADP	R	_	15	case	_	_
+13	два	два	NUM	Mcmpi	Definite=Ind|Gender=Masc|Number=Plur|NumType=Card	15	nummod	_	_
+14	леви	ляв	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	15	amod	_	_
+15	крака	крак	NOUN	Ncmt	Gender=Masc|Number=Count	9	nmod	_	_
+16	и	и	CCONJ	Cp	_	18	cc	_	_
+17	с	с	ADP	R	_	18	case	_	_
+18	ръце	ръка	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	15	conj	_	SpaceAfter=No
+19	,	,	PUNCT	punct	_	20	punct	_	_
+20	вързани	вържа	ADJ	Vpptcv--p-i	Aspect=Perf|Definite=Ind|Degree=Pos|Number=Plur|VerbForm=Part|Voice=Pass	18	amod	_	_
+21	на	на	ADP	R	_	22	case	_	_
+22	фльонги	фльонг	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	20	obl	_	SpaceAfter=No
+23	.	.	PUNCT	punct	_	9	punct	_	SpacesAfter=\n
+
+# sent_id = 31
+# text = — Само дето Пантата…
+1	—	—	CCONJ	Cc	_	3	cc	_	_
+2	Само	само	ADV	Dd	Degree=Pos	3	advmod	_	_
+3	дето	където	VERB	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	0	root	_	_
+4	Пантата	панта	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	3	nsubj	_	SpaceAfter=No
+5	…	…	PUNCT	punct	_	3	punct	_	SpacesAfter=\n
+
+# sent_id = 32
+# text = — опита се да каже някой нещо хубаво за Пантата.
+1	—	—	CCONJ	Cc	_	2	cc	_	_
+2	опита	опитам-(се)	VERB	Vpptf-o3s	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	0	root	_	_
+3	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	2	expl	_	_
+4	да	да	AUX	Tx	_	5	aux	_	_
+5	каже	кажа	VERB	Vpptf-r3s	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	2	xcomp	_	_
+6	някой	някой	PRON	Pfe-os-m	Case=Nom|Gender=Masc|Number=Sing|PronType=Ind	5	obj	_	_
+7	нещо	някой	PRON	Pfe-os-ni	Case=Nom|Definite=Ind|Gender=Neut|Number=Sing|PronType=Ind	5	obj	_	_
+8	хубаво	хубаво	ADV	Dm	Degree=Pos	5	advmod	_	_
+9	за	за	ADP	R	_	10	case	_	_
+10	Пантата	панта	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	5	obl	_	SpaceAfter=No
+11	.	.	PUNCT	punct	_	2	punct	_	SpacesAfter=\n
+
+# sent_id = 33
+# text = Но Маляка го сряза веднага: — Какво Пантата?
+1	Но	но	CCONJ	Cc	_	4	cc	_	_
+2	Маляка	маляка	PROPN	Npmsi	Definite=Ind|Gender=Masc|Number=Sing	4	nsubj	_	_
+3	го	аз	PRON	Ppetas3m	Case=Acc|Gender=Masc|Number=Sing|Person=3|PronType=Prs	4	obj	_	_
+4	сряза	сряза	VERB	Vpptf-o3s	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	0	root	_	_
+5	веднага	веднага	ADV	Dt	Degree=Pos	4	advmod	_	SpaceAfter=No
+6	:	:	PUNCT	punct	_	8	punct	_	_
+7	—	—	CCONJ	Cc	_	8	cc	_	_
+8	Какво	какъв	DET	Pia--s-n	Gender=Neut|Number=Sing|PronType=Int	4	obj	_	_
+9	Пантата	панта	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	8	nsubj	_	SpaceAfter=No
+10	?	?	PUNCT	punct	_	4	punct	_	SpacesAfter=\n
+
+# sent_id = 34
+# text = Че той по алгебра, като чуе за дроб, си представя дроб сарма.
+1	Че	че	SCONJ	Cs	_	12	mark	_	_
+2	той	аз	PRON	Ppe-os3m	Case=Nom|Gender=Masc|Number=Sing|Person=3|PronType=Prs	12	nsubj	_	_
+3	по	по	ADP	R	_	4	case	_	_
+4	алгебра	алгебра	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	12	obl	_	SpaceAfter=No
+5	,	,	PUNCT	punct	_	7	punct	_	_
+6	като	като	SCONJ	Cs	_	7	mark	_	_
+7	чуе	чуя	VERB	Vpptf-o3s	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	12	advcl	_	_
+8	за	за	ADP	R	_	9	case	_	_
+9	дроб	дроб	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	7	iobj	_	SpaceAfter=No
+10	,	,	PUNCT	punct	_	7	punct	_	_
+11	си	се	PRON	Ppxtd	Case=Dat|PronType=Prs|Reflex=Yes	12	expl	_	_
+12	представя	представям-(се)	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+13	дроб	дроб	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	12	obj	_	_
+14	сарма	сарма	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	13	nmod	_	SpaceAfter=No
+15	.	.	PUNCT	punct	_	12	punct	_	SpacesAfter=\n
+
+# sent_id = 35
+# text = Децата се разсмяха.
+1	Децата	дете	NOUN	Ncnpd	Definite=Def|Gender=Neut|Number=Plur	3	nsubj	_	_
+2	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	3	expl	_	_
+3	разсмяха	разсмя-се	VERB	Vppif-o3p	Aspect=Perf|Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	0	root	_	SpaceAfter=No
+4	.	.	PUNCT	punct	_	3	punct	_	SpacesAfter=\n
+
+# sent_id = 36
+# text = — Без нас отбор ще направи, друг път!
+1	—	—	CCONJ	Cc	_	6	cc	_	_
+2	Без	без	ADP	R	_	3	case	_	_
+3	нас	аз	PRON	Ppelap1	Case=Acc|Number=Plur|Person=1|PronType=Prs	6	obl	_	_
+4	отбор	отбор	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	6	nsubj	_	_
+5	ще	ще	AUX	Tx	_	6	aux	_	_
+6	направи	направя-(се)	VERB	Vpptf-r3s	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	SpaceAfter=No
+7	,	,	PUNCT	punct	_	9	punct	_	_
+8	друг	друг	ADJ	Amsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	9	amod	_	_
+9	път	път	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	6	obl	_	SpaceAfter=No
+10	!	!	PUNCT	punct	_	6	punct	_	SpacesAfter=\n
+
+# sent_id = 37
+# text = — заключи Маляка.
+1	—	—	CCONJ	Tm	_	2	discourse	_	_
+2	заключи	заключа	VERB	Vpptf-o3s	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	0	root	_	_
+3	Маляка	маляка	PROPN	Hmsi	Definite=Ind|Gender=Masc|Number=Sing	2	obj	_	SpaceAfter=No
+4	.	.	PUNCT	punct	_	2	punct	_	SpacesAfter=\n
+
+# sent_id = 38
+# text = Тези разсъждения отново им възвърнаха самочувствието.
+1	Тези	този	DET	Pde-op	Number=Plur|PronType=Dem	2	det	_	_
+2	разсъждения	разсъждение	NOUN	Ncnpi	Definite=Ind|Gender=Neut|Number=Plur	5	nsubj	_	_
+3	отново	отново	ADV	Dt	Degree=Pos	5	advmod	_	_
+4	им	аз	PRON	Ppetdp3	Case=Dat|Number=Plur|Person=3|PronType=Prs	5	iobj	_	_
+5	възвърнаха	възвърна-(се)	VERB	Vpptf-o3p	Aspect=Perf|Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	0	root	_	_
+6	самочувствието	самочувствие	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	5	obj	_	SpaceAfter=No
+7	.	.	PUNCT	punct	_	5	punct	_	SpacesAfter=\n
+
+# sent_id = 39
+# text = — А какво ще кажете, ако ние, изгонените, обявим мач на келявия му отбор.
+1	—	—	CCONJ	Cc	_	5	cc	_	_
+2	А	а	CCONJ	Cp	_	5	cc	_	_
+3	какво	какъв	DET	Pia--s-n	Gender=Neut|Number=Sing|PronType=Int	5	obj	_	_
+4	ще	ще	AUX	Tx	_	5	aux	_	_
+5	кажете	кажа	VERB	Vpptf-r2p	Aspect=Perf|Mood=Ind|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	SpaceAfter=No
+6	,	,	PUNCT	punct	_	12	punct	_	_
+7	ако	ако	SCONJ	Cs	_	12	mark	_	_
+8	ние	аз	PRON	Ppe-op1	Case=Nom|Number=Plur|Person=1|PronType=Prs	12	nsubj	_	SpaceAfter=No
+9	,	,	PUNCT	punct	_	10	punct	_	_
+10	изгонените	изгоня-(се)	ADJ	Vpptcv--p-d	Aspect=Perf|Definite=Def|Degree=Pos|Number=Plur|VerbForm=Part|Voice=Pass	8	amod	_	SpaceAfter=No
+11	,	,	PUNCT	punct	_	10	punct	_	_
+12	обявим	обявя-(се)	VERB	Vpptf-r1p	Aspect=Perf|Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin|Voice=Act	5	advcl	_	_
+13	мач	мач	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	12	obj	_	_
+14	на	на	ADP	R	_	17	case	_	_
+15	келявия	келяв	ADJ	Amsh	Definite=Def|Degree=Pos|Gender=Masc|Number=Sing	17	amod	_	_
+16	му	мой	PRON	Psot--3--m	Person=3|Poss=Yes|PronType=Prs	15	det	_	_
+17	отбор	отбор	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	13	nmod	_	SpaceAfter=No
+18	.	.	PUNCT	punct	_	5	punct	_	SpacesAfter=\n
+
+# sent_id = 40
+# text = Ще го скапем! — даде ход на фантазията си Маляка.
+1	Ще	ще	AUX	Tx	_	3	aux	_	_
+2	го	аз	PRON	Ppetas3m	Case=Acc|Gender=Masc|Number=Sing|Person=3|PronType=Prs	3	obj	_	_
+3	скапем	скапа	VERB	Vpptf-r1p	Aspect=Perf|Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	SpaceAfter=No
+4	!	!	PUNCT	punct	_	3	punct	_	_
+5	—	—	CCONJ	Cc	_	6	cc	_	_
+6	даде	дам-(се)	VERB	Vpptf-o3s	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	3	conj	_	_
+7	ход	ход	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	6	obj	_	_
+8	на	на	ADP	R	_	9	case	_	_
+9	фантазията	фантазия	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	6	iobj	_	_
+10	си	свой	PRON	Psxto	Case=Nom|Poss=Yes|PronType=Prs|Reflex=Yes	9	det	_	_
+11	Маляка	маляка	PROPN	Npfsi	Definite=Ind|Gender=Fem|Number=Sing	9	nmod	_	SpaceAfter=No
+12	.	.	PUNCT	punct	_	3	punct	_	SpacesAfter=\n
+
+# sent_id = 41
+# text = Тази възможност ги въодушеви.
+1	Тази	този	DET	Pde-os-f	Case=Nom|Gender=Fem|Number=Sing|PronType=Dem	2	det	_	_
+2	възможност	възможност	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	4	nsubj	_	_
+3	ги	аз	PRON	Ppetap3	Case=Acc|Number=Plur|Person=3|PronType=Prs	4	obj	_	_
+4	въодушеви	въодушевя-(се)	VERB	Vpptf-o3s	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	0	root	_	SpaceAfter=No
+5	.	.	PUNCT	punct	_	4	punct	_	SpacesAfter=\n
+
+# sent_id = 42
+# text = Само Камен все още разсъждаваше трезво.
+1	Само	само	ADV	Dd	Degree=Pos	2	advmod	_	_
+2	Камен	камен	PROPN	Npmsi	Definite=Ind|Gender=Masc|Number=Sing	5	nsubj	_	_
+3	все	все	ADV	Dq	Degree=Pos	4	advmod	_	_
+4	още	още	ADV	Dq	Degree=Pos	5	advmod	_	_
+5	разсъждаваше	разсъждавам	VERB	Vpitf-m3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin|Voice=Act	0	root	_	_
+6	трезво	трезво	ADV	Dm	Degree=Pos	5	advmod	_	SpaceAfter=No
+7	.	.	PUNCT	punct	_	5	punct	_	SpacesAfter=\n
+
+# sent_id = 43
+# text = — Ще трябва да тренираме.
+1	—	—	PART	Tm	_	5	advmod	_	_
+2	Ще	ще	AUX	Tx	_	3	aux	_	_
+3	трябва	трябва	VERB	Vniif-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+4	да	да	AUX	Tx	_	5	aux	_	_
+5	тренираме	тренирам	VERB	Vpitf-r1p	Aspect=Imp|Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin|Voice=Act	3	ccomp	_	SpaceAfter=No
+6	.	.	PUNCT	punct	_	3	punct	_	SpacesAfter=\n
+
+# sent_id = 44
+# text = А няма къде!
+1	А	а	CCONJ	Cp	_	2	cc	_	_
+2	няма	нямам	VERB	Vnitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+3	къде	къде	ADV	Pil	PronType=Int	2	obj	_	SpaceAfter=No
+4	!	!	PUNCT	punct	_	2	punct	_	SpacesAfter=\n
+
+# sent_id = 45
+# text = В училището знаете какво е!
+1	В	в	ADP	R	_	2	case	_	_
+2	училището	училище	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	3	obl	_	_
+3	знаете	знам	VERB	Vpiif-r2p	Aspect=Imp|Mood=Ind|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+4	какво	какъв	DET	Pia--s-n	Gender=Neut|Number=Sing|PronType=Int	3	ccomp	_	_
+5	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	4	cop	_	SpaceAfter=No
+6	!	!	PUNCT	punct	_	3	punct	_	SpacesAfter=\n
+
+# sent_id = 46
+# text = Знаеха, разбира се.
+1	Знаеха	знам	VERB	Vpiif-m3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Imp|VerbForm=Fin|Voice=Act	0	root	_	SpaceAfter=No
+2	,	,	PUNCT	punct	_	3	punct	_	_
+3	разбира	разбирам-(се)	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	1	advcl	_	_
+4	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	3	expl	_	SpaceAfter=No
+5	.	.	PUNCT	punct	_	1	punct	_	SpacesAfter=\n
+
+# sent_id = 47
+# text = Ред не можеха да хванат.
+1	Ред	ред	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	3	nsubj	_	_
+2	не	не	PART	Tn	Polarity=Neg	3	advmod	_	_
+3	можеха	мога	VERB	Vpiif-m3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Imp|VerbForm=Fin|Voice=Act	0	root	_	_
+4	да	да	AUX	Tx	_	5	aux	_	_
+5	хванат	хвана-(се)	VERB	Vpptf-r3p	Aspect=Perf|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	3	xcomp	_	SpaceAfter=No
+6	.	.	PUNCT	punct	_	3	punct	_	SpacesAfter=\n
+
+# sent_id = 48
+# text = Щом се появяха големите, трябваше да опразнят игрището.
+1	Щом	щом	SCONJ	Cs	_	3	mark	_	_
+2	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	3	expl	_	_
+3	появяха	появя	VERB	Vppif-o3p	Aspect=Perf|Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	6	advcl	_	_
+4	големите	голям	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	3	nsubj	_	SpaceAfter=No
+5	,	,	PUNCT	punct	_	3	punct	_	_
+6	трябваше	трябва	VERB	Vniif-m3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin|Voice=Act	0	root	_	_
+7	да	да	AUX	Tx	_	8	aux	_	_
+8	опразнят	опразня-(се)	VERB	Vpptf-r3p	Aspect=Perf|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	6	ccomp	_	_
+9	игрището	игрище	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	8	obj	_	SpaceAfter=No
+10	.	.	PUNCT	punct	_	6	punct	_	SpacesAfter=\n
+
+# sent_id = 49
+# text = Случваше се и да се опънат, но тогава им загряваха вратовете и, все едно, напускаха.
+1	Случваше	случвам-(се)	VERB	Vpitf-m3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin|Voice=Act	0	root	_	_
+2	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	1	expl	_	_
+3	и	и	CCONJ	Cp	_	6	cc	_	_
+4	да	да	AUX	Tx	_	6	aux	_	_
+5	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	6	expl	_	_
+6	опънат	опъна-(се)	VERB	Vpptf-r3p	Aspect=Perf|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	1	csubj:pass	_	SpaceAfter=No
+7	,	,	PUNCT	punct	_	8	punct	_	_
+8	но	но	CCONJ	Cc	_	11	cc	_	_
+9	тогава	тогава	ADV	Pdt	PronType=Dem	11	advmod	_	_
+10	им	аз	PRON	Ppetdp3	Case=Dat|Number=Plur|Person=3|PronType=Prs	11	expl	_	_
+11	загряваха	загрявам	VERB	Vpitf-m3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Imp|VerbForm=Fin|Voice=Act	1	conj	_	_
+12	вратовете	врат	NOUN	Ncmpd	Definite=Def|Gender=Masc|Number=Plur	11	obj	_	_
+13	и	и	CCONJ	Cp	_	18	cc	_	SpaceAfter=No
+14	,	,	PUNCT	punct	_	16	punct	_	_
+15	все	все	ADV	Dq	Degree=Pos	16	advmod	_	_
+16	едно	един	NUM	Mcnsi	Definite=Ind|Gender=Neut|Number=Sing|NumType=Card	18	obl	_	SpaceAfter=No
+17	,	,	PUNCT	punct	_	16	punct	_	_
+18	напускаха	напускам	VERB	Vpitf-m3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Imp|VerbForm=Fin|Voice=Act	1	conj	_	SpaceAfter=No
+19	.	.	PUNCT	punct	_	1	punct	_	SpacesAfter=\n
+
+# sent_id = 50
+# text = Кой точно подхвърли идеята да си направят игрище, е трудно да се каже.
+1	Кой	кой	PRON	Pie-os-m	Case=Nom|Gender=Masc|Number=Sing|PronType=Int	3	nsubj	_	_
+2	точно	точно	ADV	Dd	Degree=Pos	3	advmod	_	_
+3	подхвърли	подхвърля	VERB	Vpptf-o3s	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	11	csubj	_	_
+4	идеята	идея	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	3	obj	_	_
+5	да	да	AUX	Tx	_	7	aux	_	_
+6	си	се	PRON	Ppxtd	Case=Dat|PronType=Prs|Reflex=Yes	7	expl	_	_
+7	направят	направя-(се)	VERB	Vpptf-r3p	Aspect=Perf|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	4	acl	_	_
+8	игрище	игрище	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	7	obj	_	SpaceAfter=No
+9	,	,	PUNCT	punct	_	3	punct	_	_
+10	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	11	cop	_	_
+11	трудно	трудно	ADV	Dm	Degree=Pos	0	root	_	_
+12	да	да	AUX	Tx	_	14	aux	_	_
+13	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	14	expl	_	_
+14	каже	кажа	VERB	Vpptf-r3s	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	11	csubj	_	SpaceAfter=No
+15	.	.	PUNCT	punct	_	11	punct	_	SpacesAfter=\n
+
+# sent_id = 51
+# text = Тя се роди колективно.
+1	Тя	аз	PRON	Ppe-os3f	Case=Nom|Gender=Fem|Number=Sing|Person=3|PronType=Prs	3	nsubj	_	_
+2	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	3	expl	_	_
+3	роди	родя-(се)	VERB	Vpptf-o3s	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	0	root	_	_
+4	колективно	колективно	ADV	Dm	Degree=Pos	3	advmod	_	SpaceAfter=No
+5	.	.	PUNCT	punct	_	3	punct	_	SpacesAfter=\n
+
+# sent_id = 52
+# text = Място за цяло игрище в двора нямаше, но за какво им е цяло игрище?
+1	Място	място	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	7	obj	_	_
+2	за	за	ADP	R	_	4	case	_	_
+3	цяло	цял	ADJ	Ansi	Definite=Ind|Degree=Pos|Gender=Neut|Number=Sing	4	amod	_	_
+4	игрище	игрище	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	1	nmod	_	_
+5	в	в	ADP	R	_	6	case	_	_
+6	двора	двор	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	4	nmod	_	_
+7	нямаше	нямам	VERB	Vnitf-m3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin|Voice=Act	0	root	_	SpaceAfter=No
+8	,	,	PUNCT	punct	_	9	punct	_	_
+9	но	но	CCONJ	Cc	_	15	cc	_	_
+10	за	за	ADP	R	_	11	case	_	_
+11	какво	какъв	DET	Pia--s-n	Gender=Neut|Number=Sing|PronType=Int	15	iobj	_	_
+12	им	аз	PRON	Ppetdp3	Case=Dat|Number=Plur|Person=3|PronType=Prs	11	iobj	_	_
+13	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	15	cop	_	_
+14	цяло	цял	ADJ	Ansi	Definite=Ind|Degree=Pos|Gender=Neut|Number=Sing	15	amod	_	_
+15	игрище	игрище	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	7	conj	_	SpaceAfter=No
+16	?	?	PUNCT	punct	_	7	punct	_	SpacesAfter=\n
+
+# sent_id = 53
+# text = Един баскет е достатъчен.
+1	Един	един	DET	Pfe-os-mi	Case=Nom|Definite=Ind|Gender=Masc|Number=Sing|PronType=Ind	2	det	_	_
+2	баскет	баскет	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	4	nsubj	_	_
+3	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	4	cop	_	_
+4	достатъчен	достатъчен	ADJ	Amsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	0	root	_	SpaceAfter=No
+5	.	.	PUNCT	punct	_	4	punct	_	SpacesAfter=\n
+
+# sent_id = 54
+# text = Пангаров поне ги научи как се тренира на един баскет и ще съжалява за това.
+1	Пангаров	пангаров	PROPN	Hmsi	Definite=Ind|Gender=Masc|Number=Sing	4	nsubj	_	_
+2	поне	поне	ADV	Dd	Degree=Pos	4	advmod	_	_
+3	ги	аз	PRON	Ppetap3	Case=Acc|Number=Plur|Person=3|PronType=Prs	4	obj	_	_
+4	научи	науча-(се)	VERB	Vpptf-o3s	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	0	root	_	_
+5	как	как	ADV	Pim	PronType=Int	7	advmod	_	_
+6	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	7	expl	_	_
+7	тренира	тренирам	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	4	ccomp	_	_
+8	на	на	ADP	R	_	10	case	_	_
+9	един	един	DET	Pfe-os-mi	Case=Nom|Definite=Ind|Gender=Masc|Number=Sing|PronType=Ind	10	det	_	_
+10	баскет	баскет	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	7	iobj	_	_
+11	и	и	CCONJ	Cp	_	13	cc	_	_
+12	ще	ще	AUX	Tx	_	13	aux	_	_
+13	съжалява	съжалявам-(се)	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	4	conj	_	_
+14	за	за	ADP	R	_	15	case	_	_
+15	това	този	PRON	Pde-os-n	Case=Nom|Gender=Neut|Number=Sing|PronType=Dem	13	iobj	_	SpaceAfter=No
+16	.	.	PUNCT	punct	_	4	punct	_	SpacesAfter=\n
+
+# sent_id = 55
+# text = Ще види той някой ден как възпитаниците му, премазани от трицифрения резултат, напускат играта.
+1	Ще	ще	AUX	Tx	_	2	aux	_	_
+2	види	видя-(се)	VERB	Vpptf-r3s	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+3	той	аз	PRON	Ppe-os3m	Case=Nom|Gender=Masc|Number=Sing|Person=3|PronType=Prs	2	nsubj	_	_
+4	някой	някой	DET	Pfe-os-m	Case=Nom|Gender=Masc|Number=Sing|PronType=Ind	5	det	_	_
+5	ден	ден	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	2	obl	_	_
+6	как	как	ADV	Pim	PronType=Int	15	advmod	_	_
+7	възпитаниците	възпитаник	NOUN	Ncmpd	Definite=Def|Gender=Masc|Number=Plur	15	nsubj	_	_
+8	му	мой	PRON	Psot--3--m	Person=3|Poss=Yes|PronType=Prs	7	det	_	SpaceAfter=No
+9	,	,	PUNCT	punct	_	10	punct	_	_
+10	премазани	премажа	ADJ	Vpptcv--p-i	Aspect=Perf|Definite=Ind|Degree=Pos|Number=Plur|VerbForm=Part|Voice=Pass	7	amod	_	_
+11	от	от	ADP	R	_	13	case	_	_
+12	трицифрения	трицифрен	ADJ	Amsh	Definite=Def|Degree=Pos|Gender=Masc|Number=Sing	13	amod	_	_
+13	резултат	резултат	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	10	obl	_	SpaceAfter=No
+14	,	,	PUNCT	punct	_	10	punct	_	_
+15	напускат	напускам	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	2	ccomp	_	_
+16	играта	игра	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	15	obj	_	SpaceAfter=No
+17	.	.	PUNCT	punct	_	2	punct	_	SpacesAfter=\n
+
+# sent_id = 56
+# text = Това ще бъде неговият край.
+1	Това	този	PRON	Pde-os-n	Case=Nom|Gender=Neut|Number=Sing|PronType=Dem	5	nsubj	_	_
+2	ще	ще	AUX	Tx	_	5	aux	_	_
+3	бъде	бъда	AUX	Vyptf-r3s	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	5	cop	_	_
+4	неговият	мой	DET	Psol-s3mfm	Definite=Def|Gender=Masc|Number=Sing|Person=3|Poss=Yes|PronType=Prs	5	det	_	_
+5	край	край	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	0	root	_	SpaceAfter=No
+6	.	.	PUNCT	punct	_	5	punct	_	SpacesAfter=\n
+
+# sent_id = 57
+# text = Заслужен!
+1	Заслужен	заслужа	ADJ	Vpptcv--smi	Aspect=Perf|Definite=Ind|Gender=Masc|Number=Sing|VerbForm=Part|Voice=Pass	0	root	_	SpaceAfter=No
+2	!	!	PUNCT	punct	_	1	punct	_	SpacesAfter=\n
+
+# sent_id = 58
+# text = Ако не оставаше толкова малко време до училище, щяха да стоят още.
+1	Ако	ако	SCONJ	Cs	_	3	mark	_	_
+2	не	не	PART	Tn	Polarity=Neg	3	advmod	_	_
+3	оставаше	оставам	VERB	Vpiif-m3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin|Voice=Act	10	advcl	_	_
+4	толкова	толкова	ADV	Pdq	NumType=Card|PronType=Dem	5	advmod	_	_
+5	малко	малко	ADV	Md-pi	Definite=Ind|Degree=Pos|Number=Plur|NumType=Card	6	advmod	_	_
+6	време	време	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	3	nsubj	_	_
+7	до	до	ADP	R	_	8	case	_	_
+8	училище	училище	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	6	nmod	_	SpaceAfter=No
+9	,	,	PUNCT	punct	_	3	punct	_	_
+10	щяха	ща	VERB	Vpitf-m3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Imp|VerbForm=Fin|Voice=Act	0	root	_	_
+11	да	да	AUX	Tx	_	12	aux	_	_
+12	стоят	стоя	VERB	Vpiif-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	10	xcomp	_	_
+13	още	още	ADV	Dq	Degree=Pos	12	advmod	_	SpaceAfter=No
+14	.	.	PUNCT	punct	_	10	punct	_	SpacesAfter=\n
+
+# sent_id = 59
+# text = Но трябваше и да обядват.
+1	Но	но	CCONJ	Cc	_	2	cc	_	_
+2	трябваше	трябва	VERB	Vniif-m3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin|Voice=Act	0	root	_	_
+3	и	и	CCONJ	Cp	_	5	cc	_	_
+4	да	да	AUX	Tx	_	5	aux	_	_
+5	обядват	обядвам	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	2	ccomp	_	SpaceAfter=No
+6	.	.	PUNCT	punct	_	2	punct	_	SpaceAfter=No
+

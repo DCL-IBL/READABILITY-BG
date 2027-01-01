@@ -1,0 +1,351 @@
+# newdoc id = 7klas_025
+# grade = 7
+# level = 7
+# type = informational
+# source_set = exam
+# generator = UDPipe 2, https://lindat.mff.cuni.cz/services/udpipe
+# udpipe_model = bulgarian-btb-ud-2.17-251125
+# udpipe_model_licence = CC BY-NC-SA
+# newdoc
+# newpar
+# sent_id = 1
+# text = По инициатива на Софийския зоопарк от 1998 година в сградата на Екологичния център през юни и през юли се провежда лятно зооучилище.
+1	По	по	ADP	R	_	2	case	_	_
+2	инициатива	инициатива	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	20	obl	_	_
+3	на	на	ADP	R	_	5	case	_	_
+4	Софийския	софийски	ADJ	Amsh	Definite=Def|Degree=Pos|Gender=Masc|Number=Sing	5	amod	_	_
+5	зоопарк	зоопарк	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	2	nmod	_	_
+6	от	от	ADP	R	_	8	case	_	_
+7	1998	1998	ADJ	Mofsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing|NumType=Ord	8	amod	_	_
+8	година	година	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	5	nmod	_	_
+9	в	в	ADP	R	_	10	case	_	_
+10	сградата	сграда	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	20	obl	_	_
+11	на	на	ADP	R	_	13	case	_	_
+12	Екологичния	екологичен	ADJ	Amsh	Definite=Def|Degree=Pos|Gender=Masc|Number=Sing	13	amod	_	_
+13	център	център	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	10	nmod	_	_
+14	през	през	ADP	R	_	15	case	_	_
+15	юни	юни	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	20	obl	_	_
+16	и	и	CCONJ	Cp	_	18	cc	_	_
+17	през	през	ADP	R	_	18	case	_	_
+18	юли	юли	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	15	conj	_	_
+19	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	20	expl	_	_
+20	провежда	провеждам	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+21	лятно	летен	ADJ	Ansi	Definite=Ind|Degree=Pos|Gender=Neut|Number=Sing	22	amod	_	_
+22	зооучилище	зооучилище	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	20	nsubj:pass	_	SpaceAfter=No
+23	.	.	PUNCT	punct	_	20	punct	_	SpacesAfter=\n
+
+# sent_id = 2
+# text = През юни зооучилището е за деца от 7 до 10 години.
+1	През	през	ADP	R	_	2	case	_	_
+2	юни	юни	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	6	nmod	_	_
+3	зооучилището	зооучилище	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	6	nsubj	_	_
+4	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	6	cop	_	_
+5	за	за	ADP	R	_	6	case	_	_
+6	деца	дете	NOUN	Ncnpi	Definite=Ind|Gender=Neut|Number=Plur	0	root	_	_
+7	от	от	ADP	R	_	8	case	_	_
+8	7	седем	NUM	Mc-pi	Definite=Ind|Number=Plur|NumType=Card	6	nmod	_	_
+9	до	до	ADP	R	_	11	case	_	_
+10	10	10	NUM	Mc-pi	Definite=Ind|Number=Plur|NumType=Card	11	nummod	_	_
+11	години	година	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	8	nmod	_	SpaceAfter=No
+12	.	.	PUNCT	punct	_	6	punct	_	SpacesAfter=\n
+
+# sent_id = 3
+# text = Сформират се 4 групи с не повече от 20 участници.
+1	Сформират	сформирам	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+2	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	1	expl	_	_
+3	4	четири	NUM	Mc-pi	Definite=Ind|Number=Plur|NumType=Card	4	nummod	_	_
+4	групи	група	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	1	nsubj:pass	_	_
+5	с	с	ADP	R	_	7	case	_	_
+6	не	не	PART	Tn	Polarity=Neg	7	advmod	_	_
+7	повече	повече	ADV	Md-pi	Definite=Ind|Degree=Pos|Number=Plur|NumType=Card	4	nmod	_	_
+8	от	от	ADP	R	_	10	case	_	_
+9	20	двадесет	NUM	Mc-pi	Definite=Ind|Number=Plur|NumType=Card	10	nummod	_	_
+10	участници	участник	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	7	obl	_	SpaceAfter=No
+11	.	.	PUNCT	punct	_	1	punct	_	SpacesAfter=\n
+
+# sent_id = 4
+# text = Всяка група има занимания в рамките на пет дена от 10.00 часа до 15.30 часа по специално разработена програма за екологично образование.
+1	Всяка	всеки	DET	Pce-os-f	Gender=Fem|Number=Sing|PronType=Tot	2	det	_	_
+2	група	група	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	3	nsubj	_	_
+3	има	имам	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+4	занимания	занимание	NOUN	Ncnpi	Definite=Ind|Gender=Neut|Number=Plur	3	obj	_	_
+5	в	в	ADP	R	_	6	case	_	_
+6	рамките	рамка	NOUN	Ncfpd	Definite=Def|Gender=Fem|Number=Plur	4	nmod	_	_
+7	на	на	ADP	R	_	9	case	_	_
+8	пет	пет	NUM	Mc-pi	Definite=Ind|Number=Plur|NumType=Card	9	nummod	_	_
+9	дена	ден	NOUN	Ncmt	Gender=Masc|Number=Count	6	nmod	_	_
+10	от	от	ADP	R	_	12	case	_	_
+11	10.00	10.00	NUM	Mc-pi	Definite=Ind|Number=Plur|NumType=Card	12	nummod	_	_
+12	часа	час	NOUN	Ncmt	Gender=Masc|Number=Count	3	obl	_	_
+13	до	до	ADP	R	_	15	case	_	_
+14	15.30	15.30	NUM	Mc-pi	Definite=Ind|Number=Plur|NumType=Card	15	nummod	_	_
+15	часа	час	NOUN	Ncmt	Gender=Masc|Number=Count	12	nmod	_	_
+16	по	по	ADP	R	_	19	case	_	_
+17	специално	специално	ADV	Dm	Degree=Pos	18	advmod	_	_
+18	разработена	разработя-(се)	ADJ	Vpptcv--sfi	Aspect=Perf|Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing|VerbForm=Part|Voice=Pass	19	amod	_	_
+19	програма	програма	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	3	obl	_	_
+20	за	за	ADP	R	_	22	case	_	_
+21	екологично	екологичен	ADJ	Ansi	Definite=Ind|Degree=Pos|Gender=Neut|Number=Sing	22	amod	_	_
+22	образование	образование	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	19	nmod	_	SpaceAfter=No
+23	.	.	PUNCT	punct	_	3	punct	_	SpacesAfter=\n
+
+# sent_id = 5
+# text = През юли заниманията са за ученици от 11 до 14 години и са организирани по същия начин, както за по-малките деца, но дейностите са по-усложнени.
+1	През	през	ADP	R	_	2	case	_	_
+2	юли	юли	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	6	nmod	_	_
+3	заниманията	занимание	NOUN	Ncnpd	Definite=Def|Gender=Neut|Number=Plur	6	nsubj	_	_
+4	са	съм	AUX	Vxitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	6	cop	_	_
+5	за	за	ADP	R	_	6	case	_	_
+6	ученици	ученик	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	0	root	_	_
+7	от	от	ADP	R	_	8	case	_	_
+8	11	11	NUM	Mc-pi	Definite=Ind|Number=Plur|NumType=Card	6	nmod	_	_
+9	до	до	ADP	R	_	11	case	_	_
+10	14	14	NUM	Mc-pi	Definite=Ind|Number=Plur|NumType=Card	11	nummod	_	_
+11	години	година	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	8	nmod	_	_
+12	и	и	CCONJ	Cp	_	14	cc	_	_
+13	са	съм	AUX	Vxitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	14	aux:pass	_	_
+14	организирани	организирам	VERB	Vpptcv--p-i	Aspect=Perf|Definite=Ind|Number=Plur|VerbForm=Part|Voice=Pass	6	conj	_	_
+15	по	по	ADP	R	_	17	case	_	_
+16	същия	същ	ADJ	Amsh	Definite=Def|Degree=Pos|Gender=Masc|Number=Sing	17	amod	_	_
+17	начин	начин	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	14	obl	_	SpaceAfter=No
+18	,	,	PUNCT	punct	_	22	punct	_	_
+19	както	както	ADV	Prm	PronType=Rel	22	cc	_	_
+20	за	за	ADP	R	_	22	case	_	_
+21	по-малките	малък	ADJ	A-pd	Definite=Def|Degree=Cmp|Number=Plur	22	amod	_	_
+22	деца	дете	NOUN	Ncnpi	Definite=Ind|Gender=Neut|Number=Plur	17	nmod	_	SpaceAfter=No
+23	,	,	PUNCT	punct	_	24	punct	_	_
+24	но	но	CCONJ	Cc	_	27	cc	_	_
+25	дейностите	дейност	NOUN	Ncfpd	Definite=Def|Gender=Fem|Number=Plur	27	nsubj	_	_
+26	са	съм	AUX	Vxitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	27	cop	_	_
+27	по-усложнени	усложнен	ADJ	A-pi	Definite=Ind|Degree=Cmp|Number=Plur	6	conj	_	SpaceAfter=No
+28	.	.	PUNCT	punct	_	6	punct	_	SpacesAfter=\n
+
+# sent_id = 6
+# text = Програмата на лятното зооучилище за двете възрастови групи е създадена от екипа на Центъра, като са използвани и разработките на подобни образователни центрове в зоопаркове от цял свят.
+1	Програмата	програма	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	10	nsubj:pass	_	_
+2	на	на	ADP	R	_	4	case	_	_
+3	лятното	летен	ADJ	Ansd	Definite=Def|Degree=Pos|Gender=Neut|Number=Sing	4	amod	_	_
+4	зооучилище	зооучилище	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	1	nmod	_	_
+5	за	за	ADP	R	_	8	case	_	_
+6	двете	два	NUM	Mcfpd	Definite=Def|Gender=Fem|Number=Plur|NumType=Card	8	nummod	_	_
+7	възрастови	възрастов	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	8	amod	_	_
+8	групи	група	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	4	nmod	_	_
+9	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	10	aux:pass	_	_
+10	създадена	създам	VERB	Vpptcv--sfi	Aspect=Perf|Definite=Ind|Gender=Fem|Number=Sing|VerbForm=Part|Voice=Pass	0	root	_	_
+11	от	от	ADP	R	_	12	case	_	_
+12	екипа	екип	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	10	iobj	_	_
+13	на	на	ADP	R	_	14	case	_	_
+14	Центъра	център	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	12	nmod	_	SpaceAfter=No
+15	,	,	PUNCT	punct	_	18	punct	_	_
+16	като	като	SCONJ	Cs	_	18	mark	_	_
+17	са	съм	AUX	Vxitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	18	aux:pass	_	_
+18	използвани	използвам	VERB	Vpitcv--p-i	Aspect=Imp|Definite=Ind|Number=Plur|VerbForm=Part|Voice=Pass	10	advcl	_	_
+19	и	и	CCONJ	Cp	_	20	cc	_	_
+20	разработките	разработка	NOUN	Ncfpd	Definite=Def|Gender=Fem|Number=Plur	18	nsubj:pass	_	_
+21	на	на	ADP	R	_	24	case	_	_
+22	подобни	подобен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	24	amod	_	_
+23	образователни	образователен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	24	amod	_	_
+24	центрове	център	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	20	nmod	_	_
+25	в	в	ADP	R	_	26	case	_	_
+26	зоопаркове	зоопарк	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	24	nmod	_	_
+27	от	от	ADP	R	_	29	case	_	_
+28	цял	цял	ADJ	Amsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	29	amod	_	_
+29	свят	свят	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	26	nmod	_	SpaceAfter=No
+30	.	.	PUNCT	punct	_	10	punct	_	SpacesAfter=\n
+
+# sent_id = 7
+# text = Тази програма е уникална по съдържание и може да се прилага само в условията на Софийския зоопарк.
+1	Тази	този	DET	Pde-os-f	Case=Nom|Gender=Fem|Number=Sing|PronType=Dem	2	det	_	_
+2	програма	програма	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	4	nsubj	_	_
+3	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	4	cop	_	_
+4	уникална	уникален	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	0	root	_	_
+5	по	по	ADP	R	_	6	case	_	_
+6	съдържание	съдържание	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	4	obl	_	_
+7	и	и	CCONJ	Cp	_	8	cc	_	_
+8	може	може	VERB	Vniif-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	4	conj	_	_
+9	да	да	AUX	Tx	_	11	aux	_	_
+10	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	11	expl	_	_
+11	прилага	прилагам	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	8	ccomp	_	_
+12	само	само	ADV	Dd	Degree=Pos	14	advmod	_	_
+13	в	в	ADP	R	_	14	case	_	_
+14	условията	условие	NOUN	Ncnpd	Definite=Def|Gender=Neut|Number=Plur	11	obl	_	_
+15	на	на	ADP	R	_	17	case	_	_
+16	Софийския	софийски	ADJ	Amsh	Definite=Def|Degree=Pos|Gender=Masc|Number=Sing	17	amod	_	_
+17	зоопарк	зоопарк	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	14	nmod	_	SpaceAfter=No
+18	.	.	PUNCT	punct	_	4	punct	_	SpacesAfter=\n
+
+# sent_id = 8
+# text = Тя се основава на нестандартни и забавни методи за поднасяне на информацията и включва много игри, възможности за творческа изява, индивидуални и групови дейности.
+1	Тя	аз	PRON	Ppe-os3f	Case=Nom|Gender=Fem|Number=Sing|Person=3|PronType=Prs	3	nsubj	_	_
+2	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	3	expl	_	_
+3	основава	основавам	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+4	на	на	ADP	R	_	8	case	_	_
+5	нестандартни	нестандартен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	8	amod	_	_
+6	и	и	CCONJ	Cp	_	7	cc	_	_
+7	забавни	забавен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	5	conj	_	_
+8	методи	метод	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	3	iobj	_	_
+9	за	за	ADP	R	_	10	case	_	_
+10	поднасяне	поднасяне	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	8	nmod	_	_
+11	на	на	ADP	R	_	12	case	_	_
+12	информацията	информация	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	10	nmod	_	_
+13	и	и	CCONJ	Cp	_	14	cc	_	_
+14	включва	включвам-(се)	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	3	conj	_	_
+15	много	много	ADV	Md-pi	Definite=Ind|Degree=Pos|Number=Plur|NumType=Card	16	advmod	_	_
+16	игри	игра	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	14	obj	_	SpaceAfter=No
+17	,	,	PUNCT	punct	_	18	punct	_	_
+18	възможности	възможност	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	16	conj	_	_
+19	за	за	ADP	R	_	21	case	_	_
+20	творческа	творчески	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	21	amod	_	_
+21	изява	изява	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	18	nmod	_	SpaceAfter=No
+22	,	,	PUNCT	punct	_	26	punct	_	_
+23	индивидуални	индивидуален	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	26	amod	_	_
+24	и	и	CCONJ	Cp	_	25	cc	_	_
+25	групови	групов	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	23	conj	_	_
+26	дейности	дейност	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	16	conj	_	SpaceAfter=No
+27	.	.	PUNCT	punct	_	3	punct	_	SpacesAfter=\n
+
+# sent_id = 9
+# text = Неотменна част от програмата са контактът с животните и грижите за тях.
+1	Неотменна	неотменен	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	2	amod	_	_
+2	част	част	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	0	root	_	_
+3	от	от	ADP	R	_	4	case	_	_
+4	програмата	програма	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	2	nmod	_	_
+5	са	съм	AUX	Vxitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	2	cop	_	_
+6	контактът	контакт	NOUN	Ncmsf	Definite=Def|Gender=Masc|Number=Sing	2	nsubj	_	_
+7	с	с	ADP	R	_	8	case	_	_
+8	животните	животно	NOUN	Ncnpd	Definite=Def|Gender=Neut|Number=Plur	6	nmod	_	_
+9	и	и	CCONJ	Cp	_	10	cc	_	_
+10	грижите	грижа	NOUN	Ncfpd	Definite=Def|Gender=Fem|Number=Plur	6	conj	_	_
+11	за	за	ADP	R	_	12	case	_	_
+12	тях	аз	PRON	Ppelap3	Case=Acc|Number=Plur|Person=3|PronType=Prs	10	nmod	_	SpaceAfter=No
+13	.	.	PUNCT	punct	_	2	punct	_	SpacesAfter=\n
+
+# sent_id = 10
+# text = Програма на лятното зооучилище
+1	Програма	програма	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	0	root	_	_
+2	на	на	ADP	R	_	4	case	_	_
+3	лятното	летен	ADJ	Ansd	Definite=Def|Degree=Pos|Gender=Neut|Number=Sing	4	amod	_	_
+4	зооучилище	зооучилище	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	1	nmod	_	SpacesAfter=\n
+
+# sent_id = 11
+# text = Ден от седмицата Понеделник Тема Описание на дейностите
+1	Ден	ден	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	0	root	_	_
+2	от	от	ADP	R	_	3	case	_	_
+3	седмицата	седмица	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	1	nmod	_	_
+4	Понеделник	понеделник	PROPN	Npmsi	Definite=Ind|Gender=Masc|Number=Sing	1	nmod	_	_
+5	Тема	тема	PROPN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	4	nmod	_	_
+6	Описание	описание	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	1	nmod	_	_
+7	на	на	ADP	R	_	8	case	_	_
+8	дейностите	дейност	NOUN	Ncfpd	Definite=Def|Gender=Fem|Number=Plur	6	nmod	_	SpacesAfter=\n
+
+# sent_id = 12
+# text = Животните от зоопарка Вторник Зооолимпиада Сряда
+1	Животните	животно	NOUN	Ncnpd	Definite=Def|Gender=Neut|Number=Plur	0	root	_	_
+2	от	от	ADP	R	_	3	case	_	_
+3	зоопарка	зоопарка	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	1	nmod	_	_
+4	Вторник	вторник	PROPN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	3	nmod	_	_
+5	Зооолимпиада	зооолимпиада	PROPN	Npfsi	Definite=Ind|Gender=Fem|Number=Sing	4	nmod	_	_
+6	Сряда	сряда	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	3	nmod	_	SpacesAfter=\n
+
+# sent_id = 13
+# text = Ден на изкуството
+1	Ден	ден	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	0	root	_	_
+2	на	на	ADP	R	_	3	case	_	_
+3	изкуството	изкуство	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	1	nmod	_	SpacesAfter=\n
+
+# sent_id = 14
+# text = Ще се запознаете отблизо с работата в секторите на бозайниците, птиците, рибите, влечугите и насекомите.
+1	Ще	ще	AUX	Tx	_	3	aux	_	_
+2	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	3	expl	_	_
+3	запознаете	запозная-(се)	VERB	Vpptf-r2p	Aspect=Perf|Mood=Ind|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+4	отблизо	отблизо	ADV	Dm	Degree=Pos	3	advmod	_	_
+5	с	с	ADP	R	_	6	case	_	_
+6	работата	работа	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	3	iobj	_	_
+7	в	в	ADP	R	_	8	case	_	_
+8	секторите	сектор	NOUN	Ncmpd	Definite=Def|Gender=Masc|Number=Plur	6	nmod	_	_
+9	на	на	ADP	R	_	10	case	_	_
+10	бозайниците	бозайник	NOUN	Ncmpd	Definite=Def|Gender=Masc|Number=Plur	8	nmod	_	SpaceAfter=No
+11	,	,	PUNCT	punct	_	12	punct	_	_
+12	птиците	птица	NOUN	Ncfpd	Definite=Def|Gender=Fem|Number=Plur	10	conj	_	SpaceAfter=No
+13	,	,	PUNCT	punct	_	14	punct	_	_
+14	рибите	риба	NOUN	Ncfpd	Definite=Def|Gender=Fem|Number=Plur	10	conj	_	SpaceAfter=No
+15	,	,	PUNCT	punct	_	16	punct	_	_
+16	влечугите	влечуг	NOUN	Ncfpd	Definite=Def|Gender=Fem|Number=Plur	10	conj	_	_
+17	и	и	CCONJ	Cp	_	18	cc	_	_
+18	насекомите	насеком	NOUN	Ncmpd	Definite=Def|Gender=Masc|Number=Plur	10	conj	_	SpaceAfter=No
+19	.	.	PUNCT	punct	_	3	punct	_	SpacesAfter=\n
+
+# sent_id = 15
+# text = Ще се състезавате с животните и ще научите много за тях.
+1	Ще	ще	AUX	Tx	_	3	aux	_	_
+2	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	3	expl	_	_
+3	състезавате	състезавам-се	VERB	Vpiif-r2p	Aspect=Imp|Mood=Ind|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+4	с	с	ADP	R	_	5	case	_	_
+5	животните	животно	NOUN	Ncnpd	Definite=Def|Gender=Neut|Number=Plur	3	iobj	_	_
+6	и	и	CCONJ	Cp	_	8	cc	_	_
+7	ще	ще	AUX	Tx	_	8	aux	_	_
+8	научите	науча-(се)	VERB	Vpptf-r2p	Aspect=Perf|Mood=Ind|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin|Voice=Act	3	conj	_	_
+9	много	много	ADV	Md-pi	Definite=Ind|Degree=Pos|Number=Plur|NumType=Card	8	obj	_	_
+10	за	за	ADP	R	_	11	case	_	_
+11	тях	аз	PRON	Ppelap3	Case=Acc|Number=Plur|Person=3|PronType=Prs	9	obl	_	SpaceAfter=No
+12	.	.	PUNCT	punct	_	3	punct	_	SpacesAfter=\n
+
+# sent_id = 16
+# text = По желание ще рисувате, ще моделирате, ще работите с природни материали, ще фотографирате, ще пишете поезия и проза.
+1	По	по	ADP	R	_	2	case	_	_
+2	желание	желание	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	4	obl	_	_
+3	ще	ще	AUX	Tx	_	4	aux	_	_
+4	рисувате	рисувам	VERB	Vpitf-r2p	Aspect=Imp|Mood=Ind|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	SpaceAfter=No
+5	,	,	PUNCT	punct	_	7	punct	_	_
+6	ще	ще	AUX	Tx	_	7	aux	_	_
+7	моделирате	моделирам	VERB	Vpitf-r2p	Aspect=Imp|Mood=Ind|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin|Voice=Act	4	conj	_	SpaceAfter=No
+8	,	,	PUNCT	punct	_	10	punct	_	_
+9	ще	ще	AUX	Tx	_	10	aux	_	_
+10	работите	работа	VERB	Vpitf-r2p	Aspect=Imp|Mood=Ind|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin|Voice=Act	4	conj	_	_
+11	с	с	ADP	R	_	13	case	_	_
+12	природни	природен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	13	amod	_	_
+13	материали	материал	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	10	iobj	_	SpaceAfter=No
+14	,	,	PUNCT	punct	_	16	punct	_	_
+15	ще	ще	AUX	Tx	_	16	aux	_	_
+16	фотографирате	фотографирам	VERB	Vpitf-r2p	Aspect=Imp|Mood=Ind|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin|Voice=Act	4	conj	_	SpaceAfter=No
+17	,	,	PUNCT	punct	_	19	punct	_	_
+18	ще	ще	AUX	Tx	_	19	aux	_	_
+19	пишете	пиша	VERB	Vpitf-r2p	Aspect=Imp|Mood=Ind|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin|Voice=Act	4	conj	_	_
+20	поезия	поезия	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	19	obj	_	_
+21	и	и	CCONJ	Cp	_	22	cc	_	_
+22	проза	проза	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	20	conj	_	SpaceAfter=No
+23	.	.	PUNCT	punct	_	4	punct	_	SpacesAfter=\n
+
+# sent_id = 17
+# text = Четвъртък Зоодетектив Петък Биоразнообразието в опасност
+1	Четвъртък	четвъртък	ADJ	Amsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	2	amod	_	_
+2	Зоодетектив	зоодетектив	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	0	root	_	_
+3	Петък	петък	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	2	nmod	_	_
+4	Биоразнообразието	биоразнообразие	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	2	nmod	_	_
+5	в	в	ADP	R	_	6	case	_	_
+6	опасност	опасност	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	4	nmod	_	SpacesAfter=\n
+
+# sent_id = 18
+# text = Ще задавате въпроси и ще намирате отговори.
+1	Ще	ще	AUX	Tx	_	2	aux	_	_
+2	задавате	задавам-(се)	VERB	Vpitf-r2p	Aspect=Imp|Mood=Ind|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+3	въпроси	въпрос	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	2	obj	_	_
+4	и	и	CCONJ	Cp	_	6	cc	_	_
+5	ще	ще	AUX	Tx	_	6	aux	_	_
+6	намирате	намирам-(се)	VERB	Vpitf-r2p	Aspect=Imp|Mood=Ind|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin|Voice=Act	2	conj	_	_
+7	отговори	отговор	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	6	obj	_	SpaceAfter=No
+8	.	.	PUNCT	punct	_	2	punct	_	SpacesAfter=\n
+
+# sent_id = 19
+# text = Ще гледате филм и след това ще го обсъждате.
+1	Ще	ще	AUX	Tx	_	2	aux	_	_
+2	гледате	гледам	VERB	Vpitf-r2p	Aspect=Imp|Mood=Ind|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+3	филм	филм	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	2	obj	_	_
+4	и	и	CCONJ	Cp	_	9	cc	_	_
+5	след	след	ADP	R	_	6	case	_	_
+6	това	този	PRON	Pde-os-n	Case=Nom|Gender=Neut|Number=Sing|PronType=Dem	9	obl	_	_
+7	ще	ще	AUX	Tx	_	9	aux	_	_
+8	го	аз	PRON	Ppetas3n	Case=Acc|Gender=Neut|Number=Sing|Person=3|PronType=Prs	9	obj	_	_
+9	обсъждате	обсъждам	VERB	Vpitf-r2p	Aspect=Imp|Mood=Ind|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin|Voice=Act	2	conj	_	SpaceAfter=No
+10	.	.	PUNCT	punct	_	2	punct	_	SpaceAfter=No
+

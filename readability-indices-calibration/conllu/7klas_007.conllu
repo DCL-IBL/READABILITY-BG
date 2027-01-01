@@ -1,0 +1,189 @@
+# newdoc id = 7klas_007
+# grade = 7
+# level = 7
+# type = informational
+# source_set = exam
+# generator = UDPipe 2, https://lindat.mff.cuni.cz/services/udpipe
+# udpipe_model = bulgarian-btb-ud-2.17-251125
+# udpipe_model_licence = CC BY-NC-SA
+# newdoc
+# newpar
+# sent_id = 1
+# text = Скъпоценните камъни се оценяват по красотата и по прецизността на обработката, затова външният вид е най-важното им качество.
+1	Скъпоценните	скъпоценен	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	2	amod	_	_
+2	камъни	камък	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	4	nsubj:pass	_	_
+3	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	4	expl	_	_
+4	оценяват	оценявам	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+5	по	по	ADP	R	_	6	case	_	_
+6	красотата	красота	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	4	obl	_	_
+7	и	и	CCONJ	Cp	_	9	cc	_	_
+8	по	по	ADP	R	_	9	case	_	_
+9	прецизността	прецизност	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	6	conj	_	_
+10	на	на	ADP	R	_	11	case	_	_
+11	обработката	обработка	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	9	nmod	_	SpaceAfter=No
+12	,	,	PUNCT	punct	_	19	punct	_	_
+13	затова	затова	ADV	Pds	_	19	advmod	_	_
+14	външният	външен	ADJ	Amsf	Definite=Def|Degree=Pos|Gender=Masc|Number=Sing	15	amod	_	_
+15	вид	вид	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	19	nsubj	_	_
+16	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	19	cop	_	_
+17	най-важното	важен	ADJ	Ansd	Definite=Def|Degree=Sup|Gender=Neut|Number=Sing	19	amod	_	_
+18	им	техен	PRON	Pszt--3	Person=3|Poss=Yes|PronType=Prs	17	det	_	_
+19	качество	качество	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	4	advcl	_	SpaceAfter=No
+20	.	.	PUNCT	punct	_	4	punct	_	SpacesAfter=\n
+
+# sent_id = 2
+# text = Една от характеристиките, които правят камъка красив или желан, е неговият цвят.
+1	Една	един	NUM	Mcfsi	Definite=Ind|Gender=Fem|Number=Sing|NumType=Card	14	nsubj	_	_
+2	от	от	ADP	R	_	3	case	_	_
+3	характеристиките	характеристика	NOUN	Ncfpd	Definite=Def|Gender=Fem|Number=Plur	1	nmod	_	SpaceAfter=No
+4	,	,	PUNCT	punct	_	6	punct	_	_
+5	които	който	PRON	Pre-op	Case=Nom|Number=Plur|PronType=Rel	6	nsubj	_	_
+6	правят	правя-(се)	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	3	acl:relcl	_	_
+7	камъка	камък	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	6	obj	_	_
+8	красив	красив	ADJ	Amsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	6	obj	_	_
+9	или	или	CCONJ	Cp	_	10	cc	_	_
+10	желан	желан	ADJ	Amsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	8	conj	_	SpaceAfter=No
+11	,	,	PUNCT	punct	_	6	punct	_	_
+12	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	14	cop	_	_
+13	неговият	мой	DET	Psol-s3mfm	Definite=Def|Gender=Masc|Number=Sing|Person=3|Poss=Yes|PronType=Prs	14	det	_	_
+14	цвят	цвят	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	0	root	_	SpaceAfter=No
+15	.	.	PUNCT	punct	_	14	punct	_	SpacesAfter=\n
+
+# sent_id = 3
+# text = Аметистът е вид кварц.
+1	Аметистът	аметист	NOUN	Ncmsf	Definite=Def|Gender=Masc|Number=Sing	3	nsubj	_	_
+2	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	3	cop	_	_
+3	вид	вид	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	0	root	_	_
+4	кварц	кварц	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	3	nmod	_	SpaceAfter=No
+5	.	.	PUNCT	punct	_	3	punct	_	SpacesAfter=\n
+
+# sent_id = 4
+# text = При продължително излагане на слънчева светлина постепенно губи цвета си.
+1	При	при	ADP	R	_	3	case	_	_
+2	продължително	продължителен	ADJ	Ansi	Definite=Ind|Degree=Pos|Gender=Neut|Number=Sing	3	amod	_	_
+3	излагане	излагане	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	8	obl	_	_
+4	на	на	ADP	R	_	6	case	_	_
+5	слънчева	слънчев	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	6	amod	_	_
+6	светлина	светлина	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	3	nmod	_	_
+7	постепенно	постепенно	ADV	Dm	Degree=Pos	8	advmod	_	_
+8	губи	губя-(се)	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+9	цвета	цвят	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	8	obj	_	_
+10	си	свой	PRON	Psxto	Case=Nom|Poss=Yes|PronType=Prs|Reflex=Yes	9	det	_	SpaceAfter=No
+11	.	.	PUNCT	punct	_	8	punct	_	SpacesAfter=\n
+
+# sent_id = 5
+# text = Използва се в бижутерията и е класиран в разред полускъпоценни камъни.
+1	Използва	използвам	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+2	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	1	expl	_	_
+3	в	в	ADP	R	_	4	case	_	_
+4	бижутерията	бижутерия	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	1	iobj	_	_
+5	и	и	CCONJ	Cp	_	7	cc	_	_
+6	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	7	aux:pass	_	_
+7	класиран	класирам	VERB	Vpptcv--smi	Aspect=Perf|Definite=Ind|Gender=Masc|Number=Sing|VerbForm=Part|Voice=Pass	1	conj	_	_
+8	в	в	ADP	R	_	9	case	_	_
+9	разред	разред	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	7	iobj	_	_
+10	полускъпоценни	полускъпоценен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	11	amod	_	_
+11	камъни	камък	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	9	nmod	_	SpaceAfter=No
+12	.	.	PUNCT	punct	_	1	punct	_	SpacesAfter=\n
+
+# sent_id = 6
+# text = Рубинът е скъпоценен камък, чието оцветяване се дължи преди всичко на следите от хром.
+1	Рубинът	рубин	NOUN	Ncmsf	Definite=Def|Gender=Masc|Number=Sing	4	nsubj	_	_
+2	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	4	cop	_	_
+3	скъпоценен	скъпоценен	ADJ	Amsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	4	amod	_	_
+4	камък	камък	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	0	root	_	SpaceAfter=No
+5	,	,	PUNCT	punct	_	9	punct	_	_
+6	чието	чийто	DET	Prp--s-n	Gender=Neut|Number=Sing|PronType=Rel	7	det	_	_
+7	оцветяване	оцветяване	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	9	nsubj	_	_
+8	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	9	expl	_	_
+9	дължи	дължа	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	4	acl:relcl	_	_
+10	преди	преди	ADP	R	_	11	case	_	_
+11	всичко	всеки	PRON	Pce-os-n	Case=Nom|Gender=Neut|Number=Sing|PronType=Tot	9	obl	_	_
+12	на	на	ADP	R	_	13	case	_	_
+13	следите	следа	NOUN	Ncfpd	Definite=Def|Gender=Fem|Number=Plur	9	iobj	_	_
+14	от	от	ADP	R	_	15	case	_	_
+15	хром	хром	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	13	nmod	_	SpaceAfter=No
+16	.	.	PUNCT	punct	_	4	punct	_	SpacesAfter=\n
+
+# sent_id = 7
+# text = Според древните поверия рубинът е камък на живота, който защитава и от чума.
+1	Според	според	ADP	R	_	3	case	_	_
+2	древните	древен	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	3	amod	_	_
+3	поверия	поверие	NOUN	Ncnpi	Definite=Ind|Gender=Neut|Number=Plur	6	nmod	_	_
+4	рубинът	рубин	NOUN	Ncmsf	Definite=Def|Gender=Masc|Number=Sing	6	nsubj	_	_
+5	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	6	cop	_	_
+6	камък	камък	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	0	root	_	_
+7	на	на	ADP	R	_	8	case	_	_
+8	живота	живот	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	6	nmod	_	SpaceAfter=No
+9	,	,	PUNCT	punct	_	11	punct	_	_
+10	който	който	PRON	Pre-os-m	Case=Nom|Gender=Masc|Number=Sing|PronType=Rel	11	nsubj	_	_
+11	защитава	защитавам	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	8	acl:relcl	_	_
+12	и	и	CCONJ	Cp	_	14	cc	_	_
+13	от	от	ADP	R	_	14	case	_	_
+14	чума	чума	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	11	iobj	_	SpaceAfter=No
+15	.	.	PUNCT	punct	_	6	punct	_	SpacesAfter=\n
+
+# sent_id = 8
+# text = Името на сапфира произлиза от гръцката дума, назоваваща неговия цвят.
+1	Името	име	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	4	nsubj	_	_
+2	на	на	ADP	R	_	3	case	_	_
+3	сапфира	сапфир	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	1	nmod	_	_
+4	произлиза	произлизам	VERB	Vpiif-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+5	от	от	ADP	R	_	7	case	_	_
+6	гръцката	гръцки	ADJ	Afsd	Definite=Def|Degree=Pos|Gender=Fem|Number=Sing	7	amod	_	_
+7	дума	дума	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	4	iobj	_	SpaceAfter=No
+8	,	,	PUNCT	punct	_	11	punct	_	_
+9	назоваваща	назовавам-(се)	ADJ	Vpitcar-sfi	Aspect=Imp|Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing|Tense=Pres|VerbForm=Part|Voice=Act	11	amod	_	_
+10	неговия	мой	DET	Psol-s3mhm	Definite=Def|Gender=Masc|Number=Sing|Person=3|Poss=Yes|PronType=Prs	11	det	_	_
+11	цвят	цвят	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	7	nmod	_	SpaceAfter=No
+12	.	.	PUNCT	punct	_	4	punct	_	SpacesAfter=\n
+
+# sent_id = 9
+# text = Тези камъни много често се използват за украса на корони.
+1	Тези	този	DET	Pde-op	Number=Plur|PronType=Dem	2	det	_	_
+2	камъни	камък	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	6	nsubj:pass	_	_
+3	много	много	ADV	Md-pi	Definite=Ind|Degree=Pos|Number=Plur|NumType=Card	4	advmod	_	_
+4	често	често	ADV	Dm	Degree=Pos	6	advmod	_	_
+5	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	6	expl	_	_
+6	използват	използвам	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+7	за	за	ADP	R	_	8	case	_	_
+8	украса	украс	NOUN	Ncmsh	Definite=Ind|Gender=Fem|Number=Sing	6	iobj	_	_
+9	на	на	ADP	R	_	10	case	_	_
+10	корони	корон	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	8	nmod	_	SpaceAfter=No
+11	.	.	PUNCT	punct	_	6	punct	_	SpacesAfter=\n
+
+# sent_id = 10
+# text = Смятало се, че сапфирът символизира властта, верността и скромността, а през Средновековието го наричали „епископ на камъните”, тъй като вярвали, че олицетворява висшите духовни ценности.
+1	Смятало	смятам	VERB	Vpitcam-sni	Aspect=Imp|Definite=Ind|Gender=Neut|Number=Sing|Tense=Imp|VerbForm=Part|Voice=Act	0	root	_	_
+2	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	1	expl	_	SpaceAfter=No
+3	,	,	PUNCT	punct	_	6	punct	_	_
+4	че	че	SCONJ	Cs	_	6	mark	_	_
+5	сапфирът	сапфир	NOUN	Ncmsf	Definite=Def|Gender=Masc|Number=Sing	6	nsubj	_	_
+6	символизира	символизирам	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	1	csubj:pass	_	_
+7	властта	власт	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	6	obj	_	SpaceAfter=No
+8	,	,	PUNCT	punct	_	9	punct	_	_
+9	верността	верност	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	7	conj	_	_
+10	и	и	CCONJ	Cp	_	11	cc	_	_
+11	скромността	скромност	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	7	conj	_	SpaceAfter=No
+12	,	,	PUNCT	punct	_	13	punct	_	_
+13	а	а	CCONJ	Cp	_	17	cc	_	_
+14	през	през	ADP	R	_	15	case	_	_
+15	Средновековието	средновековие	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	17	obl	_	_
+16	го	аз	PRON	Ppetas3m	Case=Acc|Gender=Masc|Number=Sing|Person=3|PronType=Prs	17	obj	_	_
+17	наричали	наричам-(се)	VERB	Vpitcao-p-i	Aspect=Imp|Definite=Ind|Number=Plur|Tense=Imp|VerbForm=Part|Voice=Act	1	conj	_	_
+18	„	„	PUNCT	punct	_	19	punct	_	SpaceAfter=No
+19	епископ	епископ	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	17	obj	_	_
+20	на	на	ADP	R	_	21	case	_	_
+21	камъните”	камъните”	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	19	nmod	_	SpaceAfter=No
+22	,	,	PUNCT	punct	_	25	punct	_	_
+23	тъй	така	ADV	Pdm	ExtPos=SCONJ|PronType=Dem	25	mark	_	_
+24	като	като	SCONJ	Cs	_	23	fixed	_	_
+25	вярвали	вярвам	VERB	Vpitcam-p-i	Aspect=Imp|Definite=Ind|Number=Plur|Tense=Imp|VerbForm=Part|Voice=Act	17	advcl	_	SpaceAfter=No
+26	,	,	PUNCT	punct	_	28	punct	_	_
+27	че	че	SCONJ	Cs	_	28	mark	_	_
+28	олицетворява	олицетворявам	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	25	ccomp	_	_
+29	висшите	висш	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	31	amod	_	_
+30	духовни	духовен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	31	amod	_	_
+31	ценности	ценност	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	28	obj	_	SpaceAfter=No
+32	.	.	PUNCT	punct	_	1	punct	_	SpaceAfter=No
+

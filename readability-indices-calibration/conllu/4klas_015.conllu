@@ -1,0 +1,94 @@
+# newdoc id = 4klas_015
+# grade = 4
+# level = 4
+# type = editing task
+# source_set = exam
+# generator = UDPipe 2, https://lindat.mff.cuni.cz/services/udpipe
+# udpipe_model = bulgarian-btb-ud-2.17-251125
+# udpipe_model_licence = CC BY-NC-SA
+# newpar
+# sent_id = 1
+# text = Красиво е през пролетта.
+1	Красиво	красив	ADJ	Ansi	Definite=Ind|Degree=Pos|Gender=Neut|Number=Sing	0	root	_	_
+2	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	1	cop	_	_
+3	през	през	ADP	R	_	4	case	_	_
+4	пролетта	пролет	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	1	obl	_	SpaceAfter=No
+5	.	.	PUNCT	punct	_	1	punct	_	_
+
+# sent_id = 2
+# text = Въздухът е свеш.
+1	Въздухът	въздух	NOUN	Ncmsf	Definite=Def|Gender=Masc|Number=Sing	3	nsubj	_	_
+2	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	3	cop	_	_
+3	свеш	свеш	ADJ	Amsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	0	root	_	SpaceAfter=No
+4	.	.	PUNCT	punct	_	3	punct	_	_
+
+# sent_id = 3
+# text = Вятърът играе в клоните на дарветата.
+1	Вятърът	вятър	NOUN	Ncmsf	Definite=Def|Gender=Masc|Number=Sing	2	nsubj	_	_
+2	играе	играя	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+3	в	в	ADP	R	_	4	case	_	_
+4	клоните	клон	NOUN	Ncmpd	Definite=Def|Gender=Masc|Number=Plur	2	iobj	_	_
+5	на	на	ADP	R	_	6	case	_	_
+6	дарветата	дарво	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	4	nmod	_	SpaceAfter=No
+7	.	.	PUNCT	punct	_	2	punct	_	SpacesAfter=\n\n
+
+# newpar
+# sent_id = 4
+# text = Купчинки останал сняк се борят бестрашно със слънцето.
+1	Купчинки	купчинка	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	5	nsubj	_	_
+2	останал	остана	ADJ	Vppicao-smi	Aspect=Perf|Definite=Ind|Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part|Voice=Act	3	amod	_	_
+3	сняк	сняк	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	5	nsubj	_	_
+4	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	5	expl	_	_
+5	борят	боря-(се)	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+6	бестрашно	бестрашно	ADV	Dm	Degree=Pos	5	advmod	_	_
+7	със	със	ADP	R	_	8	case	_	_
+8	слънцето	слънце	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	5	iobj	_	SpaceAfter=No
+9	.	.	PUNCT	punct	_	5	punct	_	_
+
+# sent_id = 5
+# text = Слънчевите лачи милват детските
+1	Слънчевите	слънчев	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	2	amod	_	_
+2	лачи	лача-(се)	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	3	nsubj	_	_
+3	милват	милвам-(се)	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+4	детските	детски	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	3	obj	_	SpacesAfter=\n\n
+
+# newpar
+# sent_id = 6
+# text = учи.
+1	учи	уча-(се)	VERB	Vpitz--2s	Aspect=Imp|Mood=Imp|Number=Sing|Person=2|VerbForm=Fin	0	root	_	SpaceAfter=No
+2	.	.	PUNCT	punct	_	1	punct	_	_
+
+# sent_id = 7
+# text = Децата обичът да се расхождат на спокойствие и хлат.
+1	Децата	дете	NOUN	Ncnpd	Definite=Def|Gender=Neut|Number=Plur	5	nsubj	_	_
+2	обичът	обич	NOUN	Ncmsf	Definite=Def|Gender=Masc|Number=Sing	5	nsubj	_	_
+3	да	да	AUX	Tx	_	5	aux	_	_
+4	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	5	expl	_	_
+5	расхождат	расхождам-(се)	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+6	на	на	ADP	R	_	7	case	_	_
+7	спокойствие	спокойствие	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	5	iobj	_	_
+8	и	и	CCONJ	Cp	_	9	cc	_	_
+9	хлат	хлат	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	7	conj	_	SpaceAfter=No
+10	.	.	PUNCT	punct	_	5	punct	_	_
+
+# sent_id = 8
+# text = Но днес те трябва да четът и
+1	Но	но	CCONJ	Cc	_	4	cc	_	_
+2	днес	днес	ADV	Dt	Degree=Pos	4	advmod	_	_
+3	те	аз	PRON	Ppetas2	Case=Acc|Number=Sing|Person=2|PronType=Prs	6	obj	_	_
+4	трябва	трябва	VERB	Vniif-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+5	да	да	AUX	Tx	_	6	aux	_	_
+6	четът	чет	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	4	ccomp	_	_
+7	и	и	CCONJ	Cp	_	4	cc	_	SpacesAfter=\n\n
+
+# newpar
+# sent_id = 9
+# text = пишът, защото са на испит.
+1	пишът	пиш	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	SpaceAfter=No
+2	,	,	PUNCT	punct	_	6	punct	_	_
+3	защото	защото	ADV	Prc	_	6	advmod	_	_
+4	са	съм	AUX	Vxitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	6	cop	_	_
+5	на	на	ADP	R	_	6	case	_	_
+6	испит	испит	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	1	advcl	_	SpaceAfter=No
+7	.	.	PUNCT	punct	_	1	punct	_	SpacesAfter=\n
+

@@ -1,0 +1,332 @@
+# newdoc id = 10klas_013
+# grade = 10
+# level = 10
+# type = informational
+# source_set = exam
+# generator = UDPipe 2, https://lindat.mff.cuni.cz/services/udpipe
+# udpipe_model = bulgarian-btb-ud-2.17-251125
+# udpipe_model_licence = CC BY-NC-SA
+# newdoc
+# newpar
+# sent_id = 1
+# text = Лятото наближава и много хора ще потърсят топлите лъчи на слънцето край морския бряг или в планините.
+1	Лятото	лято	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	2	nsubj	_	_
+2	наближава	наближавам	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+3	и	и	CCONJ	Cp	_	7	cc	_	_
+4	много	много	ADV	Md-pi	Definite=Ind|Degree=Pos|Number=Plur|NumType=Card	5	advmod	_	_
+5	хора	хора	NOUN	Nc-li	Definite=Ind|Number=Ptan	7	nsubj	_	_
+6	ще	ще	AUX	Tx	_	7	aux	_	_
+7	потърсят	потърся	VERB	Vpptf-r3p	Aspect=Perf|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	2	conj	_	_
+8	топлите	топъл	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	9	amod	_	_
+9	лъчи	лъча	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	7	obj	_	_
+10	на	на	ADP	R	_	11	case	_	_
+11	слънцето	слънце	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	9	nmod	_	_
+12	край	край	ADP	R	_	14	case	_	_
+13	морския	морски	ADJ	Amsh	Definite=Def|Degree=Pos|Gender=Masc|Number=Sing	14	amod	_	_
+14	бряг	бряг	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	7	obl	_	_
+15	или	или	CCONJ	Cp	_	17	cc	_	_
+16	в	в	ADP	R	_	17	case	_	_
+17	планините	планина	NOUN	Ncfpd	Definite=Def|Gender=Fem|Number=Plur	14	conj	_	SpaceAfter=No
+18	.	.	PUNCT	punct	_	2	punct	_	SpacesAfter=\n
+
+# sent_id = 2
+# text = Науката е категорична, че слънцеизлагането е единственият естествен стимул на организма да синтезира витамин D.
+1	Науката	наука	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	3	nsubj	_	_
+2	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	3	cop	_	_
+3	категорична	категоричен	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	0	root	_	SpaceAfter=No
+4	,	,	PUNCT	punct	_	10	punct	_	_
+5	че	че	SCONJ	Cs	_	10	mark	_	_
+6	слънцеизлагането	слънцеизлагане	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	10	nsubj	_	_
+7	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	10	cop	_	_
+8	единственият	единствен	ADJ	Amsf	Definite=Def|Degree=Pos|Gender=Masc|Number=Sing	10	amod	_	_
+9	естествен	естествен	ADJ	Amsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	10	amod	_	_
+10	стимул	стимул	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	3	csubj	_	_
+11	на	на	ADP	R	_	12	case	_	_
+12	организма	организъм	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	10	nmod	_	_
+13	да	да	AUX	Tx	_	14	aux	_	_
+14	синтезира	синтезирам	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	10	acl	_	_
+15	витамин	витамин	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	14	obj	_	_
+16	D	d	PROPN	Npnsi	Definite=Ind|Gender=Neut|Number=Sing	15	nmod	_	SpaceAfter=No
+17	.	.	PUNCT	punct	_	3	punct	_	SpacesAfter=\n
+
+# sent_id = 3
+# text = Проучванията показват, че телесното и психичното здраве се подобряват, когато се прекарва повече време на открито.
+1	Проучванията	проучване	NOUN	Ncnpd	Definite=Def|Gender=Neut|Number=Plur	2	nsubj	_	_
+2	показват	показвам-(се)	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	SpaceAfter=No
+3	,	,	PUNCT	punct	_	10	punct	_	_
+4	че	че	SCONJ	Cs	_	10	mark	_	_
+5	телесното	телесен	ADJ	Ansd	Definite=Def|Degree=Pos|Gender=Neut|Number=Sing	8	amod	_	_
+6	и	и	CCONJ	Cp	_	7	cc	_	_
+7	психичното	психичен	ADJ	Ansd	Definite=Def|Degree=Pos|Gender=Neut|Number=Sing	5	conj	_	_
+8	здраве	здраве	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	10	nsubj:pass	_	_
+9	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	10	expl	_	_
+10	подобряват	подобрявам	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	2	ccomp	_	SpaceAfter=No
+11	,	,	PUNCT	punct	_	14	punct	_	_
+12	когато	когато	ADV	Prt	PronType=Rel	14	advmod	_	_
+13	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	14	expl	_	_
+14	прекарва	прекарвам-(се)	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	10	advcl	_	_
+15	повече	повече	ADV	Md-pi	Definite=Ind|Degree=Pos|Number=Plur|NumType=Card	16	advmod	_	_
+16	време	време	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	14	nsubj:pass	_	_
+17	на	на	ADP	R	_	18	case	_	_
+18	открито	открито	ADV	Dm	Degree=Pos	14	advmod	_	SpaceAfter=No
+19	.	.	PUNCT	punct	_	2	punct	_	SpacesAfter=\n
+
+# sent_id = 4
+# text = Слънцето е извор на прекрасни емоции – всичко изглежда по-хубаво и по-лесно постижимо, когато навън е слънчево.
+1	Слънцето	слънце	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	3	nsubj	_	_
+2	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	3	cop	_	_
+3	извор	извор	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	0	root	_	_
+4	на	на	ADP	R	_	6	case	_	_
+5	прекрасни	прекрасен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	6	amod	_	_
+6	емоции	емоция	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	3	nmod	_	_
+7	–	–	CCONJ	Cc	_	9	cc	_	_
+8	всичко	всеки	PRON	Pce-os-n	Case=Nom|Gender=Neut|Number=Sing|PronType=Tot	9	nsubj	_	_
+9	изглежда	изглеждам	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	3	conj	_	_
+10	по-хубаво	хубав	ADV	Dm	Degree=Cmp	9	obj	_	_
+11	и	и	CCONJ	Cp	_	13	cc	_	_
+12	по-лесно	лесно	ADV	Dm	Degree=Cmp	10	conj	_	_
+13	постижимо	постижим	ADJ	Dm	Definite=Ind|Degree=Pos|Gender=Neut|Number=Sing	10	conj	_	SpaceAfter=No
+14	,	,	PUNCT	punct	_	18	punct	_	_
+15	когато	когато	ADV	Prt	PronType=Rel	18	advmod	_	_
+16	навън	навън	ADV	Dl	Degree=Pos	18	advmod	_	_
+17	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	18	cop	_	_
+18	слънчево	слънчево	ADV	Dm	Degree=Pos	9	advcl	_	SpaceAfter=No
+19	.	.	PUNCT	punct	_	3	punct	_	SpacesAfter=\n
+
+# sent_id = 5
+# text = Защо тогава компетентни специалисти ни съветват да се пазим от слънчевите лъчи?
+1	Защо	защо	PRON	Pic	PronType=Int	6	obj	_	_
+2	тогава	тогава	ADV	Pdt	PronType=Dem	6	advmod	_	_
+3	компетентни	компетентен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	4	amod	_	_
+4	специалисти	специалист	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	6	nsubj	_	_
+5	ни	аз	PRON	Ppetdp1	Case=Dat|Number=Plur|Person=1|PronType=Prs	6	iobj	_	_
+6	съветват	съветвам-(се)	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+7	да	да	AUX	Tx	_	9	aux	_	_
+8	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	9	expl	_	_
+9	пазим	пазя-(се)	VERB	Vpitf-r1p	Aspect=Imp|Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin|Voice=Act	6	xcomp	_	_
+10	от	от	ADP	R	_	12	case	_	_
+11	слънчевите	слънчев	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	12	amod	_	_
+12	лъчи	лъча	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	9	iobj	_	SpaceAfter=No
+13	?	?	PUNCT	punct	_	6	punct	_	SpacesAfter=\n
+
+# sent_id = 6
+# text = Ако попитате някой физик, той ще ви каже, че ултравиолетовите лъчи от слънчевия спектър са невидими за човешкото око.
+1	Ако	ако	SCONJ	Cs	_	2	mark	_	_
+2	попитате	попитам	VERB	Vpptf-r2p	Aspect=Perf|Mood=Ind|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin|Voice=Act	9	advcl	_	_
+3	някой	някой	DET	Pfe-os-m	Case=Nom|Gender=Masc|Number=Sing|PronType=Ind	4	det	_	_
+4	физик	физик	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	2	nsubj	_	SpaceAfter=No
+5	,	,	PUNCT	punct	_	2	punct	_	_
+6	той	аз	PRON	Ppe-os3m	Case=Nom|Gender=Masc|Number=Sing|Person=3|PronType=Prs	9	nsubj	_	_
+7	ще	ще	AUX	Tx	_	9	aux	_	_
+8	ви	аз	PRON	Ppetdp2	Case=Dat|Number=Sing|Person=2|PronType=Prs	9	iobj	_	_
+9	каже	кажа	VERB	Vpptf-r3s	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	SpaceAfter=No
+10	,	,	PUNCT	punct	_	18	punct	_	_
+11	че	че	SCONJ	Cs	_	18	mark	_	_
+12	ултравиолетовите	ултравиолетов	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	13	amod	_	_
+13	лъчи	лъча	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	18	nsubj	_	_
+14	от	от	ADP	R	_	16	case	_	_
+15	слънчевия	слънчев	ADJ	Amsh	Definite=Def|Degree=Pos|Gender=Masc|Number=Sing	16	amod	_	_
+16	спектър	спектър	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	13	nmod	_	_
+17	са	съм	AUX	Vxitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	18	cop	_	_
+18	невидими	невидим	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	9	ccomp	_	_
+19	за	за	ADP	R	_	21	case	_	_
+20	човешкото	човешки	ADJ	Ansd	Definite=Def|Degree=Pos|Gender=Neut|Number=Sing	21	amod	_	_
+21	око	око	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	18	obl	_	SpaceAfter=No
+22	.	.	PUNCT	punct	_	9	punct	_	SpacesAfter=\n
+
+# sent_id = 7
+# text = Благодарение на тях придобиваме траен тен, но те също така са причина за слънчевите изгаряния и за някои видове рак на кожата.
+1	Благодарение	благодарение	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	4	obl	_	_
+2	на	на	ADP	R	_	1	fixed	_	_
+3	тях	аз	PRON	Ppelap3	Case=Acc|Number=Plur|Person=3|PronType=Prs	1	fixed	_	_
+4	придобиваме	придобивам	VERB	Vpitf-r1p	Aspect=Imp|Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+5	траен	траен	ADJ	Amsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	6	amod	_	_
+6	тен	тен	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	4	obj	_	SpaceAfter=No
+7	,	,	PUNCT	punct	_	8	punct	_	_
+8	но	но	CCONJ	Cc	_	13	cc	_	_
+9	те	аз	PRON	Ppe-op3	Case=Nom|Number=Plur|Person=3|PronType=Prs	13	nsubj	_	_
+10	също	също	ADV	Dm	Degree=Pos	13	advmod	_	_
+11	така	така	ADV	Pdm	PronType=Dem	13	advmod	_	_
+12	са	съм	AUX	Vxitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	13	cop	_	_
+13	причина	причина	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	4	conj	_	_
+14	за	за	ADP	R	_	16	case	_	_
+15	слънчевите	слънчев	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	16	amod	_	_
+16	изгаряния	изгаряне	NOUN	Ncnpi	Definite=Ind|Gender=Neut|Number=Plur	13	nmod	_	_
+17	и	и	CCONJ	Cp	_	20	cc	_	_
+18	за	за	ADP	R	_	20	case	_	_
+19	някои	някой	DET	Pfe-op	Case=Nom|Number=Plur|PronType=Ind	20	det	_	_
+20	видове	вид	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	16	conj	_	_
+21	рак	рак	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	20	nmod	_	_
+22	на	на	ADP	R	_	23	case	_	_
+23	кожата	кожа	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	21	nmod	_	SpaceAfter=No
+24	.	.	PUNCT	punct	_	4	punct	_	SpacesAfter=\n
+
+# sent_id = 8
+# text = Получаването на тен е резултат от образуването на пигмента меланин, което всъщност е защитен механизъм срещу по-тежко изгаряне и други кожни увреждания.
+1	Получаването	получаване	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	5	nsubj	_	_
+2	на	на	ADP	R	_	3	case	_	_
+3	тен	тен	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	1	nmod	_	_
+4	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	5	cop	_	_
+5	резултат	резултат	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	0	root	_	_
+6	от	от	ADP	R	_	7	case	_	_
+7	образуването	образуване	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	5	nmod	_	_
+8	на	на	ADP	R	_	9	case	_	_
+9	пигмента	пигмент	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	7	nmod	_	_
+10	меланин	меланин	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	9	nmod	_	SpaceAfter=No
+11	,	,	PUNCT	punct	_	16	punct	_	_
+12	което	който	PRON	Pre-os-n	Case=Nom|Gender=Neut|Number=Sing|PronType=Rel	16	nsubj	_	_
+13	всъщност	всъщност	ADV	Dd	Degree=Pos	16	advmod	_	_
+14	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	16	cop	_	_
+15	защитен	защитен	ADJ	Amsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	16	amod	_	_
+16	механизъм	механизъм	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	9	acl:relcl	_	_
+17	срещу	срещу	ADP	R	_	19	case	_	_
+18	по-тежко	тежко	ADJ	Ansi	Definite=Ind|Degree=Cmp|Gender=Neut|Number=Sing	19	amod	_	_
+19	изгаряне	изгаряне	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	16	nmod	_	_
+20	и	и	CCONJ	Cp	_	23	cc	_	_
+21	други	друг	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	23	amod	_	_
+22	кожни	кожен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	23	amod	_	_
+23	увреждания	увреждане	NOUN	Ncnpi	Definite=Ind|Gender=Neut|Number=Plur	19	conj	_	SpaceAfter=No
+24	.	.	PUNCT	punct	_	5	punct	_	SpacesAfter=\n
+
+# sent_id = 9
+# text = Ултравиолетовите лъчи, които са по-интензивни през лятото между 10:00 и 16:00 ч., могат преждевременно да причинят стареене на кожата и бръчки.
+1	Ултравиолетовите	ултравиолетов	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	2	amod	_	_
+2	лъчи	лъча	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	15	nsubj	_	SpaceAfter=No
+3	,	,	PUNCT	punct	_	6	punct	_	_
+4	които	който	PRON	Pre-op	Case=Nom|Number=Plur|PronType=Rel	6	nsubj	_	_
+5	са	съм	AUX	Vxitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	6	cop	_	_
+6	по-интензивни	интензивен	ADJ	A-pi	Definite=Ind|Degree=Cmp|Number=Plur	2	acl:relcl	_	_
+7	през	през	ADP	R	_	8	case	_	_
+8	лятото	лято	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	6	obl	_	_
+9	между	между	ADP	R	_	13	case	_	_
+10	10:00	10:00	NUM	Mc-pi	Definite=Ind|Number=Plur|NumType=Card	13	nummod	_	_
+11	и	и	CCONJ	Cp	_	12	cc	_	_
+12	16:00	16:00	NUM	Mc-pi	Definite=Ind|Number=Plur|NumType=Card	10	conj	_	_
+13	ч.	час	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	6	obl	_	SpaceAfter=No
+14	,	,	PUNCT	punct	_	6	punct	_	_
+15	могат	мога	VERB	Vpiif-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+16	преждевременно	преждевременно	ADV	Dm	Degree=Pos	18	advmod	_	_
+17	да	да	AUX	Tx	_	18	aux	_	_
+18	причинят	причиня-(се)	VERB	Vpptf-r3p	Aspect=Perf|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	15	xcomp	_	_
+19	стареене	стареене	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	18	obj	_	_
+20	на	на	ADP	R	_	21	case	_	_
+21	кожата	кожа	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	19	nmod	_	_
+22	и	и	CCONJ	Cp	_	23	cc	_	_
+23	бръчки	бръчка	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	21	conj	_	SpaceAfter=No
+24	.	.	PUNCT	punct	_	15	punct	_	SpacesAfter=\n
+
+# sent_id = 10
+# text = Лекарите съветват слънцезащитните продукти да се подбират внимателно – особено по отношение на защитния фактор, предпазващ от слънчево изгаряне и заболявания на кожата.
+1	Лекарите	лекар	NOUN	Ncmpd	Definite=Def|Gender=Masc|Number=Plur	2	nsubj	_	_
+2	съветват	съветвам-(се)	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+3	слънцезащитните	слънцезащитен	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	4	amod	_	_
+4	продукти	продукт	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	7	nsubj:pass	_	_
+5	да	да	AUX	Tx	_	7	aux	_	_
+6	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	7	expl	_	_
+7	подбират	подбирам	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	2	ccomp	_	_
+8	внимателно	внимателно	ADV	Dm	Degree=Pos	7	advmod	_	_
+9	–	–	ADV	punct	_	15	cc	_	_
+10	особено	особено	ADV	Dd	Degree=Pos	15	advmod	_	_
+11	по	по	ADP	R	ExtPos=ADP	15	case	_	_
+12	отношение	отношение	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	11	fixed	_	_
+13	на	на	ADP	R	_	11	fixed	_	_
+14	защитния	защитен	ADJ	Amsh	Definite=Def|Degree=Pos|Gender=Masc|Number=Sing	15	amod	_	_
+15	фактор	фактор	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	7	obl	_	SpaceAfter=No
+16	,	,	PUNCT	punct	_	17	punct	_	_
+17	предпазващ	предпазвам-(се)	ADJ	Vpitcar-smi	Aspect=Imp|Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing|Tense=Pres|VerbForm=Part|Voice=Act	15	amod	_	_
+18	от	от	ADP	R	_	20	case	_	_
+19	слънчево	слънчев	ADJ	Ansi	Definite=Ind|Degree=Pos|Gender=Neut|Number=Sing	20	amod	_	_
+20	изгаряне	изгаряне	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	17	obl	_	_
+21	и	и	CCONJ	Cp	_	22	cc	_	_
+22	заболявания	заболяване	NOUN	Ncnpi	Definite=Ind|Gender=Neut|Number=Plur	20	conj	_	_
+23	на	на	ADP	R	_	24	case	_	_
+24	кожата	кожа	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	22	nmod	_	SpaceAfter=No
+25	.	.	PUNCT	punct	_	2	punct	_	SpacesAfter=\n
+
+# sent_id = 11
+# text = Според фактора на слънцезащита предпазващите продукти се разделят на различни класове.
+1	Според	според	ADP	R	_	2	case	_	_
+2	фактора	фактор	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	8	obl	_	_
+3	на	на	ADP	R	_	4	case	_	_
+4	слънцезащита	слънцезащите	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	2	nmod	_	_
+5	предпазващите	предпазвам	ADJ	Vpitcar-p-d	Aspect=Imp|Definite=Def|Degree=Pos|Number=Plur|Tense=Pres|VerbForm=Part|Voice=Act	6	amod	_	_
+6	продукти	продукт	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	8	nsubj	_	_
+7	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	8	expl	_	_
+8	разделят	разделям-(се)	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+9	на	на	ADP	R	_	11	case	_	_
+10	различни	различен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	11	amod	_	_
+11	класове	клас	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	8	iobj	_	SpaceAfter=No
+12	.	.	PUNCT	punct	_	8	punct	_	SpacesAfter=\n
+
+# sent_id = 12
+# text = Продукт с фактор 50 или 50+ блокира около 98% от ултравиолетовите лъчи и е особено подходящ за предпазване на детската кожа.
+1	Продукт	продукт	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	7	nsubj	_	_
+2	с	с	ADP	R	_	3	case	_	_
+3	фактор	фактор	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	1	nmod	_	_
+4	50	петдесет	NUM	Mc-pi	Definite=Ind|Number=Plur|NumType=Card	3	nummod	_	_
+5	или	или	CCONJ	Cp	_	6	cc	_	_
+6	50+	петдесет	NUM	Mc-pi	Definite=Ind|Number=Plur|NumType=Card	4	conj	_	_
+7	блокира	блокирам	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+8	около	около	ADP	R	_	10	case	_	_
+9	98	98	NUM	Mc-pi	Definite=Ind|Number=Plur|NumType=Card	10	nummod	_	SpaceAfter=No
+10	%	процент	NOUN	Ncmt	Gender=Masc|Number=Count	7	obj	_	_
+11	от	от	ADP	R	_	13	case	_	_
+12	ултравиолетовите	ултравиолетов	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	13	amod	_	_
+13	лъчи	лъча	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	10	nmod	_	_
+14	и	и	CCONJ	Cp	_	17	cc	_	_
+15	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	17	cop	_	_
+16	особено	особено	ADV	Dd	Degree=Pos	17	advmod	_	_
+17	подходящ	подходящ	ADJ	Amsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	7	conj	_	_
+18	за	за	ADP	R	_	19	case	_	_
+19	предпазване	предпазване	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	17	obl	_	_
+20	на	на	ADP	R	_	22	case	_	_
+21	детската	детски	ADJ	Afsd	Definite=Def|Degree=Pos|Gender=Fem|Number=Sing	22	amod	_	_
+22	кожа	кожа	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	19	nmod	_	SpaceAfter=No
+23	.	.	PUNCT	punct	_	7	punct	_	SpacesAfter=\n
+
+# sent_id = 13
+# text = За да изберем най-подходящата слънцезащита, трябва да се съобразим с индивидуалните характеристики на човека (тип на кожата, цвят на косата и на очите), както и с природните условия (интензивност на слънчевото греене и метеорологични условия).
+1	За	за	ADP	R	ExtPos=SCONJ	3	mark	_	_
+2	да	да	AUX	Tx	_	1	fixed	_	_
+3	изберем	избера	VERB	Vpptf-r1p	Aspect=Perf|Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin|Voice=Act	7	advcl	_	_
+4	най-подходящата	подходящ	ADJ	Afsd	Definite=Def|Degree=Sup|Gender=Fem|Number=Sing	5	amod	_	_
+5	слънцезащита	слънцезащита	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	3	obj	_	SpaceAfter=No
+6	,	,	PUNCT	punct	_	3	punct	_	_
+7	трябва	трябва	VERB	Vniif-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+8	да	да	AUX	Tx	_	10	aux	_	_
+9	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	10	expl	_	_
+10	съобразим	съобразя-(се)	VERB	Vpptf-r1p	Aspect=Perf|Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin|Voice=Act	7	ccomp	_	_
+11	с	с	ADP	R	_	13	case	_	_
+12	индивидуалните	индивидуален	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	13	amod	_	_
+13	характеристики	характеристика	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	10	iobj	_	_
+14	на	на	ADP	R	_	15	case	_	_
+15	човека	човек	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	13	nmod	_	_
+16	(	(	PUNCT	punct	_	17	punct	_	SpaceAfter=No
+17	тип	тип	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	13	nmod	_	_
+18	на	на	ADP	R	_	19	case	_	_
+19	кожата	кожа	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	17	nmod	_	SpaceAfter=No
+20	,	,	PUNCT	punct	_	21	punct	_	_
+21	цвят	цвят	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	17	conj	_	_
+22	на	на	ADP	R	_	23	case	_	_
+23	косата	коса	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	21	nmod	_	_
+24	и	и	CCONJ	Cp	_	26	cc	_	_
+25	на	на	ADP	R	_	26	case	_	_
+26	очите	око	NOUN	Ncnpd	Definite=Def|Gender=Neut|Number=Plur	23	conj	_	SpaceAfter=No
+27	)	)	PUNCT	punct	_	17	punct	_	SpaceAfter=No
+28	,	,	PUNCT	punct	_	29	punct	_	_
+29	както	както	ADV	Prm	ExtPos=SCONJ|PronType=Rel	33	cc	_	_
+30	и	и	CCONJ	Cp	_	29	fixed	_	_
+31	с	с	ADP	R	_	33	case	_	_
+32	природните	природен	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	33	amod	_	_
+33	условия	условие	NOUN	Ncnpi	Definite=Ind|Gender=Neut|Number=Plur	13	conj	_	_
+34	(	(	PUNCT	punct	_	35	punct	_	SpaceAfter=No
+35	интензивност	интензивност	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	33	nmod	_	_
+36	на	на	ADP	R	_	38	case	_	_
+37	слънчевото	слънчев	ADJ	Ansd	Definite=Def|Degree=Pos|Gender=Neut|Number=Sing	38	amod	_	_
+38	греене	греене	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	35	nmod	_	_
+39	и	и	CCONJ	Cp	_	41	cc	_	_
+40	метеорологични	метеорологичен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	41	amod	_	_
+41	условия	условие	NOUN	Ncnpi	Definite=Ind|Gender=Neut|Number=Plur	35	conj	_	SpaceAfter=No
+42	)	)	PUNCT	punct	_	35	punct	_	SpaceAfter=No
+43	.	.	PUNCT	punct	_	7	punct	_	SpaceAfter=No
+

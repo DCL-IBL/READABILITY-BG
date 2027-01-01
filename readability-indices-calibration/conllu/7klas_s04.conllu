@@ -1,0 +1,166 @@
+# newdoc id = 7klas_s04
+# grade = 7
+# level = 7
+# type = informational
+# source_set = supplementary
+# generator = UDPipe 2, https://lindat.mff.cuni.cz/services/udpipe
+# udpipe_model = bulgarian-btb-ud-2.17-251125
+# udpipe_model_licence = CC BY-NC-SA
+# newdoc
+# newpar
+# sent_id = 1
+# text = Около 3 милиона българи имат достъп до интернет.
+1	Около	около	ADP	R	_	3	case	_	_
+2	3	три	NUM	Mc-pi	Definite=Ind|Number=Plur|NumType=Card	3	nmod	_	_
+3	милиона	милион	NOUN	Ncmt	Gender=Masc|Number=Count	5	nsubj	_	_
+4	българи	българин	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	3	nmod	_	_
+5	имат	имам	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+6	достъп	достъп	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	5	obj	_	_
+7	до	до	ADP	R	_	8	case	_	_
+8	интернет	интернет	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	6	nmod	_	SpaceAfter=No
+9	.	.	PUNCT	punct	_	5	punct	_	_
+
+# sent_id = 2
+# text = Средната възраст на потребителите е вече 29-30 години, заяви на кръгла маса
+1	Средната	среден	ADJ	Afsd	Definite=Def|Degree=Pos|Gender=Fem|Number=Sing	2	amod	_	_
+2	възраст	възраст	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	8	nsubj	_	_
+3	на	на	ADP	R	_	4	case	_	_
+4	потребителите	потребител	NOUN	Ncmpd	Definite=Def|Gender=Masc|Number=Plur	2	nmod	_	_
+5	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	8	cop	_	_
+6	вече	вече	ADV	Dt	Degree=Pos	8	advmod	_	_
+7	29-30	29-30	NUM	Mc-pi	Definite=Ind|Number=Plur|NumType=Card	8	nummod	_	_
+8	години	година	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	0	root	_	SpaceAfter=No
+9	,	,	PUNCT	punct	_	10	punct	_	_
+10	заяви	заявя	VERB	Vpptf-o3s	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	8	conj	_	_
+11	на	на	ADP	R	_	13	case	_	_
+12	кръгла	кръгъл	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	13	amod	_	_
+13	маса	маса	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	10	obl	_	_
+
+# sent_id = 3
+# text = „Гласът на младите.bg” ръководителят на Катедра „Радио и телевизия” във Факултета по журналистика и масова комуникация на СУ „Св. Кл. Охридски” доц. Орлин Спасов.
+1	„	„	PUNCT	punct	_	2	punct	_	SpaceAfter=No
+2	Гласът	глас	NOUN	Ncmsf	Definite=Def|Gender=Masc|Number=Sing	0	root	_	_
+3	на	на	ADP	R	_	4	case	_	_
+4	младите.bg”	младите.bg	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	2	nmod	_	_
+5	ръководителят	ръководител	NOUN	Ncmsf	Definite=Def|Gender=Masc|Number=Sing	2	nmod	_	_
+6	на	на	ADP	R	_	7	case	_	_
+7	Катедра	катедра	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	5	nmod	_	_
+8	„	„	PUNCT	punct	_	9	punct	_	SpaceAfter=No
+9	Радио	радио	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	7	nmod	_	_
+10	и	и	CCONJ	Cp	_	11	cc	_	_
+11	телевизия”	телевизия”	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	9	conj	_	_
+12	във	във	ADP	R	_	13	case	_	_
+13	Факултета	факултет	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	7	nmod	_	_
+14	по	по	ADP	R	_	15	case	_	_
+15	журналистика	журналистика	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	13	nmod	_	_
+16	и	и	CCONJ	Cp	_	18	cc	_	_
+17	масова	масов	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	18	amod	_	_
+18	комуникация	комуникация	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	15	conj	_	_
+19	на	на	ADP	R	_	20	case	_	_
+20	СУ	су	PROPN	Npnsi	Definite=Ind|Gender=Neut|Number=Sing	13	nmod	_	_
+21	„	„	PUNCT	punct	_	23	punct	_	SpaceAfter=No
+22	Св.	свети	ADJ	Amsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	23	amod	_	_
+23	Кл.	кл.	PROPN	Npmsi	Definite=Ind|Gender=Masc|Number=Sing	13	nmod	_	_
+24	Охридски”	охридски”	PROPN	Npmsi	Definite=Ind|Gender=Masc|Number=Sing	23	nmod	_	_
+25	доц.	доц.	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	2	nmod	_	_
+26	Орлин	орлин	PROPN	Npmsi	Definite=Ind|Gender=Masc|Number=Sing	25	nmod	_	_
+27	Спасов	спасов	PROPN	Hmsi	Definite=Ind|Gender=Masc|Number=Sing	26	flat	_	SpaceAfter=No
+28	.	.	PUNCT	punct	_	2	punct	_	_
+
+# sent_id = 4
+# text = Спасов уточни, че 60 на сто от потребителите на интернет у нас са съсредоточени в петте най-големи български градове.
+1	Спасов	спасов	PROPN	Hmsi	Definite=Ind|Gender=Masc|Number=Sing	2	nsubj	_	_
+2	уточни	уточня	VERB	Vpptf-o3s	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	0	root	_	SpaceAfter=No
+3	,	,	PUNCT	punct	_	15	punct	_	_
+4	че	че	SCONJ	Cs	_	15	mark	_	_
+5	60	шестдесет	NUM	Mc-pi	Definite=Ind|Number=Plur|NumType=Card	15	nsubj:pass	_	_
+6	на	на	ADP	R	_	7	case	_	_
+7	сто	сто	NUM	Mc-pi	Definite=Ind|Number=Plur|NumType=Card	5	nmod	_	_
+8	от	от	ADP	R	_	9	case	_	_
+9	потребителите	потребител	NOUN	Ncmpd	Definite=Def|Gender=Masc|Number=Plur	5	nmod	_	_
+10	на	на	ADP	R	_	11	case	_	_
+11	интернет	интернет	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	9	nmod	_	_
+12	у	у	ADP	R	_	13	case	_	_
+13	нас	аз	PRON	Ppelap1	Case=Acc|Number=Plur|Person=1|PronType=Prs	9	nmod	_	_
+14	са	съм	AUX	Vxitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	15	aux:pass	_	_
+15	съсредоточени	съсредоточа-(се)	VERB	Vpptcv--p-i	Aspect=Perf|Definite=Ind|Number=Plur|VerbForm=Part|Voice=Pass	2	ccomp	_	_
+16	в	в	ADP	R	_	20	case	_	_
+17	петте	пет	NUM	Mc-pd	Definite=Def|Number=Plur|NumType=Card	20	nummod	_	_
+18	най-големи	голям	ADJ	A-pi	Definite=Ind|Degree=Sup|Number=Plur	20	amod	_	_
+19	български	български	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	20	amod	_	_
+20	градове	град	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	15	iobj	_	SpaceAfter=No
+21	.	.	PUNCT	punct	_	2	punct	_	_
+
+# sent_id = 5
+# text = Под „млади хора” обаче не бива да се разбират само студентите и българите от 18 до 35 години.
+1	Под	под	ADP	R	_	4	case	_	_
+2	„	„	PUNCT	punct	_	4	punct	_	SpaceAfter=No
+3	млади	млад	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	4	amod	_	_
+4	хора”	хора”	NOUN	Nc-li	Definite=Ind|Number=Ptan	7	obl	_	_
+5	обаче	обаче	ADV	Dd	Degree=Pos	7	advmod	_	_
+6	не	не	PART	Tn	Polarity=Neg	7	advmod	_	_
+7	бива	бива	VERB	Vnitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+8	да	да	AUX	Tx	_	10	aux	_	_
+9	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	10	expl	_	_
+10	разбират	разбирам-(се)	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	7	ccomp	_	_
+11	само	само	ADV	Dd	Degree=Pos	12	advmod	_	_
+12	студентите	студент	NOUN	Ncmpd	Definite=Def|Gender=Masc|Number=Plur	10	nsubj:pass	_	_
+13	и	и	CCONJ	Cp	_	14	cc	_	_
+14	българите	българин	NOUN	Ncmpd	Definite=Def|Gender=Masc|Number=Plur	12	conj	_	_
+15	от	от	ADP	R	_	16	case	_	_
+16	18	18	NUM	Mc-pi	Definite=Ind|Number=Plur|NumType=Card	12	nmod	_	_
+17	до	до	ADP	R	_	19	case	_	_
+18	35	35	NUM	Mc-pi	Definite=Ind|Number=Plur|NumType=Card	19	nummod	_	_
+19	години	година	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	16	nmod	_	SpaceAfter=No
+20	.	.	PUNCT	punct	_	7	punct	_	_
+
+# sent_id = 6
+# text = В днешното информационно общество все повече се говори за „живот без старост”.
+1	В	в	ADP	R	_	4	case	_	_
+2	днешното	днешен	ADJ	Ansd	Definite=Def|Degree=Pos|Gender=Neut|Number=Sing	4	amod	_	_
+3	информационно	информационен	ADJ	Ansi	Definite=Ind|Degree=Pos|Gender=Neut|Number=Sing	4	amod	_	_
+4	общество	общество	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	8	obl	_	_
+5	все	все	ADV	Dq	Degree=Pos	6	advmod	_	_
+6	повече	повече	ADV	Md-pi	Definite=Ind|Degree=Pos|Number=Plur|NumType=Card	8	advmod	_	_
+7	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	8	expl	_	_
+8	говори	говоря	VERB	Vnitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+9	за	за	ADP	R	_	11	case	_	_
+10	„	„	PUNCT	punct	_	11	punct	_	SpaceAfter=No
+11	живот	живот	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	8	iobj	_	_
+12	без	без	ADP	R	_	13	case	_	_
+13	старост”	старост”	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	11	nmod	_	SpaceAfter=No
+14	.	.	PUNCT	punct	_	8	punct	_	_
+
+# sent_id = 7
+# text = Много от българите на средна възраст, особено пък сред интернет-активните, ходят облечени като младите хора и използват техния жаргон, каза доц.
+1	Много	много	ADV	Md-pi	Definite=Ind|Degree=Pos|Number=Plur|NumType=Card	13	nsubj	_	_
+2	от	от	ADP	R	_	3	case	_	_
+3	българите	българин	NOUN	Ncmpd	Definite=Def|Gender=Masc|Number=Plur	1	obl	_	_
+4	на	на	ADP	R	_	6	case	_	_
+5	средна	среден	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	6	amod	_	_
+6	възраст	възраст	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	3	nmod	_	SpaceAfter=No
+7	,	,	PUNCT	punct	_	11	punct	_	_
+8	особено	особено	ADV	Dd	Degree=Pos	11	advmod	_	_
+9	пък	пък	PART	Te	_	11	discourse	_	_
+10	сред	сред	ADP	R	_	11	case	_	_
+11	интернет-активните	интернет-активен	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	1	obl	_	SpaceAfter=No
+12	,	,	PUNCT	punct	_	11	punct	_	_
+13	ходят	ходя-(си)	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	23	parataxis	_	_
+14	облечени	облека	ADJ	Vpptcv--p-i	Aspect=Perf|Definite=Ind|Degree=Pos|Number=Plur|VerbForm=Part|Voice=Pass	13	obj	_	_
+15	като	като	ADP	R	_	17	case	_	_
+16	младите	млад	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	17	amod	_	_
+17	хора	хора	NOUN	Nc-li	Definite=Ind|Number=Ptan	14	obl	_	_
+18	и	и	CCONJ	Cp	_	19	cc	_	_
+19	използват	използвам	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	13	conj	_	_
+20	техния	наш	DET	Psol-s3mhf	Definite=Def|Gender=Masc|Number=Sing|Person=3|Poss=Yes|PronType=Prs	21	det	_	_
+21	жаргон	жаргон	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	19	obj	_	SpaceAfter=No
+22	,	,	PUNCT	punct	_	13	punct	_	_
+23	каза	кажа	VERB	Vpptf-o3s	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	0	root	_	_
+24	доц	доц	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	23	nsubj	_	SpaceAfter=No
+25	.	.	PUNCT	punct	_	23	punct	_	_
+
+# sent_id = 8
+# text = Спасов.
+1	Спасов	спасов	PROPN	Hmsi	Definite=Ind|Gender=Masc|Number=Sing	0	root	_	SpaceAfter=No
+2	.	.	PUNCT	punct	_	1	punct	_	SpaceAfter=No
+

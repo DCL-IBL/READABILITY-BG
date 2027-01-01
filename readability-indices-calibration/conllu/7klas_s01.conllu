@@ -1,0 +1,301 @@
+# newdoc id = 7klas_s01
+# grade = 7
+# level = 7
+# type = informational
+# source_set = supplementary
+# generator = UDPipe 2, https://lindat.mff.cuni.cz/services/udpipe
+# udpipe_model = bulgarian-btb-ud-2.17-251125
+# udpipe_model_licence = CC BY-NC-SA
+# newdoc
+# newpar
+# sent_id = 1
+# text = Пингвините са нелетящи птици, обитаващи Южното полукълбо.
+1	Пингвините	пингвина	NOUN	Ncfpd	Definite=Def|Gender=Fem|Number=Plur	4	nsubj	_	_
+2	са	съм	AUX	Vxitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	4	cop	_	_
+3	нелетящи	нелетящ	ADJ	Vpiicar-p-i	Aspect=Imp|Definite=Ind|Degree=Pos|Number=Plur|Tense=Pres|VerbForm=Part|Voice=Act	4	amod	_	_
+4	птици	птик	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	0	root	_	SpaceAfter=No
+5	,	,	PUNCT	punct	_	6	punct	_	_
+6	обитаващи	обитавам	ADJ	Vpitcar-p-i	Aspect=Imp|Definite=Ind|Degree=Pos|Number=Plur|Tense=Pres|VerbForm=Part|Voice=Act	4	amod	_	_
+7	Южното	южен	ADJ	Ansd	Definite=Def|Degree=Pos|Gender=Neut|Number=Sing	8	amod	_	_
+8	полукълбо	полукълбо	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	6	nsubj	_	SpaceAfter=No
+9	.	.	PUNCT	punct	_	4	punct	_	_
+
+# sent_id = 2
+# text = Те не живеят, противно на всеобщото разбиране, само в студен климат – три вида населяват тропиците.
+1	Те	аз	PRON	Ppe-op3	Case=Nom|Number=Plur|Person=3|PronType=Prs	3	nsubj	_	_
+2	не	не	PART	Tn	Polarity=Neg	3	advmod	_	_
+3	живеят	живея	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	SpaceAfter=No
+4	,	,	PUNCT	punct	_	5	punct	_	_
+5	противно	противно	ADV	Dm	Degree=Pos	3	advmod	_	_
+6	на	на	ADP	R	_	8	case	_	_
+7	всеобщото	всеобщ	ADJ	Ansd	Definite=Def|Degree=Pos|Gender=Neut|Number=Sing	8	amod	_	_
+8	разбиране	разбиране	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	5	obl	_	SpaceAfter=No
+9	,	,	PUNCT	punct	_	5	punct	_	_
+10	само	само	ADV	Dd	Degree=Pos	13	advmod	_	_
+11	в	в	ADP	R	_	13	case	_	_
+12	студен	студен	ADJ	Amsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	13	amod	_	_
+13	климат	климат	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	17	obl	_	_
+14	–	–	NUM	Mc-pi	_	16	advmod	_	_
+15	три	три	NUM	Mc-pi	Definite=Ind|Number=Plur|NumType=Card	16	nummod	_	_
+16	вида	вид	NOUN	Ncmt	Gender=Masc|Number=Count	17	nsubj	_	_
+17	населяват	населявам	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	3	conj	_	_
+18	тропиците	тропица	NOUN	Ncfpd	Definite=Def|Gender=Fem|Number=Plur	17	obj	_	SpaceAfter=No
+19	.	.	PUNCT	punct	_	3	punct	_	_
+
+# sent_id = 3
+# text = Все пак най-многобройните постоянни обитатели на континента Антарктида си остават именно пингвините.
+1	Все	все	ADV	Dq	Degree=Pos|ExtPos=ADV	10	advmod	_	_
+2	пак	пак	ADV	Dt	Degree=Pos	1	fixed	_	_
+3	най-многобройните	многобройен	ADJ	A-pd	Definite=Def|Degree=Sup|Number=Plur	5	amod	_	_
+4	постоянни	постоянен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	5	amod	_	_
+5	обитатели	обитател	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	10	nsubj	_	_
+6	на	на	ADP	R	_	7	case	_	_
+7	континента	континент	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	5	nmod	_	_
+8	Антарктида	антарктида	PROPN	Npfsi	Definite=Ind|Gender=Fem|Number=Sing	7	nmod	_	_
+9	си	се	PRON	Ppxtd	Case=Dat|PronType=Prs|Reflex=Yes	10	expl	_	_
+10	остават	оставам	VERB	Vpiif-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+11	именно	именно	ADV	Dd	Degree=Pos	12	advmod	_	_
+12	пингвините	пингвина	NOUN	Ncfpd	Definite=Def|Gender=Fem|Number=Plur	10	obj	_	SpaceAfter=No
+13	.	.	PUNCT	punct	_	10	punct	_	_
+
+# sent_id = 4
+# text = Тези необикновени птици се отличават с масивно, тромаво тяло, а когато ходят по сушата, са изправени почти във вертикално положение.
+1	Тези	този	DET	Pde-op	Number=Plur|PronType=Dem	3	det	_	_
+2	необикновени	необикновен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	3	amod	_	_
+3	птици	птик	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	5	nsubj	_	_
+4	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	5	expl	_	_
+5	отличават	отличавам-(се)	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+6	с	с	ADP	R	_	10	case	_	_
+7	масивно	масивен	ADJ	Ansi	Definite=Ind|Degree=Pos|Gender=Neut|Number=Sing	10	amod	_	SpaceAfter=No
+8	,	,	PUNCT	punct	_	9	punct	_	_
+9	тромаво	тромав	ADJ	Ansi	Definite=Ind|Degree=Pos|Gender=Neut|Number=Sing	7	conj	_	_
+10	тяло	тяло	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	5	iobj	_	SpaceAfter=No
+11	,	,	PUNCT	punct	_	12	punct	_	_
+12	а	а	CCONJ	Cp	_	19	cc	_	_
+13	когато	когато	ADV	Prt	PronType=Rel	14	advmod	_	_
+14	ходят	ходя-(си)	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	19	advcl	_	_
+15	по	по	ADP	R	_	16	case	_	_
+16	сушата	суша	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	14	iobj	_	SpaceAfter=No
+17	,	,	PUNCT	punct	_	14	punct	_	_
+18	са	съм	AUX	Vxitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	19	aux:pass	_	_
+19	изправени	изправя-(се)	VERB	Vpptcv--p-i	Aspect=Perf|Definite=Ind|Number=Plur|VerbForm=Part|Voice=Pass	5	conj	_	_
+20	почти	почти	ADV	Dq	Degree=Pos	23	advmod	_	_
+21	във	във	ADP	R	_	23	case	_	_
+22	вертикално	вертикален	ADJ	Ansi	Definite=Ind|Degree=Pos|Gender=Neut|Number=Sing	23	amod	_	_
+23	положение	положение	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	19	iobj	_	SpaceAfter=No
+24	.	.	PUNCT	punct	_	5	punct	_	_
+
+# sent_id = 5
+# text = Гърбът е тъмен, най-често черен, а гърдите и коремът са бели.
+1	Гърбът	гърб	NOUN	Ncmsf	Definite=Def|Gender=Masc|Number=Sing	3	nsubj	_	_
+2	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	3	cop	_	_
+3	тъмен	тъмен	ADJ	Amsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	0	root	_	SpaceAfter=No
+4	,	,	PUNCT	punct	_	6	punct	_	_
+5	най-често	често	ADV	Dm	Degree=Sup	6	advmod	_	_
+6	черен	черен	ADJ	Amsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	3	conj	_	SpaceAfter=No
+7	,	,	PUNCT	punct	_	8	punct	_	_
+8	а	а	CCONJ	Cp	_	13	cc	_	_
+9	гърдите	гръд	NOUN	Ncfpd	Definite=Def|Gender=Fem|Number=Plur	13	nsubj	_	_
+10	и	и	CCONJ	Cp	_	11	cc	_	_
+11	коремът	корем	NOUN	Ncmsf	Definite=Def|Gender=Masc|Number=Sing	9	conj	_	_
+12	са	съм	AUX	Vxitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	13	cop	_	_
+13	бели	бял	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	3	conj	_	SpaceAfter=No
+14	.	.	PUNCT	punct	_	3	punct	_	_
+
+# sent_id = 6
+# text = Изглеждат така, сякаш са облечени във фракове 1.
+1	Изглеждат	изглеждам	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+2	така	така	ADV	Pdm	PronType=Dem	1	advmod	_	SpaceAfter=No
+3	,	,	PUNCT	punct	_	6	punct	_	_
+4	сякаш	сякаш	ADV	Dd	Degree=Pos	6	advmod	_	_
+5	са	съм	AUX	Vxitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	6	aux:pass	_	_
+6	облечени	облека	VERB	Vpptcv--p-i	Aspect=Perf|Definite=Ind|Number=Plur|VerbForm=Part|Voice=Pass	1	advcl	_	_
+7	във	във	ADP	R	_	8	case	_	_
+8	фракове	фрак	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	6	iobj	_	_
+9	1	един	NUM	Mcnsi	Definite=Ind|Gender=Neut|Number=Sing|NumType=Card	8	nummod	_	SpaceAfter=No
+10	.	.	PUNCT	punct	_	1	punct	_	_
+
+# sent_id = 7
+# text = Пингвините обаче са великолепно приспособени за воден начин на живот.
+1	Пингвините	пингвина	NOUN	Ncfpd	Definite=Def|Gender=Fem|Number=Plur	5	nsubj	_	_
+2	обаче	обаче	ADV	Dd	Degree=Pos	5	advmod	_	_
+3	са	съм	AUX	Vxitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	5	cop	_	_
+4	великолепно	великолепно	ADV	Dm	Degree=Pos	5	advmod	_	_
+5	приспособени	приспособя	ADJ	Vpptcv--p-i	Aspect=Perf|Definite=Ind|Degree=Pos|Number=Plur|VerbForm=Part|Voice=Pass	0	root	_	_
+6	за	за	ADP	R	_	8	case	_	_
+7	воден	воден	ADJ	Amsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	8	amod	_	_
+8	начин	начин	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	5	obl	_	_
+9	на	на	ADP	R	_	10	case	_	_
+10	живот	живот	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	8	nmod	_	SpaceAfter=No
+11	.	.	PUNCT	punct	_	5	punct	_	_
+
+# sent_id = 8
+# text = Когато се намират във водата, черната окраска по техния гръб се слива с тъмния фон на водната повърхност.
+1	Когато	когато	ADV	Prt	PronType=Rel	3	advmod	_	_
+2	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	3	expl	_	_
+3	намират	намирам-(се)	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	13	advcl	_	_
+4	във	във	ADP	R	_	5	case	_	_
+5	водата	вода	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	3	iobj	_	SpaceAfter=No
+6	,	,	PUNCT	punct	_	3	punct	_	_
+7	черната	чер	ADJ	Afsd	Definite=Def|Degree=Pos|Gender=Fem|Number=Sing	8	amod	_	_
+8	окраска	окраска	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	13	nsubj	_	_
+9	по	по	ADP	R	_	11	case	_	_
+10	техния	наш	DET	Psol-s3mhf	Definite=Def|Gender=Masc|Number=Sing|Person=3|Poss=Yes|PronType=Prs	11	det	_	_
+11	гръб	гръб	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	8	nmod	_	_
+12	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	13	expl	_	_
+13	слива	сливам-(се)	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+14	с	с	ADP	R	_	16	case	_	_
+15	тъмния	тъмен	ADJ	Amsh	Definite=Def|Degree=Pos|Gender=Masc|Number=Sing	16	amod	_	_
+16	фон	фон	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	13	iobj	_	_
+17	на	на	ADP	R	_	19	case	_	_
+18	водната	воден	ADJ	Afsd	Definite=Def|Degree=Pos|Gender=Fem|Number=Sing	19	amod	_	_
+19	повърхност	повърхност	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	16	nmod	_	SpaceAfter=No
+20	.	.	PUNCT	punct	_	13	punct	_	_
+
+# sent_id = 9
+# text = Гърдите и коремът им хармонират със светлите слоеве на водата, в която прозира слънчевата светлина.
+1	Гърдите	гърд	NOUN	Ncfpd	Definite=Def|Gender=Fem|Number=Plur	5	nsubj	_	_
+2	и	и	CCONJ	Cp	_	3	cc	_	_
+3	коремът	корем	NOUN	Ncmsf	Definite=Def|Gender=Masc|Number=Sing	1	conj	_	_
+4	им	техен	PRON	Pszt--3	Person=3|Poss=Yes|PronType=Prs	3	det	_	_
+5	хармонират	хармонирам	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+6	със	със	ADP	R	_	8	case	_	_
+7	светлите	светл	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	8	amod	_	_
+8	слоеве	сло	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	5	obl	_	_
+9	на	на	ADP	R	_	10	case	_	_
+10	водата	вода	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	8	nmod	_	SpaceAfter=No
+11	,	,	PUNCT	punct	_	14	punct	_	_
+12	в	в	ADP	R	_	13	case	_	_
+13	която	който	PRON	Pre-os-f	Case=Nom|Gender=Fem|Number=Sing|PronType=Rel	14	obl	_	_
+14	прозира	прозирам	VERB	Vpiif-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	8	acl:relcl	_	_
+15	слънчевата	слънчев	ADJ	Afsd	Definite=Def|Degree=Pos|Gender=Fem|Number=Sing	16	amod	_	_
+16	светлина	светлина	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	14	nsubj	_	SpaceAfter=No
+17	.	.	PUNCT	punct	_	5	punct	_	_
+
+# sent_id = 10
+# text = Крилата – тесни и заострени, наподобяващи плавници, не биха издържали тежките им тела във въздуха.
+1	Крилата	крило	NOUN	Ncnpd	Definite=Def|Gender=Neut|Number=Plur	12	nsubj	_	_
+2	–	–	ADV	R	_	3	det	_	_
+3	тесни	тесен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	8	amod	_	_
+4	и	и	CCONJ	Cp	_	5	cc	_	_
+5	заострени	заостря-(се)	ADJ	Vpptcv--p-i	Aspect=Perf|Definite=Ind|Degree=Pos|Number=Plur|VerbForm=Part|Voice=Pass	3	conj	_	SpaceAfter=No
+6	,	,	PUNCT	punct	_	8	punct	_	_
+7	наподобяващи	наподобявам	ADJ	Vpitcar-p-i	Aspect=Imp|Definite=Ind|Degree=Pos|Number=Plur|Tense=Pres|VerbForm=Part|Voice=Act	8	amod	_	_
+8	плавници	плавник	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	1	nmod	_	SpaceAfter=No
+9	,	,	PUNCT	punct	_	8	punct	_	_
+10	не	не	PART	Tn	Polarity=Neg	12	advmod	_	_
+11	биха	съм	AUX	Vxitu-o3p	Aspect=Imp|Mood=Cnd|Number=Plur|Person=3|VerbForm=Fin	12	aux	_	_
+12	издържали	издържа	VERB	Vpptcao-p-i	Aspect=Perf|Definite=Ind|Number=Plur|Tense=Past|VerbForm=Part|Voice=Act	0	root	_	_
+13	тежките	тежък	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	15	amod	_	_
+14	им	техен	PRON	Pszt--3	Person=3|Poss=Yes|PronType=Prs	13	det	_	_
+15	тела	тяло	NOUN	Ncnpi	Definite=Ind|Gender=Neut|Number=Plur	12	obj	_	_
+16	във	във	ADP	R	_	17	case	_	_
+17	въздуха	въздух	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	12	obl	_	SpaceAfter=No
+18	.	.	PUNCT	punct	_	12	punct	_	_
+
+# sent_id = 11
+# text = Затова пък благодарение на тях плуват виртуозно във водата, движейки ги както птиците при полет — напред и нагоре, след това рязко ги спускат надолу.
+1	Затова	затова	ADV	Pds	_	6	advmod	_	_
+2	пък	пък	PART	Te	_	6	discourse	_	_
+3	благодарение	благодарение	NOUN	Ncnsi	Definite=Ind|ExtPos=ADP|Gender=Neut|Number=Sing	6	obl	_	_
+4	на	на	ADP	R	_	3	fixed	_	_
+5	тях	аз	PRON	Ppelap3	Case=Acc|Number=Plur|Person=3|PronType=Prs	6	obl	_	_
+6	плуват	плувам	VERB	Vpiif-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+7	виртуозно	виртуозно	ADV	Dm	Degree=Pos	6	advmod	_	_
+8	във	във	ADP	R	_	9	case	_	_
+9	водата	вода	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	6	obl	_	SpaceAfter=No
+10	,	,	PUNCT	punct	_	11	punct	_	_
+11	движейки	движейки	VERB	Vpitg	_	6	conj	_	_
+12	ги	аз	PRON	Ppetap3	Case=Acc|Number=Plur|Person=3|PronType=Prs	11	obj	_	_
+13	както	както	ADV	Prm	PronType=Rel	14	advmod	_	_
+14	птиците	птица	NOUN	Ncfpd	Definite=Def|Gender=Fem|Number=Plur	11	nsubj	_	_
+15	при	при	ADP	R	_	16	case	_	_
+16	полет	полет	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	11	obl	_	_
+17	—	—	CCONJ	Cc	_	18	cc	_	_
+18	напред	напред	ADV	Dl	Degree=Pos	16	advmod	_	_
+19	и	и	CCONJ	Cp	_	20	cc	_	_
+20	нагоре	нагоре	ADV	Dl	Degree=Pos	18	conj	_	SpaceAfter=No
+21	,	,	PUNCT	punct	_	26	punct	_	_
+22	след	след	ADP	R	_	23	case	_	_
+23	това	този	PRON	Pde-os-n	Case=Nom|Gender=Neut|Number=Sing|PronType=Dem	26	obl	_	_
+24	рязко	рязко	ADV	Dm	Degree=Pos	26	advmod	_	_
+25	ги	аз	PRON	Ppetap3	Case=Acc|Number=Plur|Person=3|PronType=Prs	26	obj	_	_
+26	спускат	спускам	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	6	conj	_	_
+27	надолу	надолу	ADV	Dl	Degree=Pos	26	obj	_	SpaceAfter=No
+28	.	.	PUNCT	punct	_	6	punct	_	_
+
+# sent_id = 12
+# text = Гръдните мускули на пингвините са много по-мощни от тези на летящите им родственици, защото, за да се извършват движения под водата като при летене във въздуха, е много по-трудно.
+1	Гръдните	гръден	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	2	amod	_	_
+2	мускули	мускул	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	7	nsubj	_	_
+3	на	на	ADP	R	_	4	case	_	_
+4	пингвините	пингвина	NOUN	Ncfpd	Definite=Def|Gender=Fem|Number=Plur	2	nmod	_	_
+5	са	съм	AUX	Vxitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	7	cop	_	_
+6	много	много	ADV	Md-pi	Definite=Ind|Degree=Pos|Number=Plur|NumType=Card	7	advmod	_	_
+7	по-мощни	мощен	ADJ	A-pi	Definite=Ind|Degree=Cmp|Number=Plur	0	root	_	_
+8	от	от	ADP	R	_	9	case	_	_
+9	тези	този	DET	Pde-op	Number=Plur|PronType=Dem	7	obl	_	_
+10	на	на	ADP	R	_	13	case	_	_
+11	летящите	летя	ADJ	Vpiicar-p-d	Aspect=Imp|Definite=Def|Degree=Pos|Number=Plur|Tense=Pres|VerbForm=Part|Voice=Act	13	amod	_	_
+12	им	техен	PRON	Pszt--3	Person=3|Poss=Yes|PronType=Prs	11	det	_	_
+13	родственици	родственик	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	9	nmod	_	SpaceAfter=No
+14	,	,	PUNCT	punct	_	20	punct	_	_
+15	защото	защото	ADV	Prc	_	32	advmod	_	SpaceAfter=No
+16	,	,	PUNCT	punct	_	20	punct	_	_
+17	за	за	ADP	R	ExtPos=SCONJ	20	mark	_	_
+18	да	да	AUX	Tx	_	17	fixed	_	_
+19	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	20	expl	_	_
+20	извършват	извършвам	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	32	advcl	_	_
+21	движения	движение	NOUN	Ncnpi	Definite=Ind|Gender=Neut|Number=Plur	20	nsubj:pass	_	_
+22	под	под	ADP	R	_	23	case	_	_
+23	водата	вода	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	21	nmod	_	_
+24	като	като	ADP	R	_	26	case	_	_
+25	при	при	ADP	R	_	26	case	_	_
+26	летене	летене	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	20	obl	_	_
+27	във	във	ADP	R	_	28	case	_	_
+28	въздуха	въздух	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	26	nmod	_	SpaceAfter=No
+29	,	,	PUNCT	punct	_	20	punct	_	_
+30	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	32	cop	_	_
+31	много	много	ADV	Md-pi	Definite=Ind|Degree=Pos|Number=Plur|NumType=Card	32	advmod	_	_
+32	по-трудно	трудно	ADV	Dm	Degree=Cmp	7	conj	_	SpaceAfter=No
+33	.	.	PUNCT	punct	_	7	punct	_	_
+
+# sent_id = 13
+# text = Тези интересни птици изграждат дебел слой подкожна мазнина, който предпазва тялото им от измръзване.
+1	Тези	този	DET	Pde-op	Number=Plur|PronType=Dem	3	det	_	_
+2	интересни	интересен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	3	amod	_	_
+3	птици	птица	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	4	nsubj	_	_
+4	изграждат	изграждам	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+5	дебел	дебел	ADJ	Amsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	6	amod	_	_
+6	слой	слой	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	4	obj	_	_
+7	подкожна	подкожен	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	8	amod	_	_
+8	мазнина	мазнина	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	6	nmod	_	SpaceAfter=No
+9	,	,	PUNCT	punct	_	11	punct	_	_
+10	който	който	PRON	Pre-os-m	Case=Nom|Gender=Masc|Number=Sing|PronType=Rel	11	nsubj	_	_
+11	предпазва	предпазвам-(се)	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	6	acl:relcl	_	_
+12	тялото	тяло	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	11	obj	_	_
+13	им	техен	PRON	Pszt--3	Person=3|Poss=Yes|PronType=Prs	12	det	_	_
+14	от	от	ADP	R	_	15	case	_	_
+15	измръзване	измръзване	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	12	nmod	_	SpaceAfter=No
+16	.	.	PUNCT	punct	_	4	punct	_	_
+
+# sent_id = 14
+# text = Именно заради тази ценна мазнина ги изтребвали масово в началото и в средата на XX век.
+1	Именно	именно	ADV	Dd	Degree=Pos	5	advmod	_	_
+2	заради	заради	ADP	R	_	5	case	_	_
+3	тази	този	DET	Pde-os-f	Case=Nom|Gender=Fem|Number=Sing|PronType=Dem	5	det	_	_
+4	ценна	ценен	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	5	amod	_	_
+5	мазнина	мазнина	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	7	obl	_	_
+6	ги	аз	PRON	Ppetap3	Case=Acc|Number=Plur|Person=3|PronType=Prs	7	obj	_	_
+7	изтребвали	изтребвам	VERB	Vpitcam-p-i	Aspect=Imp|Definite=Ind|Number=Plur|Tense=Imp|VerbForm=Part|Voice=Act	0	root	_	_
+8	масово	масово	ADV	Dm	Degree=Pos	7	advmod	_	_
+9	в	в	ADP	R	_	10	case	_	_
+10	началото	начало	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	7	obl	_	_
+11	и	и	CCONJ	Cp	_	13	cc	_	_
+12	в	в	ADP	R	_	13	case	_	_
+13	средата	среда	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	10	conj	_	_
+14	на	на	ADP	R	_	16	case	_	_
+15	XX	двадесети	ADJ	Momsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing|NumType=Ord	16	amod	_	_
+16	век	век	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	13	nmod	_	SpaceAfter=No
+17	.	.	PUNCT	punct	_	7	punct	_	SpaceAfter=No
+

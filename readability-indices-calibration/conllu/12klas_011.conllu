@@ -1,0 +1,405 @@
+# newdoc id = 12klas_011
+# grade = 12
+# level = 10
+# type = informational
+# source_set = exam
+# generator = UDPipe 2, https://lindat.mff.cuni.cz/services/udpipe
+# udpipe_model = bulgarian-btb-ud-2.17-251125
+# udpipe_model_licence = CC BY-NC-SA
+# newdoc
+# newpar
+# sent_id = 1
+# text = Рекламата е навлязла дълбоко в живота ни.
+1	Рекламата	реклама	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	3	nsubj	_	_
+2	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	3	aux	_	_
+3	навлязла	навляза	VERB	Vppicao-sfi	Aspect=Perf|Definite=Ind|Gender=Fem|Number=Sing|Tense=Past|VerbForm=Part|Voice=Act	0	root	_	_
+4	дълбоко	дълбоко	ADV	Dm	Degree=Pos	3	advmod	_	_
+5	в	в	ADP	R	_	6	case	_	_
+6	живота	живот	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	3	obl	_	_
+7	ни	наш	PRON	Pszt--1	Person=1|Poss=Yes|PronType=Prs	6	det	_	SpaceAfter=No
+8	.	.	PUNCT	punct	_	3	punct	_	SpacesAfter=\n
+
+# sent_id = 2
+# text = Добра или лоша – тя ни информира, променя поведението ни и влияе върху нашите естетически нагласи.
+1	Добра	добър	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	7	amod	_	_
+2	или	или	CCONJ	Cp	_	3	cc	_	_
+3	лоша	лош	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	1	conj	_	_
+4	–	–	PUNCT	punct	_	1	punct	_	_
+5	тя	аз	PRON	Ppe-os3f	Case=Nom|Gender=Fem|Number=Sing|Person=3|PronType=Prs	7	nsubj	_	_
+6	ни	аз	PRON	Ppetap1	Case=Acc|Number=Plur|Person=1|PronType=Prs	7	obj	_	_
+7	информира	информирам	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	SpaceAfter=No
+8	,	,	PUNCT	punct	_	9	punct	_	_
+9	променя	променям-(се)	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	7	conj	_	_
+10	поведението	поведение	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	9	obj	_	_
+11	ни	наш	PRON	Pszt--1	Person=1|Poss=Yes|PronType=Prs	10	det	_	_
+12	и	и	CCONJ	Cp	_	13	cc	_	_
+13	влияе	влияя-(се)	VERB	Vpiif-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	7	conj	_	_
+14	върху	върху	ADP	R	_	17	case	_	_
+15	нашите	наш	DET	Pszl-p1-d	Definite=Def|Number=Plur|Person=1|Poss=Yes|PronType=Prs	17	det	_	_
+16	естетически	естетически	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	17	amod	_	_
+17	нагласи	нагласа	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	13	iobj	_	SpaceAfter=No
+18	.	.	PUNCT	punct	_	7	punct	_	SpacesAfter=\n
+
+# sent_id = 3
+# text = Първите реклами се свързват с разгласяваните от глашатаи съобщения за предстоящи гладиаторски борби в Древния Рим.
+1	Първите	пръв	ADJ	Mo-pd	Definite=Def|Degree=Pos|Number=Plur|NumType=Ord	2	amod	_	_
+2	реклами	реклама	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	4	nsubj	_	_
+3	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	4	expl	_	_
+4	свързват	свързвам-(се)	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+5	с	с	ADP	R	_	9	case	_	_
+6	разгласяваните	разгласявам	ADJ	Vpitcv--p-d	Aspect=Imp|Definite=Def|Degree=Pos|Number=Plur|VerbForm=Part|Voice=Pass	9	amod	_	_
+7	от	от	ADP	R	_	8	case	_	_
+8	глашатаи	глашатаи	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	6	obl	_	_
+9	съобщения	съобщение	NOUN	Ncnpi	Definite=Ind|Gender=Neut|Number=Plur	4	iobj	_	_
+10	за	за	ADP	R	_	13	case	_	_
+11	предстоящи	предстоя	ADJ	Vpiicar-p-i	Aspect=Imp|Definite=Ind|Degree=Pos|Number=Plur|Tense=Pres|VerbForm=Part|Voice=Act	13	amod	_	_
+12	гладиаторски	гладиаторски	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	13	amod	_	_
+13	борби	борба	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	9	nmod	_	_
+14	в	в	ADP	R	_	16	case	_	_
+15	Древния	древен	ADJ	Amsh	Definite=Def|Degree=Pos|Gender=Masc|Number=Sing	16	amod	_	_
+16	Рим	рим	PROPN	Npmsi	Definite=Ind|Gender=Masc|Number=Sing	13	nmod	_	SpaceAfter=No
+17	.	.	PUNCT	punct	_	4	punct	_	SpacesAfter=\n
+
+# sent_id = 4
+# text = По-късно с устно разпространяване на рекламни послания се занимават проповедници, търговци и фокусници.
+1	По-късно	късно	ADV	Dt	Degree=Cmp	9	advmod	_	_
+2	с	с	ADP	R	_	4	case	_	_
+3	устно	устен	ADJ	Ansi	Definite=Ind|Degree=Pos|Gender=Neut|Number=Sing	4	amod	_	_
+4	разпространяване	разпространяване	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	9	iobj	_	_
+5	на	на	ADP	R	_	7	case	_	_
+6	рекламни	рекламен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	7	amod	_	_
+7	послания	послание	NOUN	Ncnpi	Definite=Ind|Gender=Neut|Number=Plur	4	nmod	_	_
+8	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	9	expl	_	_
+9	занимават	занимавам-(се)	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+10	проповедници	проповедник	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	9	nsubj	_	SpaceAfter=No
+11	,	,	PUNCT	punct	_	12	punct	_	_
+12	търговци	търговец	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	10	conj	_	_
+13	и	и	CCONJ	Cp	_	14	cc	_	_
+14	фокусници	фокусник	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	10	conj	_	SpaceAfter=No
+15	.	.	PUNCT	punct	_	9	punct	_	SpacesAfter=\n
+
+# sent_id = 5
+# text = Рекламата ни кара да преживяваме света като по-емоционален, по-малко рисков, по-красив; стреми се да стимулира нашето асоциативно мислене, но невинаги успява.
+1	Рекламата	реклама	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	3	nsubj	_	_
+2	ни	наш	PRON	Pszt--1	Person=1|Poss=Yes|PronType=Prs	1	det	_	_
+3	кара	карам-се	VERB	Vpiif-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+4	да	да	AUX	Tx	_	5	aux	_	_
+5	преживяваме	преживявам-(се)	VERB	Vpitf-r1p	Aspect=Imp|Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin|Voice=Act	3	xcomp	_	_
+6	света	свят	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	5	obj	_	_
+7	като	като	ADP	R	_	8	case	_	_
+8	по-емоционален	емоционален	ADJ	Amsi	Definite=Ind|Degree=Cmp|Gender=Masc|Number=Sing	5	obl	_	SpaceAfter=No
+9	,	,	PUNCT	punct	_	11	punct	_	_
+10	по-малко	малко	ADV	Md-pi	Definite=Ind|Degree=Cmp|Number=Plur|NumType=Card	11	advmod	_	_
+11	рисков	рисков	ADJ	Amsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	8	conj	_	SpaceAfter=No
+12	,	,	PUNCT	punct	_	13	punct	_	_
+13	по-красив	красив	ADJ	Amsi	Definite=Ind|Degree=Cmp|Gender=Masc|Number=Sing	8	conj	_	SpaceAfter=No
+14	;	;	PUNCT	punct	_	15	punct	_	_
+15	стреми	стремя	VERB	Vpiif-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	3	conj	_	_
+16	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	15	expl	_	_
+17	да	да	AUX	Tx	_	18	aux	_	_
+18	стимулира	стимулирам	VERB	Vpptf-r3s	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	15	ccomp	_	_
+19	нашето	наш	DET	Pszl-s1nd	Definite=Def|Gender=Neut|Number=Sing|Person=1|Poss=Yes|PronType=Prs	21	det	_	_
+20	асоциативно	асоциативен	ADJ	Ansi	Definite=Ind|Degree=Pos|Gender=Neut|Number=Sing	21	amod	_	_
+21	мислене	мислене	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	18	obj	_	SpaceAfter=No
+22	,	,	PUNCT	punct	_	23	punct	_	_
+23	но	но	CCONJ	Cc	_	25	cc	_	_
+24	невинаги	невинаги	ADV	Dt	Degree=Pos	25	advmod	_	_
+25	успява	успявам	VERB	Vpiif-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	3	conj	_	SpaceAfter=No
+26	.	.	PUNCT	punct	_	3	punct	_	SpacesAfter=\n
+
+# sent_id = 6
+# text = Добрата реклама ни подтиква да търсим „скритата картинка“, дълбокия смисъл на думите и изображенията.
+1	Добрата	добър	ADJ	Afsd	Definite=Def|Degree=Pos|Gender=Fem|Number=Sing	2	amod	_	_
+2	реклама	реклама	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	4	nsubj	_	_
+3	ни	аз	PRON	Ppetap1	Case=Acc|Number=Plur|Person=1|PronType=Prs	4	obj	_	_
+4	подтиква	подтиквам	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+5	да	да	AUX	Tx	_	6	aux	_	_
+6	търсим	търся	VERB	Vpitf-r1p	Aspect=Imp|Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin|Voice=Act	4	ccomp	_	_
+7	„	„	PUNCT	punct	_	9	punct	_	SpaceAfter=No
+8	скритата	скрит	ADJ	Afsd	Definite=Def|Degree=Pos|Gender=Fem|Number=Sing	9	amod	_	_
+9	картинка“	картинка“	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	6	obj	_	SpaceAfter=No
+10	,	,	PUNCT	punct	_	12	punct	_	_
+11	дълбокия	дълбок	ADJ	Amsh	Definite=Def|Degree=Pos|Gender=Masc|Number=Sing	12	amod	_	_
+12	смисъл	смисъл	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	9	conj	_	_
+13	на	на	ADP	R	_	14	case	_	_
+14	думите	дума	NOUN	Ncfpd	Definite=Def|Gender=Fem|Number=Plur	12	nmod	_	_
+15	и	и	CCONJ	Cp	_	16	cc	_	_
+16	изображенията	изображение	NOUN	Ncnpd	Definite=Def|Gender=Neut|Number=Plur	14	conj	_	SpaceAfter=No
+17	.	.	PUNCT	punct	_	4	punct	_	SpacesAfter=\n
+
+# sent_id = 7
+# text = Неслучайно в създаването на реклами участват и семиотици, и психолози, които прилагат на практика теоретичните си знания и спомагат за поставянето на съвременната реклама на научни основи.
+1	Неслучайно	неслучайно	ADV	Dm	Degree=Pos	6	advmod	_	_
+2	в	в	ADP	R	_	3	case	_	_
+3	създаването	създаване	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	6	iobj	_	_
+4	на	на	ADP	R	_	5	case	_	_
+5	реклами	реклама	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	3	nmod	_	_
+6	участват	участвам	VERB	Vpiif-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+7	и	и	CCONJ	Cp	_	8	cc	_	_
+8	семиотици	семиотик	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	6	nsubj	_	SpaceAfter=No
+9	,	,	PUNCT	punct	_	10	punct	_	_
+10	и	и	CCONJ	Cp	_	11	cc	_	_
+11	психолози	психолог	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	8	conj	_	SpaceAfter=No
+12	,	,	PUNCT	punct	_	14	punct	_	_
+13	които	който	PRON	Pre-op	Case=Nom|Number=Plur|PronType=Rel	14	nsubj	_	_
+14	прилагат	прилагам	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	8	acl:relcl	_	_
+15	на	на	ADP	R	_	16	case	_	_
+16	практика	практика	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	14	obl	_	_
+17	теоретичните	теоретичен	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	19	amod	_	_
+18	си	свой	PRON	Psxto	Case=Nom|Poss=Yes|PronType=Prs|Reflex=Yes	17	det	_	_
+19	знания	знание	NOUN	Ncnpi	Definite=Ind|Gender=Neut|Number=Plur	14	obj	_	_
+20	и	и	CCONJ	Cp	_	21	cc	_	_
+21	спомагат	спомагам	VERB	Vpiif-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	14	conj	_	_
+22	за	за	ADP	R	_	23	case	_	_
+23	поставянето	поставяне	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	21	iobj	_	_
+24	на	на	ADP	R	_	26	case	_	_
+25	съвременната	съвременен	ADJ	Afsd	Definite=Def|Degree=Pos|Gender=Fem|Number=Sing	26	amod	_	_
+26	реклама	реклама	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	23	nmod	_	_
+27	на	на	ADP	R	_	29	case	_	_
+28	научни	научен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	29	amod	_	_
+29	основи	основа	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	23	nmod	_	SpaceAfter=No
+30	.	.	PUNCT	punct	_	6	punct	_	SpacesAfter=\n
+
+# sent_id = 8
+# text = По този начин рекламата съдейства да опознаем по-добре себе си.
+1	По	по	ADP	R	_	3	case	_	_
+2	този	този	DET	Pde-os-m	Gender=Masc|Number=Sing|PronType=Dem	3	det	_	_
+3	начин	начин	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	5	obl	_	_
+4	рекламата	реклама	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	5	nsubj	_	_
+5	съдейства	съдействам	VERB	Vpiif-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+6	да	да	AUX	Tx	_	7	aux	_	_
+7	опознаем	опозная	VERB	Vpptf-r1p	Aspect=Perf|Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin|Voice=Act	5	xcomp	_	_
+8	по-добре	добре	ADV	Dm	Degree=Cmp	7	advmod	_	_
+9	себе	себе	PRON	Ppxla	Case=Acc|ExtPos=PRON|PronType=Prs|Reflex=Yes	7	obj	_	_
+10	си	си	PART	T	_	9	fixed	_	SpaceAfter=No
+11	.	.	PUNCT	punct	_	5	punct	_	SpacesAfter=\n
+
+# sent_id = 9
+# text = Без съмнение рекламата е продукт, но и „продуцент“.
+1	Без	без	ADP	R	_	2	case	_	_
+2	съмнение	съмнение	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	5	nmod	_	_
+3	рекламата	реклама	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	5	nsubj	_	_
+4	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	5	cop	_	_
+5	продукт	продукт	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	0	root	_	SpaceAfter=No
+6	,	,	PUNCT	punct	_	7	punct	_	_
+7	но	но	CCONJ	Cc	_	10	cc	_	_
+8	и	и	CCONJ	Cp	_	10	cc	_	_
+9	„	„	PUNCT	punct	_	10	punct	_	SpaceAfter=No
+10	продуцент“	продуцент	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	5	conj	_	SpaceAfter=No
+11	.	.	PUNCT	punct	_	5	punct	_	SpacesAfter=\n
+
+# sent_id = 10
+# text = Тя може както да забавлява, така и да бъде досаден натрапник.
+1	Тя	аз	PRON	Ppe-os3f	Case=Nom|Gender=Fem|Number=Sing|Person=3|PronType=Prs	2	nsubj	_	_
+2	може	мога	VERB	Vpiif-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+3	както	както	ADV	Prm	PronType=Rel	5	cc	_	_
+4	да	да	AUX	Tx	_	5	aux	_	_
+5	забавлява	забавлявам-(се)	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	2	xcomp	_	SpaceAfter=No
+6	,	,	PUNCT	punct	_	7	punct	_	_
+7	така	така	ADV	Pdm	ExtPos=SCONJ|PronType=Dem	12	cc	_	_
+8	и	и	CCONJ	Cp	_	7	fixed	_	_
+9	да	да	AUX	Tx	_	12	aux	_	_
+10	бъде	бъда	AUX	Vyptf-r3s	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	12	cop	_	_
+11	досаден	досам	ADJ	Vpptcv--smi	Aspect=Perf|Definite=Ind|Gender=Masc|Number=Sing|VerbForm=Part|Voice=Pass	12	amod	_	_
+12	натрапник	натрапник	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	5	conj	_	SpaceAfter=No
+13	.	.	PUNCT	punct	_	2	punct	_	SpacesAfter=\n
+
+# sent_id = 11
+# text = Затова и рекламната индустрия е от най-критикуваните.
+1	Затова	затова	ADV	Pds	_	7	advmod	_	_
+2	и	и	CCONJ	Cp	_	4	cc	_	_
+3	рекламната	рекламен	ADJ	Afsd	Definite=Def|Degree=Pos|Gender=Fem|Number=Sing	4	amod	_	_
+4	индустрия	индустрия	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	7	nsubj	_	_
+5	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	7	cop	_	_
+6	от	от	ADP	R	_	7	case	_	_
+7	най-критикуваните	критикувам	ADJ	Vpitcv--p-d	Aspect=Imp|Definite=Def|Degree=Sup|Number=Plur|VerbForm=Part|Voice=Pass	0	root	_	SpaceAfter=No
+8	.	.	PUNCT	punct	_	7	punct	_	SpacesAfter=\n
+
+# sent_id = 12
+# text = Основното обвинение спрямо рекламата е, че изкривява истината.
+1	Основното	основен	ADJ	Ansd	Definite=Def|Degree=Pos|Gender=Neut|Number=Sing	2	amod	_	_
+2	обвинение	обвинение	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	5	nsubj	_	_
+3	спрямо	спрямо	ADP	R	_	4	case	_	_
+4	рекламата	реклама	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	2	nmod	_	_
+5	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	SpaceAfter=No
+6	,	,	PUNCT	punct	_	8	punct	_	_
+7	че	че	SCONJ	Cs	_	8	mark	_	_
+8	изкривява	изкривявам	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	5	ccomp	_	_
+9	истината	истина	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	8	obj	_	SpaceAfter=No
+10	.	.	PUNCT	punct	_	5	punct	_	SpacesAfter=\n
+
+# sent_id = 13
+# text = Съвременният човек обаче трудно може да си представи свят без постоянни предложения и настойчиви подкани за покупки.
+1	Съвременният	съвременен	ADJ	Amsf	Definite=Def|Degree=Pos|Gender=Masc|Number=Sing	2	amod	_	_
+2	човек	човек	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	5	nsubj	_	_
+3	обаче	обаче	ADV	Dd	Degree=Pos	5	advmod	_	_
+4	трудно	трудно	ADV	Dm	Degree=Pos	5	advmod	_	_
+5	може	мога	VERB	Vpiif-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+6	да	да	AUX	Tx	_	8	aux	_	_
+7	си	се	PRON	Ppxtd	Case=Dat|PronType=Prs|Reflex=Yes	8	expl	_	_
+8	представи	представя-(се)	VERB	Vpptf-r3s	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	5	xcomp	_	_
+9	свят	свят	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	8	obj	_	_
+10	без	без	ADP	R	_	12	case	_	_
+11	постоянни	постоянен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	12	amod	_	_
+12	предложения	предложение	NOUN	Ncnpi	Definite=Ind|Gender=Neut|Number=Plur	8	obl	_	_
+13	и	и	CCONJ	Cp	_	15	cc	_	_
+14	настойчиви	настойчив	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	15	amod	_	_
+15	подкани	подкан	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	12	conj	_	_
+16	за	за	ADP	R	_	17	case	_	_
+17	покупки	покупка	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	15	nmod	_	SpaceAfter=No
+18	.	.	PUNCT	punct	_	5	punct	_	SpacesAfter=\n
+
+# sent_id = 14
+# text = Сред главните причини да се гледа с лошо око на рекламата, са твърде дългите рекламни блокове в телевизионния праймтайм (най-гледаното време от 19:00 до 24:00 ч.), големият брой маркетингови имейли и изскачащите от различни уебсайтове рекламни предложения.
+1	Сред	сред	ADP	R	_	3	case	_	_
+2	главните	главен	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	3	amod	_	_
+3	причини	причина	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	0	root	_	_
+4	да	да	AUX	Tx	_	6	aux	_	_
+5	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	6	expl	_	_
+6	гледа	гледам	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	3	acl	_	_
+7	с	с	ADP	R	_	9	case	_	_
+8	лошо	лош	ADJ	Ansi	Definite=Ind|Degree=Pos|Gender=Neut|Number=Sing	9	amod	_	_
+9	око	око	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	6	iobj	_	_
+10	на	на	ADP	R	_	11	case	_	_
+11	рекламата	реклама	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	9	nmod	_	SpaceAfter=No
+12	,	,	PUNCT	punct	_	6	punct	_	_
+13	са	съм	AUX	Vxitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	3	cop	_	_
+14	твърде	твърде	ADV	Dq	Degree=Pos	15	advmod	_	_
+15	дългите	дълъг	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	17	amod	_	_
+16	рекламни	рекламен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	17	amod	_	_
+17	блокове	блок	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	3	nsubj	_	_
+18	в	в	ADP	R	_	20	case	_	_
+19	телевизионния	телевизионен	ADJ	Amsh	Definite=Def|Degree=Pos|Gender=Masc|Number=Sing	20	amod	_	_
+20	праймтайм	праймтайм	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	17	nmod	_	_
+21	(	(	PUNCT	punct	_	23	punct	_	SpaceAfter=No
+22	най-гледаното	гледан	ADJ	Vpitcar-snd	Definite=Def|Degree=Sup|Gender=Neut|Number=Sing	23	amod	_	_
+23	време	време	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	20	nmod	_	_
+24	от	от	ADP	R	_	25	case	_	_
+25	19:00	19:00	NUM	Mc-pi	Definite=Ind|Number=Plur|NumType=Card	23	nmod	_	_
+26	до	до	ADP	R	_	28	case	_	_
+27	24:00	24:00	NUM	Mc-pi	Definite=Ind|Number=Plur|NumType=Card	28	nummod	_	_
+28	ч.	час	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	23	nmod	_	SpaceAfter=No
+29	)	)	PUNCT	punct	_	23	punct	_	SpaceAfter=No
+30	,	,	PUNCT	punct	_	32	punct	_	_
+31	големият	голям	ADJ	Amsf	Definite=Def|Degree=Pos|Gender=Masc|Number=Sing	32	amod	_	_
+32	брой	брой	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	17	conj	_	_
+33	маркетингови	маркетингов	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	34	amod	_	_
+34	имейли	имейл	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	32	nmod	_	_
+35	и	и	CCONJ	Cp	_	41	cc	_	_
+36	изскачащите	изскачам	ADJ	Vpiicar-p-d	Aspect=Imp|Definite=Def|Degree=Pos|Number=Plur|Tense=Pres|VerbForm=Part|Voice=Act	41	amod	_	_
+37	от	от	ADP	R	_	39	case	_	_
+38	различни	различен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	39	amod	_	_
+39	уебсайтове	уебсайт	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	36	obl	_	_
+40	рекламни	рекламен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	41	amod	_	_
+41	предложения	предложение	NOUN	Ncnpi	Definite=Ind|Gender=Neut|Number=Plur	32	nmod	_	SpaceAfter=No
+42	.	.	PUNCT	punct	_	3	punct	_	SpacesAfter=\n
+
+# sent_id = 15
+# text = Зрители от целия свят се оплакват заради честите внезапни прекъсвания на най-гледаните телевизионни предавания.
+1	Зрители	зрител	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	6	nsubj	_	_
+2	от	от	ADP	R	_	4	case	_	_
+3	целия	цял	ADJ	Amsh	Definite=Def|Degree=Pos|Gender=Masc|Number=Sing	4	amod	_	_
+4	свят	свят	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	1	nmod	_	_
+5	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	6	expl	_	_
+6	оплакват	оплаквам-(се)	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+7	заради	заради	ADP	R	_	10	case	_	_
+8	честите	чест	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	10	amod	_	_
+9	внезапни	внезапен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	10	amod	_	_
+10	прекъсвания	прекъсване	NOUN	Ncnpi	Definite=Ind|Gender=Neut|Number=Plur	6	obl	_	_
+11	на	на	ADP	R	_	14	case	_	_
+12	най-гледаните	гледам	ADJ	Vpitcv--p-d	Aspect=Imp|Definite=Def|Degree=Sup|Number=Plur|VerbForm=Part|Voice=Pass	14	amod	_	_
+13	телевизионни	телевизионен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	14	amod	_	_
+14	предавания	предаване	NOUN	Ncnpi	Definite=Ind|Gender=Neut|Number=Plur	10	nmod	_	SpaceAfter=No
+15	.	.	PUNCT	punct	_	6	punct	_	SpacesAfter=\n
+
+# sent_id = 16
+# text = Тази практика предизвиква неприятни емоции, защото се спира зрителското съпреживяване, а връщането към него е сякаш след цяла вечност.
+1	Тази	този	DET	Pde-os-f	Case=Nom|Gender=Fem|Number=Sing|PronType=Dem	2	det	_	_
+2	практика	практика	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	3	nsubj	_	_
+3	предизвиква	предизвиквам	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+4	неприятни	неприятен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	5	amod	_	_
+5	емоции	емоция	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	3	obj	_	SpaceAfter=No
+6	,	,	PUNCT	punct	_	9	punct	_	_
+7	защото	защото	ADV	Prc	_	9	advmod	_	_
+8	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	9	expl	_	_
+9	спира	спирам-(се)	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	3	advcl	_	_
+10	зрителското	зрителски	ADJ	Ansd	Definite=Def|Degree=Pos|Gender=Neut|Number=Sing	11	amod	_	_
+11	съпреживяване	съпреживяване	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	9	nsubj:pass	_	SpaceAfter=No
+12	,	,	PUNCT	punct	_	13	punct	_	_
+13	а	а	CCONJ	Cp	_	21	cc	_	_
+14	връщането	връщане	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	21	nsubj	_	_
+15	към	към	ADP	R	_	16	case	_	_
+16	него	аз	PRON	Ppelas3m	Case=Acc|Gender=Masc|Number=Sing|Person=3|PronType=Prs	14	nmod	_	_
+17	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	21	cop	_	_
+18	сякаш	сякаш	ADV	Dd	Degree=Pos	21	advmod	_	_
+19	след	след	ADP	R	_	21	case	_	_
+20	цяла	цял	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	21	amod	_	_
+21	вечност	вечност	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	3	obl	_	SpaceAfter=No
+22	.	.	PUNCT	punct	_	3	punct	_	SpacesAfter=\n
+
+# sent_id = 17
+# text = Рекламата не ни стимулира да мислим критично – тя ни дава готови отговори, готови рецепти, готови образи, готови модели на поведение.
+1	Рекламата	реклама	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	4	nsubj	_	_
+2	не	не	PART	Tn	Polarity=Neg	4	advmod	_	_
+3	ни	аз	PRON	Ppetap1	Case=Acc|Number=Plur|Person=1|PronType=Prs	4	obj	_	_
+4	стимулира	стимулирам	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+5	да	да	AUX	Tx	_	6	aux	_	_
+6	мислим	мисля	VERB	Vpitf-r1p	Aspect=Imp|Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin|Voice=Act	4	xcomp	_	_
+7	критично	критично	ADV	Dm	Degree=Pos	6	advmod	_	_
+8	–	–	CCONJ	Cp	_	11	cc	_	_
+9	тя	аз	PRON	Ppe-os3f	Case=Nom|Gender=Fem|Number=Sing|Person=3|PronType=Prs	11	nsubj	_	_
+10	ни	аз	PRON	Ppetdp1	Case=Dat|Number=Plur|Person=1|PronType=Prs	11	iobj	_	_
+11	дава	давам-(се)	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	4	conj	_	_
+12	готови	готов	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	13	amod	_	_
+13	отговори	отговор	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	11	obj	_	SpaceAfter=No
+14	,	,	PUNCT	punct	_	16	punct	_	_
+15	готови	готов	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	16	amod	_	_
+16	рецепти	рецепта	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	13	conj	_	SpaceAfter=No
+17	,	,	PUNCT	punct	_	19	punct	_	_
+18	готови	готов	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	19	amod	_	_
+19	образи	образ	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	13	conj	_	SpaceAfter=No
+20	,	,	PUNCT	punct	_	22	punct	_	_
+21	готови	готов	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	22	amod	_	_
+22	модели	модел	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	13	conj	_	_
+23	на	на	ADP	R	_	24	case	_	_
+24	поведение	поведение	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	22	nmod	_	SpaceAfter=No
+25	.	.	PUNCT	punct	_	4	punct	_	SpacesAfter=\n
+
+# sent_id = 18
+# text = Често ние дори не я разпознаваме, когато е мимикрирала като продуктово позициониране в най-гледаните предавания и сериали.
+1	Често	често	ADV	Dm	Degree=Pos	6	advmod	_	_
+2	ние	аз	PRON	Ppe-op1	Case=Nom|Number=Plur|Person=1|PronType=Prs	6	nsubj	_	_
+3	дори	дори	PART	Te	_	6	discourse	_	_
+4	не	не	PART	Tn	Polarity=Neg	6	advmod	_	_
+5	я	аз	PRON	Ppetas3f	Case=Acc|Gender=Fem|Number=Sing|Person=3|PronType=Prs	6	obj	_	_
+6	разпознаваме	разпознавам	VERB	Vpitf-r1p	Aspect=Imp|Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	SpaceAfter=No
+7	,	,	PUNCT	punct	_	10	punct	_	_
+8	когато	когато	ADV	Prt	PronType=Rel	10	advmod	_	_
+9	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	10	aux	_	_
+10	мимикрирала	мимикрирам	VERB	Vpptcao-sfi	Aspect=Perf|Definite=Ind|Gender=Fem|Number=Sing|Tense=Past|VerbForm=Part|Voice=Act	6	advcl	_	_
+11	като	като	ADP	R	_	13	case	_	_
+12	продуктово	продуктов	ADJ	Ansi	Definite=Ind|Degree=Pos|Gender=Neut|Number=Sing	13	amod	_	_
+13	позициониране	позициониране	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	10	iobj	_	_
+14	в	в	ADP	R	_	16	case	_	_
+15	най-гледаните	гледам	ADJ	Vpitcv--p-d	Definite=Def|Degree=Sup|Number=Plur	16	amod	_	_
+16	предавания	предаване	NOUN	Ncnpi	Definite=Ind|Gender=Neut|Number=Plur	13	nmod	_	_
+17	и	и	CCONJ	Cp	_	18	cc	_	_
+18	сериали	сериал	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	16	conj	_	SpaceAfter=No
+19	.	.	PUNCT	punct	_	6	punct	_	SpacesAfter=\n
+
+# sent_id = 19
+# text = Чрез рекламата често се създават митове и се показват нереалистични социални практики.
+1	Чрез	чрез	ADP	R	_	2	case	_	_
+2	рекламата	реклама	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	5	obl	_	_
+3	често	често	ADV	Dm	Degree=Pos	5	advmod	_	_
+4	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	5	expl	_	_
+5	създават	създавам	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+6	митове	мит	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	5	nsubj:pass	_	_
+7	и	и	CCONJ	Cp	_	9	cc	_	_
+8	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	9	expl	_	_
+9	показват	показвам-(се)	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	5	conj	_	_
+10	нереалистични	нереалистичен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	12	amod	_	_
+11	социални	социален	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	12	amod	_	_
+12	практики	практика	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	9	nsubj:pass	_	SpaceAfter=No
+13	.	.	PUNCT	punct	_	5	punct	_	SpaceAfter=No
+

@@ -1,0 +1,425 @@
+# newdoc id = 7klas_029
+# grade = 7
+# level = 7
+# type = informational
+# source_set = exam
+# generator = UDPipe 2, https://lindat.mff.cuni.cz/services/udpipe
+# udpipe_model = bulgarian-btb-ud-2.17-251125
+# udpipe_model_licence = CC BY-NC-SA
+# newdoc
+# newpar
+# sent_id = 1
+# text = Природонаучните музеи в България пазят много ценни експонати.
+1	Природонаучните	природонаучен	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	2	amod	_	_
+2	музеи	музей	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	5	nsubj	_	_
+3	в	в	ADP	R	_	4	case	_	_
+4	България	българия	PROPN	Npfsi	Definite=Ind|Gender=Fem|Number=Sing	2	nmod	_	_
+5	пазят	пазя-(се)	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+6	много	много	ADV	Md-pi	Definite=Ind|Degree=Pos|Number=Plur|NumType=Card	8	advmod	_	_
+7	ценни	ценен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	8	amod	_	_
+8	експонати	експонат	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	5	obj	_	SpaceAfter=No
+9	.	.	PUNCT	punct	_	5	punct	_	SpacesAfter=\n
+
+# sent_id = 2
+# text = Един от найзабележителните сред тях е открит от Димитър Ковачев – учител по биология в Асеновград.
+1	Един	един	NUM	Mcmsi	Definite=Ind|Gender=Masc|Number=Sing|NumType=Card	7	nsubj:pass	_	_
+2	от	от	ADP	R	_	3	case	_	_
+3	найзабележителните	найзабележителен	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	1	nmod	_	_
+4	сред	сред	ADP	R	_	5	case	_	_
+5	тях	аз	PRON	Ppelap3	Case=Acc|Number=Plur|Person=3|PronType=Prs	3	obl	_	_
+6	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	7	aux:pass	_	_
+7	открит	открия-(се)	VERB	Vpptcv--smi	Aspect=Perf|Definite=Ind|Gender=Masc|Number=Sing|VerbForm=Part|Voice=Pass	0	root	_	_
+8	от	от	ADP	R	_	9	case	_	_
+9	Димитър	димитър	PROPN	Npmsi	Definite=Ind|Gender=Masc|Number=Sing	7	iobj	_	_
+10	Ковачев	ковачев	PROPN	Hmsi	Definite=Ind|Gender=Masc|Number=Sing	9	flat	_	_
+11	–	–	ADJ	A	_	12	amod	_	_
+12	учител	учител	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	9	nmod	_	_
+13	по	по	ADP	R	_	14	case	_	_
+14	биология	биология	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	12	nmod	_	_
+15	в	в	ADP	R	_	16	case	_	_
+16	Асеновград	асеновград	PROPN	Npmsi	Definite=Ind|Gender=Masc|Number=Sing	12	nmod	_	SpaceAfter=No
+17	.	.	PUNCT	punct	_	7	punct	_	SpacesAfter=\n
+
+# sent_id = 3
+# text = Научните му интереси са били свързани с животните и растенията, съществували преди появата на човека.
+1	Научните	научен	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	3	amod	_	_
+2	му	мой	PRON	Psot--3--m	Person=3|Poss=Yes|PronType=Prs	1	det	_	_
+3	интереси	интерес	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	6	nsubj:pass	_	_
+4	са	съм	AUX	Vxitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	6	aux:pass	_	_
+5	били	съм	AUX	Vxitcat-p-i	Aspect=Imp|Definite=Ind|Mood=Ind|Number=Plur|VerbForm=Part|Voice=Act	6	aux:pass	_	_
+6	свързани	свържа	VERB	Vpptcv--p-i	Aspect=Perf|Definite=Ind|Number=Plur|VerbForm=Part|Voice=Pass	0	root	_	_
+7	с	с	ADP	R	_	8	case	_	_
+8	животните	животно	NOUN	Ncnpd	Definite=Def|Gender=Neut|Number=Plur	6	iobj	_	_
+9	и	и	CCONJ	Cp	_	10	cc	_	_
+10	растенията	растение	NOUN	Ncnpd	Definite=Def|Gender=Neut|Number=Plur	8	conj	_	SpaceAfter=No
+11	,	,	PUNCT	punct	_	12	punct	_	_
+12	съществували	съществувам	ADJ	Vpiicao-p-i	Aspect=Imp|Definite=Ind|Number=Plur|Tense=Past|VerbForm=Part|Voice=Act	8	amod	_	_
+13	преди	преди	ADP	R	_	14	case	_	_
+14	появата	поява	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	12	obl	_	_
+15	на	на	ADP	R	_	16	case	_	_
+16	човека	човек	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	14	nmod	_	SpaceAfter=No
+17	.	.	PUNCT	punct	_	6	punct	_	SpacesAfter=\n
+
+# sent_id = 4
+# text = Науката, изучаваща вкаменелостите от животни и растения, се нарича палеонтология.
+1	Науката	наука	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	11	nsubj	_	SpaceAfter=No
+2	,	,	PUNCT	punct	_	3	punct	_	_
+3	изучаваща	изучавам-(се)	ADJ	Vpitcar-sfi	Aspect=Imp|Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing|Tense=Pres|VerbForm=Part|Voice=Act	1	amod	_	_
+4	вкаменелостите	вкаменелост	NOUN	Ncfpd	Definite=Def|Gender=Fem|Number=Plur	3	obj	_	_
+5	от	от	ADP	R	_	6	case	_	_
+6	животни	животно	NOUN	Ncnpi	Definite=Ind|Gender=Neut|Number=Plur	4	nmod	_	_
+7	и	и	CCONJ	Cp	_	8	cc	_	_
+8	растения	растение	NOUN	Ncnpi	Definite=Ind|Gender=Neut|Number=Plur	6	conj	_	SpaceAfter=No
+9	,	,	PUNCT	punct	_	3	punct	_	_
+10	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	11	expl	_	_
+11	нарича	наричам-(се)	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+12	палеонтология	палеонтология	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	11	obj	_	SpaceAfter=No
+13	.	.	PUNCT	punct	_	11	punct	_	SpacesAfter=\n
+
+# sent_id = 5
+# text = Веднъж през 1965 година Димитър Ковачев чува по радиото, че край село Езерово е намерен бивник от мастодонт.
+1	Веднъж	веднъж	ADV	Dq	Degree=Pos	7	advmod	_	_
+2	през	през	ADP	R	_	4	case	_	_
+3	1965	1965	ADJ	Mofsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing|NumType=Ord	4	amod	_	_
+4	година	година	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	7	obl	_	_
+5	Димитър	димитър	PROPN	Npmsi	Definite=Ind|Gender=Masc|Number=Sing	7	nsubj	_	_
+6	Ковачев	ковачев	PROPN	Hmsi	Definite=Ind|Gender=Masc|Number=Sing	5	flat	_	_
+7	чува	чувам-(се)	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+8	по	по	ADP	R	_	9	case	_	_
+9	радиото	радио	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	7	obl	_	SpaceAfter=No
+10	,	,	PUNCT	punct	_	16	punct	_	_
+11	че	че	SCONJ	Cs	_	16	mark	_	_
+12	край	край	ADP	R	_	13	case	_	_
+13	село	село	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	16	obl	_	_
+14	Езерово	езерово	PROPN	Npnsi	Definite=Ind|Gender=Neut|Number=Sing	13	nmod	_	_
+15	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	16	aux:pass	_	_
+16	намерен	намеря-(се)	VERB	Vpptcv--smi	Aspect=Perf|Definite=Ind|Gender=Masc|Number=Sing|VerbForm=Part|Voice=Pass	9	acl	_	_
+17	бивник	бивник	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	16	nsubj:pass	_	_
+18	от	от	ADP	R	_	19	case	_	_
+19	мастодонт	мастодонт	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	17	nmod	_	SpaceAfter=No
+20	.	.	PUNCT	punct	_	7	punct	_	SpacesAfter=\n
+
+# sent_id = 6
+# text = Учителят разбира, че наблизо могат да се открият следи от една отминала епоха.
+1	Учителят	учител	NOUN	Ncmsf	Definite=Def|Gender=Masc|Number=Sing	2	nsubj	_	_
+2	разбира	разбирам-(се)	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	SpaceAfter=No
+3	,	,	PUNCT	punct	_	6	punct	_	_
+4	че	че	SCONJ	Cs	_	6	mark	_	_
+5	наблизо	наблизо	ADV	Dl	Degree=Pos	6	advmod	_	_
+6	могат	мога	VERB	Vpiif-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	2	ccomp	_	_
+7	да	да	AUX	Tx	_	9	aux	_	_
+8	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	9	expl	_	_
+9	открият	открия-(се)	VERB	Vpptf-r3p	Aspect=Perf|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	6	xcomp	_	_
+10	следи	следа	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	9	nsubj:pass	_	_
+11	от	от	ADP	R	_	14	case	_	_
+12	една	един	DET	Pfe-os-fi	Definite=Ind|Gender=Fem|Number=Sing|PronType=Ind	14	det	_	_
+13	отминала	отмина	ADJ	Vppicao-sfi	Aspect=Perf|Definite=Ind|Gender=Fem|Number=Sing|Tense=Past|VerbForm=Part|Voice=Act	14	amod	_	_
+14	епоха	епоха	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	10	nmod	_	SpaceAfter=No
+15	.	.	PUNCT	punct	_	2	punct	_	SpacesAfter=\n
+
+# sent_id = 7
+# text = Неговият ученик Дичо познавал добре района.
+1	Неговият	мой	DET	Psol-s3mfm	Definite=Def|Gender=Masc|Number=Sing|Person=3|Poss=Yes|PronType=Prs	2	det	_	_
+2	ученик	ученик	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	4	nsubj	_	_
+3	Дичо	дичо	PROPN	Npmsi	Definite=Ind|Gender=Masc|Number=Sing	2	nmod	_	_
+4	познавал	познавам	VERB	Vpitcao-smi	Aspect=Imp|Definite=Ind|Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part|Voice=Act	0	root	_	_
+5	добре	добре	ADV	Dm	Degree=Pos	4	advmod	_	_
+6	района	район	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	4	obj	_	SpaceAfter=No
+7	.	.	PUNCT	punct	_	4	punct	_	SpacesAfter=\n
+
+# sent_id = 8
+# text = Двамата заедно започват да търсят вкаменелости.
+1	Двамата	двама	NUM	Mc-pd	Definite=Def|Number=Plur|NumType=Card	3	nsubj	_	_
+2	заедно	заедно	ADV	Dm	Degree=Pos	3	advmod	_	_
+3	започват	започвам-(се)	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+4	да	да	AUX	Tx	_	5	aux	_	_
+5	търсят	търся	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	3	xcomp	_	_
+6	вкаменелости	вкаменелост	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	5	obj	_	SpaceAfter=No
+7	.	.	PUNCT	punct	_	3	punct	_	SpacesAfter=\n
+
+# sent_id = 9
+# text = При обиколките на района, в който бил намерен бивникът, виждат странна скала.
+1	При	при	ADP	R	_	2	case	_	_
+2	обиколките	обиколка	NOUN	Ncfpd	Definite=Def|Gender=Fem|Number=Plur	12	obl	_	_
+3	на	на	ADP	R	_	4	case	_	_
+4	района	район	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	2	nmod	_	SpaceAfter=No
+5	,	,	PUNCT	punct	_	9	punct	_	_
+6	в	в	ADP	R	_	7	case	_	_
+7	който	който	PRON	Pre-os-m	Case=Nom|Gender=Masc|Number=Sing|PronType=Rel	9	obl	_	_
+8	бил	съм	AUX	Vxitcat-smi	Aspect=Imp|Definite=Ind|Gender=Masc|Mood=Ind|Number=Sing|VerbForm=Part|Voice=Act	9	aux:pass	_	_
+9	намерен	намеря-(се)	VERB	Vpptcv--smi	Aspect=Perf|Definite=Ind|Gender=Masc|Number=Sing|VerbForm=Part|Voice=Pass	4	acl:relcl	_	_
+10	бивникът	бивник	NOUN	Ncmsf	Definite=Def|Gender=Masc|Number=Sing	9	nsubj:pass	_	SpaceAfter=No
+11	,	,	PUNCT	punct	_	9	punct	_	_
+12	виждат	виждам-(се)	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+13	странна	странен	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	14	amod	_	_
+14	скала	скала	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	12	obj	_	SpaceAfter=No
+15	.	.	PUNCT	punct	_	12	punct	_	SpacesAfter=\n
+
+# sent_id = 10
+# text = Учителят веднага разказва за нея на своите ученици и заедно решават да започнат разкопки.
+1	Учителят	учител	NOUN	Ncmsf	Definite=Def|Gender=Masc|Number=Sing	3	nsubj	_	_
+2	веднага	веднага	ADV	Dt	Degree=Pos	3	advmod	_	_
+3	разказва	разказвам	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+4	за	за	ADP	R	_	5	case	_	_
+5	нея	аз	PRON	Ppelas3f	Case=Acc|Gender=Fem|Number=Sing|Person=3|PronType=Prs	3	iobj	_	_
+6	на	на	ADP	R	_	8	case	_	_
+7	своите	свой	DET	Psxlop--d	Definite=Def|Number=Plur|Poss=Yes|PronType=Prs|Reflex=Yes	8	det	_	_
+8	ученици	ученик	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	3	iobj	_	_
+9	и	и	CCONJ	Cp	_	11	cc	_	_
+10	заедно	заедно	ADV	Dm	Degree=Pos	11	advmod	_	_
+11	решават	решавам-(се)	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	3	conj	_	_
+12	да	да	AUX	Tx	_	13	aux	_	_
+13	започнат	започна	VERB	Vpptf-r3p	Aspect=Perf|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	11	xcomp	_	_
+14	разкопки	разкопка	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	13	obj	_	SpaceAfter=No
+15	.	.	PUNCT	punct	_	3	punct	_	SpacesAfter=\n
+
+# sent_id = 11
+# text = Странната скала се оказва част от скелет на дейнотериум.
+1	Странната	странен	ADJ	Afsd	Definite=Def|Degree=Pos|Gender=Fem|Number=Sing	2	amod	_	_
+2	скала	скала	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	4	nsubj	_	_
+3	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	4	expl	_	_
+4	оказва	оказвам-(се)	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+5	част	част	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	4	obj	_	_
+6	от	от	ADP	R	_	7	case	_	_
+7	скелет	скелет	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	5	nmod	_	_
+8	на	на	ADP	R	_	9	case	_	_
+9	дейнотериум	дейнотериум	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	7	nmod	_	SpaceAfter=No
+10	.	.	PUNCT	punct	_	4	punct	_	SpacesAfter=\n
+
+# sent_id = 12
+# text = Названието означава „страшен звяр“, но плоските му зъби са доказателство, че всъщност се е хранел с растения.
+1	Названието	название	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	2	nsubj	_	_
+2	означава	означавам	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+3	„	„	PUNCT	punct	_	5	punct	_	SpaceAfter=No
+4	страшен	страшен	ADJ	Amsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	5	amod	_	_
+5	звяр“	звяр“	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	2	obj	_	SpaceAfter=No
+6	,	,	PUNCT	punct	_	7	punct	_	_
+7	но	но	CCONJ	Cc	_	12	cc	_	_
+8	плоските	плоски	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	10	amod	_	_
+9	му	мой	PRON	Psot--3--m	Person=3|Poss=Yes|PronType=Prs	8	det	_	_
+10	зъби	зъб	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	12	nsubj	_	_
+11	са	съм	AUX	Vxitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	12	cop	_	_
+12	доказателство	доказателство	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	2	conj	_	SpaceAfter=No
+13	,	,	PUNCT	punct	_	18	punct	_	_
+14	че	че	SCONJ	Cs	_	18	mark	_	_
+15	всъщност	всъщност	ADV	Dd	Degree=Pos	18	advmod	_	_
+16	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	18	expl	_	_
+17	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	18	aux	_	_
+18	хранел	храня-(се)	VERB	Vpitcao-smi	Aspect=Imp|Definite=Ind|Gender=Masc|Number=Sing|Tense=Imp|VerbForm=Part|Voice=Act	12	acl	_	_
+19	с	с	ADP	R	_	20	case	_	_
+20	растения	растение	NOUN	Ncnpi	Definite=Ind|Gender=Neut|Number=Plur	18	iobj	_	SpaceAfter=No
+21	.	.	PUNCT	punct	_	2	punct	_	SpacesAfter=\n
+
+# sent_id = 13
+# text = Дейнотериумът е родствен на съвременните слонове, но е доста по-голям от тях на ръст и тегло.
+1	Дейнотериумът	дейнотериум	NOUN	Ncmsf	Definite=Def|Gender=Masc|Number=Sing	3	nsubj	_	_
+2	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	3	cop	_	_
+3	родствен	родствен	ADJ	Amsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	0	root	_	_
+4	на	на	ADP	R	_	6	case	_	_
+5	съвременните	съвременен	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	6	amod	_	_
+6	слонове	слон	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	3	obl	_	SpaceAfter=No
+7	,	,	PUNCT	punct	_	8	punct	_	_
+8	но	но	CCONJ	Cc	_	11	cc	_	_
+9	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	11	cop	_	_
+10	доста	доста	ADV	Dq	Degree=Pos	11	advmod	_	_
+11	по-голям	голям	ADJ	Amsi	Definite=Ind|Degree=Cmp|Gender=Masc|Number=Sing	3	conj	_	_
+12	от	от	ADP	R	_	13	case	_	_
+13	тях	аз	PRON	Ppelap3	Case=Acc|Number=Plur|Person=3|PronType=Prs	11	obl	_	_
+14	на	на	ADP	R	_	15	case	_	_
+15	ръст	ръст	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	11	obl	_	_
+16	и	и	CCONJ	Cp	_	17	cc	_	_
+17	тегло	тегло	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	15	conj	_	SpaceAfter=No
+18	.	.	PUNCT	punct	_	3	punct	_	SpacesAfter=\n
+
+# sent_id = 14
+# text = Бивниците му сочат надолу.
+1	Бивниците	бивник	NOUN	Ncfpd	Definite=Def|Gender=Fem|Number=Plur	3	nsubj	_	_
+2	му	мой	PRON	Psot--3--m	Person=3|Poss=Yes|PronType=Prs	1	det	_	_
+3	сочат	соча	VERB	Vpiif-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+4	надолу	надолу	ADV	Dl	Degree=Pos	3	obj	_	SpaceAfter=No
+5	.	.	PUNCT	punct	_	3	punct	_	SpacesAfter=\n
+
+# sent_id = 15
+# text = Не е съвсем ясно как ги е използвал, за да си набавя растителна храна – може да е ровел в земята за корени и грудки, да е събарял клони или да е свалял кора от дърветата.
+1	Не	не	PART	Tn	Polarity=Neg	4	advmod	_	_
+2	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	4	cop	_	_
+3	съвсем	съвсем	ADV	Dq	Degree=Pos	4	advmod	_	_
+4	ясно	ясно	ADV	Dm	Degree=Pos	0	root	_	_
+5	как	как	ADV	Pim	PronType=Int	8	advmod	_	_
+6	ги	аз	PRON	Ppetap3	Case=Acc|Number=Plur|Person=3|PronType=Prs	8	obj	_	_
+7	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	8	aux	_	_
+8	използвал	използвам	VERB	Vpitcao-smi	Aspect=Imp|Definite=Ind|Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part|Voice=Act	4	csubj	_	SpaceAfter=No
+9	,	,	PUNCT	punct	_	13	punct	_	_
+10	за	за	ADP	R	ExtPos=SCONJ	13	mark	_	_
+11	да	да	AUX	Tx	_	10	fixed	_	_
+12	си	се	PRON	Ppxtd	Case=Dat|PronType=Prs|Reflex=Yes	13	expl	_	_
+13	набавя	набавя-(се)	VERB	Vpptf-r1s	Aspect=Perf|Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin|Voice=Act	8	advcl	_	_
+14	растителна	растителен	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	15	amod	_	_
+15	храна	храна	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	13	obj	_	_
+16	–	–	CCONJ	Cc	_	17	cc	_	_
+17	може	мога	VERB	Vpiif-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	8	conj	_	_
+18	да	да	AUX	Tx	_	20	aux	_	_
+19	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	20	aux	_	_
+20	ровел	роведа	VERB	Vpptcao-smi	Aspect=Perf|Definite=Ind|Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part|Voice=Act	17	xcomp	_	_
+21	в	в	ADP	R	_	22	case	_	_
+22	земята	земя	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	20	iobj	_	_
+23	за	за	ADP	R	_	24	case	_	_
+24	корени	корен	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	20	obl	_	_
+25	и	и	CCONJ	Cp	_	26	cc	_	_
+26	грудки	грудка	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	24	conj	_	SpaceAfter=No
+27	,	,	PUNCT	punct	_	30	punct	_	_
+28	да	да	AUX	Tx	_	30	aux	_	_
+29	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	30	aux	_	_
+30	събарял	събарям-(се)	VERB	Vpitcao-smi	Aspect=Imp|Definite=Ind|Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part|Voice=Act	20	conj	_	_
+31	клони	клон	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	30	obj	_	_
+32	или	или	CCONJ	Cp	_	35	cc	_	_
+33	да	да	AUX	Tx	_	35	aux	_	_
+34	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	35	aux	_	_
+35	свалял	свалям	VERB	Vpitcao-smi	Aspect=Imp|Definite=Ind|Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part|Voice=Act	20	conj	_	_
+36	кора	кора	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	35	obj	_	_
+37	от	от	ADP	R	_	38	case	_	_
+38	дърветата	дърво	NOUN	Ncnpd	Definite=Def|Gender=Neut|Number=Plur	35	iobj	_	SpaceAfter=No
+39	.	.	PUNCT	punct	_	4	punct	_	SpacesAfter=\n
+
+# sent_id = 16
+# text = Това е животно, съществувало преди мамута и изчезнало в края на последната ледникова епоха преди около 11 хиляди години.
+1	Това	този	PRON	Pde-os-n	Case=Nom|Gender=Neut|Number=Sing|PronType=Dem	3	nsubj	_	_
+2	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	3	cop	_	_
+3	животно	животно	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	0	root	_	SpaceAfter=No
+4	,	,	PUNCT	punct	_	5	punct	_	_
+5	съществувало	съществувам	VERB	Vppicao-sni	Aspect=Imp|Definite=Ind|Gender=Neut|Number=Sing|Tense=Imp|VerbForm=Part|Voice=Act	3	amod	_	_
+6	преди	преди	ADP	R	_	7	case	_	_
+7	мамута	мамута	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	5	obl	_	_
+8	и	и	CCONJ	Cp	_	9	cc	_	_
+9	изчезнало	изчезна	VERB	Vppicao-sni	Aspect=Perf|Definite=Ind|Gender=Neut|Number=Sing|Tense=Past|VerbForm=Part|Voice=Act	3	conj	_	_
+10	в	в	ADP	R	_	11	case	_	_
+11	края	край	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	9	obl	_	_
+12	на	на	ADP	R	_	15	case	_	_
+13	последната	последен	ADJ	Afsd	Definite=Def|Degree=Pos|Gender=Fem|Number=Sing	15	amod	_	_
+14	ледникова	ледников	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	15	amod	_	_
+15	епоха	епоха	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	11	nmod	_	_
+16	преди	преди	ADP	R	_	19	case	_	_
+17	около	около	ADP	R	_	19	case	_	_
+18	11	11	NUM	Mc-pi	Definite=Ind|Number=Plur|NumType=Card	19	nummod	_	_
+19	хиляди	хиляда	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	9	obl	_	_
+20	години	година	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	19	nmod	_	SpaceAfter=No
+21	.	.	PUNCT	punct	_	3	punct	_	SpacesAfter=\n
+
+# sent_id = 17
+# text = Димитър Ковачев и неговите ученици успяват да съберат най-пълния скелет на дейнотериум в света.
+1	Димитър	димитър	PROPN	Npmsi	Definite=Ind|Gender=Masc|Number=Sing	6	nsubj	_	_
+2	Ковачев	ковачев	PROPN	Hmsi	Definite=Ind|Gender=Masc|Number=Sing	1	flat	_	_
+3	и	и	CCONJ	Cp	_	5	cc	_	_
+4	неговите	негов	DET	Psol-p3-dm	Definite=Def|Number=Plur|Person=3|Poss=Yes|PronType=Prs	5	det	_	_
+5	ученици	ученик	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	1	conj	_	_
+6	успяват	успявам	VERB	Vpiif-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+7	да	да	AUX	Tx	_	8	aux	_	_
+8	съберат	събера-(се)	VERB	Vpptf-r3p	Aspect=Perf|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	6	xcomp	_	_
+9	най-пълния	пълен	ADJ	Amsh	Definite=Def|Degree=Sup|Gender=Masc|Number=Sing	10	amod	_	_
+10	скелет	скелет	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	8	obj	_	_
+11	на	на	ADP	R	_	12	case	_	_
+12	дейнотериум	дейнотериум	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	10	nmod	_	_
+13	в	в	ADP	R	_	14	case	_	_
+14	света	свят	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	12	nmod	_	SpaceAfter=No
+15	.	.	PUNCT	punct	_	6	punct	_	SpacesAfter=\n
+
+# sent_id = 18
+# text = Сглобяват го като пъзел, защото костите са били разпръснати в земята.
+1	Сглобяват	сглобявам	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+2	го	аз	PRON	Ppetas3m	Case=Acc|Gender=Masc|Number=Sing|Person=3|PronType=Prs	1	obj	_	_
+3	като	като	ADP	R	_	4	case	_	_
+4	пъзел	пъзел	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	1	obl	_	SpaceAfter=No
+5	,	,	PUNCT	punct	_	10	punct	_	_
+6	защото	защото	ADV	Prc	_	10	advmod	_	_
+7	костите	кост	NOUN	Ncfpd	Definite=Def|Gender=Fem|Number=Plur	10	nsubj:pass	_	_
+8	са	съм	AUX	Vxitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	10	aux:pass	_	_
+9	били	съм	AUX	Vxitcat-p-i	Aspect=Imp|Definite=Ind|Mood=Ind|Number=Plur|VerbForm=Part|Voice=Act	10	aux:pass	_	_
+10	разпръснати	разпръсна-(се)	VERB	Vpptcv--p-i	Aspect=Perf|Definite=Ind|Number=Plur|VerbForm=Part|Voice=Pass	1	advcl	_	_
+11	в	в	ADP	R	_	12	case	_	_
+12	земята	земя	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	10	iobj	_	SpaceAfter=No
+13	.	.	PUNCT	punct	_	1	punct	_	SpacesAfter=\n
+
+# sent_id = 19
+# text = В началото започват да подреждат малък музей във фоайето на училището, прибавяйки още вкаменелости от животни и растения.
+1	В	в	ADP	R	_	2	case	_	_
+2	началото	начало	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	3	obl	_	_
+3	започват	започвам-(се)	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+4	да	да	AUX	Tx	_	5	aux	_	_
+5	подреждат	подреждам	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	3	xcomp	_	_
+6	малък	малък	ADJ	Amsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	7	amod	_	_
+7	музей	музей	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	5	obj	_	_
+8	във	във	ADP	R	_	9	case	_	_
+9	фоайето	фоайе	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	5	obl	_	_
+10	на	на	ADP	R	_	11	case	_	_
+11	училището	училище	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	9	nmod	_	SpaceAfter=No
+12	,	,	PUNCT	punct	_	13	punct	_	_
+13	прибавяйки	прибавям-(се)	VERB	Vpitg	_	3	conj	_	_
+14	още	още	ADV	Dq	Degree=Pos	15	advmod	_	_
+15	вкаменелости	вкаменелост	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	13	obj	_	_
+16	от	от	ADP	R	_	17	case	_	_
+17	животни	животно	NOUN	Ncnpi	Definite=Ind|Gender=Neut|Number=Plur	15	nmod	_	_
+18	и	и	CCONJ	Cp	_	19	cc	_	_
+19	растения	растение	NOUN	Ncnpi	Definite=Ind|Gender=Neut|Number=Plur	17	conj	_	SpaceAfter=No
+20	.	.	PUNCT	punct	_	3	punct	_	SpacesAfter=\n
+
+# sent_id = 20
+# text = Дошлите от столицата учени са силно впечатлени, виждайки уникалната находка.
+1	Дошлите	дошл	ADJ	Vppicao-p-d	Aspect=Perf|Definite=Def|Degree=Pos|Number=Plur|Tense=Past|VerbForm=Part|Voice=Act	4	amod	_	_
+2	от	от	ADP	R	_	3	case	_	_
+3	столицата	столица	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	1	obl	_	_
+4	учени	учен	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	7	nsubj:pass	_	_
+5	са	съм	AUX	Vxitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	7	aux:pass	_	_
+6	силно	силно	ADV	Dm	Degree=Pos	7	advmod	_	_
+7	впечатлени	впечатля-(се)	ADJ	Vpptcv--p-i	Aspect=Perf|Definite=Ind|Degree=Pos|Number=Plur|VerbForm=Part|Voice=Pass	0	root	_	SpaceAfter=No
+8	,	,	PUNCT	punct	_	9	punct	_	_
+9	виждайки	виждам-(се)	ADV	Vpitg	_	7	advmod	_	_
+10	уникалната	уникален	ADJ	Afsd	Definite=Def|Degree=Pos|Gender=Fem|Number=Sing	11	amod	_	_
+11	находка	находка	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	9	obj	_	SpaceAfter=No
+12	.	.	PUNCT	punct	_	7	punct	_	SpacesAfter=\n
+
+# sent_id = 21
+# text = Днес оригиналът на скелета е изложен в Палеонтологичния музей на Геологогеографския факултет на Софийския университет.
+1	Днес	днес	ADV	Dt	Degree=Pos	6	advmod	_	_
+2	оригиналът	оригинал	NOUN	Ncmsf	Definite=Def|Gender=Masc|Number=Sing	6	nsubj:pass	_	_
+3	на	на	ADP	R	_	4	case	_	_
+4	скелета	скелет	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	2	nmod	_	_
+5	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	6	aux:pass	_	_
+6	изложен	изложа-(се)	VERB	Vpptcv--smi	Aspect=Perf|Definite=Ind|Gender=Masc|Number=Sing|VerbForm=Part|Voice=Pass	0	root	_	_
+7	в	в	ADP	R	_	9	case	_	_
+8	Палеонтологичния	палеонтологичен	ADJ	Amsh	Definite=Def|Degree=Pos|Gender=Masc|Number=Sing	9	amod	_	_
+9	музей	музей	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	6	iobj	_	_
+10	на	на	ADP	R	_	12	case	_	_
+11	Геологогеографския	геологогеографски	ADJ	Amsh	Definite=Def|Degree=Pos|Gender=Masc|Number=Sing	12	amod	_	_
+12	факултет	факултет	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	9	nmod	_	_
+13	на	на	ADP	R	_	15	case	_	_
+14	Софийския	софийски	ADJ	Amsh	Definite=Def|Degree=Pos|Gender=Masc|Number=Sing	15	amod	_	_
+15	университет	университет	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	12	nmod	_	SpaceAfter=No
+16	.	.	PUNCT	punct	_	6	punct	_	SpacesAfter=\n
+
+# sent_id = 22
+# text = Отливка на скелета може да се види във филиала на Националния природонаучен музей в Асеновград, който днес носи името на Димитър Ковачев.
+1	Отливка	отливка	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	4	nsubj	_	_
+2	на	на	ADP	R	_	3	case	_	_
+3	скелета	скелет	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	1	nmod	_	_
+4	може	може	VERB	Vniif-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+5	да	да	AUX	Tx	_	7	aux	_	_
+6	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	7	expl	_	_
+7	види	видя-(се)	VERB	Vpptf-r3s	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	4	ccomp	_	_
+8	във	във	ADP	R	_	9	case	_	_
+9	филиала	филиал	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	7	obl	_	_
+10	на	на	ADP	R	_	13	case	_	_
+11	Националния	национален	ADJ	Amsh	Definite=Def|Degree=Pos|Gender=Masc|Number=Sing	13	amod	_	_
+12	природонаучен	природонаучен	ADJ	Amsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	13	amod	_	_
+13	музей	музей	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	9	nmod	_	_
+14	в	в	ADP	R	_	15	case	_	_
+15	Асеновград	асеновград	PROPN	Npmsi	Definite=Ind|Gender=Masc|Number=Sing	13	nmod	_	SpaceAfter=No
+16	,	,	PUNCT	punct	_	19	punct	_	_
+17	който	който	PRON	Pre-os-m	Case=Nom|Gender=Masc|Number=Sing|PronType=Rel	19	nsubj	_	_
+18	днес	днес	ADV	Dt	Degree=Pos	19	advmod	_	_
+19	носи	нося-(се)	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	9	acl:relcl	_	_
+20	името	име	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	19	obj	_	_
+21	на	на	ADP	R	_	22	case	_	_
+22	Димитър	димитър	PROPN	Npmsi	Definite=Ind|Gender=Masc|Number=Sing	20	nmod	_	_
+23	Ковачев	ковачев	PROPN	Hmsi	Definite=Ind|Gender=Masc|Number=Sing	22	flat	_	SpaceAfter=No
+24	.	.	PUNCT	punct	_	4	punct	_	SpaceAfter=No
+

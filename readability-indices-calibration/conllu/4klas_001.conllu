@@ -1,0 +1,111 @@
+# newdoc id = 4klas_001
+# grade = 4
+# level = 4
+# type = literary
+# source_set = exam
+# generator = UDPipe 2, https://lindat.mff.cuni.cz/services/udpipe
+# udpipe_model = bulgarian-btb-ud-2.17-251125
+# udpipe_model_licence = CC BY-NC-SA
+# newdoc
+# newpar
+# sent_id = 1
+# text = Лисицата нямаше защо да обикаля целия храсталак.
+1	Лисицата	лисица	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	2	nsubj	_	_
+2	нямаше	нямам	VERB	Vnitf-m3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin|Voice=Act	0	root	_	_
+3	защо	защо	PRON	Pic	PronType=Int	2	obj	_	_
+4	да	да	AUX	Tx	_	5	aux	_	_
+5	обикаля	обикалям	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	2	ccomp	_	_
+6	целия	цял	ADJ	Amsh	Definite=Def|Degree=Pos|Gender=Masc|Number=Sing	7	amod	_	_
+7	храсталак	храсталак	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	5	obj	_	SpaceAfter=No
+8	.	.	PUNCT	punct	_	2	punct	_	SpacesAfter=\n
+
+# sent_id = 2
+# text = Тя скоро намери проход, първо се наведе и после ловко пропълзя под храстите.
+1	Тя	аз	PRON	Ppe-os3f	Case=Nom|Gender=Fem|Number=Sing|Person=3|PronType=Prs	3	nsubj	_	_
+2	скоро	скоро	ADV	Dt	Degree=Pos	3	advmod	_	_
+3	намери	намеря-(се)	VERB	Vpptf-o3s	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	0	root	_	_
+4	проход	проход	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	3	obj	_	SpaceAfter=No
+5	,	,	PUNCT	punct	_	8	punct	_	_
+6	първо	първо	ADV	Dt	Degree=Pos	8	advmod	_	_
+7	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	8	expl	_	_
+8	наведе	наведа-(се)	VERB	Vpptf-o3s	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	3	conj	_	_
+9	и	и	CCONJ	Cp	_	12	cc	_	_
+10	после	после	ADV	Dt	Degree=Pos	12	advmod	_	_
+11	ловко	ловко	ADV	Dm	Degree=Pos	12	advmod	_	_
+12	пропълзя	пропълзея	VERB	Vppif-o3s	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	3	conj	_	_
+13	под	под	ADP	R	_	14	case	_	_
+14	храстите	храст	NOUN	Ncmpd	Definite=Def|Gender=Masc|Number=Plur	12	iobj	_	SpaceAfter=No
+15	.	.	PUNCT	punct	_	3	punct	_	SpacesAfter=\n
+
+# sent_id = 3
+# text = Една от най-ниските вейки одраска нейната кожа, но тя не обърна внимание на това.
+1	Една	един	NUM	Mcfsi	Definite=Ind|Gender=Fem|Number=Sing|NumType=Card	5	nsubj	_	_
+2	от	от	ADP	R	_	4	case	_	_
+3	най-ниските	нисък	ADJ	A-pd	Definite=Def|Degree=Sup|Number=Plur	4	amod	_	_
+4	вейки	вейка	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	1	nmod	_	_
+5	одраска	одраскам-(се)	VERB	Vpptf-o3s	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	0	root	_	_
+6	нейната	мой	DET	Psol-s3fdf	Definite=Def|Gender=Fem|Number=Sing|Person=3|Poss=Yes|PronType=Prs	7	det	_	_
+7	кожа	кожа	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	5	obj	_	SpaceAfter=No
+8	,	,	PUNCT	punct	_	9	punct	_	_
+9	но	но	CCONJ	Cc	_	12	cc	_	_
+10	тя	аз	PRON	Ppe-os3f	Case=Nom|Gender=Fem|Number=Sing|Person=3|PronType=Prs	12	nsubj	_	_
+11	не	не	PART	Tn	Polarity=Neg	12	advmod	_	_
+12	обърна	обърна-(се)	VERB	Vpptf-o3s	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	5	conj	_	_
+13	внимание	внимание	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	12	obj	_	_
+14	на	на	ADP	R	_	15	case	_	_
+15	това	този	PRON	Pde-os-n	Case=Nom|Gender=Neut|Number=Sing|PronType=Dem	13	nmod	_	SpaceAfter=No
+16	.	.	PUNCT	punct	_	5	punct	_	SpacesAfter=\n
+
+# sent_id = 4
+# text = Най-важното беше да стигне своя обяд.
+1	Най-важното	важен	ADJ	Ansd	Definite=Def|Degree=Sup|Gender=Neut|Number=Sing	2	nsubj	_	_
+2	беше	съм	AUX	Vxitf-t3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	0	root	_	_
+3	да	да	AUX	Tx	_	4	aux	_	_
+4	стигне	стигна	VERB	Vpptf-r3s	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	2	ccomp	_	_
+5	своя	свой	DET	Psxlos-mh	Definite=Def|Gender=Masc|Number=Sing|Poss=Yes|PronType=Prs|Reflex=Yes	6	det	_	_
+6	обяд	обяд	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	4	obj	_	SpaceAfter=No
+7	.	.	PUNCT	punct	_	2	punct	_	SpacesAfter=\n
+
+# sent_id = 5
+# text = Влезе пак в заешките следи.
+1	Влезе	вляза	VERB	Vppif-o3s	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	0	root	_	_
+2	пак	пак	ADV	Dt	Degree=Pos	1	advmod	_	_
+3	в	в	ADP	R	_	5	case	_	_
+4	заешките	заешки	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	5	amod	_	_
+5	следи	следа	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	1	iobj	_	SpaceAfter=No
+6	.	.	PUNCT	punct	_	1	punct	_	SpacesAfter=\n
+
+# sent_id = 6
+# text = Краката на зайчето Скокльо се подгъваха.
+1	Краката	крак	NOUN	Ncmpd	Definite=Def|Gender=Masc|Number=Plur	6	nsubj	_	_
+2	на	на	ADP	R	_	3	case	_	_
+3	зайчето	зайче	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	1	nmod	_	_
+4	Скокльо	скокльо	ADV	Dm	Degree=Pos	6	advmod	_	_
+5	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	6	expl	_	_
+6	подгъваха	подгъвам	VERB	Vpitf-m3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Imp|VerbForm=Fin|Voice=Act	0	root	_	SpaceAfter=No
+7	.	.	PUNCT	punct	_	6	punct	_	SpacesAfter=\n
+
+# sent_id = 7
+# text = Той направи последен скок встрани и на косъм от острите зъби на лисицата най-после успя да се измъкне от нея.
+1	Той	аз	PRON	Ppe-os3m	Case=Nom|Gender=Masc|Number=Sing|Person=3|PronType=Prs	2	nsubj	_	_
+2	направи	направя-(се)	VERB	Vpptf-o3s	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	0	root	_	_
+3	последен	последен	ADJ	Amsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	4	amod	_	_
+4	скок	скок	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	2	obj	_	_
+5	встрани	встрани	ADV	Dl	Degree=Pos	2	advmod	_	_
+6	и	и	CCONJ	Cp	_	15	cc	_	_
+7	на	на	ADP	R	_	8	case	_	_
+8	косъм	косъм	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	15	obl	_	_
+9	от	от	ADP	R	_	11	case	_	_
+10	острите	остър	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	11	amod	_	_
+11	зъби	зъб	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	8	nmod	_	_
+12	на	на	ADP	R	_	13	case	_	_
+13	лисицата	лисица	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	11	nmod	_	_
+14	най-после	после	ADV	Dt	Degree=Sup	15	advmod	_	_
+15	успя	успея	VERB	Vppif-o3s	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	2	conj	_	_
+16	да	да	AUX	Tx	_	18	aux	_	_
+17	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	18	expl	_	_
+18	измъкне	измъкна-(се)	VERB	Vpptf-r3s	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	15	xcomp	_	_
+19	от	от	ADP	R	_	20	case	_	_
+20	нея	аз	PRON	Ppelas3f	Case=Acc|Gender=Fem|Number=Sing|Person=3|PronType=Prs	18	iobj	_	SpaceAfter=No
+21	.	.	PUNCT	punct	_	2	punct	_	SpaceAfter=No
+

@@ -1,0 +1,383 @@
+# newdoc id = 7klas_027
+# grade = 7
+# level = 7
+# type = informational
+# source_set = exam
+# generator = UDPipe 2, https://lindat.mff.cuni.cz/services/udpipe
+# udpipe_model = bulgarian-btb-ud-2.17-251125
+# udpipe_model_licence = CC BY-NC-SA
+# newdoc
+# newpar
+# sent_id = 1
+# text = През декември 2022 г.
+1	През	през	ADP	R	_	2	case	_	_
+2	декември	декември	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	0	root	_	_
+3	2022	2022	ADJ	Mofsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing|NumType=Ord	4	amod	_	_
+4	г.	година	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	2	nmod	_	SpacesAfter=\n
+
+# sent_id = 2
+# text = Министерството на вътрешните работи (МВР) подписа договор с германски технологичен концерн за създаването на система за издаване на български документи за самоличност, които са от ново поколение.
+1	Министерството	министерство	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	8	nsubj	_	_
+2	на	на	ADP	R	_	4	case	_	_
+3	вътрешните	вътрешен	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	4	amod	_	_
+4	работи	работа	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	1	nmod	_	_
+5	(	(	PUNCT	punct	_	6	punct	_	SpaceAfter=No
+6	МВР	мвр	PROPN	Npnsi	Definite=Ind|Gender=Neut|Number=Sing	1	discourse	_	SpaceAfter=No
+7	)	)	PUNCT	punct	_	6	punct	_	_
+8	подписа	подпиша-(се)	VERB	Vpptf-o3s	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	0	root	_	_
+9	договор	договор	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	8	obj	_	_
+10	с	с	ADP	R	_	13	case	_	_
+11	германски	германски	ADJ	Amsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	13	amod	_	_
+12	технологичен	технологичен	ADJ	Amsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	13	amod	_	_
+13	концерн	концерн	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	9	nmod	_	_
+14	за	за	ADP	R	_	15	case	_	_
+15	създаването	създаване	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	9	nmod	_	_
+16	на	на	ADP	R	_	17	case	_	_
+17	система	система	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	15	nmod	_	_
+18	за	за	ADP	R	_	19	case	_	_
+19	издаване	издаване	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	17	nmod	_	_
+20	на	на	ADP	R	_	22	case	_	_
+21	български	български	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	22	amod	_	_
+22	документи	документ	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	19	nmod	_	_
+23	за	за	ADP	R	_	24	case	_	_
+24	самоличност	самоличност	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	22	nmod	_	SpaceAfter=No
+25	,	,	PUNCT	punct	_	30	punct	_	_
+26	които	който	PRON	Pre-op	Case=Nom|Number=Plur|PronType=Rel	30	nsubj	_	_
+27	са	съм	AUX	Vxitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	30	cop	_	_
+28	от	от	ADP	R	_	30	case	_	_
+29	ново	нов	ADJ	Ansi	Definite=Ind|Degree=Pos|Gender=Neut|Number=Sing	30	amod	_	_
+30	поколение	поколение	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	22	acl:relcl	_	SpaceAfter=No
+31	.	.	PUNCT	punct	_	8	punct	_	SpacesAfter=\n
+
+# sent_id = 3
+# text = Споразумението е с продължителност 10 години и е свързано с изработването на няколко вида документи: паспорт, лична карта, свидетелство за управление на моторни превозни средства (МПС), разрешение за пребиваване в страната и др.
+1	Споразумението	споразумение	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	4	nsubj	_	_
+2	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	4	cop	_	_
+3	с	с	ADP	R	_	4	case	_	_
+4	продължителност	продължителност	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	0	root	_	_
+5	10	10	NUM	Mc-pi	Definite=Ind|Number=Plur|NumType=Card	6	nummod	_	_
+6	години	година	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	4	nmod	_	_
+7	и	и	CCONJ	Cp	_	9	cc	_	_
+8	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	9	aux:pass	_	_
+9	свързано	свържа	VERB	Vpptcv--sni	Aspect=Perf|Definite=Ind|Gender=Neut|Number=Sing|VerbForm=Part|Voice=Pass	4	conj	_	_
+10	с	с	ADP	R	_	11	case	_	_
+11	изработването	изработване	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	9	iobj	_	_
+12	на	на	ADP	R	_	14	case	_	_
+13	няколко	няколко	DET	Md-pi	Definite=Ind|PronType=Ind	14	nummod	_	_
+14	вида	вид	NOUN	Ncmt	Gender=Masc|Number=Count	11	nmod	_	_
+15	документи	документ	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	14	nmod	_	SpaceAfter=No
+16	:	:	PUNCT	punct	_	17	punct	_	_
+17	паспорт	паспорт	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	14	nmod	_	SpaceAfter=No
+18	,	,	PUNCT	punct	_	20	punct	_	_
+19	лична	личен	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	20	amod	_	_
+20	карта	карта	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	17	conj	_	SpaceAfter=No
+21	,	,	PUNCT	punct	_	22	punct	_	_
+22	свидетелство	свидетелство	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	17	conj	_	_
+23	за	за	ADP	R	_	24	case	_	_
+24	управление	управление	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	22	nmod	_	_
+25	на	на	ADP	R	_	28	case	_	_
+26	моторни	моторен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	28	amod	_	_
+27	превозни	превозен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	28	amod	_	_
+28	средства	средство	NOUN	Ncnpi	Definite=Ind|Gender=Neut|Number=Plur	24	nmod	_	_
+29	(	(	PUNCT	punct	_	30	punct	_	SpaceAfter=No
+30	МПС	мпс	PROPN	Npnsi	Definite=Ind|Gender=Neut|Number=Sing	17	discourse	_	SpaceAfter=No
+31	)	)	PUNCT	punct	_	30	punct	_	SpaceAfter=No
+32	,	,	PUNCT	punct	_	33	punct	_	_
+33	разрешение	разрешение	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	17	conj	_	_
+34	за	за	ADP	R	_	35	case	_	_
+35	пребиваване	пребиваване	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	33	nmod	_	_
+36	в	в	ADP	R	_	37	case	_	_
+37	страната	страна	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	35	nmod	_	_
+38	и	и	CCONJ	Cp	_	39	cc	_	_
+39	др.	друг	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	17	conj	_	SpacesAfter=\n
+
+# sent_id = 4
+# text = Със съобщение в медиите германската технологична група информира, че се очаква новите документи за самоличност да се появят в средата на 2024 година.
+1	Със	със	ADP	R	_	2	case	_	_
+2	съобщение	съобщение	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	8	obl	_	_
+3	в	в	ADP	R	_	4	case	_	_
+4	медиите	медия	NOUN	Ncfpd	Definite=Def|Gender=Fem|Number=Plur	2	nmod	_	_
+5	германската	германски	ADJ	Afsd	Definite=Def|Degree=Pos|Gender=Fem|Number=Sing	7	amod	_	_
+6	технологична	технологичен	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	7	amod	_	_
+7	група	група	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	8	nsubj	_	_
+8	информира	информирам	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	SpaceAfter=No
+9	,	,	PUNCT	punct	_	12	punct	_	_
+10	че	че	SCONJ	Cs	_	12	mark	_	_
+11	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	12	expl	_	_
+12	очаква	очаквам	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	8	ccomp	_	_
+13	новите	нов	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	14	amod	_	_
+14	документи	документ	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	19	nsubj:pass	_	_
+15	за	за	ADP	R	_	16	case	_	_
+16	самоличност	самоличност	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	14	nmod	_	_
+17	да	да	AUX	Tx	_	19	aux	_	_
+18	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	19	expl	_	_
+19	появят	появя	VERB	Vpptf-r3p	Aspect=Perf|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	12	csubj:pass	_	_
+20	в	в	ADP	R	_	21	case	_	_
+21	средата	среда	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	19	obl	_	_
+22	на	на	ADP	R	_	24	case	_	_
+23	2024	2024	ADJ	Mofsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing|NumType=Ord	24	amod	_	_
+24	година	година	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	21	nmod	_	SpaceAfter=No
+25	.	.	PUNCT	punct	_	8	punct	_	SpacesAfter=\n
+
+# sent_id = 5
+# text = По своите базови характеристики новите лични документи няма да се различават от съществуващите до момента.
+1	По	по	ADP	R	_	4	case	_	_
+2	своите	свой	DET	Psxlop--d	Definite=Def|Number=Plur|Poss=Yes|PronType=Prs|Reflex=Yes	4	det	_	_
+3	базови	базов	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	4	amod	_	_
+4	характеристики	характеристика	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	8	obl	_	_
+5	новите	нов	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	7	amod	_	_
+6	лични	личен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	7	amod	_	_
+7	документи	документ	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	11	nsubj	_	_
+8	няма	нямам	VERB	Vnitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+9	да	да	AUX	Tx	_	11	aux	_	_
+10	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	11	expl	_	_
+11	различават	различавам-(се)	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	8	ccomp	_	_
+12	от	от	ADP	R	_	13	case	_	_
+13	съществуващите	съществувам	ADJ	Vpiicar-p-d	Aspect=Imp|Definite=Def|Degree=Pos|Number=Plur|Tense=Pres|VerbForm=Part|Voice=Act	11	iobj	_	_
+14	до	до	ADP	R	_	15	case	_	_
+15	момента	момент	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	13	obl	_	SpaceAfter=No
+16	.	.	PUNCT	punct	_	8	punct	_	SpacesAfter=\n
+
+# sent_id = 6
+# text = Основен документ за самоличност на територията на Република България за българските граждани остава личната карта.
+1	Основен	основен	ADJ	Amsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	2	amod	_	_
+2	документ	документ	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	0	root	_	_
+3	за	за	ADP	R	_	4	case	_	_
+4	самоличност	самоличност	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	2	nmod	_	_
+5	на	на	ADP	R	_	6	case	_	_
+6	територията	територия	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	4	nmod	_	_
+7	на	на	ADP	R	_	8	case	_	_
+8	Република	република	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	6	nmod	_	_
+9	България	българия	PROPN	Npfsi	Definite=Ind|Gender=Fem|Number=Sing	8	nmod	_	_
+10	за	за	ADP	R	_	12	case	_	_
+11	българските	български	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	12	amod	_	_
+12	граждани	гражданин	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	6	nmod	_	_
+13	остава	оставам	VERB	Vpiif-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	2	cop	_	_
+14	личната	личен	ADJ	Afsd	Definite=Def|Degree=Pos|Gender=Fem|Number=Sing	15	amod	_	_
+15	карта	карта	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	13	nsubj	_	SpaceAfter=No
+16	.	.	PUNCT	punct	_	2	punct	_	SpacesAfter=\n
+
+# sent_id = 7
+# text = С нея те имат право да пътуват в държавите от Европейския съюз.
+1	С	с	ADP	R	_	2	case	_	_
+2	нея	аз	PRON	Ppelas3f	Case=Acc|Gender=Fem|Number=Sing|Person=3|PronType=Prs	4	obl	_	_
+3	те	аз	PRON	Ppe-op3	Case=Nom|Number=Plur|Person=3|PronType=Prs	4	nsubj	_	_
+4	имат	имам	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+5	право	право	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	4	obj	_	_
+6	да	да	AUX	Tx	_	7	aux	_	_
+7	пътуват	пътувам	VERB	Vpiif-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	5	acl	_	_
+8	в	в	ADP	R	_	9	case	_	_
+9	държавите	държава	NOUN	Ncfpd	Definite=Def|Gender=Fem|Number=Plur	7	iobj	_	_
+10	от	от	ADP	R	_	12	case	_	_
+11	Европейския	европейски	ADJ	Amsh	Definite=Def|Degree=Pos|Gender=Masc|Number=Sing	12	amod	_	_
+12	съюз	съюз	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	9	nmod	_	SpaceAfter=No
+13	.	.	PUNCT	punct	_	4	punct	_	SpacesAfter=\n
+
+# sent_id = 8
+# text = С лична карта българските граждани могат да пътуват и в случаите, предвидени в съответните международни договори.
+1	С	с	ADP	R	_	3	case	_	_
+2	лична	личен	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	3	amod	_	_
+3	карта	карта	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	6	obl	_	_
+4	българските	български	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	5	amod	_	_
+5	граждани	гражданин	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	6	nsubj	_	_
+6	могат	мога	VERB	Vpiif-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+7	да	да	AUX	Tx	_	8	aux	_	_
+8	пътуват	пътувам	VERB	Vpiif-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	6	xcomp	_	_
+9	и	и	CCONJ	Cp	_	11	cc	_	_
+10	в	в	ADP	R	_	11	case	_	_
+11	случаите	случай	NOUN	Ncmpd	Definite=Def|Gender=Masc|Number=Plur	8	obl	_	SpaceAfter=No
+12	,	,	PUNCT	punct	_	13	punct	_	_
+13	предвидени	предвидя	ADJ	Vpptcv--p-i	Aspect=Perf|Definite=Ind|Degree=Pos|Number=Plur|VerbForm=Part|Voice=Pass	11	amod	_	_
+14	в	в	ADP	R	_	17	case	_	_
+15	съответните	съответен	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	17	amod	_	_
+16	международни	международен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	17	amod	_	_
+17	договори	договор	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	13	obl	_	SpaceAfter=No
+18	.	.	PUNCT	punct	_	6	punct	_	SpacesAfter=\n
+
+# sent_id = 9
+# text = Според нормативните разпоредби всеки български гражданин, навършил 14 години, трябва да поиска в съответното
+1	Според	според	ADP	R	_	3	case	_	_
+2	нормативните	нормативен	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	3	amod	_	_
+3	разпоредби	разпоредба	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	12	obl	_	_
+4	всеки	всеки	DET	Pce-os-m	Case=Nom|Gender=Masc|Number=Sing|PronType=Tot	6	det	_	_
+5	български	български	ADJ	Amsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	6	amod	_	_
+6	гражданин	гражданин	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	12	nsubj	_	SpaceAfter=No
+7	,	,	PUNCT	punct	_	8	punct	_	_
+8	навършил	навърша	ADJ	Vpptcao-smi	Aspect=Perf|Definite=Ind|Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part|Voice=Act	6	amod	_	_
+9	14	14	NUM	Mc-pi	Definite=Ind|Number=Plur|NumType=Card	10	nummod	_	_
+10	години	година	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	8	obj	_	SpaceAfter=No
+11	,	,	PUNCT	punct	_	8	punct	_	_
+12	трябва	трябва	VERB	Vniif-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+13	да	да	AUX	Tx	_	14	aux	_	_
+14	поиска	поискам	VERB	Vpptf-r3s	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	12	ccomp	_	_
+15	в	в	ADP	R	_	16	case	_	_
+16	съответното	съответен	ADJ	Ansd	Definite=Def|Degree=Pos|Gender=Neut|Number=Sing	14	obl	_	SpacesAfter=\n
+
+# sent_id = 10
+# text = Районно управление на МВР издаването на първа лична карта в срок до 30 дни от: • навършване на 14-годишна възраст, ако живее на територията на Република България; • завръщането си в страната, ако е пребивавал в чужбина и е навършил 14 години; • получаване на удостоверение за придобито или възстановено българско гражданство.
+1	Районно	районен	ADJ	Ansi	Definite=Ind|Degree=Pos|Gender=Neut|Number=Sing	2	amod	_	_
+2	управление	управление	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	5	nsubj	_	_
+3	на	на	ADP	R	_	4	case	_	_
+4	МВР	мвр	PROPN	Npnsi	Definite=Ind|Gender=Neut|Number=Sing	2	nmod	_	_
+5	издаването	издаване	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	0	root	_	_
+6	на	на	ADP	R	_	9	case	_	_
+7	първа	пръв	ADJ	Mofsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing|NumType=Ord	9	amod	_	_
+8	лична	личен	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	9	amod	_	_
+9	карта	карта	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	5	nmod	_	_
+10	в	в	ADP	R	_	11	case	_	_
+11	срок	срок	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	5	nmod	_	_
+12	до	до	ADP	R	_	14	case	_	_
+13	30	тридесет	NUM	Mc-pi	Definite=Ind|Number=Plur|NumType=Card	14	nummod	_	_
+14	дни	ден	NOUN	Ncmt	Gender=Masc|Number=Count	11	nmod	_	_
+15	от	от	ADP	R	_	18	case	_	SpaceAfter=No
+16	:	:	PUNCT	punct	_	18	punct	_	_
+17	•	•	PUNCT	punct	_	18	amod	_	_
+18	навършване	навършване	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	5	nmod	_	_
+19	на	на	ADP	R	_	21	case	_	_
+20	14-годишна	шестнадесетгодишен	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	21	amod	_	_
+21	възраст	възраст	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	18	nmod	_	SpaceAfter=No
+22	,	,	PUNCT	punct	_	24	punct	_	_
+23	ако	ако	SCONJ	Cs	_	24	mark	_	_
+24	живее	живея	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	18	advcl	_	_
+25	на	на	ADP	R	_	26	case	_	_
+26	територията	територия	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	24	iobj	_	_
+27	на	на	ADP	R	_	28	case	_	_
+28	Република	република	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	26	nmod	_	_
+29	България	българия	PROPN	Npfsi	Definite=Ind|Gender=Fem|Number=Sing	28	nmod	_	SpaceAfter=No
+30	;	;	PUNCT	punct	_	24	punct	_	_
+31	•	•	CCONJ	punct	_	32	cc	_	_
+32	завръщането	завръщане	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	18	conj	_	_
+33	си	свой	PRON	Psxto	Case=Nom|Poss=Yes|PronType=Prs|Reflex=Yes	32	det	_	_
+34	в	в	ADP	R	_	35	case	_	_
+35	страната	страна	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	32	nmod	_	SpaceAfter=No
+36	,	,	PUNCT	punct	_	39	punct	_	_
+37	ако	ако	SCONJ	Cs	_	39	mark	_	_
+38	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	39	aux	_	_
+39	пребивавал	пребивавам	VERB	Vpitcao-smi	Aspect=Imp|Definite=Ind|Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part|Voice=Act	32	acl	_	_
+40	в	в	ADP	R	_	41	case	_	_
+41	чужбина	чужбина	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	39	iobj	_	_
+42	и	и	CCONJ	Cp	_	44	cc	_	_
+43	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	44	aux	_	_
+44	навършил	навърша	VERB	Vpptcao-smi	Aspect=Perf|Definite=Ind|Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part|Voice=Act	39	conj	_	_
+45	14	14	NUM	Mc-pi	Definite=Ind|Number=Plur|NumType=Card	46	nummod	_	_
+46	години	година	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	44	obj	_	SpaceAfter=No
+47	;	;	PUNCT	punct	_	49	punct	_	_
+48	•	•	CCONJ	Cp	_	49	cc	_	_
+49	получаване	получаване	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	18	conj	_	_
+50	на	на	ADP	R	_	51	case	_	_
+51	удостоверение	удостоверение	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	49	nmod	_	_
+52	за	за	ADP	R	_	57	case	_	_
+53	придобито	придоб	ADJ	Vpptcv--sni	Aspect=Perf|Definite=Ind|Gender=Neut|Number=Sing|VerbForm=Part|Voice=Pass	57	amod	_	_
+54	или	или	CCONJ	Cp	_	55	cc	_	_
+55	възстановено	възстановя-(се)	ADJ	Vpptcv--sni	Aspect=Perf|Definite=Ind|Gender=Neut|Number=Sing|VerbForm=Part|Voice=Pass	53	conj	_	_
+56	българско	български	ADJ	Ansi	Definite=Ind|Degree=Pos|Gender=Neut|Number=Sing	57	amod	_	_
+57	гражданство	гражданство	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	51	nmod	_	SpaceAfter=No
+58	.	.	PUNCT	punct	_	5	punct	_	SpacesAfter=\n
+
+# sent_id = 11
+# text = Писменото искане за издаване на лична карта непълнолетните (от 14 г. до 18 г.) трябва да подадат лично и в присъствието на родител, настойник или попечител, който полага подпис в заявлението.
+1	Писменото	писмен	ADJ	Ansd	Definite=Def|Degree=Pos|Gender=Neut|Number=Sing	2	amod	_	_
+2	искане	искане	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	17	nsubj	_	_
+3	за	за	ADP	R	_	4	case	_	_
+4	издаване	издаване	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	2	nmod	_	_
+5	на	на	ADP	R	_	7	case	_	_
+6	лична	личен	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	7	amod	_	_
+7	карта	карта	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	4	nmod	_	_
+8	непълнолетните	непълнолетен	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	19	nsubj	_	_
+9	(	(	PUNCT	punct	_	12	punct	_	SpaceAfter=No
+10	от	от	ADP	R	_	12	case	_	_
+11	14	14	NUM	Mc-pi	Definite=Ind|Number=Plur|NumType=Card	12	nummod	_	_
+12	г.	година	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	2	nmod	_	_
+13	до	до	ADP	R	_	15	case	_	_
+14	18	18	NUM	Mc-pi	Definite=Ind|Number=Plur|NumType=Card	15	nummod	_	_
+15	г.	година	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	12	nmod	_	SpaceAfter=No
+16	)	)	PUNCT	punct	_	12	punct	_	_
+17	трябва	трябва	VERB	Vniif-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+18	да	да	AUX	Tx	_	19	aux	_	_
+19	подадат	подам-(се)	VERB	Vpptf-r3p	Aspect=Perf|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	17	ccomp	_	_
+20	лично	лично	ADV	Dm	Degree=Pos	19	advmod	_	_
+21	и	и	CCONJ	Cp	_	23	cc	_	_
+22	в	в	ADP	R	_	23	case	_	_
+23	присъствието	присъствие	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	20	conj	_	_
+24	на	на	ADP	R	_	25	case	_	_
+25	родител	родител	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	23	nmod	_	SpaceAfter=No
+26	,	,	PUNCT	punct	_	27	punct	_	_
+27	настойник	настойник	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	25	conj	_	_
+28	или	или	CCONJ	Cp	_	29	cc	_	_
+29	попечител	попечител	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	25	conj	_	SpaceAfter=No
+30	,	,	PUNCT	punct	_	32	punct	_	_
+31	който	който	PRON	Pre-os-m	Case=Nom|Gender=Masc|Number=Sing|PronType=Rel	32	nsubj	_	_
+32	полага	полагам	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	25	acl:relcl	_	_
+33	подпис	подпис	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	32	obj	_	_
+34	в	в	ADP	R	_	35	case	_	_
+35	заявлението	заявление	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	32	obl	_	SpaceAfter=No
+36	.	.	PUNCT	punct	_	17	punct	_	SpacesAfter=\n
+
+# sent_id = 12
+# text = В новите документи за самоличност ще има вграден чип.
+1	В	в	ADP	R	_	3	case	_	_
+2	новите	нов	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	3	amod	_	_
+3	документи	документ	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	7	obl	_	_
+4	за	за	ADP	R	_	5	case	_	_
+5	самоличност	самоличност	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	3	nmod	_	_
+6	ще	ще	AUX	Tx	_	7	aux	_	_
+7	има	има	VERB	Vnitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+8	вграден	вграден	ADJ	Vpptcv--smi	Aspect=Perf|Definite=Ind|Gender=Masc|Number=Sing|VerbForm=Part|Voice=Pass	9	amod	_	_
+9	чип	чип	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	7	obj	_	SpaceAfter=No
+10	.	.	PUNCT	punct	_	7	punct	_	SpacesAfter=\n
+
+# sent_id = 13
+# text = В него ще се записват биометрични данни (снимка на лицето, както и пръстови отпечатъци на двата показалеца).
+1	В	в	ADP	R	_	2	case	_	_
+2	него	аз	PRON	Ppelas3m	Case=Acc|Gender=Masc|Number=Sing|Person=3|PronType=Prs	5	obl	_	_
+3	ще	ще	AUX	Tx	_	5	aux	_	_
+4	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	5	expl	_	_
+5	записват	записвам-(се)	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+6	биометрични	биометричен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	7	amod	_	_
+7	данни	данна	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	5	nsubj:pass	_	_
+8	(	(	PUNCT	punct	_	9	punct	_	SpaceAfter=No
+9	снимка	снимка	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	7	nmod	_	_
+10	на	на	ADP	R	_	11	case	_	_
+11	лицето	лице	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	9	nmod	_	SpaceAfter=No
+12	,	,	PUNCT	punct	_	13	punct	_	_
+13	както	както	ADV	Prm	ExtPos=SCONJ|PronType=Rel	16	cc	_	_
+14	и	и	CCONJ	Cp	_	13	fixed	_	_
+15	пръстови	пръстов	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	16	amod	_	_
+16	отпечатъци	отпечатък	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	9	conj	_	_
+17	на	на	ADP	R	_	19	case	_	_
+18	двата	два	NUM	Mcmpd	Definite=Def|Gender=Masc|Number=Plur|NumType=Card	19	nummod	_	_
+19	показалеца	показалец	NOUN	Ncmt	Gender=Masc|Number=Count	16	nmod	_	SpaceAfter=No
+20	)	)	PUNCT	punct	_	9	punct	_	SpaceAfter=No
+21	.	.	PUNCT	punct	_	5	punct	_	SpacesAfter=\n
+
+# sent_id = 14
+# text = Може да се добави и електронен идентификатор, ако гражданинът желае това.
+1	Може	може	VERB	Vniif-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+2	да	да	AUX	Tx	_	4	aux	_	_
+3	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	4	expl	_	_
+4	добави	добавя	VERB	Vpptf-r3s	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	1	ccomp	_	_
+5	и	и	CCONJ	Cp	_	7	cc	_	_
+6	електронен	електронен	ADJ	Amsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	7	amod	_	_
+7	идентификатор	идентификатор	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	4	nsubj:pass	_	SpaceAfter=No
+8	,	,	PUNCT	punct	_	11	punct	_	_
+9	ако	ако	SCONJ	Cs	_	11	mark	_	_
+10	гражданинът	гражданин	NOUN	Ncmsf	Definite=Def|Gender=Masc|Number=Sing	11	nsubj	_	_
+11	желае	желая	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	1	advcl	_	_
+12	това	този	PRON	Pde-os-n	Case=Nom|Gender=Neut|Number=Sing|PronType=Dem	11	obj	_	SpaceAfter=No
+13	.	.	PUNCT	punct	_	1	punct	_	SpacesAfter=\n
+
+# sent_id = 15
+# text = Отказът от електронен идентификатор в документите за самоличност се заявява изрично.
+1	Отказът	отказ	NOUN	Ncmsf	Definite=Def|Gender=Masc|Number=Sing	10	nsubj	_	_
+2	от	от	ADP	R	_	4	case	_	_
+3	електронен	електронен	ADJ	Amsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	4	amod	_	_
+4	идентификатор	идентификатор	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	1	nmod	_	_
+5	в	в	ADP	R	_	6	case	_	_
+6	документите	документ	NOUN	Ncmpd	Definite=Def|Gender=Masc|Number=Plur	1	nmod	_	_
+7	за	за	ADP	R	_	8	case	_	_
+8	самоличност	самоличност	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	6	nmod	_	_
+9	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	10	expl	_	_
+10	заявява	заявявам	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+11	изрично	изрично	ADV	Dm	Degree=Pos	10	advmod	_	SpaceAfter=No
+12	.	.	PUNCT	punct	_	10	punct	_	SpaceAfter=No
+

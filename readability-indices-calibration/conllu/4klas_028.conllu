@@ -1,0 +1,239 @@
+# newdoc id = 4klas_028
+# grade = 4
+# level = 4
+# type = literary
+# source_set = exam
+# generator = UDPipe 2, https://lindat.mff.cuni.cz/services/udpipe
+# udpipe_model = bulgarian-btb-ud-2.17-251125
+# udpipe_model_licence = CC BY-NC-SA
+# newdoc
+# newpar
+# sent_id = 1
+# text = Гръмливият екот на водопада огласяше планината.
+1	Гръмливият	гръмлив	ADJ	Amsf	Definite=Def|Degree=Pos|Gender=Masc|Number=Sing	2	amod	_	_
+2	екот	екот	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	5	nsubj	_	_
+3	на	на	ADP	R	_	4	case	_	_
+4	водопада	водопад	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	2	nmod	_	_
+5	огласяше	огласям	VERB	Vpitf-m3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin|Voice=Act	0	root	_	_
+6	планината	планина	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	5	obj	_	SpaceAfter=No
+7	.	.	PUNCT	punct	_	5	punct	_	SpacesAfter=\n
+
+# sent_id = 2
+# text = Хиляди пръски от разпенените му води блестяха на слънцето като златна мрежа, а по скалите край него пълзеше тъмнозелен бръшлян.
+1	Хиляди	хиляда	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	7	nsubj	_	_
+2	пръски	пръска	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	1	nmod	_	_
+3	от	от	ADP	R	_	6	case	_	_
+4	разпенените	разпеня-(се)	ADJ	Vpptcv--p-d	Aspect=Perf|Definite=Def|Degree=Pos|Number=Plur|VerbForm=Part|Voice=Pass	6	amod	_	_
+5	му	мой	PRON	Psot--3--m	Person=3|Poss=Yes|PronType=Prs	4	det	_	_
+6	води	вода	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	1	nmod	_	_
+7	блестяха	блестя	VERB	Vpiif-m3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Imp|VerbForm=Fin|Voice=Act	0	root	_	_
+8	на	на	ADP	R	_	9	case	_	_
+9	слънцето	слънце	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	7	iobj	_	_
+10	като	като	ADP	R	_	12	case	_	_
+11	златна	златен	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	12	amod	_	_
+12	мрежа	мрежа	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	7	obl	_	SpaceAfter=No
+13	,	,	PUNCT	punct	_	14	punct	_	_
+14	а	а	CCONJ	Cp	_	19	cc	_	_
+15	по	по	ADP	R	_	16	case	_	_
+16	скалите	скала	NOUN	Ncfpd	Definite=Def|Gender=Fem|Number=Plur	19	obl	_	_
+17	край	край	ADP	R	_	18	case	_	_
+18	него	аз	PRON	Ppelas3m	Case=Acc|Gender=Masc|Number=Sing|Person=3|PronType=Prs	16	nmod	_	_
+19	пълзеше	пълзя	VERB	Vpiif-m3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin|Voice=Act	7	conj	_	_
+20	тъмнозелен	тъмнозелен	ADJ	Amsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	21	amod	_	_
+21	бръшлян	бръшлян	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	19	nsubj	_	SpaceAfter=No
+22	.	.	PUNCT	punct	_	7	punct	_	SpacesAfter=\n
+
+# sent_id = 3
+# text = В ясни дни над водопада затрептяваше седeмцветна дъга.
+1	В	в	ADP	R	_	3	case	_	_
+2	ясни	ясен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	3	amod	_	_
+3	дни	ден	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	6	obl	_	_
+4	над	над	ADP	R	_	5	case	_	_
+5	водопада	водопад	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	6	obl	_	_
+6	затрептяваше	затрептявам	VERB	Vpitf-m3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin|Voice=Act	0	root	_	_
+7	седeмцветна	седeмцветен	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	8	amod	_	_
+8	дъга	дъга	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	6	nsubj	_	SpaceAfter=No
+9	.	.	PUNCT	punct	_	6	punct	_	SpacesAfter=\n
+
+# sent_id = 4
+# text = О, колко щастлив беше водопадът, увенчан с короната на дъгата като приказен цар!
+1	О	о	INTJ	I	_	4	discourse	_	SpaceAfter=No
+2	,	,	PUNCT	punct	_	1	punct	_	_
+3	колко	колко	ADV	Piq	NumType=Card|PronType=Int	4	advmod	_	_
+4	щастлив	щастлив	ADJ	Amsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	0	root	_	_
+5	беше	съм	AUX	Vxitf-t3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	4	cop	_	_
+6	водопадът	водопад	NOUN	Ncmsf	Definite=Def|Gender=Masc|Number=Sing	4	nsubj	_	SpaceAfter=No
+7	,	,	PUNCT	punct	_	8	punct	_	_
+8	увенчан	увенчан	ADJ	Vpptcv--smi	Aspect=Perf|Definite=Ind|Gender=Masc|Number=Sing|VerbForm=Part|Voice=Pass	6	amod	_	_
+9	с	с	ADP	R	_	10	case	_	_
+10	короната	корона	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	8	obl	_	_
+11	на	на	ADP	R	_	12	case	_	_
+12	дъгата	дъга	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	10	nmod	_	_
+13	като	като	ADP	R	_	15	case	_	_
+14	приказен	приказен	ADJ	Amsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	15	amod	_	_
+15	цар	цар	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	10	nmod	_	SpaceAfter=No
+16	!	!	PUNCT	punct	_	4	punct	_	SpacesAfter=\n
+
+# sent_id = 5
+# text = Как весело, буйно разливаше водите си!
+1	Как	как	ADV	Pim	PronType=Int	2	advmod	_	_
+2	весело	весело	ADV	Dm	Degree=Pos	5	advmod	_	SpaceAfter=No
+3	,	,	PUNCT	punct	_	4	punct	_	_
+4	буйно	буйно	ADV	Dm	Degree=Pos	2	conj	_	_
+5	разливаше	разливам-(се)	VERB	Vpitf-m3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin|Voice=Act	0	root	_	_
+6	водите	вода	NOUN	Ncfpd	Definite=Def|Gender=Fem|Number=Plur	5	obj	_	_
+7	си	свой	PRON	Psxto	Case=Nom|Poss=Yes|PronType=Prs|Reflex=Yes	6	det	_	SpaceAfter=No
+8	!	!	PUNCT	punct	_	5	punct	_	SpacesAfter=\n
+
+# sent_id = 6
+# text = Наблизо в гората под един стар бук имаше кладенче.
+1	Наблизо	наблизо	ADV	Dl	Degree=Pos	8	advmod	_	_
+2	в	в	ADP	R	_	3	case	_	_
+3	гората	гора	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	1	obl	_	_
+4	под	под	ADP	R	_	7	case	_	_
+5	един	един	DET	Pfe-os-mi	Case=Nom|Definite=Ind|Gender=Masc|Number=Sing|PronType=Ind	7	det	_	_
+6	стар	стар	ADJ	Amsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	7	amod	_	_
+7	бук	бук	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	8	obl	_	_
+8	имаше	имам	VERB	Vnitf-m3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin|Voice=Act	0	root	_	_
+9	кладенче	кладенче	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	8	obj	_	SpaceAfter=No
+10	.	.	PUNCT	punct	_	8	punct	_	SpacesAfter=\n
+
+# sent_id = 7
+# text = Водата на кладенчето кротичко извираше от земята и без да прелее стените му, шуртеше през сухата шума.
+1	Водата	вода	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	5	nsubj	_	_
+2	на	на	ADP	R	_	3	case	_	_
+3	кладенчето	кладенче	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	1	nmod	_	_
+4	кротичко	кротичко	ADV	Dm	Degree=Pos	5	advmod	_	_
+5	извираше	извирам	VERB	Vpitf-m3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin|Voice=Act	0	root	_	_
+6	от	от	ADP	R	_	7	case	_	_
+7	земята	земя	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	5	iobj	_	_
+8	и	и	CCONJ	Cp	_	15	cc	_	_
+9	без	без	ADP	R	_	11	case	_	_
+10	да	да	AUX	Tx	_	11	aux	_	_
+11	прелее	прелея	VERB	Vpptf-r3s	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	15	advcl	_	_
+12	стените	стена	NOUN	Ncfpd	Definite=Def|Gender=Fem|Number=Plur	11	obj	_	_
+13	му	мой	PRON	Psot--3--m	Person=3|Poss=Yes|PronType=Prs	12	det	_	SpaceAfter=No
+14	,	,	PUNCT	punct	_	11	punct	_	_
+15	шуртеше	шурта	VERB	Vpiif-m3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin|Voice=Act	5	conj	_	_
+16	през	през	ADP	R	_	18	case	_	_
+17	сухата	сух	ADJ	Afsd	Definite=Def|Degree=Pos|Gender=Fem|Number=Sing	18	amod	_	_
+18	шума	шума	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	15	iobj	_	SpaceAfter=No
+19	.	.	PUNCT	punct	_	5	punct	_	SpacesAfter=\n
+
+# sent_id = 8
+# text = Възгордя се водопадът от силата и красотата си и викна на кладенчето:
+1	Възгордя	възгордя	VERB	Vppif-o3s	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	0	root	_	_
+2	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	1	expl	_	_
+3	водопадът	водопад	NOUN	Ncmsf	Definite=Def|Gender=Masc|Number=Sing	1	nsubj	_	_
+4	от	от	ADP	R	_	5	case	_	_
+5	силата	сила	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	1	obl	_	_
+6	и	и	CCONJ	Cp	_	7	cc	_	_
+7	красотата	красота	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	5	conj	_	_
+8	си	свой	PRON	Psxto	Case=Nom|Poss=Yes|PronType=Prs|Reflex=Yes	5	det	_	_
+9	и	и	CCONJ	Cp	_	10	cc	_	_
+10	викна	викна	VERB	Vppif-o3s	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	1	conj	_	_
+11	на	на	ADP	R	_	12	case	_	_
+12	кладенчето	кладенче	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	10	iobj	_	SpaceAfter=No
+13	:	:	PUNCT	punct	_	1	punct	_	SpacesAfter=\n
+
+# sent_id = 9
+# text = – Защо се гушиш в земята, мъниче?
+1	–	–	CCONJ	Cc	_	4	cc	_	_
+2	Защо	защо	PRON	Pic	PronType=Int	4	obj	_	_
+3	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	4	expl	_	_
+4	гушиш	гуша-(се)	VERB	Vpitf-r2s	Aspect=Imp|Mood=Ind|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+5	в	в	ADP	R	_	6	case	_	_
+6	земята	земя	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	4	iobj	_	SpaceAfter=No
+7	,	,	PUNCT	punct	_	8	punct	_	_
+8	мъниче	мънича	VERB	Ncms-v	Gender=Masc|Number=Sing	4	advcl	_	SpaceAfter=No
+9	?	?	PUNCT	punct	_	4	punct	_	SpacesAfter=\n
+
+# sent_id = 10
+# text = На кого си нужно с твоите три шепи вода?
+1	На	на	ADP	R	_	2	case	_	_
+2	кого	кой	PRON	Pie-as-m	Animacy=Anim|Case=Acc|Gender=Masc|Number=Sing|PronType=Int	4	obl	_	_
+3	си	съм	AUX	Vxitf-r2s	Aspect=Imp|Mood=Ind|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin|Voice=Act	4	cop	_	_
+4	нужно	нужно	ADV	Dm	Degree=Pos	0	root	_	_
+5	с	с	ADP	R	_	8	case	_	_
+6	твоите	мой	DET	Psol-p2-d	Definite=Def|Number=Plur|Person=2|Poss=Yes|PronType=Prs	8	det	_	_
+7	три	три	NUM	Mc-pi	Definite=Ind|Number=Plur|NumType=Card	8	nummod	_	_
+8	шепи	шепа	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	4	obl	_	_
+9	вода	вода	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	8	nmod	_	SpaceAfter=No
+10	?	?	PUNCT	punct	_	4	punct	_	SpacesAfter=\n
+
+# sent_id = 11
+# text = Замълча кладенчето, пък и да каже нещо, надали щеше да се чуе от шума на водопада.
+1	Замълча	замълча	VERB	Vppif-o3s	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	0	root	_	_
+2	кладенчето	кладенче	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	1	nsubj	_	SpaceAfter=No
+3	,	,	PUNCT	punct	_	7	punct	_	_
+4	пък	пък	PART	Te	_	7	discourse	_	_
+5	и	и	CCONJ	Cp	_	7	cc	_	_
+6	да	да	AUX	Tx	_	7	aux	_	_
+7	каже	кажа	VERB	Vpptf-r3s	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	1	advcl	_	_
+8	нещо	някой	DET	Pfe-os-ni	Case=Nom|Definite=Ind|Gender=Neut|Number=Sing|PronType=Ind	7	obj	_	SpaceAfter=No
+9	,	,	PUNCT	punct	_	11	punct	_	_
+10	надали	надали	ADV	Ti	_	11	advmod	_	_
+11	щеше	ща	VERB	Vpitf-m3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin|Voice=Act	1	conj	_	_
+12	да	да	AUX	Tx	_	14	aux	_	_
+13	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	14	expl	_	_
+14	чуе	чуе-се	VERB	Vpptf-r3s	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	11	xcomp	_	_
+15	от	от	ADP	R	_	16	case	_	_
+16	шума	шум	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	14	iobj	_	_
+17	на	на	ADP	R	_	18	case	_	_
+18	водопада	водопад	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	16	nmod	_	SpaceAfter=No
+19	.	.	PUNCT	punct	_	1	punct	_	SpacesAfter=\n
+
+# sent_id = 12
+# text = Овчари и пътници се спираха пред водопада, ала не смееха да го доближат, че цели ще ги окъпе.
+1	Овчари	овчар	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	5	nsubj	_	_
+2	и	и	CCONJ	Cp	_	3	cc	_	_
+3	пътници	пътник	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	1	conj	_	_
+4	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	5	expl	_	_
+5	спираха	спирам-(се)	VERB	Vpitf-m3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Imp|VerbForm=Fin|Voice=Act	0	root	_	_
+6	пред	пред	ADP	R	_	7	case	_	_
+7	водопада	водопад	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	5	obl	_	SpaceAfter=No
+8	,	,	PUNCT	punct	_	9	punct	_	_
+9	ала	ала	CCONJ	Cc	_	11	cc	_	_
+10	не	не	PART	Tn	Polarity=Neg	11	advmod	_	_
+11	смееха	смея-се	VERB	Vpiif-m3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Imp|VerbForm=Fin|Voice=Act	5	conj	_	_
+12	да	да	AUX	Tx	_	14	aux	_	_
+13	го	аз	PRON	Ppetas3m	Case=Acc|Gender=Masc|Number=Sing|Person=3|PronType=Prs	14	obj	_	_
+14	доближат	доближа-(се)	VERB	Vpptf-r3p	Aspect=Perf|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	11	xcomp	_	SpaceAfter=No
+15	,	,	PUNCT	punct	_	20	punct	_	_
+16	че	че	SCONJ	Cs	_	20	mark	_	_
+17	цели	цел	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	20	nsubj	_	_
+18	ще	ще	AUX	Tx	_	20	aux	_	_
+19	ги	аз	PRON	Ppetap3	Case=Acc|Number=Plur|Person=3|PronType=Prs	20	obj	_	_
+20	окъпе	окъпя	VERB	Vpptf-r3s	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	14	ccomp	_	SpaceAfter=No
+21	.	.	PUNCT	punct	_	5	punct	_	SpacesAfter=\n
+
+# sent_id = 13
+# text = Погледат го, погледат и поемат пътечката към кладенчето да пият от водата му, дето има дъх на букови корени.
+1	Погледат	погледам	VERB	Vpptf-r3p	Aspect=Perf|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+2	го	аз	PRON	Ppetas3m	Case=Acc|Gender=Masc|Number=Sing|Person=3|PronType=Prs	1	obj	_	SpaceAfter=No
+3	,	,	PUNCT	punct	_	4	punct	_	_
+4	погледат	погледам	VERB	Vpptf-r3p	Aspect=Perf|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	1	conj	_	_
+5	и	и	CCONJ	Cp	_	6	cc	_	_
+6	поемат	поемам	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	1	conj	_	_
+7	пътечката	пътечка	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	6	obj	_	_
+8	към	към	ADP	R	_	9	case	_	_
+9	кладенчето	кладенче	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	7	nmod	_	_
+10	да	да	AUX	Tx	_	11	aux	_	_
+11	пият	пия	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	6	advcl	_	_
+12	от	от	ADP	R	_	13	case	_	_
+13	водата	вода	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	11	obl	_	_
+14	му	мой	PRON	Psot--3--m	Person=3|Poss=Yes|PronType=Prs	13	det	_	SpaceAfter=No
+15	,	,	PUNCT	punct	_	17	punct	_	_
+16	дето	където	ADV	Prl	PronType=Rel	17	advmod	_	_
+17	има	има	VERB	Vnitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	13	acl:relcl	_	_
+18	дъх	дъх	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	17	obj	_	_
+19	на	на	ADP	R	_	21	case	_	_
+20	букови	буков	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	21	amod	_	_
+21	корени	корен	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	18	nmod	_	SpaceAfter=No
+22	.	.	PUNCT	punct	_	1	punct	_	SpacesAfter=\n
+
+# sent_id = 14
+# text = Лада Галина
+1	Лада	лада	PROPN	Npfsi	Definite=Ind|Gender=Fem|Number=Sing	0	root	_	_
+2	Галина	галина	PROPN	Hfsi	Definite=Ind|Gender=Fem|Number=Sing	1	nmod	_	SpaceAfter=No
+

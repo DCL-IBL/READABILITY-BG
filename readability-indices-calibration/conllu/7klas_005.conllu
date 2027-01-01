@@ -1,0 +1,313 @@
+# newdoc id = 7klas_005
+# grade = 7
+# level = 7
+# type = informational
+# source_set = exam
+# generator = UDPipe 2, https://lindat.mff.cuni.cz/services/udpipe
+# udpipe_model = bulgarian-btb-ud-2.17-251125
+# udpipe_model_licence = CC BY-NC-SA
+# newdoc
+# newpar
+# sent_id = 1
+# text = Редица митове за Сътворението на света представят водата с двойствен характер.
+1	Редица	редица	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	7	nsubj	_	_
+2	митове	мит	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	1	nmod	_	_
+3	за	за	ADP	R	_	4	case	_	_
+4	Сътворението	сътворение	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	1	nmod	_	_
+5	на	на	ADP	R	_	6	case	_	_
+6	света	свят	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	4	nmod	_	_
+7	представят	представя-(се)	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+8	водата	вода	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	7	obj	_	_
+9	с	с	ADP	R	_	11	case	_	_
+10	двойствен	двойствен	ADJ	Amsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	11	amod	_	_
+11	характер	характер	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	7	obl	_	SpaceAfter=No
+12	.	.	PUNCT	punct	_	7	punct	_	SpacesAfter=\n
+
+# sent_id = 2
+# text = Тя може да бъде както източник на живот и на плодородие, така и стихия, свързвана с потъване, с разрушаване и с гибел.
+1	Тя	аз	PRON	Ppe-os3f	Case=Nom|Gender=Fem|Number=Sing|Person=3|PronType=Prs	2	nsubj	_	_
+2	може	мога	VERB	Vpiif-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+3	да	да	AUX	Tx	_	6	aux	_	_
+4	бъде	бъда	AUX	Vyptf-r3s	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	6	cop	_	_
+5	както	както	ADV	Prm	PronType=Rel	6	cc	_	_
+6	източник	източник	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	2	xcomp	_	_
+7	на	на	ADP	R	_	8	case	_	_
+8	живот	живот	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	6	nmod	_	_
+9	и	и	CCONJ	Cp	_	11	cc	_	_
+10	на	на	ADP	R	_	11	case	_	_
+11	плодородие	плодородие	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	8	conj	_	SpaceAfter=No
+12	,	,	PUNCT	punct	_	13	punct	_	_
+13	така	така	ADV	Pdm	ExtPos=SCONJ|PronType=Dem	15	cc	_	_
+14	и	и	CCONJ	Cp	_	13	fixed	_	_
+15	стихия	стихия	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	6	conj	_	SpaceAfter=No
+16	,	,	PUNCT	punct	_	17	punct	_	_
+17	свързвана	свързвам-(се)	ADJ	Vpitcv--sfi	Aspect=Imp|Definite=Ind|Gender=Fem|Number=Sing|VerbForm=Part|Voice=Pass	15	amod	_	_
+18	с	с	ADP	R	_	19	case	_	_
+19	потъване	потъване	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	17	obl	_	SpaceAfter=No
+20	,	,	PUNCT	punct	_	22	punct	_	_
+21	с	с	ADP	R	_	22	case	_	_
+22	разрушаване	разрушаване	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	19	conj	_	_
+23	и	и	CCONJ	Cp	_	25	cc	_	_
+24	с	с	ADP	R	_	25	case	_	_
+25	гибел	гибел	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	19	conj	_	SpaceAfter=No
+26	.	.	PUNCT	punct	_	2	punct	_	SpacesAfter=\n
+
+# sent_id = 3
+# text = Широко разпространено е почитането на извиращата направо от земните недра вода, която се приема като дар от водни божества, ако заради минералното си съдържание е лековита.
+1	Широко	широко	ADV	Dm	Degree=Pos	2	advmod	_	_
+2	разпространено	разпространя-(се)	VERB	Vpptcv--sni	Aspect=Perf|Definite=Ind|Gender=Neut|Number=Sing|VerbForm=Part|Voice=Pass	0	root	_	_
+3	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	2	aux:pass	_	_
+4	почитането	почитане	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	2	nsubj:pass	_	_
+5	на	на	ADP	R	_	11	case	_	_
+6	извиращата	извирам	ADJ	Vpitcar-sfd	Aspect=Imp|Definite=Def|Degree=Pos|Gender=Fem|Number=Sing|Tense=Pres|VerbForm=Part|Voice=Act	11	amod	_	_
+7	направо	направо	ADV	Dm	Degree=Pos	6	advmod	_	_
+8	от	от	ADP	R	_	10	case	_	_
+9	земните	земен	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	10	amod	_	_
+10	недра	недро	NOUN	Ncnpi	Definite=Ind|Gender=Neut|Number=Plur	6	obl	_	_
+11	вода	вода	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	4	nmod	_	SpaceAfter=No
+12	,	,	PUNCT	punct	_	15	punct	_	_
+13	която	който	PRON	Pre-os-f	Case=Nom|Gender=Fem|Number=Sing|PronType=Rel	15	nsubj:pass	_	_
+14	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	15	expl	_	_
+15	приема	приемам	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	11	acl:relcl	_	_
+16	като	като	ADP	R	_	17	case	_	_
+17	дар	дар	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	15	obl	_	_
+18	от	от	ADP	R	_	20	case	_	_
+19	водни	воден	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	20	amod	_	_
+20	божества	божество	NOUN	Ncnpi	Definite=Ind|Gender=Neut|Number=Plur	17	nmod	_	SpaceAfter=No
+21	,	,	PUNCT	punct	_	28	punct	_	_
+22	ако	ако	SCONJ	Cs	_	28	mark	_	_
+23	заради	заради	ADP	R	_	26	case	_	_
+24	минералното	минерален	ADJ	Ansd	Definite=Def|Degree=Pos|Gender=Neut|Number=Sing	26	amod	_	_
+25	си	свой	PRON	Psxto	Case=Nom|Poss=Yes|PronType=Prs|Reflex=Yes	24	det	_	_
+26	съдържание	съдържание	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	28	obl	_	_
+27	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	28	cop	_	_
+28	лековита	леков	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	2	advcl	_	SpaceAfter=No
+29	.	.	PUNCT	punct	_	2	punct	_	SpacesAfter=\n
+
+# sent_id = 4
+# text = Обичаят да се хвърлят монети във водни източници, би могъл да се приеме като символична жертва в чест на тези божества, на които се приписвала способността да изпълняват желания.
+1	Обичаят	обичая	NOUN	Ncmsf	Definite=Def|Gender=Masc|Number=Sing	11	nsubj	_	_
+2	да	да	AUX	Tx	_	4	aux	_	_
+3	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	4	expl	_	_
+4	хвърлят	хвърля-(се)	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	1	acl	_	_
+5	монети	монет	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	4	nsubj:pass	_	_
+6	във	във	ADP	R	_	8	case	_	_
+7	водни	воден	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	8	amod	_	_
+8	източници	източник	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	4	obl	_	SpaceAfter=No
+9	,	,	PUNCT	punct	_	4	punct	_	_
+10	би	съм	AUX	Vxitu-o3s	Aspect=Imp|Mood=Cnd|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	11	aux	_	_
+11	могъл	мога	VERB	Vpiicao-smi	Aspect=Imp|Definite=Ind|Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part|Voice=Act	0	root	_	_
+12	да	да	AUX	Tx	_	14	aux	_	_
+13	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	14	expl	_	_
+14	приеме	приема	VERB	Vpptf-r3s	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	11	xcomp	_	_
+15	като	като	ADP	R	_	17	case	_	_
+16	символична	символичен	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	17	amod	_	_
+17	жертва	жертва	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	14	obl	_	_
+18	в	в	ADP	R	ExtPos=ADP	19	case	_	_
+19	чест	чест	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	14	obl	_	_
+20	на	на	ADP	R	_	22	case	_	_
+21	тези	този	DET	Pde-op	Number=Plur|PronType=Dem	22	det	_	_
+22	божества	божество	NOUN	Ncnpi	Definite=Ind|Gender=Neut|Number=Plur	19	nmod	_	SpaceAfter=No
+23	,	,	PUNCT	punct	_	27	punct	_	_
+24	на	на	ADP	R	_	25	case	_	_
+25	които	който	PRON	Pre-op	Case=Nom|Number=Plur|PronType=Rel	27	iobj	_	_
+26	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	27	expl	_	_
+27	приписвала	приписвам-(се)	VERB	Vpitcao-sfi	Aspect=Imp|Definite=Ind|Gender=Fem|Number=Sing|Tense=Past|VerbForm=Part|Voice=Act	22	acl:relcl	_	_
+28	способността	способност	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	27	nsubj	_	_
+29	да	да	AUX	Tx	_	30	aux	_	_
+30	изпълняват	изпълнявам	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	28	acl	_	_
+31	желания	желание	NOUN	Ncnpi	Definite=Ind|Gender=Neut|Number=Plur	30	obj	_	SpaceAfter=No
+32	.	.	PUNCT	punct	_	11	punct	_	SpacesAfter=\n
+
+# sent_id = 5
+# text = В древността много народи вярвали в съществуването на водни същества със свръхестествени сили, сред които са русалките, нимфите, сирените, водните духове и др.
+1	В	в	ADP	R	_	2	case	_	_
+2	древността	древност	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	5	obl	_	_
+3	много	много	ADV	Md-pi	Definite=Ind|Degree=Pos|Number=Plur|NumType=Card	4	advmod	_	_
+4	народи	народ	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	5	nsubj	_	_
+5	вярвали	вярвам	VERB	Vpitcam-p-i	Aspect=Imp|Definite=Ind|Number=Plur|Tense=Imp|VerbForm=Part|Voice=Act	0	root	_	_
+6	в	в	ADP	R	_	7	case	_	_
+7	съществуването	съществуване	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	5	iobj	_	_
+8	на	на	ADP	R	_	10	case	_	_
+9	водни	воден	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	10	amod	_	_
+10	същества	същество	NOUN	Ncnpi	Definite=Ind|Gender=Neut|Number=Plur	7	nmod	_	_
+11	със	със	ADP	R	_	13	case	_	_
+12	свръхестествени	свръхестествен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	13	amod	_	_
+13	сили	сила	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	10	nmod	_	SpaceAfter=No
+14	,	,	PUNCT	punct	_	16	punct	_	_
+15	сред	сред	ADP	R	_	16	case	_	_
+16	които	който	PRON	Pre-op	Case=Nom|Number=Plur|PronType=Rel	5	obl	_	_
+17	са	съм	AUX	Vxitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	16	cop	_	_
+18	русалките	русалка	NOUN	Ncfpd	Definite=Def|Gender=Fem|Number=Plur	16	nsubj	_	SpaceAfter=No
+19	,	,	PUNCT	punct	_	20	punct	_	_
+20	нимфите	нимфа	NOUN	Ncfpd	Definite=Def|Gender=Fem|Number=Plur	18	conj	_	SpaceAfter=No
+21	,	,	PUNCT	punct	_	22	punct	_	_
+22	сирените	сирен	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	18	conj	_	SpaceAfter=No
+23	,	,	PUNCT	punct	_	25	punct	_	_
+24	водните	воден	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	25	amod	_	_
+25	духове	дух	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	18	conj	_	_
+26	и	и	CCONJ	Cp	_	27	cc	_	_
+27	др.	друг	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	18	conj	_	SpacesAfter=\n
+
+# sent_id = 6
+# text = В митовете и легендите русалките са прелестни млади жени, които вместо крака имат опашка на риба.
+1	В	в	ADP	R	_	2	case	_	_
+2	митовете	мит	NOUN	Ncmpd	Definite=Def|Gender=Masc|Number=Plur	9	nmod	_	_
+3	и	и	CCONJ	Cp	_	4	cc	_	_
+4	легендите	легенда	NOUN	Ncmpd	Definite=Def|Gender=Masc|Number=Plur	2	conj	_	_
+5	русалките	русалка	NOUN	Ncfpd	Definite=Def|Gender=Fem|Number=Plur	9	nsubj	_	_
+6	са	съм	AUX	Vxitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	9	cop	_	_
+7	прелестни	прелестен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	9	amod	_	_
+8	млади	млад	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	9	amod	_	_
+9	жени	жена	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	0	root	_	SpaceAfter=No
+10	,	,	PUNCT	punct	_	14	punct	_	_
+11	които	който	PRON	Pre-op	Case=Nom|Number=Plur|PronType=Rel	14	nsubj	_	_
+12	вместо	вместо	ADP	R	_	13	case	_	_
+13	крака	крак	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	14	obl	_	_
+14	имат	имам	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	9	acl:relcl	_	_
+15	опашка	опашка	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	14	obj	_	_
+16	на	на	ADP	R	_	17	case	_	_
+17	риба	риба	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	15	nmod	_	SpaceAfter=No
+18	.	.	PUNCT	punct	_	9	punct	_	SpacesAfter=\n
+
+# sent_id = 7
+# text = Тези тайнствени красавици притежават божествен глас, с който привличат моряците в дълбините на морето.
+1	Тези	този	DET	Pde-op	Number=Plur|PronType=Dem	3	det	_	_
+2	тайнствени	тайнствен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	3	amod	_	_
+3	красавици	красавица	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	4	nsubj	_	_
+4	притежават	притежавам	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+5	божествен	божествен	ADJ	Amsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	6	amod	_	_
+6	глас	глас	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	4	obj	_	SpaceAfter=No
+7	,	,	PUNCT	punct	_	10	punct	_	_
+8	с	с	ADP	R	_	9	case	_	_
+9	който	който	PRON	Pre-os-m	Case=Nom|Gender=Masc|Number=Sing|PronType=Rel	10	obl	_	_
+10	привличат	привличам	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	6	acl:relcl	_	_
+11	моряците	моряк	NOUN	Ncmpd	Definite=Def|Gender=Masc|Number=Plur	10	nsubj	_	_
+12	в	в	ADP	R	_	13	case	_	_
+13	дълбините	дълбина	NOUN	Ncfpd	Definite=Def|Gender=Fem|Number=Plur	10	iobj	_	_
+14	на	на	ADP	R	_	15	case	_	_
+15	морето	море	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	13	nmod	_	SpaceAfter=No
+16	.	.	PUNCT	punct	_	4	punct	_	SpacesAfter=\n
+
+# sent_id = 8
+# text = В някои култури срещата с тях носи лош късмет, те предизвикват бури и убиват хора, в други култури са скромни и мили същества, които се влюбват в земни мъже и посредством заклинания успяват да се освободят от опашката си и да заживеят на сушата.
+1	В	в	ADP	R	_	3	case	_	_
+2	някои	някой	DET	Pfe-op	Case=Nom|Number=Plur|PronType=Ind	3	det	_	_
+3	култури	култура	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	7	obl	_	_
+4	срещата	среща	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	7	nsubj	_	_
+5	с	с	ADP	R	_	6	case	_	_
+6	тях	аз	PRON	Ppelap3	Case=Acc|Number=Plur|Person=3|PronType=Prs	4	nmod	_	_
+7	носи	нося-(се)	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+8	лош	лош	ADJ	Amsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	9	amod	_	_
+9	късмет	късмет	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	7	obj	_	SpaceAfter=No
+10	,	,	PUNCT	punct	_	12	punct	_	_
+11	те	аз	PRON	Ppe-op3	Case=Nom|Number=Plur|Person=3|PronType=Prs	12	nsubj	_	_
+12	предизвикват	предизвиквам	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	7	conj	_	_
+13	бури	буря	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	12	obj	_	_
+14	и	и	CCONJ	Cp	_	15	cc	_	_
+15	убиват	убивам	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	12	conj	_	_
+16	хора	хора	NOUN	Nc-li	Definite=Ind|Number=Ptan	15	obj	_	SpaceAfter=No
+17	,	,	PUNCT	punct	_	12	punct	_	_
+18	в	в	ADP	R	_	20	case	_	_
+19	други	друг	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	20	amod	_	_
+20	култури	култура	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	25	nmod	_	_
+21	са	съм	AUX	Vxitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	25	cop	_	_
+22	скромни	скромен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	25	amod	_	_
+23	и	и	CCONJ	Cp	_	24	cc	_	_
+24	мили	мил	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	22	conj	_	_
+25	същества	същество	NOUN	Ncnpi	Definite=Ind|Gender=Neut|Number=Plur	7	conj	_	SpaceAfter=No
+26	,	,	PUNCT	punct	_	29	punct	_	_
+27	които	който	PRON	Pre-op	Case=Nom|Number=Plur|PronType=Rel	29	nsubj	_	_
+28	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	29	expl	_	_
+29	влюбват	влюбвам	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	25	acl:relcl	_	_
+30	в	в	ADP	R	_	32	case	_	_
+31	земни	земен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	32	amod	_	_
+32	мъже	мъж	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	29	iobj	_	_
+33	и	и	CCONJ	Cp	_	36	cc	_	_
+34	посредством	посредством	ADP	R	_	35	case	_	_
+35	заклинания	заклинание	NOUN	Ncnpi	Definite=Ind|Gender=Neut|Number=Plur	36	obl	_	_
+36	успяват	успявам	VERB	Vpiif-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	29	conj	_	_
+37	да	да	AUX	Tx	_	39	aux	_	_
+38	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	39	expl	_	_
+39	освободят	освободя-(се)	VERB	Vpptf-r3p	Aspect=Perf|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	36	xcomp	_	_
+40	от	от	ADP	R	_	41	case	_	_
+41	опашката	опашка	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	39	iobj	_	_
+42	си	свой	PRON	Psxto	Case=Nom|Poss=Yes|PronType=Prs|Reflex=Yes	41	det	_	_
+43	и	и	CCONJ	Cp	_	45	cc	_	_
+44	да	да	AUX	Tx	_	45	aux	_	_
+45	заживеят	заживея	VERB	Vpptf-r3p	Aspect=Perf|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	39	conj	_	_
+46	на	на	ADP	R	_	47	case	_	_
+47	сушата	суша	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	45	iobj	_	SpaceAfter=No
+48	.	.	PUNCT	punct	_	7	punct	_	SpacesAfter=\n
+
+# sent_id = 9
+# text = Славянските народи вярвали в съществуването на водни духове, живеещи на дъното на водните басейни в каменни дворци заедно със семействата си и със своите стада от домашни животни.
+1	Славянските	славянски	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	2	amod	_	_
+2	народи	народ	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	3	nsubj	_	_
+3	вярвали	вярвам	VERB	Vpitcam-p-i	Aspect=Imp|Definite=Ind|Number=Plur|Tense=Imp|VerbForm=Part|Voice=Act	0	root	_	_
+4	в	в	ADP	R	_	5	case	_	_
+5	съществуването	съществуване	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	3	iobj	_	_
+6	на	на	ADP	R	_	8	case	_	_
+7	водни	воден	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	8	amod	_	_
+8	духове	дух	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	5	nmod	_	SpaceAfter=No
+9	,	,	PUNCT	punct	_	10	punct	_	_
+10	живеещи	живея	ADJ	Vpitcar-p-i	Aspect=Imp|Definite=Ind|Degree=Pos|Number=Plur|Tense=Pres|VerbForm=Part|Voice=Act	8	amod	_	_
+11	на	на	ADP	R	_	12	case	_	_
+12	дъното	дъно	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	10	obl	_	_
+13	на	на	ADP	R	_	15	case	_	_
+14	водните	воден	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	15	amod	_	_
+15	басейни	басейн	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	12	nmod	_	_
+16	в	в	ADP	R	_	18	case	_	_
+17	каменни	каменен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	18	amod	_	_
+18	дворци	дворец	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	12	nmod	_	_
+19	заедно	заедно	ADV	Dm	Degree=Pos	18	advmod	_	_
+20	със	със	ADP	R	_	21	case	_	_
+21	семействата	семейство	NOUN	Ncnpd	Definite=Def|Gender=Neut|Number=Plur	19	obl	_	_
+22	си	свой	PRON	Psxto	Case=Nom|Poss=Yes|PronType=Prs|Reflex=Yes	21	det	_	_
+23	и	и	CCONJ	Cp	_	26	cc	_	_
+24	със	със	ADP	R	_	26	case	_	_
+25	своите	свой	DET	Psxlop--d	Definite=Def|Number=Plur|Poss=Yes|PronType=Prs|Reflex=Yes	26	det	_	_
+26	стада	стад	NOUN	Ncnpi	Definite=Ind|Gender=Neut|Number=Plur	21	conj	_	_
+27	от	от	ADP	R	_	29	case	_	_
+28	домашни	домашен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	29	amod	_	_
+29	животни	животно	NOUN	Ncnpi	Definite=Ind|Gender=Neut|Number=Plur	26	nmod	_	SpaceAfter=No
+30	.	.	PUNCT	punct	_	3	punct	_	SpacesAfter=\n
+
+# sent_id = 10
+# text = Смятало се, че водният дух не е благоразположен към хората.
+1	Смятало	смятам	VERB	Vpitcam-sni	Aspect=Imp|Definite=Ind|Gender=Neut|Number=Sing|Tense=Imp|VerbForm=Part|Voice=Act	0	root	_	_
+2	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	1	expl	_	SpaceAfter=No
+3	,	,	PUNCT	punct	_	9	punct	_	_
+4	че	че	SCONJ	Cs	_	9	mark	_	_
+5	водният	воден	ADJ	Amsf	Definite=Def|Degree=Pos|Gender=Masc|Number=Sing	6	amod	_	_
+6	дух	дух	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	9	nsubj	_	_
+7	не	не	PART	Tn	Polarity=Neg	9	advmod	_	_
+8	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	9	cop	_	_
+9	благоразположен	благоразположен	ADJ	Amsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	1	csubj:pass	_	_
+10	към	към	ADP	R	_	11	case	_	_
+11	хората	хора	NOUN	Nc-ld	Definite=Def|Number=Ptan	9	obl	_	SpaceAfter=No
+12	.	.	PUNCT	punct	_	1	punct	_	SpacesAfter=\n
+
+# sent_id = 11
+# text = Силата му се проявявала само във водата, а когато излизал на сушата, той бил немощен и слаб.
+1	Силата	сила	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	4	nsubj	_	_
+2	му	мой	PRON	Psot--3--m	Person=3|Poss=Yes|PronType=Prs	1	det	_	_
+3	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	4	expl	_	_
+4	проявявала	проявявам-(се)	VERB	Vpitcam-sfi	Aspect=Imp|Definite=Ind|Gender=Fem|Number=Sing|Tense=Imp|VerbForm=Part|Voice=Act	0	root	_	_
+5	само	само	ADV	Dd	Degree=Pos	7	advmod	_	_
+6	във	във	ADP	R	_	7	case	_	_
+7	водата	вода	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	4	obl	_	SpaceAfter=No
+8	,	,	PUNCT	punct	_	9	punct	_	_
+9	а	а	CCONJ	Cp	_	17	cc	_	_
+10	когато	когато	ADV	Prt	PronType=Rel	11	advmod	_	_
+11	излизал	излизам	VERB	Vpiicam-smi	Aspect=Imp|Definite=Ind|Gender=Masc|Number=Sing|Tense=Imp|VerbForm=Part|Voice=Act	17	advcl	_	_
+12	на	на	ADP	R	_	13	case	_	_
+13	сушата	суша	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	11	iobj	_	SpaceAfter=No
+14	,	,	PUNCT	punct	_	11	punct	_	_
+15	той	аз	PRON	Ppe-os3m	Case=Nom|Gender=Masc|Number=Sing|Person=3|PronType=Prs	17	nsubj	_	_
+16	бил	съм	AUX	Vxitcat-smi	Aspect=Imp|Definite=Ind|Gender=Masc|Mood=Ind|Number=Sing|VerbForm=Part|Voice=Act	17	cop	_	_
+17	немощен	немощен	ADJ	Amsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	4	conj	_	_
+18	и	и	CCONJ	Cp	_	19	cc	_	_
+19	слаб	слаб	ADJ	Amsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	17	conj	_	SpaceAfter=No
+20	.	.	PUNCT	punct	_	4	punct	_	SpaceAfter=No
+

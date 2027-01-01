@@ -1,0 +1,463 @@
+# newdoc id = 10klas_017
+# grade = 10
+# level = 10
+# type = informational
+# source_set = exam
+# generator = UDPipe 2, https://lindat.mff.cuni.cz/services/udpipe
+# udpipe_model = bulgarian-btb-ud-2.17-251125
+# udpipe_model_licence = CC BY-NC-SA
+# newdoc
+# newpar
+# sent_id = 1
+# text = На международния път Е-87, свързващ Варна с Констанца, се намира селище със странното име Дуранкулак, най-крайното населено място в Североизточна България.
+1	На	на	ADP	R	_	3	case	_	_
+2	международния	международен	ADJ	Amsh	Definite=Def|Degree=Pos|Gender=Masc|Number=Sing	3	amod	_	_
+3	път	път	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	12	obl	_	_
+4	Е-87	е-87	PROPN	Npmsi	Definite=Ind|Gender=Masc|Number=Sing	3	nmod	_	SpaceAfter=No
+5	,	,	PUNCT	punct	_	6	punct	_	_
+6	свързващ	свързвам-(се)	ADJ	Vpitcar-smi	Aspect=Imp|Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing|Tense=Pres|VerbForm=Part|Voice=Act	3	amod	_	_
+7	Варна	варна	PROPN	Npfsi	Definite=Ind|Gender=Fem|Number=Sing	6	obj	_	_
+8	с	с	ADP	R	_	9	case	_	_
+9	Констанца	констанца	PROPN	Npfsi	Definite=Ind|Gender=Fem|Number=Sing	7	nmod	_	SpaceAfter=No
+10	,	,	PUNCT	punct	_	6	punct	_	_
+11	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	12	expl	_	_
+12	намира	намирам-(се)	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+13	селище	селище	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	12	nsubj	_	_
+14	със	със	ADP	R	_	16	case	_	_
+15	странното	странен	ADJ	Ansd	Definite=Def|Degree=Pos|Gender=Neut|Number=Sing	16	amod	_	_
+16	име	име	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	13	nmod	_	_
+17	Дуранкулак	дуранкулак	PROPN	Npmsi	Definite=Ind|Gender=Masc|Number=Sing	16	nmod	_	SpaceAfter=No
+18	,	,	PUNCT	punct	_	21	punct	_	_
+19	най-крайното	крайен	ADJ	Ansd	Definite=Def|Degree=Sup|Gender=Neut|Number=Sing	21	amod	_	_
+20	населено	населя	ADJ	Vpptcv--sni	Aspect=Perf|Definite=Ind|Gender=Neut|Number=Sing|VerbForm=Part|Voice=Pass	21	amod	_	_
+21	място	място	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	13	nmod	_	_
+22	в	в	ADP	R	_	24	case	_	_
+23	Североизточна	североизточен	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	24	amod	_	_
+24	България	българия	PROPN	Npfsi	Definite=Ind|Gender=Fem|Number=Sing	21	nmod	_	SpaceAfter=No
+25	.	.	PUNCT	punct	_	12	punct	_	SpacesAfter=\n
+
+# sent_id = 2
+# text = Дуранкулак, част от магията на северния ни бряг, е място, обикнато от романтици и природолюбители.
+1	Дуранкулак	дуранкулак	PROPN	Npmsi	Definite=Ind|Gender=Masc|Number=Sing	12	nsubj	_	SpaceAfter=No
+2	,	,	PUNCT	punct	_	3	punct	_	_
+3	част	част	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	1	nmod	_	_
+4	от	от	ADP	R	_	5	case	_	_
+5	магията	магия	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	3	nmod	_	_
+6	на	на	ADP	R	_	9	case	_	_
+7	северния	северен	ADJ	Amsh	Definite=Def|Degree=Pos|Gender=Masc|Number=Sing	9	amod	_	_
+8	ни	наш	PRON	Pszt--1	Person=1|Poss=Yes|PronType=Prs	7	det	_	_
+9	бряг	бряг	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	5	nmod	_	SpaceAfter=No
+10	,	,	PUNCT	punct	_	3	punct	_	_
+11	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	12	cop	_	_
+12	място	място	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	0	root	_	SpaceAfter=No
+13	,	,	PUNCT	punct	_	14	punct	_	_
+14	обикнато	обикна	ADJ	Vpptcv--sni	Aspect=Perf|Definite=Ind|Gender=Neut|Number=Sing|VerbForm=Part|Voice=Pass	12	amod	_	_
+15	от	от	ADP	R	_	16	case	_	_
+16	романтици	романтик	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	14	obl	_	_
+17	и	и	CCONJ	Cp	_	18	cc	_	_
+18	природолюбители	природолюбител	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	16	conj	_	SpaceAfter=No
+19	.	.	PUNCT	punct	_	12	punct	_	SpacesAfter=\n
+
+# sent_id = 3
+# text = С известни прекъсвания в района има човешко присъствие повече от седем хилядолетия.
+1	С	с	ADP	R	_	3	case	_	_
+2	известни	известен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	3	amod	_	_
+3	прекъсвания	прекъсване	NOUN	Ncnpi	Definite=Ind|Gender=Neut|Number=Plur	6	obl	_	_
+4	в	в	ADP	R	_	5	case	_	_
+5	района	район	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	3	nmod	_	_
+6	има	има	VERB	Vnitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+7	човешко	човешки	ADJ	Ansi	Definite=Ind|Degree=Pos|Gender=Neut|Number=Sing	8	amod	_	_
+8	присъствие	присъствие	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	6	obj	_	_
+9	повече	повече	ADV	Md-pi	Definite=Ind|Degree=Pos|Number=Plur|NumType=Card	8	advmod	_	_
+10	от	от	ADP	R	_	12	case	_	_
+11	седем	седем	NUM	Mc-pi	Definite=Ind|Number=Plur|NumType=Card	12	nummod	_	_
+12	хилядолетия	хилядолетие	NOUN	Ncnpi	Definite=Ind|Gender=Neut|Number=Plur	9	obl	_	SpaceAfter=No
+13	.	.	PUNCT	punct	_	6	punct	_	SpacesAfter=\n
+
+# sent_id = 4
+# text = Седем различни цивилизации са населявали Големия остров в Дуранкулашкото езеро.
+1	Седем	седем	NUM	Mc-pi	Definite=Ind|Number=Plur|NumType=Card	3	nummod	_	_
+2	различни	различен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	3	amod	_	_
+3	цивилизации	цивилизация	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	5	nsubj	_	_
+4	са	съм	AUX	Vxitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	5	aux	_	_
+5	населявали	населявам	VERB	Vpitcao-p-i	Aspect=Imp|Definite=Ind|Number=Plur|Tense=Past|VerbForm=Part|Voice=Act	0	root	_	_
+6	Големия	голям	ADJ	Amsh	Definite=Def|Degree=Pos|Gender=Masc|Number=Sing	7	amod	_	_
+7	остров	остров	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	5	obj	_	_
+8	в	в	ADP	R	_	10	case	_	_
+9	Дуранкулашкото	дуранкулашки	ADJ	Ansd	Definite=Def|Degree=Pos|Gender=Neut|Number=Sing	10	amod	_	_
+10	езеро	езеро	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	7	nmod	_	SpaceAfter=No
+11	.	.	PUNCT	punct	_	5	punct	_	SpacesAfter=\n
+
+# sent_id = 5
+# text = Историята на селото е богата.
+1	Историята	история	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	5	nsubj	_	_
+2	на	на	ADP	R	_	3	case	_	_
+3	селото	село	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	1	nmod	_	_
+4	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	5	cop	_	_
+5	богата	богат	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	0	root	_	SpaceAfter=No
+6	.	.	PUNCT	punct	_	5	punct	_	SpacesAfter=\n
+
+# sent_id = 6
+# text = Всеки човек изпитва вълнение, когато посещава Дуранкулак за първи път.
+1	Всеки	всеки	DET	Pce-os-m	Case=Nom|Gender=Masc|Number=Sing|PronType=Tot	2	det	_	_
+2	човек	човек	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	3	nsubj	_	_
+3	изпитва	изпитвам	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+4	вълнение	вълнение	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	3	obj	_	SpaceAfter=No
+5	,	,	PUNCT	punct	_	7	punct	_	_
+6	когато	когато	ADV	Prt	PronType=Rel	7	advmod	_	_
+7	посещава	посещавам	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	3	advcl	_	_
+8	Дуранкулак	дуранкулак	PROPN	Npmsi	Definite=Ind|Gender=Masc|Number=Sing	7	obj	_	_
+9	за	за	ADP	R	_	11	case	_	_
+10	първи	първи	ADJ	Momsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing|NumType=Ord	11	amod	_	_
+11	път	път	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	7	obl	_	SpaceAfter=No
+12	.	.	PUNCT	punct	_	3	punct	_	SpacesAfter=\n
+
+# sent_id = 7
+# text = Още от прастари времена тук се стичали хора, за да се поклонят на Кибела – богиня на плодородието.
+1	Още	още	ADV	Dq	Degree=Pos	4	advmod	_	_
+2	от	от	ADP	R	_	4	case	_	_
+3	прастари	прастар	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	4	amod	_	_
+4	времена	време	NOUN	Ncnpi	Definite=Ind|Gender=Neut|Number=Plur	7	obl	_	_
+5	тук	там	ADV	Pdl	PronType=Dem	7	advmod	_	_
+6	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	7	expl	_	_
+7	стичали	стичам-(се)	VERB	Vpitcam-p-i	Aspect=Imp|Definite=Ind|Number=Plur|Tense=Imp|VerbForm=Part|Voice=Act	0	root	_	_
+8	хора	хора	NOUN	Nc-li	Definite=Ind|Number=Ptan	7	nsubj	_	SpaceAfter=No
+9	,	,	PUNCT	punct	_	13	punct	_	_
+10	за	за	ADP	R	ExtPos=SCONJ	13	mark	_	_
+11	да	да	AUX	Tx	_	10	fixed	_	_
+12	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	13	expl	_	_
+13	поклонят	поклоня-(се)	VERB	Vpptf-r3p	Aspect=Perf|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	7	advcl	_	_
+14	на	на	ADP	R	_	15	case	_	_
+15	Кибела	кибела	PROPN	Npfsi	Definite=Ind|Gender=Fem|Number=Sing	13	iobj	_	_
+16	–	–	CCONJ	Mofsi	_	17	amod	_	_
+17	богиня	богиня	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	15	nmod	_	_
+18	на	на	ADP	R	_	19	case	_	_
+19	плодородието	плодородие	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	17	nmod	_	SpaceAfter=No
+20	.	.	PUNCT	punct	_	7	punct	_	SpacesAfter=\n
+
+# sent_id = 8
+# text = Те оставяли своите дарове в олтарните ниши на каменния храм в източния край на Големия остров в Дуранкулашкото езеро.
+1	Те	аз	PRON	Ppe-op3	Case=Nom|Number=Plur|Person=3|PronType=Prs	2	nsubj	_	_
+2	оставяли	оставям-(се)	VERB	Vpitcam-p-i	Aspect=Imp|Definite=Ind|Number=Plur|Tense=Imp|VerbForm=Part|Voice=Act	0	root	_	_
+3	своите	свой	DET	Psxlop--d	Definite=Def|Number=Plur|Poss=Yes|PronType=Prs|Reflex=Yes	4	det	_	_
+4	дарове	дар	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	2	obj	_	_
+5	в	в	ADP	R	_	7	case	_	_
+6	олтарните	олтарен	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	7	amod	_	_
+7	ниши	ниша	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	2	obl	_	_
+8	на	на	ADP	R	_	10	case	_	_
+9	каменния	каменен	ADJ	Amsh	Definite=Def|Degree=Pos|Gender=Masc|Number=Sing	10	amod	_	_
+10	храм	храм	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	7	nmod	_	_
+11	в	в	ADP	R	_	13	case	_	_
+12	източния	източен	ADJ	Amsh	Definite=Def|Degree=Pos|Gender=Masc|Number=Sing	13	amod	_	_
+13	край	край	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	10	nmod	_	_
+14	на	на	ADP	R	_	16	case	_	_
+15	Големия	голям	ADJ	Amsh	Definite=Def|Degree=Pos|Gender=Masc|Number=Sing	16	amod	_	_
+16	остров	остров	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	13	nmod	_	_
+17	в	в	ADP	R	_	19	case	_	_
+18	Дуранкулашкото	дуранкулашки	ADJ	Ansd	Definite=Def|Degree=Pos|Gender=Neut|Number=Sing	19	amod	_	_
+19	езеро	езеро	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	16	nmod	_	SpaceAfter=No
+20	.	.	PUNCT	punct	_	2	punct	_	SpacesAfter=\n
+
+# sent_id = 9
+# text = В този период около езерото кипял активен живот.
+1	В	в	ADP	R	_	3	case	_	_
+2	този	този	DET	Pde-os-m	Gender=Masc|Number=Sing|PronType=Dem	3	det	_	_
+3	период	период	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	6	obl	_	_
+4	около	около	ADP	R	_	5	case	_	_
+5	езерото	езеро	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	6	obl	_	_
+6	кипял	кипея	VERB	Vppicao-smi	Aspect=Perf|Definite=Ind|Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part|Voice=Act	0	root	_	_
+7	активен	активен	ADJ	Amsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	8	amod	_	_
+8	живот	живот	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	6	nsubj	_	SpaceAfter=No
+9	.	.	PUNCT	punct	_	6	punct	_	SpacesAfter=\n
+
+# sent_id = 10
+# text = Тук е разкрит най-големият в света праисторически некропол с над 1200 погребения, проучен от екип археолози.
+1	Тук	там	ADV	Pdl	PronType=Dem	3	advmod	_	_
+2	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	3	aux:pass	_	_
+3	разкрит	разкрия-(се)	VERB	Vpptcv--smi	Aspect=Perf|Definite=Ind|Gender=Masc|Number=Sing|VerbForm=Part|Voice=Pass	0	root	_	_
+4	най-големият	голям	ADJ	Amsf	Definite=Def|Degree=Sup|Gender=Masc|Number=Sing	8	amod	_	_
+5	в	в	ADP	R	_	6	case	_	_
+6	света	свят	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	4	obl	_	_
+7	праисторически	праисторически	ADJ	Amsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	8	amod	_	_
+8	некропол	некропол	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	3	nsubj:pass	_	_
+9	с	с	ADP	R	_	12	case	_	_
+10	над	над	ADP	R	_	11	case	_	_
+11	1200	1200	NUM	Mc-pi	Definite=Ind|Number=Plur|NumType=Card	12	nmod	_	_
+12	погребения	погребение	NOUN	Ncnpi	Definite=Ind|Gender=Neut|Number=Plur	8	nmod	_	SpaceAfter=No
+13	,	,	PUNCT	punct	_	14	punct	_	_
+14	проучен	проуча	ADJ	Vpptcv--smi	Aspect=Perf|Definite=Ind|Gender=Masc|Number=Sing|VerbForm=Part|Voice=Pass	8	amod	_	_
+15	от	от	ADP	R	_	16	case	_	_
+16	екип	екип	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	14	obl	_	_
+17	археолози	археолог	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	16	nmod	_	SpaceAfter=No
+18	.	.	PUNCT	punct	_	3	punct	_	SpacesAfter=\n
+
+# sent_id = 11
+# text = Откритите златни накити в някои от гробовете покрай Дуранкулашкото езеро дълго време са били подценявани.
+1	Откритите	открит	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	3	amod	_	_
+2	златни	златен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	3	amod	_	_
+3	накити	накит	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	15	nsubj:pass	_	_
+4	в	в	ADP	R	_	5	case	_	_
+5	някои	някой	DET	Pfe-op	Case=Nom|Number=Plur|PronType=Ind	3	nmod	_	_
+6	от	от	ADP	R	_	7	case	_	_
+7	гробовете	гроб	NOUN	Ncmpd	Definite=Def|Gender=Masc|Number=Plur	5	nmod	_	_
+8	покрай	покрай	ADP	R	_	10	case	_	_
+9	Дуранкулашкото	дуранкулашки	ADJ	Ansd	Definite=Def|Degree=Pos|Gender=Neut|Number=Sing	10	amod	_	_
+10	езеро	езеро	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	7	nmod	_	_
+11	дълго	дълъг	ADJ	Ansi	Definite=Ind|Degree=Pos|Gender=Neut|Number=Sing	12	amod	_	_
+12	време	време	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	15	obl	_	_
+13	са	съм	AUX	Vxitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	15	aux:pass	_	_
+14	били	съм	AUX	Vxitcat-p-i	Aspect=Imp|Definite=Ind|Mood=Ind|Number=Plur|VerbForm=Part|Voice=Act	15	aux:pass	_	_
+15	подценявани	подценявам	VERB	Vpitcv--p-i	Aspect=Imp|Definite=Ind|Number=Plur|VerbForm=Part|Voice=Pass	0	root	_	SpaceAfter=No
+16	.	.	PUNCT	punct	_	15	punct	_	SpacesAfter=\n
+
+# sent_id = 12
+# text = В началото на нашия век съкровището е изследвано от археолозите с по-модерни методи.
+1	В	в	ADP	R	_	2	case	_	_
+2	началото	начало	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	8	obl	_	_
+3	на	на	ADP	R	_	5	case	_	_
+4	нашия	наш	DET	Pszl-s1mh	Definite=Def|Gender=Masc|Number=Sing|Person=1|Poss=Yes|PronType=Prs	5	det	_	_
+5	век	век	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	2	nmod	_	_
+6	съкровището	съкровище	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	8	nsubj:pass	_	_
+7	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	8	aux:pass	_	_
+8	изследвано	изследвам	VERB	Vpitcv--sni	Aspect=Imp|Definite=Ind|Gender=Neut|Number=Sing|VerbForm=Part|Voice=Pass	0	root	_	_
+9	от	от	ADP	R	_	10	case	_	_
+10	археолозите	археолог	NOUN	Ncmpd	Definite=Def|Gender=Masc|Number=Plur	8	iobj	_	_
+11	с	с	ADP	R	_	13	case	_	_
+12	по-модерни	модерен	ADJ	A-pi	Definite=Ind|Degree=Cmp|Number=Plur	13	amod	_	_
+13	методи	метод	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	8	obl	_	SpaceAfter=No
+14	.	.	PUNCT	punct	_	8	punct	_	SpacesAfter=\n
+
+# sent_id = 13
+# text = То се оказва с около двеста години по-старо от
+1	То	аз	PRON	Ppe-os3n	Case=Nom|Gender=Neut|Number=Sing|Person=3|PronType=Prs	3	nsubj	_	_
+2	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	3	expl	_	_
+3	оказва	оказвам-(се)	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+4	с	с	ADP	R	_	7	case	_	_
+5	около	около	ADP	R	_	7	case	_	_
+6	двеста	двеста	NUM	Mc-pi	Definite=Ind|Number=Plur|NumType=Card	7	nummod	_	_
+7	години	година	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	3	obl	_	_
+8	по-старо	старо	ADV	Dm	Degree=Cmp	3	obj	_	_
+9	от	от	ADP	R	_	7	case	_	SpacesAfter=\n
+
+# sent_id = 14
+# text = Варненското златно съкровище, което през 1972 г. предизвика световна сензация.
+1	Варненското	варненски	ADJ	Ansd	Definite=Def|Degree=Pos|Gender=Neut|Number=Sing	3	amod	_	_
+2	златно	златен	ADJ	Ansi	Definite=Ind|Degree=Pos|Gender=Neut|Number=Sing	3	amod	_	_
+3	съкровище	съкровище	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	0	root	_	SpaceAfter=No
+4	,	,	PUNCT	punct	_	9	punct	_	_
+5	което	който	PRON	Pre-os-n	Case=Nom|Gender=Neut|Number=Sing|PronType=Rel	9	nsubj	_	_
+6	през	през	ADP	R	_	8	case	_	_
+7	1972	1972	ADJ	Mofsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing|NumType=Ord	8	amod	_	_
+8	г.	година	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	9	obl	_	_
+9	предизвика	предизвикам	VERB	Vpptf-o3s	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	3	acl:relcl	_	_
+10	световна	световен	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	11	amod	_	_
+11	сензация	сензация	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	9	obj	_	SpaceAfter=No
+12	.	.	PUNCT	punct	_	9	punct	_	SpacesAfter=\n
+
+# sent_id = 15
+# text = Богата е историята на Дуранкулак и от по-ново време.
+1	Богата	богат	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	0	root	_	_
+2	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	1	cop	_	_
+3	историята	история	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	1	nsubj	_	_
+4	на	на	ADP	R	_	5	case	_	_
+5	Дуранкулак	дуранкулак	PROPN	Npmsi	Definite=Ind|Gender=Masc|Number=Sing	3	nmod	_	_
+6	и	и	CCONJ	Cp	_	9	cc	_	_
+7	от	от	ADP	R	_	9	case	_	_
+8	по-ново	нов	ADJ	Ansi	Definite=Ind|Degree=Cmp|Gender=Neut|Number=Sing	9	amod	_	_
+9	време	време	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	5	conj	_	SpaceAfter=No
+10	.	.	PUNCT	punct	_	1	punct	_	SpacesAfter=\n
+
+# sent_id = 16
+# text = През 1900 г. местните хора въстават срещу наложения данък десятък, но бунтът им е жестоко потушен от армията и полицията.
+1	През	през	ADP	R	_	3	case	_	_
+2	1900	1900	ADJ	Mofsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing|NumType=Ord	3	amod	_	_
+3	г.	година	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	6	obl	_	_
+4	местните	местен	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	5	amod	_	_
+5	хора	хора	NOUN	Nc-li	Definite=Ind|Number=Ptan	6	nsubj	_	_
+6	въстават	въставам	VERB	Vpiif-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+7	срещу	срещу	ADP	R	_	9	case	_	_
+8	наложения	наложение	ADJ	Vpptcv--smh	Aspect=Perf|Definite=Def|Degree=Pos|Gender=Masc|Number=Sing|VerbForm=Part|Voice=Pass	9	amod	_	_
+9	данък	данък	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	6	iobj	_	_
+10	десятък	десятък	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	9	nmod	_	SpaceAfter=No
+11	,	,	PUNCT	punct	_	12	punct	_	_
+12	но	но	CCONJ	Cc	_	17	cc	_	_
+13	бунтът	бунт	NOUN	Ncmsf	Definite=Def|Gender=Masc|Number=Sing	17	nsubj:pass	_	_
+14	им	техен	PRON	Pszt--3	Person=3|Poss=Yes|PronType=Prs	13	det	_	_
+15	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	17	aux:pass	_	_
+16	жестоко	жестоко	ADV	Dm	Degree=Pos	17	advmod	_	_
+17	потушен	потуша-(се)	VERB	Vpptcv--smi	Aspect=Perf|Definite=Ind|Gender=Masc|Number=Sing|VerbForm=Part|Voice=Pass	6	conj	_	_
+18	от	от	ADP	R	_	19	case	_	_
+19	армията	армия	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	17	iobj	_	_
+20	и	и	CCONJ	Cp	_	21	cc	_	_
+21	полицията	полиция	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	19	conj	_	SpaceAfter=No
+22	.	.	PUNCT	punct	_	6	punct	_	SpacesAfter=\n
+
+# sent_id = 17
+# text = Всяка година на 1 юни се почита паметта на загиналите по време на бунта добруджанци.
+1	Всяка	всеки	DET	Pce-os-f	Gender=Fem|Number=Sing|PronType=Tot	2	det	_	_
+2	година	година	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	7	obl	_	_
+3	на	на	ADP	R	_	5	case	_	_
+4	1	първи	ADJ	Momsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing|NumType=Ord	5	amod	_	_
+5	юни	юни	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	7	obl	_	_
+6	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	7	expl	_	_
+7	почита	почитам	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+8	паметта	памет	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	7	nsubj:pass	_	_
+9	на	на	ADP	R	_	10	case	_	_
+10	загиналите	загина	ADJ	Vppicao-p-d	Aspect=Perf|Definite=Def|Degree=Pos|Number=Plur|Tense=Past|VerbForm=Part|Voice=Act	8	nmod	_	_
+11	по	по	ADP	R	ExtPos=ADP	12	case	_	_
+12	време	време	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	10	obl	_	_
+13	на	на	ADP	R	_	14	case	_	_
+14	бунта	бунт	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	12	nmod	_	_
+15	добруджанци	добруджанец	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	10	obl	_	SpaceAfter=No
+16	.	.	PUNCT	punct	_	7	punct	_	SpacesAfter=\n
+
+# sent_id = 18
+# text = Следва окупацията на Южна Добруджа от Румъния в периода между двете световни войни.
+1	Следва	следвам	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+2	окупацията	окупация	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	1	nsubj	_	_
+3	на	на	ADP	R	_	5	case	_	_
+4	Южна	южен	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	5	amod	_	_
+5	Добруджа	добруджа	PROPN	Npfsi	Definite=Ind|Gender=Fem|Number=Sing	2	nmod	_	_
+6	от	от	ADP	R	_	7	case	_	_
+7	Румъния	румъния	PROPN	Npfsi	Definite=Ind|Gender=Fem|Number=Sing	2	nmod	_	_
+8	в	в	ADP	R	_	9	case	_	_
+9	периода	период	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	1	obl	_	_
+10	между	между	ADP	R	_	13	case	_	_
+11	двете	два	NUM	Mcfpd	Definite=Def|Gender=Fem|Number=Plur|NumType=Card	13	nummod	_	_
+12	световни	световен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	13	amod	_	_
+13	войни	война	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	9	nmod	_	SpaceAfter=No
+14	.	.	PUNCT	punct	_	1	punct	_	SpacesAfter=\n
+
+# sent_id = 19
+# text = Пограничното румънско село Вама Веке (буквално се превежда „старата митница“) напомня с името си за напрежението в района в периода на румънската окупация.
+1	Пограничното	пограничен	ADJ	Ansd	Definite=Def|Degree=Pos|Gender=Neut|Number=Sing	3	amod	_	_
+2	румънско	румънски	ADJ	Ansi	Definite=Ind|Degree=Pos|Gender=Neut|Number=Sing	3	amod	_	_
+3	село	село	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	14	nsubj	_	_
+4	Вама	вама	PROPN	Npfsi	Definite=Ind|Gender=Fem|Number=Sing	3	nmod	_	_
+5	Веке	веке	PROPN	Npnsi	Definite=Ind|Gender=Neut|Number=Sing	4	flat	_	_
+6	(	(	PUNCT	punct	_	9	punct	_	SpaceAfter=No
+7	буквално	буквално	ADV	Dm	Degree=Pos	9	advmod	_	_
+8	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	9	expl	_	_
+9	превежда	превеждам	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	14	advcl	_	_
+10	„	„	PUNCT	punct	_	12	punct	_	SpaceAfter=No
+11	старата	стар	ADJ	Afsd	Definite=Def|Degree=Pos|Gender=Fem|Number=Sing	12	amod	_	_
+12	митница“	митница“	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	9	iobj	_	SpaceAfter=No
+13	)	)	PUNCT	punct	_	9	punct	_	_
+14	напомня	напомням	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+15	с	с	ADP	R	_	16	case	_	_
+16	името	име	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	14	obl	_	_
+17	си	свой	PRON	Psxto	Case=Nom|Poss=Yes|PronType=Prs|Reflex=Yes	16	det	_	_
+18	за	за	ADP	R	_	19	case	_	_
+19	напрежението	напрежение	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	14	iobj	_	_
+20	в	в	ADP	R	_	21	case	_	_
+21	района	район	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	19	nmod	_	_
+22	в	в	ADP	R	_	23	case	_	_
+23	периода	период	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	19	nmod	_	_
+24	на	на	ADP	R	_	26	case	_	_
+25	румънската	румънски	ADJ	Afsd	Definite=Def|Degree=Pos|Gender=Fem|Number=Sing	26	amod	_	_
+26	окупация	окупация	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	23	nmod	_	SpaceAfter=No
+27	.	.	PUNCT	punct	_	14	punct	_	SpacesAfter=\n
+
+# sent_id = 20
+# text = След Крайовската спогодба от 1940 г. в рамките на една седмица всички българи в Северна Добруджа са били принудени да напуснат родните си места, изоставяйки къщите и земите си.
+1	След	след	ADP	R	_	3	case	_	_
+2	Крайовската	крайовски	ADJ	Afsd	Definite=Def|Degree=Pos|Gender=Fem|Number=Sing	3	amod	_	_
+3	спогодба	спогодба	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	19	obl	_	_
+4	от	от	ADP	R	_	6	case	_	_
+5	1940	1940	ADJ	Mofsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing|NumType=Ord	6	amod	_	_
+6	г.	година	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	3	nmod	_	_
+7	в	в	ADP	R	_	8	case	_	_
+8	рамките	рамка	NOUN	Ncfpd	Definite=Def|Gender=Fem|Number=Plur	19	obl	_	_
+9	на	на	ADP	R	_	11	case	_	_
+10	една	един	NUM	Mcfsi	Definite=Ind|Gender=Fem|Number=Sing|NumType=Card	11	nummod	_	_
+11	седмица	седмица	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	8	nmod	_	_
+12	всички	всеки	DET	Pce-op	Case=Nom|Number=Plur|PronType=Tot	13	det	_	_
+13	българи	българин	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	19	nsubj:pass	_	_
+14	в	в	ADP	R	_	16	case	_	_
+15	Северна	северен	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	16	amod	_	_
+16	Добруджа	добруджа	PROPN	Npfsi	Definite=Ind|Gender=Fem|Number=Sing	13	nmod	_	_
+17	са	съм	AUX	Vxitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	19	aux:pass	_	_
+18	били	съм	AUX	Vxitcat-p-i	Aspect=Imp|Definite=Ind|Mood=Ind|Number=Plur|VerbForm=Part|Voice=Act	19	aux:pass	_	_
+19	принудени	принудя-(се)	VERB	Vpptcv--p-i	Aspect=Perf|Definite=Ind|Number=Plur|VerbForm=Part|Voice=Pass	0	root	_	_
+20	да	да	AUX	Tx	_	21	aux	_	_
+21	напуснат	напусна	VERB	Vpptf-r3p	Aspect=Perf|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	19	ccomp	_	_
+22	родните	роден	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	24	amod	_	_
+23	си	свой	PRON	Psxto	Case=Nom|Poss=Yes|PronType=Prs|Reflex=Yes	22	det	_	_
+24	места	място	NOUN	Ncnpi	Definite=Ind|Gender=Neut|Number=Plur	21	obj	_	SpaceAfter=No
+25	,	,	PUNCT	punct	_	26	punct	_	_
+26	изоставяйки	изоставям	ADV	Vpitg	_	19	advmod	_	_
+27	къщите	къща	NOUN	Ncfpd	Definite=Def|Gender=Fem|Number=Plur	26	obj	_	_
+28	и	и	CCONJ	Cp	_	29	cc	_	_
+29	земите	зема	NOUN	Ncfpd	Definite=Def|Gender=Fem|Number=Plur	27	conj	_	_
+30	си	свой	PRON	Psxto	Case=Nom|Poss=Yes|PronType=Prs|Reflex=Yes	27	det	_	SpaceAfter=No
+31	.	.	PUNCT	punct	_	19	punct	_	SpacesAfter=\n
+
+# sent_id = 21
+# text = Днес в селото има постоянна музейна експозиция, разположена в сградата на Народното читалище „Дружба 1898“.
+1	Днес	днес	ADV	Dt	Degree=Pos	4	advmod	_	_
+2	в	в	ADP	R	_	3	case	_	_
+3	селото	село	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	4	obl	_	_
+4	има	има	VERB	Vnitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+5	постоянна	постоянен	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	7	amod	_	_
+6	музейна	музеен	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	7	amod	_	_
+7	експозиция	експозиция	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	4	obj	_	SpaceAfter=No
+8	,	,	PUNCT	punct	_	9	punct	_	_
+9	разположена	разположа-(се)	ADJ	Vpptcv--sfi	Aspect=Perf|Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing|VerbForm=Part|Voice=Pass	7	amod	_	_
+10	в	в	ADP	R	_	11	case	_	_
+11	сградата	сграда	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	9	obl	_	_
+12	на	на	ADP	R	_	14	case	_	_
+13	Народното	народен	ADJ	Ansd	Definite=Def|Degree=Pos|Gender=Neut|Number=Sing	14	amod	_	_
+14	читалище	читалище	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	11	nmod	_	_
+15	„	„	PUNCT	punct	_	16	punct	_	SpaceAfter=No
+16	Дружба	дружба	PROPN	Npfsi	Definite=Ind|Gender=Fem|Number=Sing	14	nmod	_	_
+17	1898“	1898“	NUM	Mc-pi	Definite=Ind|Number=Plur|NumType=Card	16	nummod	_	SpaceAfter=No
+18	.	.	PUNCT	punct	_	4	punct	_	SpacesAfter=\n
+
+# sent_id = 22
+# text = Музейната сбирка има два отдела – в единия са събрани свидетелства за селския бунт в района през 1900 г., а другият представлява археологическа сбирка с находките от неолитната епоха.
+1	Музейната	музеен	ADJ	Afsd	Definite=Def|Degree=Pos|Gender=Fem|Number=Sing	2	amod	_	_
+2	сбирка	сбирка	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	3	nsubj	_	_
+3	има	имам	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+4	два	два	NUM	Mcmpi	Definite=Ind|Gender=Masc|Number=Plur|NumType=Card	5	nummod	_	_
+5	отдела	отдел	NOUN	Ncmt	Gender=Masc|Number=Count	3	obj	_	_
+6	–	–	CCONJ	punct	_	10	cc	_	_
+7	в	в	ADP	R	_	8	case	_	_
+8	единия	един	DET	Mcmsf	Number=Plur|PronType=Dem	10	obl	_	_
+9	са	съм	AUX	Vxitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	10	aux:pass	_	_
+10	събрани	събера-(се)	VERB	Vpptcv--p-i	Aspect=Perf|Definite=Ind|Number=Plur|VerbForm=Part|Voice=Pass	3	conj	_	_
+11	свидетелства	свидетелство	NOUN	Ncnpi	Definite=Ind|Gender=Neut|Number=Plur	10	nsubj:pass	_	_
+12	за	за	ADP	R	_	14	case	_	_
+13	селския	селски	ADJ	Amsh	Definite=Def|Degree=Pos|Gender=Masc|Number=Sing	14	amod	_	_
+14	бунт	бунт	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	11	nmod	_	_
+15	в	в	ADP	R	_	16	case	_	_
+16	района	район	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	14	nmod	_	_
+17	през	през	ADP	R	_	19	case	_	_
+18	1900	1900	ADJ	Mofsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing|NumType=Ord	19	amod	_	_
+19	г.	година	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	14	nmod	_	SpaceAfter=No
+20	,	,	PUNCT	punct	_	21	punct	_	_
+21	а	а	CCONJ	Cp	_	23	cc	_	_
+22	другият	друг	ADJ	Amsf	Definite=Def|Degree=Pos|Gender=Masc|Number=Sing	23	nsubj	_	_
+23	представлява	представлявам	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	3	conj	_	_
+24	археологическа	археологически	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	25	amod	_	_
+25	сбирка	сбирка	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	23	obj	_	_
+26	с	с	ADP	R	_	27	case	_	_
+27	находките	находка	NOUN	Ncfpd	Definite=Def|Gender=Fem|Number=Plur	25	nmod	_	_
+28	от	от	ADP	R	_	30	case	_	_
+29	неолитната	неолитен	ADJ	Afsd	Definite=Def|Degree=Pos|Gender=Fem|Number=Sing	30	amod	_	_
+30	епоха	епоха	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	27	nmod	_	SpaceAfter=No
+31	.	.	PUNCT	punct	_	3	punct	_	SpacesAfter=\n
+
+# sent_id = 23
+# text = Посетителите могат да разгледат и картини на проф. Борис Данков.
+1	Посетителите	посетител	NOUN	Ncmpd	Definite=Def|Gender=Masc|Number=Plur	2	nsubj	_	_
+2	могат	мога	VERB	Vpiif-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+3	да	да	AUX	Tx	_	4	aux	_	_
+4	разгледат	разгледам	VERB	Vpptf-r3p	Aspect=Perf|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	2	xcomp	_	_
+5	и	и	CCONJ	Cp	_	6	cc	_	_
+6	картини	картина	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	4	obj	_	_
+7	на	на	ADP	R	_	8	case	_	_
+8	проф.	проф.	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	6	nmod	_	_
+9	Борис	борис	PROPN	Npmsi	Definite=Ind|Gender=Masc|Number=Sing	8	nmod	_	_
+10	Данков	данков	PROPN	Hmsi	Definite=Ind|Gender=Masc|Number=Sing	9	flat	_	SpaceAfter=No
+11	.	.	PUNCT	punct	_	2	punct	_	SpaceAfter=No
+

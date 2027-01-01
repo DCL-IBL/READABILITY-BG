@@ -1,0 +1,431 @@
+# newdoc id = 10klas_007
+# grade = 10
+# level = 10
+# type = informational
+# source_set = exam
+# generator = UDPipe 2, https://lindat.mff.cuni.cz/services/udpipe
+# udpipe_model = bulgarian-btb-ud-2.17-251125
+# udpipe_model_licence = CC BY-NC-SA
+# newdoc
+# newpar
+# sent_id = 1
+# text = Кибертормозът е форма на насилие чрез дигиталните технологии.
+1	Кибертормозът	кибертормоз	NOUN	Ncmsf	Definite=Def|Gender=Masc|Number=Sing	3	nsubj	_	_
+2	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	3	cop	_	_
+3	форма	форма	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	0	root	_	_
+4	на	на	ADP	R	_	5	case	_	_
+5	насилие	насилие	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	3	nmod	_	_
+6	чрез	чрез	ADP	R	_	8	case	_	_
+7	дигиталните	дигитален	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	8	amod	_	_
+8	технологии	технология	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	3	nmod	_	SpaceAfter=No
+9	.	.	PUNCT	punct	_	3	punct	_	SpacesAfter=\n
+
+# sent_id = 2
+# text = Това е повтарящо се поведение, целящо сплашване, ядосване или засрамване на потърпевшите.
+1	Това	този	PRON	Pde-os-n	Case=Nom|Gender=Neut|Number=Sing|PronType=Dem	5	nsubj	_	_
+2	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	5	cop	_	_
+3	повтарящо	повтарям	ADJ	Vpitcar-sni	Aspect=Imp|Definite=Ind|Degree=Pos|Gender=Neut|Number=Sing|Tense=Pres|VerbForm=Part|Voice=Act	5	amod	_	_
+4	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	3	expl	_	_
+5	поведение	поведение	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	0	root	_	SpaceAfter=No
+6	,	,	PUNCT	punct	_	8	punct	_	_
+7	целящо	целящ	ADJ	Vpitcar-sni	Aspect=Imp|Definite=Ind|Degree=Pos|Gender=Neut|Number=Sing|Tense=Pres|VerbForm=Part|Voice=Act	8	amod	_	_
+8	сплашване	сплашване	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	5	conj	_	SpaceAfter=No
+9	,	,	PUNCT	punct	_	10	punct	_	_
+10	ядосване	ядосване	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	8	conj	_	_
+11	или	или	CCONJ	Cp	_	12	cc	_	_
+12	засрамване	засрамване	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	8	conj	_	_
+13	на	на	ADP	R	_	14	case	_	_
+14	потърпевшите	потърпевш	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	8	nmod	_	SpaceAfter=No
+15	.	.	PUNCT	punct	_	5	punct	_	SpacesAfter=\n
+
+# sent_id = 3
+# text = Проявите му включват разпространяване на лъжи или публикуване на неприлични снимки в социалните мрежи, изпращане на обидни или злонамерени съобщения или заплахи през платформите за съобщения.
+1	Проявите	проява	NOUN	Ncfpd	Definite=Def|Gender=Fem|Number=Plur	3	nsubj	_	_
+2	му	мой	PRON	Psot--3--m	Person=3|Poss=Yes|PronType=Prs	1	det	_	_
+3	включват	включвам-(се)	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+4	разпространяване	разпространяване	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	3	obj	_	_
+5	на	на	ADP	R	_	6	case	_	_
+6	лъжи	лъжа	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	4	nmod	_	_
+7	или	или	CCONJ	Cp	_	8	cc	_	_
+8	публикуване	публикуване	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	4	conj	_	_
+9	на	на	ADP	R	_	11	case	_	_
+10	неприлични	неприличен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	11	amod	_	_
+11	снимки	снимка	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	8	nmod	_	_
+12	в	в	ADP	R	_	14	case	_	_
+13	социалните	социален	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	14	amod	_	_
+14	мрежи	мрежа	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	11	nmod	_	SpaceAfter=No
+15	,	,	PUNCT	punct	_	16	punct	_	_
+16	изпращане	изпращане	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	4	conj	_	_
+17	на	на	ADP	R	_	21	case	_	_
+18	обидни	обиден	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	21	amod	_	_
+19	или	или	CCONJ	Cp	_	20	cc	_	_
+20	злонамерени	злонамерен	ADJ	Vpptcv--p-i	Definite=Ind|Degree=Pos|Number=Plur	18	conj	_	_
+21	съобщения	съобщение	NOUN	Ncnpi	Definite=Ind|Gender=Neut|Number=Plur	16	nmod	_	_
+22	или	или	CCONJ	Cp	_	23	cc	_	_
+23	заплахи	заплаха	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	4	conj	_	_
+24	през	през	ADP	R	_	25	case	_	_
+25	платформите	платформа	NOUN	Ncfpd	Definite=Def|Gender=Fem|Number=Plur	23	nmod	_	_
+26	за	за	ADP	R	_	27	case	_	_
+27	съобщения	съобщение	NOUN	Ncnpi	Definite=Ind|Gender=Neut|Number=Plur	25	nmod	_	SpaceAfter=No
+28	.	.	PUNCT	punct	_	3	punct	_	SpacesAfter=\n
+
+# sent_id = 4
+# text = Тормозът лице в лице често съпътства кибертормоза.
+1	Тормозът	тормоз	NOUN	Ncmsf	Definite=Def|Gender=Masc|Number=Sing	6	nsubj	_	_
+2	лице	лице	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	1	nmod	_	_
+3	в	в	ADP	R	_	4	case	_	_
+4	лице	лице	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	2	nmod	_	_
+5	често	често	ADV	Dm	Degree=Pos	6	advmod	_	_
+6	съпътства	съпътствам	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+7	кибертормоза	кибертормоза	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	6	obj	_	SpaceAfter=No
+8	.	.	PUNCT	punct	_	6	punct	_	SpacesAfter=\n
+
+# sent_id = 5
+# text = Но когато тормозенето е онлайн, може да предизвика нежелано внимание към потърпевшия от по-голяма група хора, включително непознати.
+1	Но	но	CCONJ	Cc	_	7	cc	_	_
+2	когато	когато	ADV	Prt	PronType=Rel	5	advmod	_	_
+3	тормозенето	тормозене	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	5	nsubj	_	_
+4	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	5	cop	_	_
+5	онлайн	онлайн	ADJ	Amsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	7	advcl	_	SpaceAfter=No
+6	,	,	PUNCT	punct	_	5	punct	_	_
+7	може	мога	VERB	Vpiif-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+8	да	да	AUX	Tx	_	9	aux	_	_
+9	предизвика	предизвикам	VERB	Vpptf-r3s	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	7	xcomp	_	_
+10	нежелано	нежелан	ADJ	Ansi	Definite=Ind|Degree=Pos|Gender=Neut|Number=Sing	11	amod	_	_
+11	внимание	внимание	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	9	obj	_	_
+12	към	към	ADP	R	_	17	case	_	_
+13	потърпевшия	потърпевш	ADJ	Amsh	Definite=Def|Degree=Pos|Gender=Masc|Number=Sing	11	amod	_	_
+14	от	от	ADP	R	_	16	case	_	_
+15	по-голяма	голям	ADJ	Afsi	Definite=Ind|Degree=Cmp|Gender=Fem|Number=Sing	16	amod	_	_
+16	група	група	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	13	obl	_	_
+17	хора	хора	NOUN	Nc-li	Definite=Ind|Number=Ptan	16	nmod	_	SpaceAfter=No
+18	,	,	PUNCT	punct	_	20	punct	_	_
+19	включително	включително	ADV	Dd	Degree=Pos	20	advmod	_	_
+20	непознати	непознат	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	17	amod	_	SpaceAfter=No
+21	.	.	PUNCT	punct	_	7	punct	_	SpacesAfter=\n
+
+# sent_id = 6
+# text = Създава се усещане, че човек може да бъде атакуван навсякъде, дори и в собствения си дом.
+1	Създава	създавам	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+2	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	1	expl	_	_
+3	усещане	усещане	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	1	nsubj:pass	_	SpaceAfter=No
+4	,	,	PUNCT	punct	_	7	punct	_	_
+5	че	че	SCONJ	Cs	_	7	mark	_	_
+6	човек	човек	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	10	nsubj:pass	_	_
+7	може	може	VERB	Vpiif-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	3	acl	_	_
+8	да	да	AUX	Tx	_	10	aux	_	_
+9	бъде	бъда	AUX	Vyptf-r3s	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	10	aux:pass	_	_
+10	атакуван	атакувам	VERB	Vpitcv--smi	Aspect=Imp|Definite=Ind|Gender=Masc|Number=Sing|VerbForm=Part|Voice=Pass	7	ccomp	_	_
+11	навсякъде	всякъде	ADV	Pcl	PronType=Tot	10	advmod	_	SpaceAfter=No
+12	,	,	PUNCT	punct	_	18	punct	_	_
+13	дори	дори	PART	Te	_	18	discourse	_	_
+14	и	и	CCONJ	Cp	_	18	cc	_	_
+15	в	в	ADP	R	_	18	case	_	_
+16	собствения	собствен	ADJ	Amsh	Definite=Def|Degree=Pos|Gender=Masc|Number=Sing	18	amod	_	_
+17	си	свой	PRON	Psxto	Case=Nom|Poss=Yes|PronType=Prs|Reflex=Yes	16	det	_	_
+18	дом	дом	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	10	obl	_	SpaceAfter=No
+19	.	.	PUNCT	punct	_	1	punct	_	SpacesAfter=\n
+
+# sent_id = 7
+# text = Кибертормозът засяга жертвите по много начини, като последиците от него могат да бъдат психически, емоционални и физически.
+1	Кибертормозът	кибертормоз	NOUN	Ncmsf	Definite=Def|Gender=Masc|Number=Sing	2	nsubj	_	_
+2	засяга	засягам-(се)	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+3	жертвите	жертва	NOUN	Ncfpd	Definite=Def|Gender=Fem|Number=Plur	2	obj	_	_
+4	по	по	ADP	R	_	6	case	_	_
+5	много	много	ADV	Md-pi	Definite=Ind|Degree=Pos|Number=Plur|NumType=Card	6	advmod	_	_
+6	начини	начин	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	2	obl	_	SpaceAfter=No
+7	,	,	PUNCT	punct	_	12	punct	_	_
+8	като	като	SCONJ	Cs	_	12	mark	_	_
+9	последиците	последица	NOUN	Ncfpd	Definite=Def|Gender=Fem|Number=Plur	12	nsubj	_	_
+10	от	от	ADP	R	_	11	case	_	_
+11	него	аз	PRON	Ppelas3m	Case=Acc|Gender=Masc|Number=Sing|Person=3|PronType=Prs	9	nmod	_	_
+12	могат	мога	VERB	Vpiif-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	2	advcl	_	_
+13	да	да	AUX	Tx	_	15	aux	_	_
+14	бъдат	бъда	AUX	Vyptf-r3p	Aspect=Perf|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	15	cop	_	_
+15	психически	психически	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	12	xcomp	_	SpaceAfter=No
+16	,	,	PUNCT	punct	_	17	punct	_	_
+17	емоционални	емоционален	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	15	conj	_	_
+18	и	и	CCONJ	Cp	_	19	cc	_	_
+19	физически	физически	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	15	conj	_	SpaceAfter=No
+20	.	.	PUNCT	punct	_	2	punct	_	SpacesAfter=\n
+
+# sent_id = 8
+# text = Тормозените се чувстват нещастни, потиснати и вечно уморени, губят интерес към нещата, които обичат, страдат от нарушения на съня.
+1	Тормозените	тормозен	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	3	nsubj	_	_
+2	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	3	expl	_	_
+3	чувстват	чувствам-(се)	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+4	нещастни	нещастен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	3	obj	_	SpaceAfter=No
+5	,	,	PUNCT	punct	_	6	punct	_	_
+6	потиснати	потисна-(се)	ADJ	Vpptcv--p-i	Aspect=Perf|Definite=Ind|Degree=Pos|Number=Plur|VerbForm=Part|Voice=Pass	4	conj	_	_
+7	и	и	CCONJ	Cp	_	9	cc	_	_
+8	вечно	вечно	ADV	Dm	Degree=Pos	9	advmod	_	_
+9	уморени	уморя-(се)	ADJ	Vpptcv--p-i	Aspect=Perf|Definite=Ind|Degree=Pos|Number=Plur|VerbForm=Part|Voice=Pass	4	conj	_	SpaceAfter=No
+10	,	,	PUNCT	punct	_	11	punct	_	_
+11	губят	губя-(се)	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	3	conj	_	_
+12	интерес	интерес	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	11	obj	_	_
+13	към	към	ADP	R	_	14	case	_	_
+14	нещата	някой	DET	Pfe-op--d	Case=Nom|Definite=Def|Number=Plur|PronType=Ind	12	nmod	_	SpaceAfter=No
+15	,	,	PUNCT	punct	_	17	punct	_	_
+16	които	който	PRON	Pre-op	Case=Nom|Number=Plur|PronType=Rel	17	obj	_	_
+17	обичат	обичам	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	14	acl:relcl	_	SpaceAfter=No
+18	,	,	PUNCT	punct	_	19	punct	_	_
+19	страдат	страдам	VERB	Vpiif-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	17	conj	_	_
+20	от	от	ADP	R	_	21	case	_	_
+21	нарушения	нарушение	NOUN	Ncnpi	Definite=Ind|Gender=Neut|Number=Plur	19	iobj	_	_
+22	на	на	ADP	R	_	23	case	_	_
+23	съня	сън	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	21	nmod	_	SpaceAfter=No
+24	.	.	PUNCT	punct	_	3	punct	_	SpacesAfter=\n
+
+# sent_id = 9
+# text = Усещането, че са обект на присмех или тормоз от околните, пречи на жертвите да споделят проблема си и да потърсят решение.
+1	Усещането	усещане	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	13	nsubj	_	SpaceAfter=No
+2	,	,	PUNCT	punct	_	5	punct	_	_
+3	че	че	SCONJ	Cs	_	5	mark	_	_
+4	са	съм	AUX	Vxitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	5	cop	_	_
+5	обект	обект	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	1	acl	_	_
+6	на	на	ADP	R	_	7	case	_	_
+7	присмех	присмех	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	5	nmod	_	_
+8	или	или	CCONJ	Cp	_	9	cc	_	_
+9	тормоз	тормоз	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	7	conj	_	_
+10	от	от	ADP	R	_	11	case	_	_
+11	околните	околен	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	7	nmod	_	SpaceAfter=No
+12	,	,	PUNCT	punct	_	5	punct	_	_
+13	пречи	преча-(се)	VERB	Vpiif-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+14	на	на	ADP	R	_	15	case	_	_
+15	жертвите	жертва	NOUN	Ncfpd	Definite=Def|Gender=Fem|Number=Plur	17	iobj	_	_
+16	да	да	AUX	Tx	_	17	aux	_	_
+17	споделят	споделям	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	13	ccomp	_	_
+18	проблема	проблем	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	17	obj	_	_
+19	си	свой	PRON	Psxto	Case=Nom|Poss=Yes|PronType=Prs|Reflex=Yes	18	det	_	_
+20	и	и	CCONJ	Cp	_	22	cc	_	_
+21	да	да	AUX	Tx	_	22	aux	_	_
+22	потърсят	потърся	VERB	Vpptf-r3p	Aspect=Perf|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	17	conj	_	_
+23	решение	решение	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	22	obj	_	SpaceAfter=No
+24	.	.	PUNCT	punct	_	13	punct	_	SpacesAfter=\n
+
+# sent_id = 10
+# text = В някои крайни случаи кибертормозът може да има още по-сериозни последици.
+1	В	в	ADP	R	_	4	case	_	_
+2	някои	някой	DET	Pfe-op	Case=Nom|Number=Plur|PronType=Ind	4	det	_	_
+3	крайни	краен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	4	amod	_	_
+4	случаи	случай	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	6	obl	_	_
+5	кибертормозът	кибертормоз	NOUN	Ncmsf	Definite=Def|Gender=Masc|Number=Sing	6	nsubj	_	_
+6	може	мога	VERB	Vpiif-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+7	да	да	AUX	Tx	_	8	aux	_	_
+8	има	имам	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	6	xcomp	_	_
+9	още	още	ADV	Dq	Degree=Pos	10	advmod	_	_
+10	по-сериозни	сериозен	ADJ	A-pi	Definite=Ind|Degree=Cmp|Number=Plur	11	amod	_	_
+11	последици	последица	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	8	obj	_	SpaceAfter=No
+12	.	.	PUNCT	punct	_	6	punct	_	SpacesAfter=\n
+
+# sent_id = 11
+# text = Ако си тийнейджър и смяташ, че върху теб се упражнява тормоз, първата крачка е да потърсиш помощ от възрастен, на когото имаш доверие, например родител или роднина.
+1	Ако	ако	SCONJ	Cs	_	3	mark	_	_
+2	си	съм	AUX	Vxitf-r2s	Aspect=Imp|Mood=Ind|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin|Voice=Act	3	cop	_	_
+3	тийнейджър	тийнейджър	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	16	advcl	_	_
+4	и	и	CCONJ	Cp	_	5	cc	_	_
+5	смяташ	смятам	VERB	Vpitf-r2s	Aspect=Imp|Mood=Ind|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin|Voice=Act	3	conj	_	SpaceAfter=No
+6	,	,	PUNCT	punct	_	11	punct	_	_
+7	че	че	SCONJ	Cs	_	11	mark	_	_
+8	върху	върху	ADP	R	_	9	case	_	_
+9	теб	аз	PRON	Ppelas2	Case=Acc|Number=Sing|Person=2|PronType=Prs	11	iobj	_	_
+10	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	11	expl	_	_
+11	упражнява	упражнявам-(се)	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	5	ccomp	_	_
+12	тормоз	тормоз	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	11	nsubj:pass	_	SpaceAfter=No
+13	,	,	PUNCT	punct	_	11	punct	_	_
+14	първата	пръв	ADJ	Mofsd	Definite=Def|Degree=Pos|Gender=Fem|Number=Sing|NumType=Ord	15	amod	_	_
+15	крачка	крачка	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	16	nsubj	_	_
+16	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+17	да	да	AUX	Tx	_	18	aux	_	_
+18	потърсиш	потърся	VERB	Vpptf-r2s	Aspect=Perf|Mood=Ind|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin|Voice=Act	16	ccomp	_	_
+19	помощ	помощ	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	18	obj	_	_
+20	от	от	ADP	R	_	21	case	_	_
+21	възрастен	възрастен	ADJ	Amsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	18	iobj	_	SpaceAfter=No
+22	,	,	PUNCT	punct	_	25	punct	_	_
+23	на	на	ADP	R	_	24	case	_	_
+24	когото	който	PRON	Pre-as-m	Animacy=Anim|Case=Acc|Gender=Masc|Number=Sing|PronType=Rel	25	iobj	_	_
+25	имаш	имам	VERB	Vpitf-r2s	Aspect=Imp|Mood=Ind|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin|Voice=Act	21	acl:relcl	_	_
+26	доверие	доверие	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	25	obj	_	SpaceAfter=No
+27	,	,	PUNCT	punct	_	29	punct	_	_
+28	например	например	ADV	Dd	Degree=Pos	29	advmod	_	_
+29	родител	родител	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	26	nmod	_	_
+30	или	или	CCONJ	Cp	_	31	cc	_	_
+31	роднина	роднина	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	29	conj	_	SpaceAfter=No
+32	.	.	PUNCT	punct	_	16	punct	_	SpacesAfter=\n
+
+# sent_id = 12
+# text = В училище може да се обърнеш към педагогическия съветник, класния ръководител или любимия си учител.
+1	В	в	ADP	R	_	2	case	_	_
+2	училище	училище	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	3	obl	_	_
+3	може	може	VERB	Vniif-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+4	да	да	AUX	Tx	_	6	aux	_	_
+5	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	6	expl	_	_
+6	обърнеш	обърна-(се)	VERB	Vpptf-r2s	Aspect=Perf|Mood=Ind|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin|Voice=Act	3	ccomp	_	_
+7	към	към	ADP	R	_	9	case	_	_
+8	педагогическия	педагогически	ADJ	Amsh	Definite=Def|Degree=Pos|Gender=Masc|Number=Sing	9	amod	_	_
+9	съветник	съветник	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	6	iobj	_	SpaceAfter=No
+10	,	,	PUNCT	punct	_	12	punct	_	_
+11	класния	класен	ADJ	Amsh	Definite=Def|Degree=Pos|Gender=Masc|Number=Sing	12	amod	_	_
+12	ръководител	ръководител	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	9	conj	_	_
+13	или	или	CCONJ	Cp	_	16	cc	_	_
+14	любимия	любим	ADJ	Amsh	Definite=Def|Degree=Pos|Gender=Masc|Number=Sing	16	amod	_	_
+15	си	свой	PRON	Psxto	Case=Nom|Poss=Yes|PronType=Prs|Reflex=Yes	14	det	_	_
+16	учител	учител	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	9	conj	_	SpaceAfter=No
+17	.	.	PUNCT	punct	_	3	punct	_	SpacesAfter=\n
+
+# sent_id = 13
+# text = Ако не се чувстваш комфортно да разговаряш с някой познат, използвай телефонната линия за помощ, за да се свържеш с професионален консултант.
+1	Ако	ако	SCONJ	Cs	_	4	mark	_	_
+2	не	не	PART	Tn	Polarity=Neg	4	advmod	_	_
+3	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	4	expl	_	_
+4	чувстваш	чувствам-(се)	VERB	Vpitf-r2s	Aspect=Imp|Mood=Ind|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin|Voice=Act	12	advcl	_	_
+5	комфортно	комфортно	ADV	Dm	Degree=Pos	7	advmod	_	_
+6	да	да	AUX	Tx	_	7	aux	_	_
+7	разговаряш	разговарям	VERB	Vpiif-r2s	Aspect=Imp|Mood=Ind|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin|Voice=Act	4	ccomp	_	_
+8	с	с	ADP	R	_	10	case	_	_
+9	някой	някой	DET	Pfe-os-m	Case=Nom|Gender=Masc|Number=Sing|PronType=Ind	10	det	_	_
+10	познат	познат	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	7	iobj	_	SpaceAfter=No
+11	,	,	PUNCT	punct	_	4	punct	_	_
+12	използвай	използвам	VERB	Vpitz--2s	Aspect=Imp|Mood=Imp|Number=Sing|Person=2|VerbForm=Fin	0	root	_	_
+13	телефонната	телефонен	ADJ	Afsd	Definite=Def|Degree=Pos|Gender=Fem|Number=Sing	14	amod	_	_
+14	линия	линия	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	12	obj	_	_
+15	за	за	ADP	R	_	16	case	_	_
+16	помощ	помощ	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	14	nmod	_	SpaceAfter=No
+17	,	,	PUNCT	punct	_	21	punct	_	_
+18	за	за	ADP	R	ExtPos=SCONJ	21	mark	_	_
+19	да	да	AUX	Tx	_	18	fixed	_	_
+20	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	21	expl	_	_
+21	свържеш	свържа	VERB	Vpptf-r2s	Aspect=Perf|Mood=Ind|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin|Voice=Act	12	advcl	_	_
+22	с	с	ADP	R	_	24	case	_	_
+23	професионален	професионален	ADJ	Amsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	24	amod	_	_
+24	консултант	консултант	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	21	iobj	_	SpaceAfter=No
+25	.	.	PUNCT	punct	_	12	punct	_	SpacesAfter=\n
+
+# sent_id = 14
+# text = Ако тормозът се случва в платформа на социална медия, може да блокираш източника и официално да подадеш сигнал за поведението му до самата медия.
+1	Ако	ако	SCONJ	Cs	_	4	mark	_	_
+2	тормозът	тормоз	NOUN	Ncmsf	Definite=Def|Gender=Masc|Number=Sing	4	nsubj	_	_
+3	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	4	expl	_	_
+4	случва	случвам-(се)	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	11	advcl	_	_
+5	в	в	ADP	R	_	6	case	_	_
+6	платформа	платформа	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	4	iobj	_	_
+7	на	на	ADP	R	_	9	case	_	_
+8	социална	социален	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	9	amod	_	_
+9	медия	медия	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	6	nmod	_	SpaceAfter=No
+10	,	,	PUNCT	punct	_	4	punct	_	_
+11	може	може	VERB	Vniif-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+12	да	да	AUX	Tx	_	13	aux	_	_
+13	блокираш	блокирам	VERB	Vpptf-r2s	Aspect=Perf|Mood=Ind|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin|Voice=Act	11	xcomp	_	_
+14	източника	източник	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	13	obj	_	_
+15	и	и	CCONJ	Cp	_	18	cc	_	_
+16	официално	официално	ADV	Dm	Degree=Pos	18	advmod	_	_
+17	да	да	AUX	Tx	_	18	aux	_	_
+18	подадеш	подам-(се)	VERB	Vpptf-r2s	Aspect=Perf|Mood=Ind|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin|Voice=Act	13	conj	_	_
+19	сигнал	сигнал	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	18	obj	_	_
+20	за	за	ADP	R	_	21	case	_	_
+21	поведението	поведение	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	19	nmod	_	_
+22	му	мой	PRON	Psot--3--m	Person=3|Poss=Yes|PronType=Prs	21	det	_	_
+23	до	до	ADP	R	_	25	case	_	_
+24	самата	сам	ADJ	Afsd	Definite=Def|Degree=Pos|Gender=Fem|Number=Sing	25	amod	_	_
+25	медия	медия	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	21	nmod	_	SpaceAfter=No
+26	.	.	PUNCT	punct	_	11	punct	_	SpacesAfter=\n
+
+# sent_id = 15
+# text = Компанията, която управлява платформата, е длъжна да се грижи за сигурността на потребителите си.
+1	Компанията	компания	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	8	nsubj	_	SpaceAfter=No
+2	,	,	PUNCT	punct	_	4	punct	_	_
+3	която	който	PRON	Pre-os-f	Case=Nom|Gender=Fem|Number=Sing|PronType=Rel	4	nsubj	_	_
+4	управлява	управлявам	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	1	acl:relcl	_	_
+5	платформата	платформа	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	4	obj	_	SpaceAfter=No
+6	,	,	PUNCT	punct	_	4	punct	_	_
+7	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	8	cop	_	_
+8	длъжна	длъжен	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	0	root	_	_
+9	да	да	AUX	Tx	_	11	aux	_	_
+10	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	11	expl	_	_
+11	грижи	грижа-се	VERB	Vpiif-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	8	csubj	_	_
+12	за	за	ADP	R	_	13	case	_	_
+13	сигурността	сигурност	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	11	iobj	_	_
+14	на	на	ADP	R	_	15	case	_	_
+15	потребителите	потребител	NOUN	Ncmpd	Definite=Def|Gender=Masc|Number=Plur	13	nmod	_	_
+16	си	свой	PRON	Psxto	Case=Nom|Poss=Yes|PronType=Prs|Reflex=Yes	15	det	_	SpaceAfter=No
+17	.	.	PUNCT	punct	_	8	punct	_	SpacesAfter=\n
+
+# sent_id = 16
+# text = Би било полезно да събереш доказателства – текстови съобщения и снимки на екрана с постове в социалните мрежи, за да покажеш какво се случва.
+1	Би	съм	AUX	Vxitu-o3s	Aspect=Imp|Mood=Cnd|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	3	aux	_	_
+2	било	съм	AUX	Vxitcat-sni	Aspect=Imp|Definite=Ind|Gender=Neut|Mood=Ind|Number=Sing|VerbForm=Part|Voice=Act	3	cop	_	_
+3	полезно	полезно	ADV	Dm	Degree=Pos	0	root	_	_
+4	да	да	AUX	Tx	_	5	aux	_	_
+5	събереш	събера-(се)	VERB	Vpptf-r2s	Aspect=Perf|Mood=Ind|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin|Voice=Act	3	csubj	_	_
+6	доказателства	доказателство	NOUN	Ncnpi	Definite=Ind|Gender=Neut|Number=Plur	5	obj	_	_
+7	–	–	ADP	R	_	9	case	_	_
+8	текстови	текстов	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	9	amod	_	_
+9	съобщения	съобщение	NOUN	Ncnpi	Definite=Ind|Gender=Neut|Number=Plur	6	nmod	_	_
+10	и	и	CCONJ	Cp	_	11	cc	_	_
+11	снимки	снимка	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	9	conj	_	_
+12	на	на	ADP	R	_	13	case	_	_
+13	екрана	екран	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	9	nmod	_	_
+14	с	с	ADP	R	_	15	case	_	_
+15	постове	пост	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	9	nmod	_	_
+16	в	в	ADP	R	_	18	case	_	_
+17	социалните	социален	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	18	amod	_	_
+18	мрежи	мрежа	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	15	nmod	_	SpaceAfter=No
+19	,	,	PUNCT	punct	_	22	punct	_	_
+20	за	за	ADP	R	ExtPos=SCONJ	22	mark	_	_
+21	да	да	AUX	Tx	_	20	fixed	_	_
+22	покажеш	покажа	VERB	Vpptf-r2s	Aspect=Perf|Mood=Ind|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin|Voice=Act	3	advcl	_	_
+23	какво	какъв	DET	Pia--s-n	Gender=Neut|Number=Sing|PronType=Int	25	nsubj	_	_
+24	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	25	expl	_	_
+25	случва	случвам-(се)	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	22	ccomp	_	SpaceAfter=No
+26	.	.	PUNCT	punct	_	3	punct	_	SpacesAfter=\n
+
+# sent_id = 17
+# text = Ако вследствие на кибертормоз почувстваш, че животът ти е непосредствено застрашен, не се колебай да се свържеш с полицията.
+1	Ако	ако	SCONJ	Cs	_	5	mark	_	_
+2	вследствие	вследствие	ADP	R	_	5	mark	_	_
+3	на	на	ADP	R	_	4	case	_	_
+4	кибертормоз	кибертормоз	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	5	obl	_	_
+5	почувстваш	почувствам-(се)	VERB	Vpptf-r2s	Aspect=Perf|Mood=Ind|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin|Voice=Act	16	advcl	_	SpaceAfter=No
+6	,	,	PUNCT	punct	_	12	punct	_	_
+7	че	че	SCONJ	Cs	_	12	mark	_	_
+8	животът	живот	NOUN	Ncmsf	Definite=Def|Gender=Masc|Number=Sing	12	nsubj	_	_
+9	ти	твой	PRON	Psot--2	Person=2|Poss=Yes|PronType=Prs	8	det	_	_
+10	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	12	cop	_	_
+11	непосредствено	непосредствено	ADV	Dm	Degree=Pos	12	advmod	_	_
+12	застрашен	застраша	ADJ	Vpptcv--smi	Aspect=Perf|Definite=Ind|Gender=Masc|Number=Sing|VerbForm=Part|Voice=Pass	5	ccomp	_	SpaceAfter=No
+13	,	,	PUNCT	punct	_	5	punct	_	_
+14	не	не	PART	Tn	Polarity=Neg	16	advmod	_	_
+15	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	16	expl	_	_
+16	колебай	колебам	VERB	Vpiiz--2s	Aspect=Imp|Mood=Imp|Number=Sing|Person=2|VerbForm=Fin	0	root	_	_
+17	да	да	AUX	Tx	_	19	aux	_	_
+18	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	19	expl	_	_
+19	свържеш	свържа	VERB	Vpptf-r2s	Aspect=Perf|Mood=Ind|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin|Voice=Act	16	ccomp	_	_
+20	с	с	ADP	R	_	21	case	_	_
+21	полицията	полиция	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	19	iobj	_	SpaceAfter=No
+22	.	.	PUNCT	punct	_	16	punct	_	SpacesAfter=\n
+
+# sent_id = 18
+# text = Тормозът трябва да бъде докладван от всеки като нещо важно.
+1	Тормозът	тормоз	NOUN	Ncmsf	Definite=Def|Gender=Masc|Number=Sing	5	nsubj:pass	_	_
+2	трябва	трябва	VERB	Vniif-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+3	да	да	AUX	Tx	_	5	aux	_	_
+4	бъде	бъда	AUX	Vyptf-r3s	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	5	aux:pass	_	_
+5	докладван	докладвам	VERB	Vpitcv--smi	Aspect=Imp|Definite=Ind|Gender=Masc|Number=Sing|VerbForm=Part|Voice=Pass	2	ccomp	_	_
+6	от	от	ADP	R	_	7	case	_	_
+7	всеки	всеки	PRON	Pce-os-m	Case=Nom|Gender=Masc|Number=Sing|PronType=Tot	5	iobj	_	_
+8	като	като	ADP	R	_	9	case	_	_
+9	нещо	някой	DET	Pfe-os-ni	Case=Nom|Definite=Ind|Gender=Neut|Number=Sing|PronType=Ind	5	obl	_	_
+10	важно	важен	ADJ	Ansi	Definite=Ind|Degree=Pos|Gender=Neut|Number=Sing	5	advmod	_	SpaceAfter=No
+11	.	.	PUNCT	punct	_	2	punct	_	SpacesAfter=\n
+
+# sent_id = 19
+# text = Само така той може да бъде спрян.
+1	Само	само	ADV	Dd	Degree=Pos	2	advmod	_	_
+2	така	така	ADV	Pdm	PronType=Dem	4	advmod	_	_
+3	той	аз	PRON	Ppe-os3m	Case=Nom|Gender=Masc|Number=Sing|Person=3|PronType=Prs	7	nsubj:pass	_	_
+4	може	може	VERB	Vniif-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+5	да	да	AUX	Tx	_	7	aux	_	_
+6	бъде	бъда	AUX	Vyptf-r3s	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	7	aux:pass	_	_
+7	спрян	спра-(се)	VERB	Vpptcv--smi	Aspect=Perf|Definite=Ind|Gender=Masc|Number=Sing|VerbForm=Part|Voice=Pass	4	ccomp	_	SpaceAfter=No
+8	.	.	PUNCT	punct	_	4	punct	_	SpaceAfter=No
+

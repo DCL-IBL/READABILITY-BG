@@ -1,0 +1,388 @@
+# newdoc id = 12klas_009
+# grade = 12
+# level = 10
+# type = informational
+# source_set = exam
+# generator = UDPipe 2, https://lindat.mff.cuni.cz/services/udpipe
+# udpipe_model = bulgarian-btb-ud-2.17-251125
+# udpipe_model_licence = CC BY-NC-SA
+# newdoc
+# newpar
+# sent_id = 1
+# text = – Как гледате на опитите днес да се смесват оперни гласове с попмузика?
+1	–	–	CCONJ	Cc	_	3	cc	_	_
+2	Как	как	ADV	Pim	PronType=Int	3	advmod	_	_
+3	гледате	гледам	VERB	Vpitf-r2p	Aspect=Imp|Mood=Ind|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+4	на	на	ADP	R	_	5	case	_	_
+5	опитите	опит	NOUN	Ncmpd	Definite=Def|Gender=Masc|Number=Plur	3	iobj	_	_
+6	днес	днес	ADV	Dt	Degree=Pos	9	advmod	_	_
+7	да	да	AUX	Tx	_	9	aux	_	_
+8	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	9	expl	_	_
+9	смесват	смесвам	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	5	acl	_	_
+10	оперни	оперен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	11	amod	_	_
+11	гласове	глас	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	9	nsubj:pass	_	_
+12	с	с	ADP	R	_	13	case	_	_
+13	попмузика	попмузика	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	9	iobj	_	SpaceAfter=No
+14	?	?	PUNCT	punct	_	3	punct	_	SpacesAfter=\n
+
+# sent_id = 2
+# text = – Аз съм твърде много музикант, за да приема такъв „търговски“ подход.
+1	–	–	CCONJ	Cp	_	6	cc	_	_
+2	Аз	аз	PRON	Ppe-os1	Case=Nom|Number=Sing|Person=1|PronType=Prs	6	nsubj	_	_
+3	съм	съм	AUX	Vxitf-r1s	Aspect=Imp|Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin|Voice=Act	6	cop	_	_
+4	твърде	твърде	ADV	Dq	Degree=Pos	5	advmod	_	_
+5	много	много	ADV	Md-pi	Definite=Ind|Degree=Pos|Number=Plur|NumType=Card	6	advmod	_	_
+6	музикант	музикант	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	0	root	_	SpaceAfter=No
+7	,	,	PUNCT	punct	_	10	punct	_	_
+8	за	за	ADP	R	ExtPos=SCONJ	10	mark	_	_
+9	да	да	AUX	Tx	_	8	fixed	_	_
+10	приема	приема	VERB	Vpptf-r1s	Aspect=Perf|Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin|Voice=Act	6	advcl	_	_
+11	такъв	такъв	DET	Pda--s-m	Gender=Masc|Number=Sing|PronType=Dem	14	det	_	_
+12	„	„	PUNCT	punct	_	14	punct	_	SpaceAfter=No
+13	търговски“	търговски“	ADJ	Amsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	14	amod	_	_
+14	подход	подход	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	10	obj	_	SpaceAfter=No
+15	.	.	PUNCT	punct	_	6	punct	_	SpacesAfter=\n
+
+# sent_id = 3
+# text = Зная, че живеем в света на телевизията, на високите технологии.
+1	Зная	знам	VERB	Vpiif-r1s	Aspect=Imp|Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	SpaceAfter=No
+2	,	,	PUNCT	punct	_	4	punct	_	_
+3	че	че	SCONJ	Cs	_	4	mark	_	_
+4	живеем	живея	VERB	Vpitf-r1p	Aspect=Imp|Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin|Voice=Act	1	ccomp	_	_
+5	в	в	ADP	R	_	6	case	_	_
+6	света	свят	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	4	obl	_	_
+7	на	на	ADP	R	_	8	case	_	_
+8	телевизията	телевизия	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	6	nmod	_	SpaceAfter=No
+9	,	,	PUNCT	punct	_	12	punct	_	_
+10	на	на	ADP	R	_	12	case	_	_
+11	високите	висок	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	12	amod	_	_
+12	технологии	технология	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	8	conj	_	SpaceAfter=No
+13	.	.	PUNCT	punct	_	1	punct	_	SpacesAfter=\n
+
+# sent_id = 4
+# text = Аз не съм правила никога компромис, а подобно смесване на жанровете е компромис.
+1	Аз	аз	PRON	Ppe-os1	Case=Nom|Number=Sing|Person=1|PronType=Prs	4	nsubj	_	_
+2	не	не	PART	Tn	Polarity=Neg	4	advmod	_	_
+3	съм	съм	AUX	Vxitf-r1s	Aspect=Imp|Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin|Voice=Act	4	aux	_	_
+4	правила	правя-(се)	VERB	Vpitcao-sfi	Aspect=Imp|Definite=Ind|Gender=Fem|Number=Sing|Tense=Past|VerbForm=Part|Voice=Act	0	root	_	_
+5	никога	никога	ADV	Pnt	PronType=Neg	6	advmod	_	_
+6	компромис	компромис	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	4	obj	_	SpaceAfter=No
+7	,	,	PUNCT	punct	_	8	punct	_	_
+8	а	а	CCONJ	Cp	_	14	cc	_	_
+9	подобно	подобен	ADJ	Ansi	Definite=Ind|Degree=Pos|Gender=Neut|Number=Sing	10	amod	_	_
+10	смесване	смесване	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	14	nsubj	_	_
+11	на	на	ADP	R	_	12	case	_	_
+12	жанровете	жанр	NOUN	Ncmpd	Definite=Def|Gender=Masc|Number=Plur	10	nmod	_	_
+13	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	14	cop	_	_
+14	компромис	компромис	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	4	conj	_	SpaceAfter=No
+15	.	.	PUNCT	punct	_	4	punct	_	SpacesAfter=\n
+
+# sent_id = 5
+# text = Смятам, че влезе ли в друг жанр, оперният певец става смешен.
+1	Смятам	смятам	VERB	Vpitf-r1s	Aspect=Imp|Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	SpaceAfter=No
+2	,	,	PUNCT	punct	_	4	punct	_	_
+3	че	че	SCONJ	Cs	_	4	mark	_	_
+4	влезе	вляза	VERB	Vppif-r3s	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	1	ccomp	_	_
+5	ли	ли	PART	Ti	_	4	discourse	_	_
+6	в	в	ADP	R	_	8	case	_	_
+7	друг	друг	ADJ	Amsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	8	amod	_	_
+8	жанр	жанр	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	4	iobj	_	SpaceAfter=No
+9	,	,	PUNCT	punct	_	4	punct	_	_
+10	оперният	оперен	ADJ	Amsf	Definite=Def|Degree=Pos|Gender=Masc|Number=Sing	11	amod	_	_
+11	певец	певец	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	12	nsubj	_	_
+12	става	ставам	VERB	Vpiif-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	1	ccomp	_	_
+13	смешен	смешен	ADJ	Amsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	12	obj	_	SpaceAfter=No
+14	.	.	PUNCT	punct	_	1	punct	_	SpacesAfter=\n
+
+# sent_id = 6
+# text = Ние, оперните певци, имаме съвсем друга гласова постановка, най-важното – естетиката ни е друга.
+1	Ние	аз	PRON	Ppe-op1	Case=Nom|Number=Plur|Person=1|PronType=Prs	6	nsubj	_	SpaceAfter=No
+2	,	,	PUNCT	punct	_	4	punct	_	_
+3	оперните	оперен	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	4	amod	_	_
+4	певци	певец	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	1	conj	_	SpaceAfter=No
+5	,	,	PUNCT	punct	_	4	punct	_	_
+6	имаме	имам	VERB	Vpitf-r1p	Aspect=Imp|Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+7	съвсем	съвсем	ADV	Dq	Degree=Pos	8	advmod	_	_
+8	друга	друг	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	10	amod	_	_
+9	гласова	гласов	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	10	amod	_	_
+10	постановка	постановка	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	6	obj	_	SpaceAfter=No
+11	,	,	PUNCT	punct	_	17	punct	_	_
+12	най-важното	важен	ADJ	Ansd	Definite=Def|Degree=Sup|Gender=Neut|Number=Sing	17	nsubj	_	_
+13	–	–	PRON	Ncnsi	_	14	det	_	_
+14	естетиката	естетика	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	17	nsubj	_	_
+15	ни	наш	PRON	Pszt--1	Person=1|Poss=Yes|PronType=Prs	14	det	_	_
+16	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	17	cop	_	_
+17	друга	друг	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	6	conj	_	SpaceAfter=No
+18	.	.	PUNCT	punct	_	6	punct	_	SpacesAfter=\n
+
+# sent_id = 7
+# text = Нямаме вкус към „леката“ музика.
+1	Нямаме	нямам	VERB	Vpitf-r1p	Aspect=Imp|Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+2	вкус	вкус	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	1	obj	_	_
+3	към	към	ADP	R	_	6	case	_	_
+4	„	„	PUNCT	punct	_	6	punct	_	SpaceAfter=No
+5	леката“	лекатам	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	6	amod	_	_
+6	музика	музика	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	2	nmod	_	SpaceAfter=No
+7	.	.	PUNCT	punct	_	1	punct	_	SpacesAfter=\n
+
+# sent_id = 8
+# text = Затова такива опити ми изглеждат доста абсурдни.
+1	Затова	затова	ADV	Pds	_	5	advmod	_	_
+2	такива	такъв	DET	Pda--p	Number=Plur|PronType=Dem	3	det	_	_
+3	опити	опит	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	5	nsubj	_	_
+4	ми	аз	PRON	Ppetds1	Case=Dat|Number=Sing|Person=1|PronType=Prs	5	iobj	_	_
+5	изглеждат	изглеждам	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+6	доста	доста	ADV	Dq	Degree=Pos	7	advmod	_	_
+7	абсурдни	абсурден	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	5	obj	_	SpaceAfter=No
+8	.	.	PUNCT	punct	_	5	punct	_	SpacesAfter=\n
+
+# sent_id = 9
+# text = – Смятате ли, че интернет поколението има това специфично музикално чувство, което е характерно за операта?
+1	–	–	CCONJ	Te	_	2	cc	_	_
+2	Смятате	смятам	VERB	Vpitf-r2p	Aspect=Imp|Mood=Ind|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+3	ли	ли	PART	Ti	_	2	discourse	_	SpaceAfter=No
+4	,	,	PUNCT	punct	_	8	punct	_	_
+5	че	че	SCONJ	Cs	_	8	mark	_	_
+6	интернет	интернет	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	8	nsubj	_	_
+7	поколението	поколение	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	8	nsubj	_	_
+8	има	имам	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	2	ccomp	_	_
+9	това	този	DET	Pde-os-n	Case=Nom|Gender=Neut|Number=Sing|PronType=Dem	12	det	_	_
+10	специфично	специфичен	ADJ	Ansi	Definite=Ind|Degree=Pos|Gender=Neut|Number=Sing	12	amod	_	_
+11	музикално	музикален	ADJ	Ansi	Definite=Ind|Degree=Pos|Gender=Neut|Number=Sing	12	amod	_	_
+12	чувство	чувство	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	8	obj	_	SpaceAfter=No
+13	,	,	PUNCT	punct	_	16	punct	_	_
+14	което	който	PRON	Pre-os-n	Case=Nom|Gender=Neut|Number=Sing|PronType=Rel	16	nsubj	_	_
+15	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	16	cop	_	_
+16	характерно	характерен	ADJ	Ansi	Definite=Ind|Degree=Pos|Gender=Neut|Number=Sing	12	acl:relcl	_	_
+17	за	за	ADP	R	_	18	case	_	_
+18	операта	опера	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	16	obl	_	SpaceAfter=No
+19	?	?	PUNCT	punct	_	2	punct	_	SpacesAfter=\n
+
+# sent_id = 10
+# text = – Аз самата не съм от това поколение.
+1	–	–	CCONJ	Cc	_	8	discourse	_	_
+2	Аз	аз	PRON	Ppe-os1	Case=Nom|Number=Sing|Person=1|PronType=Prs	8	nsubj	_	_
+3	самата	сам	ADJ	Afsd	Definite=Def|Degree=Pos|Gender=Fem|Number=Sing	8	nsubj	_	_
+4	не	не	PART	Tn	Polarity=Neg	8	advmod	_	_
+5	съм	съм	AUX	Vxitf-r1s	Aspect=Imp|Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin|Voice=Act	8	cop	_	_
+6	от	от	ADP	R	_	8	case	_	_
+7	това	този	DET	Pde-os-n	Case=Nom|Gender=Neut|Number=Sing|PronType=Dem	8	det	_	_
+8	поколение	поколение	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	0	root	_	SpaceAfter=No
+9	.	.	PUNCT	punct	_	8	punct	_	SpacesAfter=\n
+
+# sent_id = 11
+# text = Наистина всичко се променя, но смятам, че културата трябва да се съхрани.
+1	Наистина	наистина	ADV	Dm	Degree=Pos	4	advmod	_	_
+2	всичко	всеки	PRON	Pce-os-n	Case=Nom|Gender=Neut|Number=Sing|PronType=Tot	4	nsubj	_	_
+3	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	4	expl	_	_
+4	променя	променям-(се)	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	SpaceAfter=No
+5	,	,	PUNCT	punct	_	6	punct	_	_
+6	но	но	CCONJ	Cc	_	7	cc	_	_
+7	смятам	смятам	VERB	Vpitf-r1s	Aspect=Imp|Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin|Voice=Act	4	conj	_	SpaceAfter=No
+8	,	,	PUNCT	punct	_	11	punct	_	_
+9	че	че	SCONJ	Cs	_	11	mark	_	_
+10	културата	култура	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	14	nsubj	_	_
+11	трябва	трябва	VERB	Vniif-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	7	ccomp	_	_
+12	да	да	AUX	Tx	_	14	aux	_	_
+13	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	14	expl	_	_
+14	съхрани	съхраня-(се)	VERB	Vpptf-r3s	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	11	ccomp	_	SpaceAfter=No
+15	.	.	PUNCT	punct	_	4	punct	_	SpacesAfter=\n
+
+# sent_id = 12
+# text = Човекът има потребност от изкуството, а не само от компютъра и от цифрите.
+1	Човекът	човек	NOUN	Ncmsf	Definite=Def|Gender=Masc|Number=Sing	2	nsubj	_	_
+2	има	имам	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+3	потребност	потребност	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	2	obj	_	_
+4	от	от	ADP	R	_	5	case	_	_
+5	изкуството	изкуство	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	3	nmod	_	SpaceAfter=No
+6	,	,	PUNCT	punct	_	7	punct	_	_
+7	а	а	CCONJ	Cp	_	11	cc	_	_
+8	не	не	PART	Tn	Polarity=Neg	9	advmod	_	_
+9	само	само	ADV	Dd	Degree=Pos	11	advmod	_	_
+10	от	от	ADP	R	_	11	case	_	_
+11	компютъра	компютър	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	3	conj	_	_
+12	и	и	CCONJ	Cp	_	14	cc	_	_
+13	от	от	ADP	R	_	14	case	_	_
+14	цифрите	цифра	NOUN	Ncfpd	Definite=Def|Gender=Fem|Number=Plur	11	conj	_	SpaceAfter=No
+15	.	.	PUNCT	punct	_	2	punct	_	SpacesAfter=\n
+
+# sent_id = 13
+# text = Ние, по-старите, трябва да предадем своя опит на младото поколение, да му внушим, че оперното изкуство възвисява духа.
+1	Ние	аз	PRON	Ppe-op1	Case=Nom|Number=Plur|Person=1|PronType=Prs	5	nsubj	_	SpaceAfter=No
+2	,	,	PUNCT	punct	_	3	punct	_	_
+3	по-старите	стар	ADJ	A-pd	Definite=Def|Degree=Cmp|Number=Plur	1	amod	_	SpaceAfter=No
+4	,	,	PUNCT	punct	_	3	punct	_	_
+5	трябва	трябва	VERB	Vniif-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+6	да	да	AUX	Tx	_	7	aux	_	_
+7	предадем	предам-(се)	VERB	Vpptf-r1p	Aspect=Perf|Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin|Voice=Act	5	ccomp	_	_
+8	своя	свой	DET	Psxlos-mh	Definite=Def|Gender=Masc|Number=Sing|Poss=Yes|PronType=Prs|Reflex=Yes	9	det	_	_
+9	опит	опит	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	7	obj	_	_
+10	на	на	ADP	R	_	12	case	_	_
+11	младото	млад	ADJ	Ansd	Definite=Def|Degree=Pos|Gender=Neut|Number=Sing	12	amod	_	_
+12	поколение	поколение	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	7	iobj	_	SpaceAfter=No
+13	,	,	PUNCT	punct	_	16	punct	_	_
+14	да	да	AUX	Tx	_	16	aux	_	_
+15	му	аз	PRON	Ppetds3m	Case=Dat|Gender=Masc|Number=Sing|Person=3|PronType=Prs	16	iobj	_	_
+16	внушим	внуша-(се)	VERB	Vpptf-r1p	Aspect=Perf|Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin|Voice=Act	7	conj	_	SpaceAfter=No
+17	,	,	PUNCT	punct	_	21	punct	_	_
+18	че	че	SCONJ	Cs	_	21	mark	_	_
+19	оперното	оперен	ADJ	Ansd	Definite=Def|Degree=Pos|Gender=Neut|Number=Sing	20	amod	_	_
+20	изкуство	изкуство	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	21	nsubj	_	_
+21	възвисява	възвисявам-(се)	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	16	ccomp	_	_
+22	духа	дух	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	21	obj	_	SpaceAfter=No
+23	.	.	PUNCT	punct	_	5	punct	_	SpacesAfter=\n
+
+# sent_id = 14
+# text = Не само компютрите правят живота.
+1	Не	не	PART	Tn	Polarity=Neg	2	advmod	_	_
+2	само	само	ADV	Dd	Degree=Pos	3	advmod	_	_
+3	компютрите	компютър	NOUN	Ncmpd	Definite=Def|Gender=Masc|Number=Plur	4	nsubj	_	_
+4	правят	правя-(се)	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+5	живота	живот	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	4	obj	_	SpaceAfter=No
+6	.	.	PUNCT	punct	_	4	punct	_	SpacesAfter=\n
+
+# sent_id = 15
+# text = – Какво ще стане с операта през нашия век?
+1	–	–	CCONJ	Cc	_	4	cc	_	_
+2	Какво	какъв	DET	Pia--s-n	Gender=Neut|Number=Sing|PronType=Int	4	nsubj	_	_
+3	ще	ще	AUX	Tx	_	4	aux	_	_
+4	стане	стана	VERB	Vppif-r3s	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+5	с	с	ADP	R	_	6	case	_	_
+6	операта	опера	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	4	obl	_	_
+7	през	през	ADP	R	_	9	case	_	_
+8	нашия	наш	DET	Pszl-s1mh	Definite=Def|Gender=Masc|Number=Sing|Person=1|Poss=Yes|PronType=Prs	9	det	_	_
+9	век	век	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	6	nmod	_	SpaceAfter=No
+10	?	?	PUNCT	punct	_	4	punct	_	SpacesAfter=\n
+
+# sent_id = 16
+# text = Ще „мутира“ ли под влиянието на съвременните технологии, или ще остане островче на чисто човешкото?
+1	Ще	ще	AUX	Tx	_	3	aux	_	_
+2	„	„	PUNCT	punct	_	3	punct	_	SpaceAfter=No
+3	мутира“	мутирам	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+4	ли	ли	PART	Ti	_	3	discourse	_	_
+5	под	под	ADP	R	_	6	case	_	_
+6	влиянието	влияние	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	3	obl	_	_
+7	на	на	ADP	R	_	9	case	_	_
+8	съвременните	съвременен	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	9	amod	_	_
+9	технологии	технология	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	6	nmod	_	SpaceAfter=No
+10	,	,	PUNCT	punct	_	11	punct	_	_
+11	или	или	CCONJ	Cp	_	13	cc	_	_
+12	ще	ще	AUX	Tx	_	13	aux	_	_
+13	остане	остана	VERB	Vppif-r3s	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	3	conj	_	_
+14	островче	островче	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	13	obj	_	_
+15	на	на	ADP	R	_	17	case	_	_
+16	чисто	чисто	ADV	Dm	Degree=Pos	17	advmod	_	_
+17	човешкото	човешки	ADJ	Ansd	Definite=Def|Degree=Pos|Gender=Neut|Number=Sing	14	nmod	_	SpaceAfter=No
+18	?	?	PUNCT	punct	_	3	punct	_	SpacesAfter=\n
+
+# sent_id = 17
+# text = – Ако нашата цивилизация оживее, ще оживее и операта, ако загине...
+1	–	–	CCONJ	Cc	_	8	cc	_	_
+2	Ако	ако	SCONJ	Cs	_	5	mark	_	_
+3	нашата	наш	DET	Pszl-s1fd	Definite=Def|Gender=Fem|Number=Sing|Person=1|Poss=Yes|PronType=Prs	4	det	_	_
+4	цивилизация	цивилизация	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	5	nsubj	_	_
+5	оживее	оживея	VERB	Vpptf-r3s	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	8	advcl	_	SpaceAfter=No
+6	,	,	PUNCT	punct	_	5	punct	_	_
+7	ще	ще	AUX	Tx	_	8	aux	_	_
+8	оживее	оживея	VERB	Vpptf-r3s	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+9	и	и	CCONJ	Cp	_	10	cc	_	_
+10	операта	опера	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	8	obj	_	SpaceAfter=No
+11	,	,	PUNCT	punct	_	13	punct	_	_
+12	ако	ако	SCONJ	Cs	_	13	mark	_	_
+13	загине	загина	VERB	Vppif-r3s	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	8	advcl	_	SpaceAfter=No
+14	...	...	PUNCT	punct	_	8	punct	_	SpacesAfter=\n
+
+# sent_id = 18
+# text = Но аз се надявам, че цивилизацията ни няма да загине.
+1	Но	но	CCONJ	Cc	_	4	cc	_	_
+2	аз	аз	PRON	Ppe-os1	Case=Nom|Number=Sing|Person=1|PronType=Prs	4	nsubj	_	_
+3	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	4	expl	_	_
+4	надявам	надявам-се	VERB	Vpiif-r1s	Aspect=Imp|Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	SpaceAfter=No
+5	,	,	PUNCT	punct	_	9	punct	_	_
+6	че	че	SCONJ	Cs	_	9	mark	_	_
+7	цивилизацията	цивилизация	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	11	nsubj	_	_
+8	ни	наш	PRON	Pszt--1	Person=1|Poss=Yes|PronType=Prs	7	det	_	_
+9	няма	нямам	VERB	Vnitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	4	ccomp	_	_
+10	да	да	AUX	Tx	_	11	aux	_	_
+11	загине	загина	VERB	Vppif-r3s	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	9	ccomp	_	SpaceAfter=No
+12	.	.	PUNCT	punct	_	4	punct	_	SpacesAfter=\n
+
+# sent_id = 19
+# text = Питала съм се как ще повлияят технологиите на операта.
+1	Питала	питам-(се)	VERB	Vpitcao-sfi	Aspect=Imp|Definite=Ind|Gender=Fem|Number=Sing|Tense=Past|VerbForm=Part|Voice=Act	0	root	_	_
+2	съм	съм	AUX	Vxitf-r1s	Aspect=Imp|Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin|Voice=Act	1	aux	_	_
+3	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	1	expl	_	_
+4	как	как	ADV	Pim	PronType=Int	6	advmod	_	_
+5	ще	ще	AUX	Tx	_	6	aux	_	_
+6	повлияят	повлияя-(се)	VERB	Vpptf-r3p	Aspect=Perf|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	1	ccomp	_	_
+7	технологиите	технология	NOUN	Ncfpd	Definite=Def|Gender=Fem|Number=Plur	6	nsubj	_	_
+8	на	на	ADP	R	_	9	case	_	_
+9	операта	опера	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	7	nmod	_	SpaceAfter=No
+10	.	.	PUNCT	punct	_	1	punct	_	SpacesAfter=\n
+
+# sent_id = 20
+# text = Само преди месец чух един концерт със съвременна музика, в който всичко беше направено от компютри.
+1	Само	само	ADV	Dd	Degree=Pos	3	advmod	_	_
+2	преди	преди	ADP	R	_	3	case	_	_
+3	месец	месец	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	4	obl	_	_
+4	чух	чуя	VERB	Vpptf-o1s	Aspect=Perf|Mood=Ind|Number=Sing|Person=1|Tense=Past|VerbForm=Fin|Voice=Act	0	root	_	_
+5	един	един	DET	Pfe-os-mi	Case=Nom|Definite=Ind|Gender=Masc|Number=Sing|PronType=Ind	6	det	_	_
+6	концерт	концерт	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	4	obj	_	_
+7	със	със	ADP	R	_	9	case	_	_
+8	съвременна	съвременен	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	9	amod	_	_
+9	музика	музика	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	6	nmod	_	SpaceAfter=No
+10	,	,	PUNCT	punct	_	15	punct	_	_
+11	в	в	ADP	R	_	12	case	_	_
+12	който	който	PRON	Pre-os-m	Case=Nom|Gender=Masc|Number=Sing|PronType=Rel	15	obl	_	_
+13	всичко	всеки	PRON	Pce-os-n	Case=Nom|Gender=Neut|Number=Sing|PronType=Tot	15	nsubj:pass	_	_
+14	беше	съм	AUX	Vxitf-t3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	15	aux:pass	_	_
+15	направено	направя-(се)	VERB	Vpptcv--sni	Aspect=Perf|Definite=Ind|Gender=Neut|Number=Sing|VerbForm=Part|Voice=Pass	6	acl:relcl	_	_
+16	от	от	ADP	R	_	17	case	_	_
+17	компютри	компютър	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	15	iobj	_	SpaceAfter=No
+18	.	.	PUNCT	punct	_	4	punct	_	SpacesAfter=\n
+
+# sent_id = 21
+# text = И хорът беше направен от компютър.
+1	И	и	CCONJ	Cp	_	4	cc	_	_
+2	хорът	хор	NOUN	Ncmsf	Definite=Def|Gender=Masc|Number=Sing	4	nsubj:pass	_	_
+3	беше	съм	AUX	Vxitf-t3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	4	aux:pass	_	_
+4	направен	направя-(се)	VERB	Vpptcv--smi	Aspect=Perf|Definite=Ind|Gender=Masc|Number=Sing|VerbForm=Part|Voice=Pass	0	root	_	_
+5	от	от	ADP	R	_	6	case	_	_
+6	компютър	компютър	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	4	iobj	_	SpaceAfter=No
+7	.	.	PUNCT	punct	_	4	punct	_	SpacesAfter=\n
+
+# sent_id = 22
+# text = Машината няма дух, няма мозък, няма емоция, а човекът има чувства, има и душà.
+1	Машината	машина	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	2	nsubj	_	_
+2	няма	нямам	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+3	дух	дух	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	2	obj	_	SpaceAfter=No
+4	,	,	PUNCT	punct	_	5	punct	_	_
+5	няма	нямам	VERB	Vnitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	2	conj	_	_
+6	мозък	мозък	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	5	obj	_	SpaceAfter=No
+7	,	,	PUNCT	punct	_	8	punct	_	_
+8	няма	нямам	VERB	Vnitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	2	conj	_	_
+9	емоция	емоция	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	8	obj	_	SpaceAfter=No
+10	,	,	PUNCT	punct	_	11	punct	_	_
+11	а	а	CCONJ	Cp	_	13	cc	_	_
+12	човекът	човек	NOUN	Ncmsf	Definite=Def|Gender=Masc|Number=Sing	13	nsubj	_	_
+13	има	имам	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	2	conj	_	_
+14	чувства	чувство	NOUN	Ncnpi	Definite=Ind|Gender=Neut|Number=Plur	13	obj	_	SpaceAfter=No
+15	,	,	PUNCT	punct	_	16	punct	_	_
+16	има	имам	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	13	conj	_	_
+17	и	и	CCONJ	Cp	_	18	cc	_	_
+18	душà	душà	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	16	obj	_	SpaceAfter=No
+19	.	.	PUNCT	punct	_	2	punct	_	SpacesAfter=\n
+
+# sent_id = 23
+# text = Затова операта винаги ще се прави от живи хора.
+1	Затова	затова	ADV	Pds	_	6	advmod	_	_
+2	операта	опера	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	6	nsubj:pass	_	_
+3	винаги	винаги	ADV	Dt	Degree=Pos	6	advmod	_	_
+4	ще	ще	AUX	Tx	_	6	aux	_	_
+5	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	6	expl	_	_
+6	прави	правя-(се)	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+7	от	от	ADP	R	_	9	case	_	_
+8	живи	жив	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	9	amod	_	_
+9	хора	хора	NOUN	Nc-li	Definite=Ind|Number=Ptan	6	iobj	_	SpaceAfter=No
+10	.	.	PUNCT	punct	_	6	punct	_	SpaceAfter=No
+

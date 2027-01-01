@@ -1,0 +1,449 @@
+# newdoc id = 10klas_001
+# grade = 10
+# level = 10
+# type = informational
+# source_set = exam
+# generator = UDPipe 2, https://lindat.mff.cuni.cz/services/udpipe
+# udpipe_model = bulgarian-btb-ud-2.17-251125
+# udpipe_model_licence = CC BY-NC-SA
+# newdoc
+# newpar
+# sent_id = 1
+# text = През 2006 година президентът на община Неца, регион с двумилионно население в периферията на град Мексико, решава, че полицейските му служители трябва да станат „по-добри граждани“.
+1	През	през	ADP	R	_	3	case	_	_
+2	2006	2006	ADJ	Mofsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing|NumType=Ord	3	amod	_	_
+3	година	година	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	19	obl	_	_
+4	президентът	президент	NOUN	Ncmsf	Definite=Def|Gender=Masc|Number=Sing	19	nsubj	_	_
+5	на	на	ADP	R	_	6	case	_	_
+6	община	община	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	4	nmod	_	_
+7	Неца	неца	PROPN	Npfsi	Definite=Ind|Gender=Fem|Number=Sing	6	nmod	_	SpaceAfter=No
+8	,	,	PUNCT	punct	_	9	punct	_	_
+9	регион	регион	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	4	nmod	_	_
+10	с	с	ADP	R	_	12	case	_	_
+11	двумилионно	двумилионен	ADJ	Ansi	Definite=Ind|Degree=Pos|Gender=Neut|Number=Sing	12	amod	_	_
+12	население	население	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	9	nmod	_	_
+13	в	в	ADP	R	_	14	case	_	_
+14	периферията	периферия	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	12	nmod	_	_
+15	на	на	ADP	R	_	16	case	_	_
+16	град	град	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	14	nmod	_	_
+17	Мексико	мексико	PROPN	Npmsi	Definite=Ind|Gender=Masc|Number=Sing	16	nmod	_	SpaceAfter=No
+18	,	,	PUNCT	punct	_	9	punct	_	_
+19	решава	решавам-(се)	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	SpaceAfter=No
+20	,	,	PUNCT	punct	_	25	punct	_	_
+21	че	че	SCONJ	Cs	_	25	mark	_	_
+22	полицейските	полицейски	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	24	amod	_	_
+23	му	мой	PRON	Psot--3--m	Person=3|Poss=Yes|PronType=Prs	22	det	_	_
+24	служители	служител	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	27	nsubj	_	_
+25	трябва	трябва	VERB	Vniif-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	19	ccomp	_	_
+26	да	да	AUX	Tx	_	27	aux	_	_
+27	станат	стана	VERB	Vppif-r3p	Aspect=Perf|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	25	ccomp	_	_
+28	„	„	PUNCT	punct	_	30	punct	_	SpaceAfter=No
+29	по-добри	добър	ADJ	A-pi	Definite=Ind|Degree=Cmp|Number=Plur	30	amod	_	_
+30	граждани“	граждани“	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	27	obj	_	SpaceAfter=No
+31	.	.	PUNCT	punct	_	19	punct	_	SpacesAfter=\n
+
+# sent_id = 2
+# text = Той им дава списък с книги за четене, включващ „Дон Кихот“, есето върху мексиканската култура „Лабиринтът на самотата“, „Сто години самота“ на Маркес, както и творби на Антоан дьо Сент-Екзюпери, Агата Кристи и Едгар Алън По.
+1	Той	аз	PRON	Ppe-os3m	Case=Nom|Gender=Masc|Number=Sing|Person=3|PronType=Prs	3	nsubj	_	_
+2	им	аз	PRON	Ppetdp3	Case=Dat|Number=Plur|Person=3|PronType=Prs	3	iobj	_	_
+3	дава	давам-(се)	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+4	списък	списък	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	3	obj	_	_
+5	с	с	ADP	R	_	6	case	_	_
+6	книги	книга	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	4	nmod	_	_
+7	за	за	ADP	R	_	8	case	_	_
+8	четене	четене	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	6	nmod	_	SpaceAfter=No
+9	,	,	PUNCT	punct	_	10	punct	_	_
+10	включващ	включвам-(се)	ADJ	Vpitcar-smi	Aspect=Imp|Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing|Tense=Pres|VerbForm=Part|Voice=Act	4	amod	_	_
+11	„	„	PUNCT	punct	_	12	punct	_	SpaceAfter=No
+12	Дон	дон	PROPN	Npmsi	Definite=Ind|Gender=Masc|Number=Sing	10	obj	_	_
+13	Кихот“	кихот“	PROPN	Hmsi	Definite=Ind|Gender=Masc|Number=Sing	12	flat	_	SpaceAfter=No
+14	,	,	PUNCT	punct	_	15	punct	_	_
+15	есето	есе	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	12	conj	_	_
+16	върху	върху	ADP	R	_	18	case	_	_
+17	мексиканската	мексикански	ADJ	Afsd	Definite=Def|Degree=Pos|Gender=Fem|Number=Sing	18	amod	_	_
+18	култура	култура	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	15	nmod	_	_
+19	„	„	PUNCT	punct	_	20	punct	_	SpaceAfter=No
+20	Лабиринтът	лабиринт	NOUN	Ncmsf	Definite=Def|Gender=Masc|Number=Sing	12	nmod	_	_
+21	на	на	ADP	R	_	22	case	_	_
+22	самотата“	самотата“	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	20	nmod	_	SpaceAfter=No
+23	,	,	PUNCT	punct	_	26	punct	_	_
+24	„	„	PUNCT	punct	_	26	punct	_	SpaceAfter=No
+25	Сто	сто	NUM	Mc-pi	Definite=Ind|Number=Plur|NumType=Card	26	nummod	_	_
+26	години	година	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	20	conj	_	_
+27	самота“	самота“	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	26	nmod	_	_
+28	на	на	ADP	R	_	29	case	_	_
+29	Маркес	маркес	PROPN	Hmsi	Definite=Ind|Gender=Masc|Number=Sing	26	nmod	_	SpaceAfter=No
+30	,	,	PUNCT	punct	_	31	punct	_	_
+31	както	както	ADV	Prm	ExtPos=SCONJ|PronType=Rel	33	cc	_	_
+32	и	и	CCONJ	Cp	_	31	fixed	_	_
+33	творби	творба	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	4	conj	_	_
+34	на	на	ADP	R	_	35	case	_	_
+35	Антоан	антоан	PROPN	Npmsi	Definite=Ind|Gender=Masc|Number=Sing	33	nmod	_	_
+36	дьо	дьо	PROPN	Tt	_	35	flat	_	_
+37	Сент-Екзюпери	сент-екзюпери	PROPN	Hmsi	Definite=Ind|Gender=Masc|Number=Sing	35	flat	_	SpaceAfter=No
+38	,	,	PUNCT	punct	_	39	punct	_	_
+39	Агата	агата	PROPN	Npfsi	Definite=Ind|Gender=Fem|Number=Sing	35	conj	_	_
+40	Кристи	кристи	PROPN	Hfsi	Definite=Ind|Gender=Fem|Number=Sing	39	flat	_	_
+41	и	и	CCONJ	Cp	_	42	cc	_	_
+42	Едгар	едгар	PROPN	Npmsi	Definite=Ind|Gender=Masc|Number=Sing	35	conj	_	_
+43	Алън	алън	PROPN	Hmsi	Definite=Ind|Gender=Masc|Number=Sing	42	flat	_	_
+44	По	по	PROPN	Hmsi	Definite=Ind|Gender=Masc|Number=Sing	42	flat	_	SpaceAfter=No
+45	.	.	PUNCT	punct	_	3	punct	_	SpacesAfter=\n
+
+# sent_id = 3
+# text = Началникът на полицията Хорхе Амадор вярва, че четенето на художествена литература ще обогати подчинените му най-малко по три начина.
+1	Началникът	началник	NOUN	Ncmsf	Definite=Def|Gender=Masc|Number=Sing	6	nsubj	_	_
+2	на	на	ADP	R	_	3	case	_	_
+3	полицията	полиция	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	1	nmod	_	_
+4	Хорхе	хорхе	PROPN	Npmsi	Definite=Ind|Gender=Masc|Number=Sing	1	nmod	_	_
+5	Амадор	амадор	PROPN	Hmsi	Definite=Ind|Gender=Masc|Number=Sing	4	flat	_	_
+6	вярва	вярвам	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	SpaceAfter=No
+7	,	,	PUNCT	punct	_	14	punct	_	_
+8	че	че	SCONJ	Cs	_	14	mark	_	_
+9	четенето	четене	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	14	nsubj	_	_
+10	на	на	ADP	R	_	12	case	_	_
+11	художествена	художествен	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	12	amod	_	_
+12	литература	литература	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	9	nmod	_	_
+13	ще	ще	AUX	Tx	_	14	aux	_	_
+14	обогати	обогатя-(се)	VERB	Vpptf-r3s	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	6	ccomp	_	_
+15	подчинените	подчиня-(се)	ADJ	Vpptcv--p-d	Aspect=Perf|Definite=Def|Degree=Pos|Number=Plur|VerbForm=Part|Voice=Pass	14	obj	_	_
+16	му	мой	PRON	Psot--3--m	Person=3|Poss=Yes|PronType=Prs	15	det	_	_
+17	най-малко	малко	ADV	Md-pi	Definite=Ind|Degree=Sup|Number=Plur|NumType=Card	14	advmod	_	_
+18	по	по	ADP	R	_	20	case	_	_
+19	три	три	NUM	Mc-pi	Definite=Ind|Number=Plur|NumType=Card	20	nummod	_	_
+20	начина	начин	NOUN	Ncmt	Gender=Masc|Number=Count	17	obl	_	SpaceAfter=No
+21	.	.	PUNCT	punct	_	6	punct	_	SpacesAfter=\n
+
+# sent_id = 4
+# text = Първо, ще предостави възможност да обогатят речника си.
+1	Първо	първо	ADV	Dt	Degree=Pos	4	advmod	_	SpaceAfter=No
+2	,	,	PUNCT	punct	_	1	punct	_	_
+3	ще	ще	AUX	Tx	_	4	aux	_	_
+4	предостави	предоставя	VERB	Vpptf-r3s	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+5	възможност	възможност	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	4	obj	_	_
+6	да	да	AUX	Tx	_	7	aux	_	_
+7	обогатят	обогатя	VERB	Vpptf-r3p	Aspect=Perf|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	5	acl	_	_
+8	речника	речник	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	7	obj	_	_
+9	си	свой	PRON	Psxto	Case=Nom|Poss=Yes|PronType=Prs|Reflex=Yes	8	det	_	SpaceAfter=No
+10	.	.	PUNCT	punct	_	4	punct	_	SpacesAfter=\n
+
+# sent_id = 5
+# text = Второ, по този начин полицаите биха могли да получат житейски опит чрез посредник.
+1	Второ	второ	ADV	Dt	Degree=Pos	8	advmod	_	SpaceAfter=No
+2	,	,	PUNCT	punct	_	1	punct	_	_
+3	по	по	ADP	R	_	5	case	_	_
+4	този	този	DET	Pde-os-m	Gender=Masc|Number=Sing|PronType=Dem	5	det	_	_
+5	начин	начин	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	8	obl	_	_
+6	полицаите	полицай	NOUN	Ncmpd	Definite=Def|Gender=Masc|Number=Plur	8	nsubj	_	_
+7	биха	съм	AUX	Vxitu-o3p	Aspect=Imp|Mood=Cnd|Number=Plur|Person=3|VerbForm=Fin	8	aux	_	_
+8	могли	мога	VERB	Vpiicao-p-i	Aspect=Imp|Definite=Ind|Number=Plur|Tense=Past|VerbForm=Part|Voice=Act	0	root	_	_
+9	да	да	AUX	Tx	_	10	aux	_	_
+10	получат	получа	VERB	Vpptf-r3p	Aspect=Perf|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	8	xcomp	_	_
+11	житейски	житейски	ADJ	Amsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	12	amod	_	_
+12	опит	опит	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	10	obj	_	_
+13	чрез	чрез	ADP	R	_	14	case	_	_
+14	посредник	посредник	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	10	obl	_	SpaceAfter=No
+15	.	.	PUNCT	punct	_	8	punct	_	SpacesAfter=\n
+
+# sent_id = 6
+# text = Освен това според Амадор съществува и една морална полза: „Да рискуваш живота си, за да спасиш живота и собствеността на другите, изисква дълбока убеденост.
+1	Освен	освен	ADP	R	_	2	case	_	_
+2	това	този	PRON	Pde-os-n	Case=Nom|Gender=Neut|Number=Sing|PronType=Dem	5	obl	_	_
+3	според	според	ADP	R	_	4	case	_	_
+4	Амадор	амадор	PROPN	Hmsi	Definite=Ind|Gender=Masc|Number=Sing	5	obl	_	_
+5	съществува	съществувам	VERB	Vpiif-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+6	и	и	CCONJ	Cp	_	9	cc	_	_
+7	една	един	DET	Pfe-os-fi	Definite=Ind|Gender=Fem|Number=Sing|PronType=Ind	9	det	_	_
+8	морална	морален	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	9	amod	_	_
+9	полза	полза	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	5	nsubj	_	SpaceAfter=No
+10	:	:	PUNCT	punct	_	13	punct	_	_
+11	„	„	PUNCT	punct	_	13	mark	_	SpaceAfter=No
+12	Да	да	AUX	Tx	_	13	aux	_	_
+13	рискуваш	рискувам	VERB	Vpitf-r2s	Aspect=Imp|Mood=Ind|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin|Voice=Act	9	acl	_	_
+14	живота	живот	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	13	obj	_	_
+15	си	свой	PRON	Psxto	Case=Nom|Poss=Yes|PronType=Prs|Reflex=Yes	14	det	_	SpaceAfter=No
+16	,	,	PUNCT	punct	_	19	punct	_	_
+17	за	за	ADP	R	ExtPos=SCONJ	19	mark	_	_
+18	да	да	AUX	Tx	_	17	fixed	_	_
+19	спасиш	спася-(се)	VERB	Vpptf-r2s	Aspect=Perf|Mood=Ind|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin|Voice=Act	13	advcl	_	_
+20	живота	живот	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	19	obj	_	_
+21	и	и	CCONJ	Cp	_	22	cc	_	_
+22	собствеността	собственост	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	20	conj	_	_
+23	на	на	ADP	R	_	24	case	_	_
+24	другите	друг	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	20	nmod	_	SpaceAfter=No
+25	,	,	PUNCT	punct	_	19	punct	_	_
+26	изисква	изисквам	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	5	conj	_	_
+27	дълбока	дълбок	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	28	amod	_	_
+28	убеденост	убеденост	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	26	obj	_	SpaceAfter=No
+29	.	.	PUNCT	punct	_	5	punct	_	SpacesAfter=\n
+
+# sent_id = 7
+# text = Литературата може да подсили тази убеденост, като предложи образци на себеотрицание.
+1	Литературата	литература	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	2	nsubj	_	_
+2	може	мога	VERB	Vpiif-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+3	да	да	AUX	Tx	_	4	aux	_	_
+4	подсили	подсиля	VERB	Vpptf-r3s	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	2	xcomp	_	_
+5	тази	този	DET	Pde-os-f	Case=Nom|Gender=Fem|Number=Sing|PronType=Dem	6	det	_	_
+6	убеденост	убеденост	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	4	obj	_	SpaceAfter=No
+7	,	,	PUNCT	punct	_	9	punct	_	_
+8	като	като	SCONJ	Cs	_	9	mark	_	_
+9	предложи	предложа	VERB	Vpptf-r3s	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	2	advcl	_	_
+10	образци	образец	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	9	obj	_	_
+11	на	на	ADP	R	_	12	case	_	_
+12	себеотрицание	себеотрицание	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	10	nmod	_	SpaceAfter=No
+13	.	.	PUNCT	punct	_	2	punct	_	SpacesAfter=\n
+
+# sent_id = 8
+# text = Надяваме се общуването с литературата да затвърди вярата на полицаите ни в ценностите, които са се заклели да защитават“.
+1	Надяваме	надявам-се	VERB	Vpiif-r1p	Aspect=Imp|Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+2	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	1	expl	_	_
+3	общуването	общуване	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	7	nsubj	_	_
+4	с	с	ADP	R	_	5	case	_	_
+5	литературата	литература	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	3	nmod	_	_
+6	да	да	AUX	Tx	_	7	aux	_	_
+7	затвърди	затвърдя-(се)	VERB	Vpptf-r3s	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	1	ccomp	_	_
+8	вярата	вяра	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	7	obj	_	_
+9	на	на	ADP	R	_	10	case	_	_
+10	полицаите	полицай	NOUN	Ncmpd	Definite=Def|Gender=Masc|Number=Plur	8	nmod	_	_
+11	ни	наш	PRON	Pszt--1	Person=1|Poss=Yes|PronType=Prs	10	det	_	_
+12	в	в	ADP	R	_	13	case	_	_
+13	ценностите	ценност	NOUN	Ncfpd	Definite=Def|Gender=Fem|Number=Plur	8	nmod	_	SpaceAfter=No
+14	,	,	PUNCT	punct	_	18	punct	_	_
+15	които	който	PRON	Pre-op	Case=Nom|Number=Plur|PronType=Rel	18	nsubj	_	_
+16	са	съм	AUX	Vxitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	18	aux	_	_
+17	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	18	expl	_	_
+18	заклели	заклея	VERB	Vpptcao-p-i	Aspect=Perf|Definite=Ind|Number=Plur|Tense=Past|VerbForm=Part|Voice=Act	13	acl:relcl	_	_
+19	да	да	AUX	Tx	_	20	aux	_	_
+20	защитават“	защитавам	VERB	Vpitf-r2p	Aspect=Imp|Mood=Ind|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin|Voice=Act	18	ccomp	_	SpaceAfter=No
+21	.	.	PUNCT	punct	_	1	punct	_	SpacesAfter=\n
+
+# sent_id = 9
+# text = Всъщност полицейският началник в Мексико е класифицирал три аспекта на преживяването „четене на художествена литература“: език, свят и съпреживяване.
+1	Всъщност	всъщност	ADV	Dd	Degree=Pos	7	advmod	_	_
+2	полицейският	полицейски	ADJ	Amsf	Definite=Def|Degree=Pos|Gender=Masc|Number=Sing	3	amod	_	_
+3	началник	началник	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	7	nsubj	_	_
+4	в	в	ADP	R	_	5	case	_	_
+5	Мексико	мексико	PROPN	Npnsi	Definite=Ind|Gender=Neut|Number=Sing	3	nmod	_	_
+6	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	7	aux	_	_
+7	класифицирал	класифицирам	VERB	Vpptcao-smi	Aspect=Perf|Definite=Ind|Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part|Voice=Act	0	root	_	_
+8	три	три	NUM	Mc-pi	Definite=Ind|Number=Plur|NumType=Card	9	nummod	_	_
+9	аспекта	аспект	NOUN	Ncmt	Gender=Masc|Number=Count	7	obj	_	_
+10	на	на	ADP	R	_	11	case	_	_
+11	преживяването	преживяване	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	9	nmod	_	_
+12	„	„	PUNCT	punct	_	13	punct	_	SpaceAfter=No
+13	четене	четене	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	11	nmod	_	_
+14	на	на	ADP	R	_	16	case	_	_
+15	художествена	художествен	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	16	amod	_	_
+16	литература“	литература“	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	13	nmod	_	SpaceAfter=No
+17	:	:	PUNCT	punct	_	18	punct	_	_
+18	език	език	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	13	nmod	_	SpaceAfter=No
+19	,	,	PUNCT	punct	_	20	punct	_	_
+20	свят	свят	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	18	conj	_	_
+21	и	и	CCONJ	Cp	_	22	cc	_	_
+22	съпреживяване	съпреживяване	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	18	conj	_	SpaceAfter=No
+23	.	.	PUNCT	punct	_	7	punct	_	SpacesAfter=\n
+
+# sent_id = 10
+# text = В есето си върху германския реализъм Джордж Елиът пише:
+1	В	в	ADP	R	_	2	case	_	_
+2	есето	есе	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	9	obl	_	_
+3	си	свой	PRON	Psxto	Case=Nom|Poss=Yes|PronType=Prs|Reflex=Yes	2	det	_	_
+4	върху	върху	ADP	R	_	6	case	_	_
+5	германския	германски	ADJ	Amsh	Definite=Def|Degree=Pos|Gender=Masc|Number=Sing	6	amod	_	_
+6	реализъм	реализъм	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	2	nmod	_	_
+7	Джордж	джордж	PROPN	Npmsi	Definite=Ind|Gender=Masc|Number=Sing	9	nsubj	_	_
+8	Елиът	елиът	PROPN	Hmsi	Definite=Ind|Gender=Masc|Number=Sing	7	flat	_	_
+9	пише	пиша	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	SpaceAfter=No
+10	:	:	PUNCT	punct	_	9	punct	_	SpacesAfter=\n
+
+# sent_id = 11
+# text = „Най-голямата облага, която получаваме от твореца, независимо дали е художник, поет или романист, е задълбочаването на състраданието...
+1	„	„	PUNCT	punct	_	3	punct	_	SpaceAfter=No
+2	Най-голямата	голям	ADJ	Afsd	Definite=Def|Degree=Sup|Gender=Fem|Number=Sing	3	amod	_	_
+3	облага	облага	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	0	root	_	SpaceAfter=No
+4	,	,	PUNCT	punct	_	6	punct	_	_
+5	която	който	PRON	Pre-os-f	Case=Nom|Gender=Fem|Number=Sing|PronType=Rel	6	obj	_	_
+6	получаваме	получавам	VERB	Vpitf-r1p	Aspect=Imp|Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin|Voice=Act	3	acl:relcl	_	_
+7	от	от	ADP	R	_	8	case	_	_
+8	твореца	творец	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	6	iobj	_	SpaceAfter=No
+9	,	,	PUNCT	punct	_	13	punct	_	_
+10	независимо	независимо	ADV	Dm	Degree=Pos	13	advmod	_	_
+11	дали	дали	PART	Ti	_	13	discourse	_	_
+12	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	13	cop	_	_
+13	художник	художник	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	6	ccomp	_	SpaceAfter=No
+14	,	,	PUNCT	punct	_	15	punct	_	_
+15	поет	поет	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	13	conj	_	_
+16	или	или	CCONJ	Cp	_	17	cc	_	_
+17	романист	романист	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	13	conj	_	SpaceAfter=No
+18	,	,	PUNCT	punct	_	13	punct	_	_
+19	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	3	cop	_	_
+20	задълбочаването	задълбочаване	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	3	nsubj	_	_
+21	на	на	ADP	R	_	22	case	_	_
+22	състраданието	състрадание	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	20	nmod	_	SpaceAfter=No
+23	...	...	PUNCT	punct	_	3	punct	_	SpacesAfter=\n
+
+# sent_id = 12
+# text = Изкуството е най-близкото до живота нещо; то е начин за натрупване на опит и извеждане на контакта с ближните отвъд границата на собствената ни участ“.
+1	Изкуството	изкуство	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	3	nsubj	_	_
+2	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	3	cop	_	_
+3	най-близкото	близък	ADJ	Ansd	Definite=Def|Degree=Sup|Gender=Neut|Number=Sing	0	root	_	_
+4	до	до	ADP	R	_	5	case	_	_
+5	живота	живот	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	3	obl	_	_
+6	нещо	някой	DET	Pfe-os-ni	Case=Nom|Definite=Ind|Gender=Neut|Number=Sing|PronType=Ind	3	obl	_	SpaceAfter=No
+7	;	;	PUNCT	punct	_	10	punct	_	_
+8	то	аз	PRON	Ppe-os3n	Case=Nom|Gender=Neut|Number=Sing|Person=3|PronType=Prs	10	nsubj	_	_
+9	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	10	cop	_	_
+10	начин	начин	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	3	conj	_	_
+11	за	за	ADP	R	_	12	case	_	_
+12	натрупване	натрупване	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	10	nmod	_	_
+13	на	на	ADP	R	_	14	case	_	_
+14	опит	опит	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	12	nmod	_	_
+15	и	и	CCONJ	Cp	_	16	cc	_	_
+16	извеждане	извеждане	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	14	conj	_	_
+17	на	на	ADP	R	_	18	case	_	_
+18	контакта	контакт	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	16	nmod	_	_
+19	с	с	ADP	R	_	20	case	_	_
+20	ближните	ближен	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	18	nmod	_	_
+21	отвъд	отвъд	ADP	R	_	22	case	_	_
+22	границата	граница	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	20	obl	_	_
+23	на	на	ADP	R	_	26	case	_	_
+24	собствената	собствен	ADJ	Afsd	Definite=Def|Degree=Pos|Gender=Fem|Number=Sing	26	amod	_	_
+25	ни	наш	PRON	Pszt--1	Person=1|Poss=Yes|PronType=Prs	24	det	_	_
+26	участ“	участ“	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	22	nmod	_	SpaceAfter=No
+27	.	.	PUNCT	punct	_	3	punct	_	SpacesAfter=\n
+
+# sent_id = 13
+# text = Още от времето на Платон и Аристотел художественото повествование провокира две важни дискусии: едната е съсредоточена около въпроса за подражанието на реалността (какво представя художественото творчество), а другата – около въпроса за съпричастността на читателя и как художественото повествование я задейства.
+1	Още	още	ADV	Dq	Degree=Pos	3	advmod	_	_
+2	от	от	ADP	R	_	3	case	_	_
+3	времето	време	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	10	obl	_	_
+4	на	на	ADP	R	_	5	case	_	_
+5	Платон	платон	PROPN	Npmsi	Definite=Ind|Gender=Masc|Number=Sing	3	nmod	_	_
+6	и	и	CCONJ	Cp	_	7	cc	_	_
+7	Аристотел	аристотел	PROPN	Npmsi	Definite=Ind|Gender=Masc|Number=Sing	5	conj	_	_
+8	художественото	художествен	ADJ	Ansd	Definite=Def|Degree=Pos|Gender=Neut|Number=Sing	9	amod	_	_
+9	повествование	повествование	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	10	nsubj	_	_
+10	провокира	провокирам	VERB	Vpptf-o3s	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	0	root	_	_
+11	две	два	NUM	Mcfpi	Definite=Ind|Gender=Fem|Number=Plur|NumType=Card	13	nummod	_	_
+12	важни	важен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	13	amod	_	_
+13	дискусии	дискусия	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	10	obj	_	SpaceAfter=No
+14	:	:	PUNCT	punct	_	17	punct	_	_
+15	едната	един	PRON	Pfe-os-fd	Case=Nom|Definite=Def|Gender=Fem|Number=Sing|PronType=Ind	17	nsubj:pass	_	_
+16	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	17	aux:pass	_	_
+17	съсредоточена	съсредоточа-(се)	VERB	Vpptcv--sfi	Aspect=Perf|Definite=Ind|Gender=Fem|Number=Sing|VerbForm=Part|Voice=Pass	13	acl	_	_
+18	около	около	ADP	R	_	19	case	_	_
+19	въпроса	въпрос	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	17	iobj	_	_
+20	за	за	ADP	R	_	21	case	_	_
+21	подражанието	подражание	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	19	nmod	_	_
+22	на	на	ADP	R	_	23	case	_	_
+23	реалността	реалност	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	21	nmod	_	_
+24	(	(	PUNCT	punct	_	26	punct	_	SpaceAfter=No
+25	какво	какъв	DET	Pia--s-n	Gender=Neut|Number=Sing|PronType=Int	26	obj	_	_
+26	представя	представям-(се)	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	21	acl:relcl	_	_
+27	художественото	художествен	ADJ	Ansd	Definite=Def|Degree=Pos|Gender=Neut|Number=Sing	28	amod	_	_
+28	творчество	творчество	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	26	nsubj	_	SpaceAfter=No
+29	)	)	PUNCT	punct	_	26	punct	_	SpaceAfter=No
+30	,	,	PUNCT	punct	_	31	punct	_	_
+31	а	а	CCONJ	Cp	_	35	cc	_	_
+32	другата	друг	ADJ	Afsd	Definite=Def|Degree=Pos|Gender=Fem|Number=Sing	35	amod	_	_
+33	–	–	AUX	Dd	_	35	cop	_	_
+34	около	около	ADP	R	_	35	case	_	_
+35	въпроса	въпрос	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	19	conj	_	_
+36	за	за	ADP	R	_	37	case	_	_
+37	съпричастността	съпричастност	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	35	nmod	_	_
+38	на	на	ADP	R	_	39	case	_	_
+39	читателя	читател	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	37	nmod	_	_
+40	и	и	CCONJ	Cp	_	45	cc	_	_
+41	как	как	ADV	Pim	PronType=Int	45	advmod	_	_
+42	художественото	художествен	ADJ	Ansd	Definite=Def|Degree=Pos|Gender=Neut|Number=Sing	43	amod	_	_
+43	повествование	повествование	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	45	nsubj	_	_
+44	я	аз	PRON	Ppetas3f	Case=Acc|Gender=Fem|Number=Sing|Person=3|PronType=Prs	45	obj	_	_
+45	задейства	задействам	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	35	conj	_	SpaceAfter=No
+46	.	.	PUNCT	punct	_	10	punct	_	SpacesAfter=\n
+
+# sent_id = 14
+# text = Постепенно тези вечни дискусии се сливат и вече се приема, че съпреживяването зависи по някакъв начин от правдоподобното изображение на света в една творба: ако възприемаме този измислен свят истинно, способността ни да изпитваме съпричастност в действителния свят, се задълбочава, защото източникът на нашето състрадание е „въображаемото поставяне на мястото на страдащия“.
+1	Постепенно	постепенно	ADV	Dm	Degree=Pos	6	advmod	_	_
+2	тези	този	DET	Pde-op	Number=Plur|PronType=Dem	4	det	_	_
+3	вечни	вечен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	4	amod	_	_
+4	дискусии	дискусия	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	6	nsubj	_	_
+5	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	6	expl	_	_
+6	сливат	сливам	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+7	и	и	CCONJ	Cp	_	10	cc	_	_
+8	вече	вече	ADV	Dt	Degree=Pos	10	advmod	_	_
+9	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	10	expl	_	_
+10	приема	приемам	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	6	conj	_	SpaceAfter=No
+11	,	,	PUNCT	punct	_	14	punct	_	_
+12	че	че	SCONJ	Cs	_	14	mark	_	_
+13	съпреживяването	съпреживяване	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	14	nsubj	_	_
+14	зависи	завися	VERB	Vpiif-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	10	csubj:pass	_	_
+15	по	по	ADP	R	_	17	case	_	_
+16	някакъв	някакъв	DET	Pfa--s-m	Gender=Masc|Number=Sing|PronType=Ind	17	det	_	_
+17	начин	начин	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	14	obl	_	_
+18	от	от	ADP	R	_	20	case	_	_
+19	правдоподобното	правдоподобен	ADJ	Ansd	Definite=Def|Degree=Pos|Gender=Neut|Number=Sing	20	amod	_	_
+20	изображение	изображение	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	14	iobj	_	_
+21	на	на	ADP	R	_	22	case	_	_
+22	света	свят	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	20	nmod	_	_
+23	в	в	ADP	R	_	25	case	_	_
+24	една	един	DET	Pfe-os-fi	Definite=Ind|Gender=Fem|Number=Sing|PronType=Ind	25	det	_	_
+25	творба	творба	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	20	nmod	_	SpaceAfter=No
+26	:	:	PUNCT	punct	_	28	punct	_	_
+27	ако	ако	SCONJ	Cs	_	28	mark	_	_
+28	възприемаме	възприемам	VERB	Vpptf-r1p	Aspect=Perf|Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin|Voice=Act	44	advcl	_	_
+29	този	този	DET	Pde-os-m	Gender=Masc|Number=Sing|PronType=Dem	31	det	_	_
+30	измислен	измисля	ADJ	Vpptcv--smi	Aspect=Perf|Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing|VerbForm=Part|Voice=Pass	31	amod	_	_
+31	свят	свят	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	28	obj	_	_
+32	истинно	истинно	ADV	Dm	Degree=Pos	28	advmod	_	SpaceAfter=No
+33	,	,	PUNCT	punct	_	28	punct	_	_
+34	способността	способност	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	44	nsubj:pass	_	_
+35	ни	наш	PRON	Pszt--1	Person=1|Poss=Yes|PronType=Prs	34	det	_	_
+36	да	да	AUX	Tx	_	37	aux	_	_
+37	изпитваме	изпитвам-(се)	VERB	Vpitf-r1p	Aspect=Imp|Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin|Voice=Act	34	acl	_	_
+38	съпричастност	съпричастност	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	37	obj	_	_
+39	в	в	ADP	R	_	41	case	_	_
+40	действителния	действителен	ADJ	Amsh	Definite=Def|Degree=Pos|Gender=Masc|Number=Sing	41	amod	_	_
+41	свят	свят	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	38	nmod	_	SpaceAfter=No
+42	,	,	PUNCT	punct	_	28	punct	_	_
+43	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	44	expl	_	_
+44	задълбочава	задълбочавам	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	6	conj	_	SpaceAfter=No
+45	,	,	PUNCT	punct	_	54	punct	_	_
+46	защото	защото	ADV	Prc	_	54	advmod	_	_
+47	източникът	източник	NOUN	Ncmsf	Definite=Def|Gender=Masc|Number=Sing	54	nsubj	_	_
+48	на	на	ADP	R	_	50	case	_	_
+49	нашето	наш	DET	Pszl-s1nd	Definite=Def|Gender=Neut|Number=Sing|Person=1|Poss=Yes|PronType=Prs	50	det	_	_
+50	състрадание	състрадание	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	47	nmod	_	_
+51	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	54	cop	_	_
+52	„	„	PUNCT	punct	_	54	punct	_	SpaceAfter=No
+53	въображаемото	въображаем	ADJ	Ansd	Definite=Def|Degree=Pos|Gender=Neut|Number=Sing	54	amod	_	_
+54	поставяне	поставяне	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	44	advcl	_	_
+55	на	на	ADP	R	_	56	case	_	_
+56	мястото	място	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	54	nmod	_	_
+57	на	на	ADP	R	_	58	case	_	_
+58	страдащия“	страдам	ADJ	Vppicao-smh	Aspect=Imp|Definite=Def|Degree=Pos|Gender=Masc|Number=Sing|Tense=Pres|VerbForm=Part|Voice=Act	56	nmod	_	SpaceAfter=No
+59	.	.	PUNCT	punct	_	6	punct	_	SpacesAfter=\n
+
+# sent_id = 15
+# text = Все пак човек не чете само с цел да извлече полза, а защото книгите доставят удоволствие и ни вълнуват.
+1	Все	все	ADV	Dq	Degree=Pos|ExtPos=ADV	5	advmod	_	_
+2	пак	пак	ADV	Dt	Degree=Pos	1	fixed	_	_
+3	човек	човек	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	5	nsubj	_	_
+4	не	не	PART	Tn	Polarity=Neg	5	advmod	_	_
+5	чете	чета	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+6	само	само	ADV	Dd	Degree=Pos	8	advmod	_	_
+7	с	с	ADP	R	_	8	case	_	_
+8	цел	цел	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	5	obl	_	_
+9	да	да	AUX	Tx	_	10	aux	_	_
+10	извлече	извлека	VERB	Vpptf-r3s	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	8	acl	_	_
+11	полза	полза	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	10	obj	_	SpaceAfter=No
+12	,	,	PUNCT	punct	_	13	punct	_	_
+13	а	а	CCONJ	Cp	_	16	cc	_	_
+14	защото	защото	ADV	Prc	_	16	advmod	_	_
+15	книгите	книга	NOUN	Ncfpd	Definite=Def|Gender=Fem|Number=Plur	16	nsubj	_	_
+16	доставят	доставям	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	5	conj	_	_
+17	удоволствие	удоволствие	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	16	obj	_	_
+18	и	и	CCONJ	Cp	_	20	cc	_	_
+19	ни	аз	PRON	Ppetap1	Case=Acc|Number=Plur|Person=1|PronType=Prs	20	obj	_	_
+20	вълнуват	вълнувам-(се)	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	16	conj	_	SpaceAfter=No
+21	.	.	PUNCT	punct	_	5	punct	_	SpaceAfter=No
+

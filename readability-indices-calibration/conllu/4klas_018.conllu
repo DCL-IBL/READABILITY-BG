@@ -1,0 +1,415 @@
+# newdoc id = 4klas_018
+# grade = 4
+# level = 4
+# type = informational
+# source_set = exam
+# generator = UDPipe 2, https://lindat.mff.cuni.cz/services/udpipe
+# udpipe_model = bulgarian-btb-ud-2.17-251125
+# udpipe_model_licence = CC BY-NC-SA
+# newdoc
+# newpar
+# sent_id = 1
+# text = Ако някой те попита от какво се прави хартията, как би отговорил?
+1	Ако	ако	SCONJ	Cs	_	4	mark	_	_
+2	някой	някой	PRON	Pfe-os-m	Case=Nom|Gender=Masc|Number=Sing|PronType=Ind	4	nsubj	_	_
+3	те	аз	PRON	Ppetas2	Case=Acc|Number=Sing|Person=2|PronType=Prs	4	obj	_	_
+4	попита	попитам	VERB	Vpptf-r3s	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	13	advcl	_	_
+5	от	от	ADP	R	_	6	case	_	_
+6	какво	какъв	DET	Pia--s-n	Gender=Neut|Number=Sing|PronType=Int	8	iobj	_	_
+7	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	8	expl	_	_
+8	прави	правя-(се)	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	4	ccomp	_	_
+9	хартията	хартия	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	8	nsubj:pass	_	SpaceAfter=No
+10	,	,	PUNCT	punct	_	4	punct	_	_
+11	как	как	ADV	Pim	PronType=Int	13	advmod	_	_
+12	би	съм	AUX	Vxitu-o3s	Aspect=Imp|Mood=Cnd|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	13	aux	_	_
+13	отговорил	отговоря	VERB	Vpptcao-smi	Aspect=Perf|Definite=Ind|Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part|Voice=Act	0	root	_	SpaceAfter=No
+14	?	?	PUNCT	punct	_	13	punct	_	SpacesAfter=\n
+
+# sent_id = 2
+# text = От дърво, разбира се!
+1	От	от	ADP	R	_	2	case	_	_
+2	дърво	дърво	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	0	root	_	SpaceAfter=No
+3	,	,	PUNCT	punct	_	4	punct	_	_
+4	разбира	разбирам-(се)	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	2	advcl	_	_
+5	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	4	expl	_	SpaceAfter=No
+6	!	!	PUNCT	punct	_	2	punct	_	SpacesAfter=\n
+
+# sent_id = 3
+# text = И ще бъдеш напълно прав, защото обикновената хартия, която използваме, се произвежда именно от дървесни влакна.
+1	И	и	CCONJ	Cp	_	5	cc	_	_
+2	ще	ще	AUX	Tx	_	5	aux	_	_
+3	бъдеш	бъда	AUX	Vyptf-r2s	Aspect=Perf|Mood=Ind|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin|Voice=Act	5	cop	_	_
+4	напълно	напълно	ADV	Dq	Degree=Pos	5	advmod	_	_
+5	прав	прав	ADJ	Amsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	0	root	_	SpaceAfter=No
+6	,	,	PUNCT	punct	_	15	punct	_	_
+7	защото	защото	ADV	Prc	_	15	advmod	_	_
+8	обикновената	обикновен	ADJ	Afsd	Definite=Def|Degree=Pos|Gender=Fem|Number=Sing	9	amod	_	_
+9	хартия	хартия	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	15	nsubj:pass	_	SpaceAfter=No
+10	,	,	PUNCT	punct	_	12	punct	_	_
+11	която	който	PRON	Pre-os-f	Case=Nom|Gender=Fem|Number=Sing|PronType=Rel	12	obj	_	_
+12	използваме	използвам	VERB	Vpitf-r1p	Aspect=Imp|Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin|Voice=Act	9	acl:relcl	_	SpaceAfter=No
+13	,	,	PUNCT	punct	_	12	punct	_	_
+14	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	15	expl	_	_
+15	произвежда	произвеждам	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	5	conj	_	_
+16	именно	именно	ADV	Dd	Degree=Pos	19	advmod	_	_
+17	от	от	ADP	R	_	19	case	_	_
+18	дървесни	дървесен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	19	amod	_	_
+19	влакна	влакно	NOUN	Ncnpi	Definite=Ind|Gender=Neut|Number=Plur	15	iobj	_	SpaceAfter=No
+20	.	.	PUNCT	punct	_	5	punct	_	SpacesAfter=\n
+
+# sent_id = 4
+# text = Всичко започва от отсеченото дърво, което се изпраща във фабриката.
+1	Всичко	всеки	PRON	Pce-os-n	Case=Nom|Gender=Neut|Number=Sing|PronType=Tot	2	nsubj	_	_
+2	започва	започвам-(се)	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+3	от	от	ADP	R	_	5	case	_	_
+4	отсеченото	отсеча	ADJ	Vpptcv--snd	Aspect=Perf|Definite=Def|Degree=Pos|Gender=Neut|Number=Sing|VerbForm=Part|Voice=Pass	5	amod	_	_
+5	дърво	дърво	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	2	iobj	_	SpaceAfter=No
+6	,	,	PUNCT	punct	_	9	punct	_	_
+7	което	който	PRON	Pre-os-n	Case=Nom|Gender=Neut|Number=Sing|PronType=Rel	9	nsubj	_	_
+8	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	9	expl	_	_
+9	изпраща	изпращам	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	5	acl:relcl	_	_
+10	във	във	ADP	R	_	11	case	_	_
+11	фабриката	фабрика	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	9	iobj	_	SpaceAfter=No
+12	.	.	PUNCT	punct	_	2	punct	_	SpacesAfter=\n
+
+# sent_id = 5
+# text = Там след преработка се превръща в малки дървесни парченца.
+1	Там	там	ADV	Pdl	PronType=Dem	5	advmod	_	_
+2	след	след	ADP	R	_	3	case	_	_
+3	преработка	преработка	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	5	obl	_	_
+4	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	5	expl	_	_
+5	превръща	превръщам-(се)	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+6	в	в	ADP	R	_	9	case	_	_
+7	малки	малък	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	9	amod	_	_
+8	дървесни	дървесен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	9	amod	_	_
+9	парченца	парченце	NOUN	Ncnpi	Definite=Ind|Gender=Neut|Number=Plur	5	iobj	_	SpaceAfter=No
+10	.	.	PUNCT	punct	_	5	punct	_	SpacesAfter=\n
+
+# sent_id = 6
+# text = Към тях се добавя вода и се получава каша.
+1	Към	към	ADP	R	_	2	case	_	_
+2	тях	аз	PRON	Ppelap3	Case=Acc|Number=Plur|Person=3|PronType=Prs	4	iobj	_	_
+3	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	4	expl	_	_
+4	добавя	добавям	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+5	вода	вода	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	4	nsubj:pass	_	_
+6	и	и	CCONJ	Cp	_	8	cc	_	_
+7	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	8	expl	_	_
+8	получава	получавам	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	4	conj	_	_
+9	каша	каша	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	8	nsubj:pass	_	SpaceAfter=No
+10	.	.	PUNCT	punct	_	4	punct	_	SpacesAfter=\n
+
+# sent_id = 7
+# text = Тази смес се разстила и когато влакната изсъхнат, те се превръщат в лист хартия.
+1	Тази	този	DET	Pde-os-f	Case=Nom|Gender=Fem|Number=Sing|PronType=Dem	2	det	_	_
+2	смес	смес	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	4	nsubj	_	_
+3	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	4	expl	_	_
+4	разстила	разстя-(се)	VERB	Vpptcao-sfi	Aspect=Perf|Definite=Ind|Gender=Fem|Number=Sing|Tense=Past|VerbForm=Part|Voice=Act	0	root	_	_
+5	и	и	CCONJ	Cp	_	12	cc	_	_
+6	когато	когато	ADV	Prt	PronType=Rel	8	advmod	_	_
+7	влакната	влакна	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	8	nsubj	_	_
+8	изсъхнат	изсъхна	VERB	Vppif-r3p	Aspect=Perf|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	12	advcl	_	SpaceAfter=No
+9	,	,	PUNCT	punct	_	8	punct	_	_
+10	те	аз	PRON	Ppe-op3	Case=Nom|Number=Plur|Person=3|PronType=Prs	12	nsubj	_	_
+11	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	12	expl	_	_
+12	превръщат	превръщам-(се)	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	4	conj	_	_
+13	в	в	ADP	R	_	14	case	_	_
+14	лист	лист	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	12	iobj	_	_
+15	хартия	хартия	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	14	nmod	_	SpaceAfter=No
+16	.	.	PUNCT	punct	_	4	punct	_	SpacesAfter=\n
+
+# sent_id = 8
+# text = И така хартията се изработва от близо 2000 години.
+1	И	и	CCONJ	Cp	_	5	cc	_	_
+2	така	така	ADV	Pdm	PronType=Dem	5	advmod	_	_
+3	хартията	хартия	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	5	nsubj:pass	_	_
+4	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	5	expl	_	_
+5	изработва	изработвам-(се)	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+6	от	от	ADP	R	_	9	case	_	_
+7	близо	близо	ADV	Dl	Degree=Pos	9	advmod	_	_
+8	2000	2000	NUM	Mc-pi	Definite=Ind|Number=Plur|NumType=Card	9	nummod	_	_
+9	години	година	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	5	obl	_	SpaceAfter=No
+10	.	.	PUNCT	punct	_	5	punct	_	SpacesAfter=\n
+
+# sent_id = 9
+# text = Днес обаче хартия се произвежда и от... камък.
+1	Днес	днес	ADV	Dt	Degree=Pos	5	advmod	_	_
+2	обаче	обаче	ADV	Dd	Degree=Pos	5	advmod	_	_
+3	хартия	хартия	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	5	nsubj:pass	_	_
+4	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	5	expl	_	_
+5	произвежда	произвеждам	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+6	и	и	CCONJ	Cp	_	9	cc	_	_
+7	от	от	ADP	R	_	9	case	_	SpaceAfter=No
+8	...	...	PUNCT	punct	_	9	punct	_	_
+9	камък	камък	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	5	obl	_	SpaceAfter=No
+10	.	.	PUNCT	punct	_	5	punct	_	SpacesAfter=\n
+
+# sent_id = 10
+# text = „От камък?
+1	„	„	PUNCT	punct	_	3	punct	_	SpaceAfter=No
+2	От	от	ADP	R	_	3	case	_	_
+3	камък	камък	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	0	root	_	SpaceAfter=No
+4	?	?	PUNCT	punct	_	3	punct	_	SpacesAfter=\n
+
+# sent_id = 11
+# text = !“ – ще възкликнеш.
+1	!	!	PUNCT	punct	_	5	punct	_	SpaceAfter=No
+2	“	“	INTJ	I	_	5	discourse	_	_
+3	–	–	PUNCT	punct	_	2	punct	_	_
+4	ще	ще	AUX	Tx	_	5	aux	_	_
+5	възкликнеш	възкликна	VERB	Vppif-r2s	Aspect=Perf|Mood=Ind|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	SpaceAfter=No
+6	.	.	PUNCT	punct	_	5	punct	_	SpacesAfter=\n
+
+# sent_id = 12
+# text = Да, вече и от камък.
+1	Да	да	PART	Ta	_	6	discourse	_	SpaceAfter=No
+2	,	,	PUNCT	punct	_	1	punct	_	_
+3	вече	вече	ADV	Dt	Degree=Pos	6	advmod	_	_
+4	и	и	CCONJ	Cp	_	6	cc	_	_
+5	от	от	ADP	R	_	6	case	_	_
+6	камък	камък	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	0	root	_	SpaceAfter=No
+7	.	.	PUNCT	punct	_	6	punct	_	SpacesAfter=\n
+
+# sent_id = 13
+# text = Преди около 30 години след много усилия китайските учени първи открили как да произвеждат хартия от камък.
+1	Преди	преди	ADP	R	_	4	case	_	_
+2	около	около	ADP	R	_	4	case	_	_
+3	30	тридесет	NUM	Mc-pi	Definite=Ind|Number=Plur|NumType=Card	4	nummod	_	_
+4	години	година	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	11	obl	_	_
+5	след	след	ADP	R	_	7	case	_	_
+6	много	много	ADV	Md-pi	Definite=Ind|Degree=Pos|Number=Plur|NumType=Card	7	advmod	_	_
+7	усилия	усилие	NOUN	Ncnpi	Definite=Ind|Gender=Neut|Number=Plur	11	obl	_	_
+8	китайските	китайски	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	9	amod	_	_
+9	учени	учен	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	11	nsubj	_	_
+10	първи	първи	ADJ	Momsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing|NumType=Ord	11	advmod	_	_
+11	открили	открия-(се)	VERB	Vpptcao-p-i	Aspect=Perf|Definite=Ind|Number=Plur|Tense=Past|VerbForm=Part|Voice=Act	0	root	_	_
+12	как	как	ADV	Pim	PronType=Int	14	advmod	_	_
+13	да	да	AUX	Tx	_	14	aux	_	_
+14	произвеждат	произвеждам	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	11	ccomp	_	_
+15	хартия	хартия	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	14	obj	_	_
+16	от	от	ADP	R	_	17	case	_	_
+17	камък	камък	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	15	nmod	_	SpaceAfter=No
+18	.	.	PUNCT	punct	_	11	punct	_	SpacesAfter=\n
+
+# sent_id = 14
+# text = Първо камъкът (варовик – вид мека скала) се стрива на фин прах.
+1	Първо	първо	ADV	Dt	Degree=Pos	11	advmod	_	_
+2	камъкът	камък	NOUN	Ncmsf	Definite=Def|Gender=Masc|Number=Sing	11	nsubj	_	_
+3	(	(	PUNCT	punct	_	4	punct	_	SpaceAfter=No
+4	варовик	варовик	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	2	nmod	_	_
+5	–	–	CCONJ	Cc	_	6	cc	_	_
+6	вид	вид	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	4	nmod	_	_
+7	мека	мек	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	8	amod	_	_
+8	скала	скала	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	6	nmod	_	SpaceAfter=No
+9	)	)	PUNCT	punct	_	4	punct	_	_
+10	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	11	expl	_	_
+11	стрива	стривам-(се)	VERB	Vpiif-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+12	на	на	ADP	R	_	14	case	_	_
+13	фин	фин	ADJ	Amsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	14	amod	_	_
+14	прах	прах	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	11	iobj	_	SpaceAfter=No
+15	.	.	PUNCT	punct	_	11	punct	_	SpacesAfter=\n
+
+# sent_id = 15
+# text = После се смесва с вещество, което слепва като лепило частиците на камъка.
+1	После	после	ADV	Dt	Degree=Pos	3	advmod	_	_
+2	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	3	expl	_	_
+3	смесва	смесвам-(се)	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+4	с	с	ADP	R	_	5	case	_	_
+5	вещество	вещество	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	3	iobj	_	SpaceAfter=No
+6	,	,	PUNCT	punct	_	8	punct	_	_
+7	което	който	PRON	Pre-os-n	Case=Nom|Gender=Neut|Number=Sing|PronType=Rel	8	nsubj	_	_
+8	слепва	слепвам	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	5	acl:relcl	_	_
+9	като	като	ADP	R	_	10	case	_	_
+10	лепило	лепя-(се)	VERB	Vpptcao-sni	Aspect=Perf|Definite=Ind|Gender=Neut|Number=Sing|Tense=Past|VerbForm=Part|Voice=Act	8	obl	_	_
+11	частиците	частица	NOUN	Ncfpd	Definite=Def|Gender=Fem|Number=Plur	10	obj	_	_
+12	на	на	ADP	R	_	13	case	_	_
+13	камъка	камък	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	11	nmod	_	SpaceAfter=No
+14	.	.	PUNCT	punct	_	3	punct	_	SpacesAfter=\n
+
+# sent_id = 16
+# text = Каменната хартия е много бяла, трудно се разкъсва и е водоустойчива.
+1	Каменната	каменен	ADJ	Afsd	Definite=Def|Degree=Pos|Gender=Fem|Number=Sing	2	amod	_	_
+2	хартия	хартия	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	5	nsubj	_	_
+3	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	5	cop	_	_
+4	много	много	ADV	Md-pi	Definite=Ind|Degree=Pos|Number=Plur|NumType=Card	5	advmod	_	_
+5	бяла	бял	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	0	root	_	SpaceAfter=No
+6	,	,	PUNCT	punct	_	9	punct	_	_
+7	трудно	трудно	ADV	Dm	Degree=Pos	9	advmod	_	_
+8	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	9	expl	_	_
+9	разкъсва	разкъсвам-(се)	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	5	conj	_	_
+10	и	и	CCONJ	Cp	_	12	cc	_	_
+11	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	12	cop	_	_
+12	водоустойчива	водоустойчив	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	5	conj	_	SpaceAfter=No
+13	.	.	PUNCT	punct	_	5	punct	_	SpacesAfter=\n
+
+# sent_id = 17
+# text = Но това, с което най-много превъзхожда обикновената, е начинът, по който се произвежда.
+1	Но	но	CCONJ	Cc	_	10	cc	_	_
+2	това	този	DET	Pde-os-n	Case=Nom|Gender=Neut|Number=Sing|PronType=Dem	10	nsubj	_	SpaceAfter=No
+3	,	,	PUNCT	punct	_	7	punct	_	_
+4	с	с	ADP	R	_	5	case	_	_
+5	което	който	PRON	Pre-os-n	Case=Nom|Gender=Neut|Number=Sing|PronType=Rel	7	iobj	_	_
+6	най-много	много	ADV	Md-pi	Definite=Ind|Degree=Sup|Number=Plur|NumType=Card	7	advmod	_	_
+7	превъзхожда	превъзхождам	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	2	acl:relcl	_	_
+8	обикновената	обикновен	ADJ	Afsd	Definite=Def|Degree=Pos|Gender=Fem|Number=Sing	7	nsubj	_	SpaceAfter=No
+9	,	,	PUNCT	punct	_	7	punct	_	_
+10	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+11	начинът	начин	NOUN	Ncmsf	Definite=Def|Gender=Masc|Number=Sing	10	nsubj	_	SpaceAfter=No
+12	,	,	PUNCT	punct	_	16	punct	_	_
+13	по	по	ADP	R	_	14	case	_	_
+14	който	който	PRON	Pre-os-m	Case=Nom|Gender=Masc|Number=Sing|PronType=Rel	16	obl	_	_
+15	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	16	expl	_	_
+16	произвежда	произвеждам	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	11	acl:relcl	_	SpaceAfter=No
+17	.	.	PUNCT	punct	_	10	punct	_	SpacesAfter=\n
+
+# sent_id = 18
+# text = Направата на каменната хартия не застрашава околната среда.
+1	Направата	направа	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	6	nsubj	_	_
+2	на	на	ADP	R	_	4	case	_	_
+3	каменната	каменен	ADJ	Afsd	Definite=Def|Degree=Pos|Gender=Fem|Number=Sing	4	amod	_	_
+4	хартия	хартия	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	1	nmod	_	_
+5	не	не	PART	Tn	Polarity=Neg	6	advmod	_	_
+6	застрашава	застрашавам	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+7	околната	околен	ADJ	Afsd	Definite=Def|Degree=Pos|Gender=Fem|Number=Sing	8	amod	_	_
+8	среда	среда	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	6	obj	_	SpaceAfter=No
+9	.	.	PUNCT	punct	_	6	punct	_	SpacesAfter=\n
+
+# sent_id = 19
+# text = Необходимо е много по-малко количество електроенергия.
+1	Необходимо	необходимо	ADV	Dm	Degree=Pos	0	root	_	_
+2	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	1	cop	_	_
+3	много	много	ADV	Md-pi	Definite=Ind|Degree=Pos|Number=Plur|NumType=Card	4	advmod	_	_
+4	по-малко	малко	ADV	Md-pi	Definite=Ind|Degree=Cmp|Number=Plur|NumType=Card	5	advmod	_	_
+5	количество	количество	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	1	nsubj	_	_
+6	електроенергия	електроенергия	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	5	nmod	_	SpaceAfter=No
+7	.	.	PUNCT	punct	_	1	punct	_	SpacesAfter=\n
+
+# sent_id = 20
+# text = Не се изсичат дървета, не се използва вода, не се изхвърлят отпадъчни води и не се отделят вредни газове.
+1	Не	не	PART	Tn	Polarity=Neg	3	advmod	_	_
+2	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	3	expl	_	_
+3	изсичат	изсичам-(се)	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+4	дървета	дърво	NOUN	Ncnpi	Definite=Ind|Gender=Neut|Number=Plur	3	nsubj:pass	_	SpaceAfter=No
+5	,	,	PUNCT	punct	_	8	punct	_	_
+6	не	не	PART	Tn	Polarity=Neg	8	advmod	_	_
+7	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	8	expl	_	_
+8	използва	използвам	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	3	conj	_	_
+9	вода	вода	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	8	nsubj:pass	_	SpaceAfter=No
+10	,	,	PUNCT	punct	_	13	punct	_	_
+11	не	не	PART	Tn	Polarity=Neg	13	advmod	_	_
+12	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	13	expl	_	_
+13	изхвърлят	изхвърлям-(се)	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	3	conj	_	_
+14	отпадъчни	отпадъчен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	15	amod	_	_
+15	води	вода	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	13	nsubj:pass	_	_
+16	и	и	CCONJ	Cp	_	19	cc	_	_
+17	не	не	PART	Tn	Polarity=Neg	19	advmod	_	_
+18	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	19	expl	_	_
+19	отделят	отделям-(се)	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	3	conj	_	_
+20	вредни	вреден	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	21	amod	_	_
+21	газове	газ	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	19	nsubj:pass	_	SpaceAfter=No
+22	.	.	PUNCT	punct	_	3	punct	_	SpacesAfter=\n
+
+# sent_id = 21
+# text = За направата ѝ се използват каменни остатъци от други производства.
+1	За	за	ADP	R	_	2	case	_	_
+2	направата	направа	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	5	obl	_	_
+3	ѝ	ѝ	CCONJ	Cp	_	2	cc	_	_
+4	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	5	expl	_	_
+5	използват	използвам	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+6	каменни	каменен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	7	amod	_	_
+7	остатъци	остатък	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	5	nsubj:pass	_	_
+8	от	от	ADP	R	_	10	case	_	_
+9	други	друг	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	10	amod	_	_
+10	производства	производство	NOUN	Ncnpi	Definite=Ind|Gender=Neut|Number=Plur	7	nmod	_	SpaceAfter=No
+11	.	.	PUNCT	punct	_	5	punct	_	SpacesAfter=\n
+
+# sent_id = 22
+# text = Тя може да се рециклира многократно, докато обикновената хартия – само седем пъти.
+1	Тя	аз	PRON	Ppe-os3f	Case=Nom|Gender=Fem|Number=Sing|Person=3|PronType=Prs	2	nsubj	_	_
+2	може	мога	VERB	Vpiif-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+3	да	да	AUX	Tx	_	5	aux	_	_
+4	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	5	expl	_	_
+5	рециклира	рециклирам	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	2	xcomp	_	_
+6	многократно	многократно	ADV	Dm	Degree=Pos	5	advmod	_	SpaceAfter=No
+7	,	,	PUNCT	punct	_	11	punct	_	_
+8	докато	докато	SCONJ	Cs	_	11	mark	_	_
+9	обикновената	обикновен	ADJ	Afsd	Definite=Def|Degree=Pos|Gender=Fem|Number=Sing	10	amod	_	_
+10	хартия	хартия	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	11	nsubj	_	_
+11	–	–м	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	2	advcl	_	_
+12	само	само	ADV	Dd	Degree=Pos	14	advmod	_	_
+13	седем	седем	NUM	Mc-pi	Definite=Ind|Number=Plur|NumType=Card	14	nummod	_	_
+14	пъти	път	NOUN	Ncmt	Gender=Masc|Number=Count	11	obl	_	SpaceAfter=No
+15	.	.	PUNCT	punct	_	2	punct	_	SpacesAfter=\n
+
+# sent_id = 23
+# text = Недостатъкът на каменната хартия е свързан с мекотата ѝ.
+1	Недостатъкът	недостатък	NOUN	Ncmsf	Definite=Def|Gender=Masc|Number=Sing	6	nsubj:pass	_	_
+2	на	на	ADP	R	_	4	case	_	_
+3	каменната	каменен	ADJ	Afsd	Definite=Def|Degree=Pos|Gender=Fem|Number=Sing	4	amod	_	_
+4	хартия	хартия	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	1	nmod	_	_
+5	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	6	aux:pass	_	_
+6	свързан	свържа	VERB	Vpptcv--smi	Aspect=Perf|Definite=Ind|Gender=Masc|Number=Sing|VerbForm=Part|Voice=Pass	0	root	_	_
+7	с	с	ADP	R	_	8	case	_	_
+8	мекотата	мекота	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	6	iobj	_	_
+9	ѝ	вой	PRON	Psot--3--f	Person=3|Poss=Yes|PronType=Prs	8	det	_	SpaceAfter=No
+10	.	.	PUNCT	punct	_	6	punct	_	SpacesAfter=\n
+
+# sent_id = 24
+# text = Тя е много по-мека и еластична от обикновената хартия.
+1	Тя	аз	PRON	Ppe-os3f	Case=Nom|Gender=Fem|Number=Sing|Person=3|PronType=Prs	4	nsubj	_	_
+2	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	4	cop	_	_
+3	много	много	ADV	Md-pi	Definite=Ind|Degree=Pos|Number=Plur|NumType=Card	4	advmod	_	_
+4	по-мека	мек	ADJ	Afsi	Definite=Ind|Degree=Cmp|Gender=Fem|Number=Sing	0	root	_	_
+5	и	и	CCONJ	Cp	_	6	cc	_	_
+6	еластична	еластичен	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	4	conj	_	_
+7	от	от	ADP	R	_	9	case	_	_
+8	обикновената	обикновен	ADJ	Afsd	Definite=Def|Degree=Pos|Gender=Fem|Number=Sing	9	amod	_	_
+9	хартия	хартия	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	4	obl	_	SpaceAfter=No
+10	.	.	PUNCT	punct	_	4	punct	_	SpacesAfter=\n
+
+# sent_id = 25
+# text = Понякога това създава главоболие на печатарите.
+1	Понякога	някога	ADV	Pft	PronType=Ind	3	advmod	_	_
+2	това	този	PRON	Pde-os-n	Case=Nom|Gender=Neut|Number=Sing|PronType=Dem	3	nsubj	_	_
+3	създава	създавам	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+4	главоболие	главоболие	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	3	obj	_	_
+5	на	на	ADP	R	_	6	case	_	_
+6	печатарите	печатар	NOUN	Ncmpd	Definite=Def|Gender=Masc|Number=Plur	4	nmod	_	SpaceAfter=No
+7	.	.	PUNCT	punct	_	3	punct	_	SpacesAfter=\n
+
+# sent_id = 26
+# text = В България има много каменни остатъци.
+1	В	в	ADP	R	_	2	case	_	_
+2	България	българия	PROPN	Npfsi	Definite=Ind|Gender=Fem|Number=Sing	3	obl	_	_
+3	има	има	VERB	Vnitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+4	много	много	ADV	Md-pi	Definite=Ind|Degree=Pos|Number=Plur|NumType=Card	6	advmod	_	_
+5	каменни	каменен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	6	amod	_	_
+6	остатъци	остатък	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	3	obj	_	SpaceAfter=No
+7	.	.	PUNCT	punct	_	3	punct	_	SpacesAfter=\n
+
+# sent_id = 27
+# text = А след като имаме материал на разположение, то може да произвеждаме евтина и качествена хартия.
+1	А	а	CCONJ	Cp	_	10	cc	_	_
+2	след	след	ADP	R	ExtPos=SCONJ	4	mark	_	_
+3	като	като	ADP	R	_	2	fixed	_	_
+4	имаме	имам	VERB	Vpitf-r1p	Aspect=Imp|Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin|Voice=Act	10	advcl	_	_
+5	материал	материал	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	4	obj	_	_
+6	на	на	ADP	R	_	7	case	_	_
+7	разположение	разположение	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	5	nmod	_	SpaceAfter=No
+8	,	,	PUNCT	punct	_	4	punct	_	_
+9	то	аз	PRON	Ppe-os3n	Case=Nom|Gender=Neut|Number=Sing|Person=3|PronType=Prs	10	nsubj	_	_
+10	може	мога	VERB	Vpiif-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+11	да	да	AUX	Tx	_	12	aux	_	_
+12	произвеждаме	произвеждам	VERB	Vpitf-r1p	Aspect=Imp|Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin|Voice=Act	10	xcomp	_	_
+13	евтина	евтин	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	16	amod	_	_
+14	и	и	CCONJ	Cp	_	15	cc	_	_
+15	качествена	качествен	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	13	conj	_	_
+16	хартия	хартия	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	12	obj	_	SpaceAfter=No
+17	.	.	PUNCT	punct	_	10	punct	_	SpacesAfter=\n
+
+# sent_id = 28
+# text = По материали от интернет
+1	По	по	ADP	R	_	2	case	_	_
+2	материали	материал	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	0	root	_	_
+3	от	от	ADP	R	_	4	case	_	_
+4	интернет	интернет	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	2	nmod	_	SpaceAfter=No
+

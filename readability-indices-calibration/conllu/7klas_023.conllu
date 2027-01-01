@@ -1,0 +1,525 @@
+# newdoc id = 7klas_023
+# grade = 7
+# level = 7
+# type = informational
+# source_set = exam
+# generator = UDPipe 2, https://lindat.mff.cuni.cz/services/udpipe
+# udpipe_model = bulgarian-btb-ud-2.17-251125
+# udpipe_model_licence = CC BY-NC-SA
+# newdoc
+# newpar
+# sent_id = 1
+# text = През последните две години мобилните телефони станаха враг номер едно в училищата в цяла Европа.
+1	През	през	ADP	R	_	4	case	_	_
+2	последните	последен	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	4	amod	_	_
+3	две	два	NUM	Mcfpi	Definite=Ind|Gender=Fem|Number=Plur|NumType=Card	4	nummod	_	_
+4	години	година	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	7	obl	_	_
+5	мобилните	мобилен	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	6	amod	_	_
+6	телефони	телефон	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	7	nsubj	_	_
+7	станаха	стана	VERB	Vppif-o3p	Aspect=Perf|Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	0	root	_	_
+8	враг	враг	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	7	obj	_	_
+9	номер	номер	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	8	nmod	_	_
+10	едно	един	NUM	Mcnsi	Definite=Ind|Gender=Neut|Number=Sing|NumType=Card	9	nummod	_	_
+11	в	в	ADP	R	_	12	case	_	_
+12	училищата	училище	NOUN	Ncnpd	Definite=Def|Gender=Neut|Number=Plur	7	obl	_	_
+13	в	в	ADP	R	_	15	case	_	_
+14	цяла	цял	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	15	amod	_	_
+15	Европа	европа	PROPN	Npfsi	Definite=Ind|Gender=Fem|Number=Sing	12	nmod	_	SpaceAfter=No
+16	.	.	PUNCT	punct	_	7	punct	_	SpacesAfter=\n
+
+# sent_id = 2
+# text = По данни на ЮНЕСКО от 2023 г. всяка четвърта страна в Европа чрез законови решения е въвела ограничения за мобилните телефони в училище.
+1	По	по	ADP	R	_	2	case	_	_
+2	данни	данна	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	17	obl	_	_
+3	на	на	ADP	R	_	4	case	_	_
+4	ЮНЕСКО	юнеско	PROPN	Npmsi	Definite=Ind|Gender=Masc|Number=Sing	2	nmod	_	_
+5	от	от	ADP	R	_	7	case	_	_
+6	2023	2023	ADJ	Mofsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing|NumType=Ord	7	amod	_	_
+7	г.	година	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	2	nmod	_	_
+8	всяка	всеки	DET	Pce-os-f	Gender=Fem|Number=Sing|PronType=Tot	10	det	_	_
+9	четвърта	четвърти	ADJ	Mofsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing|NumType=Ord	10	amod	_	_
+10	страна	страна	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	17	nsubj	_	_
+11	в	в	ADP	R	_	12	case	_	_
+12	Европа	европа	PROPN	Npfsi	Definite=Ind|Gender=Fem|Number=Sing	10	nmod	_	_
+13	чрез	чрез	ADP	R	_	15	case	_	_
+14	законови	законов	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	15	amod	_	_
+15	решения	решение	NOUN	Ncnpi	Definite=Ind|Gender=Neut|Number=Plur	17	obl	_	_
+16	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	17	aux	_	_
+17	въвела	въвя	VERB	Vpptcao-sfi	Aspect=Perf|Definite=Ind|Gender=Fem|Number=Sing|Tense=Past|VerbForm=Part|Voice=Act	0	root	_	_
+18	ограничения	ограничение	NOUN	Ncnpi	Definite=Ind|Gender=Neut|Number=Plur	17	obj	_	_
+19	за	за	ADP	R	_	21	case	_	_
+20	мобилните	мобилен	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	21	amod	_	_
+21	телефони	телефон	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	18	nmod	_	_
+22	в	в	ADP	R	_	23	case	_	_
+23	училище	училище	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	21	nmod	_	SpaceAfter=No
+24	.	.	PUNCT	punct	_	17	punct	_	SpacesAfter=\n
+
+# sent_id = 3
+# text = Използването на телефони по време на учебен час не е разрешено и в България съгласно Закона за предучилищното и училищното образование, но обществото ни няма единна позиция по проблема.
+1	Използването	използване	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	11	nsubj:pass	_	_
+2	на	на	ADP	R	_	3	case	_	_
+3	телефони	телефон	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	1	nmod	_	_
+4	по	по	ADP	R	ExtPos=ADP	5	case	_	_
+5	време	време	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	1	nmod	_	_
+6	на	на	ADP	R	_	8	case	_	_
+7	учебен	учебен	ADJ	Amsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	8	amod	_	_
+8	час	час	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	5	nmod	_	_
+9	не	не	PART	Tn	Polarity=Neg	11	advmod	_	_
+10	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	11	aux:pass	_	_
+11	разрешено	разреша	VERB	Vpptcv--sni	Aspect=Perf|Definite=Ind|Gender=Neut|Number=Sing|VerbForm=Part|Voice=Pass	0	root	_	_
+12	и	и	CCONJ	Cp	_	14	cc	_	_
+13	в	в	ADP	R	_	14	case	_	_
+14	България	българия	PROPN	Npfsi	Definite=Ind|Gender=Fem|Number=Sing	11	obl	_	_
+15	съгласно	съгласно	ADP	R	_	16	case	_	_
+16	Закона	закон	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	11	obl	_	_
+17	за	за	ADP	R	_	21	case	_	_
+18	предучилищното	предучилищен	ADJ	Ansd	Definite=Def|Degree=Pos|Gender=Neut|Number=Sing	21	amod	_	_
+19	и	и	CCONJ	Cp	_	20	cc	_	_
+20	училищното	училищен	ADJ	Ansd	Definite=Def|Degree=Pos|Gender=Neut|Number=Sing	18	conj	_	_
+21	образование	образование	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	16	nmod	_	SpaceAfter=No
+22	,	,	PUNCT	punct	_	23	punct	_	_
+23	но	но	CCONJ	Cc	_	26	cc	_	_
+24	обществото	общество	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	26	nsubj	_	_
+25	ни	наш	PRON	Pszt--1	Person=1|Poss=Yes|PronType=Prs	24	det	_	_
+26	няма	нямам	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	11	conj	_	_
+27	единна	единен	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	28	amod	_	_
+28	позиция	позиция	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	26	obj	_	_
+29	по	по	ADP	R	_	30	case	_	_
+30	проблема	проблем	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	28	nmod	_	SpaceAfter=No
+31	.	.	PUNCT	punct	_	11	punct	_	SpacesAfter=\n
+
+# sent_id = 4
+# text = Част от хората изразяват мнението, че ползването на устройствата е въпрос на личен избор или че децата в училище трябва да имат възможност за връзка със семействата си.
+1	Част	част	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	4	nsubj	_	_
+2	от	от	ADP	R	_	3	case	_	_
+3	хората	хора	NOUN	Nc-ld	Definite=Def|Number=Ptan	1	nmod	_	_
+4	изразяват	изразявам-(се)	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+5	мнението	мнение	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	4	obj	_	SpaceAfter=No
+6	,	,	PUNCT	punct	_	12	punct	_	_
+7	че	че	SCONJ	Cs	_	12	mark	_	_
+8	ползването	ползване	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	12	nsubj	_	_
+9	на	на	ADP	R	_	10	case	_	_
+10	устройствата	устройство	NOUN	Ncnpd	Definite=Def|Gender=Neut|Number=Plur	8	nmod	_	_
+11	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	12	cop	_	_
+12	въпрос	въпрос	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	5	acl	_	_
+13	на	на	ADP	R	_	15	case	_	_
+14	личен	личен	ADJ	Amsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	15	amod	_	_
+15	избор	избор	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	12	nmod	_	_
+16	или	или	CCONJ	Cp	_	21	cc	_	_
+17	че	че	SCONJ	Cs	_	21	mark	_	_
+18	децата	дете	NOUN	Ncnpd	Definite=Def|Gender=Neut|Number=Plur	23	nsubj	_	_
+19	в	в	ADP	R	_	20	case	_	_
+20	училище	училище	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	18	nmod	_	_
+21	трябва	трябва	VERB	Vniif-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	12	conj	_	_
+22	да	да	AUX	Tx	_	23	aux	_	_
+23	имат	имам	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	21	ccomp	_	_
+24	възможност	възможност	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	23	obj	_	_
+25	за	за	ADP	R	_	26	case	_	_
+26	връзка	връзка	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	24	nmod	_	_
+27	със	със	ADP	R	_	28	case	_	_
+28	семействата	семейство	NOUN	Ncnpd	Definite=Def|Gender=Neut|Number=Plur	26	nmod	_	_
+29	си	свой	PRON	Psxto	Case=Nom|Poss=Yes|PronType=Prs|Reflex=Yes	28	det	_	SpaceAfter=No
+30	.	.	PUNCT	punct	_	4	punct	_	SpacesAfter=\n
+
+# sent_id = 5
+# text = За други употребата на мобилни телефони е абсолютно недопустима.
+1	За	за	ADP	R	_	2	case	_	_
+2	други	друг	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	9	obl	_	_
+3	употребата	употреба	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	9	nsubj	_	_
+4	на	на	ADP	R	_	6	case	_	_
+5	мобилни	мобилен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	6	amod	_	_
+6	телефони	телефон	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	3	nmod	_	_
+7	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	9	cop	_	_
+8	абсолютно	абсолютно	ADV	Dm	Degree=Pos	9	advmod	_	_
+9	недопустима	недопустим	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	0	root	_	SpaceAfter=No
+10	.	.	PUNCT	punct	_	9	punct	_	SpacesAfter=\n
+
+# sent_id = 6
+# text = Децата трябва да общуват с връстниците си, а не да се взират в екрана, като се откъсват от реалността.
+1	Децата	дете	NOUN	Ncnpd	Definite=Def|Gender=Neut|Number=Plur	4	nsubj	_	_
+2	трябва	трябва	VERB	Vniif-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+3	да	да	AUX	Tx	_	4	aux	_	_
+4	общуват	общувам	VERB	Vpiif-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	2	ccomp	_	_
+5	с	с	ADP	R	_	6	case	_	_
+6	връстниците	връстник	NOUN	Ncmpd	Definite=Def|Gender=Masc|Number=Plur	4	iobj	_	_
+7	си	свой	PRON	Psxto	Case=Nom|Poss=Yes|PronType=Prs|Reflex=Yes	6	det	_	SpaceAfter=No
+8	,	,	PUNCT	punct	_	9	punct	_	_
+9	а	а	CCONJ	Cp	_	13	cc	_	_
+10	не	не	PART	Tn	Polarity=Neg	13	advmod	_	_
+11	да	да	AUX	Tx	_	13	aux	_	_
+12	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	13	expl	_	_
+13	взират	взирам	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	4	conj	_	_
+14	в	в	ADP	R	_	15	case	_	_
+15	екрана	екран	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	13	iobj	_	SpaceAfter=No
+16	,	,	PUNCT	punct	_	19	punct	_	_
+17	като	като	SCONJ	Cs	_	19	mark	_	_
+18	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	19	expl	_	_
+19	откъсват	откъсвам-(се)	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	13	advcl	_	_
+20	от	от	ADP	R	_	21	case	_	_
+21	реалността	реалност	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	19	iobj	_	SpaceAfter=No
+22	.	.	PUNCT	punct	_	2	punct	_	SpacesAfter=\n
+
+# sent_id = 7
+# text = Според споменатия закон всяко училище у нас има правото да въведе и допълнителни ограничения в своя правилник.
+1	Според	според	ADP	R	_	3	case	_	_
+2	споменатия	спомена	ADJ	Vpptcv--smh	Aspect=Perf|Definite=Def|Degree=Pos|Gender=Masc|Number=Sing|VerbForm=Part|Voice=Pass	3	amod	_	_
+3	закон	закон	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	8	obl	_	_
+4	всяко	всеки	DET	Pce-os-n	Case=Nom|Gender=Neut|Number=Sing|PronType=Tot	5	det	_	_
+5	училище	училище	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	8	nsubj	_	_
+6	у	у	ADP	R	_	7	case	_	_
+7	нас	аз	PRON	Ppelap1	Case=Acc|Number=Plur|Person=1|PronType=Prs	5	nmod	_	_
+8	има	имам	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+9	правото	право	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	8	obj	_	_
+10	да	да	AUX	Tx	_	11	aux	_	_
+11	въведе	въведа	VERB	Vpptf-r3s	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	9	acl	_	_
+12	и	и	CCONJ	Cp	_	14	cc	_	_
+13	допълнителни	допълнителен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	14	amod	_	_
+14	ограничения	ограничение	NOUN	Ncnpi	Definite=Ind|Gender=Neut|Number=Plur	11	obj	_	_
+15	в	в	ADP	R	_	17	case	_	_
+16	своя	свой	DET	Psxlos-mh	Definite=Def|Gender=Masc|Number=Sing|Poss=Yes|PronType=Prs|Reflex=Yes	17	det	_	_
+17	правилник	правилник	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	14	nmod	_	SpaceAfter=No
+18	.	.	PUNCT	punct	_	8	punct	_	SpacesAfter=\n
+
+# sent_id = 8
+# text = През изминалата учебна година медиите представиха различни училищни практики: оставяне на телефоните настрани с изключен звук, събирането им от учител за всеки учебен час, заключването им в шкафче за времето, в което учениците са на територията на училището.
+1	През	през	ADP	R	_	4	case	_	_
+2	изминалата	измина	ADJ	Vpptcao-sfd	Aspect=Perf|Definite=Def|Degree=Pos|Gender=Fem|Number=Sing|Tense=Past|VerbForm=Part|Voice=Act	4	amod	_	_
+3	учебна	учебен	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	4	amod	_	_
+4	година	година	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	6	obl	_	_
+5	медиите	медия	NOUN	Ncfpd	Definite=Def|Gender=Fem|Number=Plur	6	nsubj	_	_
+6	представиха	представя-(се)	VERB	Vpptf-o3p	Aspect=Perf|Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	0	root	_	_
+7	различни	различен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	9	amod	_	_
+8	училищни	училищен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	9	amod	_	_
+9	практики	практика	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	6	obj	_	SpaceAfter=No
+10	:	:	PUNCT	punct	_	11	punct	_	_
+11	оставяне	оставяне	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	9	nmod	_	_
+12	на	на	ADP	R	_	13	case	_	_
+13	телефоните	телефон	NOUN	Ncmpd	Definite=Def|Gender=Masc|Number=Plur	11	nmod	_	_
+14	настрани	настрани	ADJ	Dl	Degree=Pos	11	amod	_	_
+15	с	с	ADP	R	_	17	case	_	_
+16	изключен	изключа	ADJ	Vpptcv--smi	Aspect=Perf|Definite=Ind|Gender=Masc|Number=Sing|VerbForm=Part|Voice=Pass	17	amod	_	_
+17	звук	звук	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	14	obl	_	SpaceAfter=No
+18	,	,	PUNCT	punct	_	19	punct	_	_
+19	събирането	събиране	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	11	conj	_	_
+20	им	техен	PRON	Pszt--3	Person=3|Poss=Yes|PronType=Prs	19	det	_	_
+21	от	от	ADP	R	_	22	case	_	_
+22	учител	учител	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	19	nmod	_	_
+23	за	за	ADP	R	_	26	case	_	_
+24	всеки	всеки	DET	Pce-os-m	Case=Nom|Gender=Masc|Number=Sing|PronType=Tot	26	det	_	_
+25	учебен	учебен	ADJ	Amsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	26	amod	_	_
+26	час	час	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	19	nmod	_	SpaceAfter=No
+27	,	,	PUNCT	punct	_	28	punct	_	_
+28	заключването	заключване	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	11	conj	_	_
+29	им	техен	PRON	Pszt--3	Person=3|Poss=Yes|PronType=Prs	28	det	_	_
+30	в	в	ADP	R	_	31	case	_	_
+31	шкафче	шкафче	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	28	nmod	_	_
+32	за	за	ADP	R	_	33	case	_	_
+33	времето	време	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	28	nmod	_	SpaceAfter=No
+34	,	,	PUNCT	punct	_	40	punct	_	_
+35	в	в	ADP	R	_	36	case	_	_
+36	което	който	PRON	Pre-os-n	Case=Nom|Gender=Neut|Number=Sing|PronType=Rel	40	nmod	_	_
+37	учениците	ученик	NOUN	Ncmpd	Definite=Def|Gender=Masc|Number=Plur	40	nsubj	_	_
+38	са	съм	AUX	Vxitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	40	cop	_	_
+39	на	на	ADP	R	_	40	case	_	_
+40	територията	територия	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	33	acl:relcl	_	_
+41	на	на	ADP	R	_	42	case	_	_
+42	училището	училище	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	40	nmod	_	SpaceAfter=No
+43	.	.	PUNCT	punct	_	6	punct	_	SpacesAfter=\n
+
+# sent_id = 9
+# text = Съпротива срещу правилата най-често има от страна на учениците, но понякога и от родители.
+1	Съпротива	съпротива	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	5	obj	_	_
+2	срещу	срещу	ADP	R	_	3	case	_	_
+3	правилата	правило	NOUN	Ncnpd	Definite=Def|Gender=Neut|Number=Plur	1	nmod	_	_
+4	най-често	често	ADV	Dm	Degree=Sup	5	advmod	_	_
+5	има	има	VERB	Vnitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+6	от	от	ADP	R	ExtPos=ADP	7	case	_	_
+7	страна	страна	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	5	obl	_	_
+8	на	на	ADP	R	_	9	case	_	_
+9	учениците	ученик	NOUN	Ncmpd	Definite=Def|Gender=Masc|Number=Plur	7	nmod	_	SpaceAfter=No
+10	,	,	PUNCT	punct	_	11	punct	_	_
+11	но	но	CCONJ	Cc	_	15	cc	_	_
+12	понякога	някога	ADV	Pft	PronType=Ind	15	advmod	_	_
+13	и	и	CCONJ	Cp	_	15	cc	_	_
+14	от	от	ADP	R	_	15	case	_	_
+15	родители	родител	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	9	conj	_	SpaceAfter=No
+16	.	.	PUNCT	punct	_	5	punct	_	SpacesAfter=\n
+
+# sent_id = 10
+# text = Интересно е, че при спазване на правилото без телефон в училище именно родителите първи усещат ползите.
+1	Интересно	интересно	ADV	Dm	Degree=Pos	0	root	_	_
+2	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	1	cop	_	SpaceAfter=No
+3	,	,	PUNCT	punct	_	16	punct	_	_
+4	че	че	SCONJ	Cs	_	16	mark	_	_
+5	при	при	ADP	R	_	6	case	_	_
+6	спазване	спазване	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	16	obl	_	_
+7	на	на	ADP	R	_	8	case	_	_
+8	правилото	правило	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	6	nmod	_	_
+9	без	без	ADP	R	_	10	case	_	_
+10	телефон	телефон	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	8	nmod	_	_
+11	в	в	ADP	R	_	12	case	_	_
+12	училище	училище	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	8	nmod	_	_
+13	именно	именно	ADV	Dd	Degree=Pos	14	advmod	_	_
+14	родителите	родител	NOUN	Ncmpd	Definite=Def|Gender=Masc|Number=Plur	16	nsubj	_	_
+15	първи	първи	ADJ	Momsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing|NumType=Ord	16	advmod	_	_
+16	усещат	усещам-(се)	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	1	csubj	_	_
+17	ползите	полза	NOUN	Ncfpd	Definite=Def|Gender=Fem|Number=Plur	16	obj	_	SpaceAfter=No
+18	.	.	PUNCT	punct	_	1	punct	_	SpacesAfter=\n
+
+# sent_id = 11
+# text = През октомври 2024 г. бе излъчен телевизионен репортаж от училище, въвело забрана за използване на мобилните телефони.
+1	През	през	ADP	R	_	2	case	_	_
+2	октомври	октомври	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	6	obl	_	_
+3	2024	2024	ADJ	Mofsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing|NumType=Ord	4	amod	_	_
+4	г.	година	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	2	nmod	_	_
+5	бе	съм	AUX	Vxitf-t3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	6	aux:pass	_	_
+6	излъчен	излъча	VERB	Vpptcv--smi	Aspect=Perf|Definite=Ind|Gender=Masc|Number=Sing|VerbForm=Part|Voice=Pass	0	root	_	_
+7	телевизионен	телевизионен	ADJ	Amsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	8	amod	_	_
+8	репортаж	репортаж	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	6	nsubj:pass	_	_
+9	от	от	ADP	R	_	10	case	_	_
+10	училище	училище	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	8	nmod	_	SpaceAfter=No
+11	,	,	PUNCT	punct	_	12	punct	_	_
+12	въвело	въведа	VERB	Vpptcao-sni	Aspect=Perf|Definite=Ind|Gender=Neut|Number=Sing|Tense=Past|VerbForm=Part|Voice=Act	6	conj	_	_
+13	забрана	забрана	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	12	obj	_	_
+14	за	за	ADP	R	_	15	case	_	_
+15	използване	използване	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	13	nmod	_	_
+16	на	на	ADP	R	_	18	case	_	_
+17	мобилните	мобилен	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	18	amod	_	_
+18	телефони	телефон	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	15	nmod	_	SpaceAfter=No
+19	.	.	PUNCT	punct	_	6	punct	_	SpacesAfter=\n
+
+# sent_id = 12
+# text = Всяко семейство избира дали детето да остави телефона си у дома, или устройството да бъде взето и съхранявано до края на учебния ден.
+1	Всяко	всеки	DET	Pce-os-n	Case=Nom|Gender=Neut|Number=Sing|PronType=Tot	2	det	_	_
+2	семейство	семейство	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	3	nsubj	_	_
+3	избира	избирам	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+4	дали	дали	PART	Ti	_	7	discourse	_	_
+5	детето	дете	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	7	nsubj	_	_
+6	да	да	AUX	Tx	_	7	aux	_	_
+7	остави	оставя-(се)	VERB	Vpptf-r3s	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	3	ccomp	_	_
+8	телефона	телефон	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	7	obj	_	_
+9	си	свой	PRON	Psxto	Case=Nom|Poss=Yes|PronType=Prs|Reflex=Yes	8	det	_	_
+10	у	у	ADP	R	_	11	case	_	_
+11	дома	дом	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	7	obl	_	SpaceAfter=No
+12	,	,	PUNCT	punct	_	13	punct	_	_
+13	или	или	CCONJ	Cp	_	17	cc	_	_
+14	устройството	устройство	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	17	nsubj:pass	_	_
+15	да	да	AUX	Tx	_	17	aux	_	_
+16	бъде	бъда	AUX	Vyptf-r3s	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	17	aux:pass	_	_
+17	взето	взема	VERB	Vpptcv--sni	Aspect=Perf|Definite=Ind|Gender=Neut|Number=Sing|VerbForm=Part|Voice=Pass	7	conj	_	_
+18	и	и	CCONJ	Cp	_	19	cc	_	_
+19	съхранявано	съхранявам-(се)	ADJ	Vpitcv--sni	Aspect=Imp|Definite=Ind|Gender=Neut|Number=Sing|VerbForm=Part|Voice=Pass	17	conj	_	_
+20	до	до	ADP	R	_	21	case	_	_
+21	края	край	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	17	obl	_	_
+22	на	на	ADP	R	_	24	case	_	_
+23	учебния	учебен	ADJ	Amsh	Definite=Def|Degree=Pos|Gender=Masc|Number=Sing	24	amod	_	_
+24	ден	ден	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	21	nmod	_	SpaceAfter=No
+25	.	.	PUNCT	punct	_	3	punct	_	SpacesAfter=\n
+
+# sent_id = 13
+# text = Началото е било трудно.
+1	Началото	начало	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	4	nsubj	_	_
+2	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	4	aux	_	_
+3	било	съм	AUX	Vxitcat-sni	Aspect=Imp|Definite=Ind|Gender=Neut|Mood=Ind|Number=Sing|VerbForm=Part|Voice=Act	4	cop	_	_
+4	трудно	труден	ADJ	Ansi	Definite=Ind|Degree=Pos|Gender=Neut|Number=Sing	0	root	_	SpaceAfter=No
+5	.	.	PUNCT	punct	_	4	punct	_	SpacesAfter=\n
+
+# sent_id = 14
+# text = Самите деца споделят колко лесно са се разсейвали, изкушавайки се да надзърнат в телефоните си.
+1	Самите	сам	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	2	amod	_	_
+2	деца	дете	NOUN	Ncnpi	Definite=Ind|Gender=Neut|Number=Plur	3	nsubj	_	_
+3	споделят	споделям	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+4	колко	колко	ADV	Piq	NumType=Card|PronType=Int	5	advmod	_	_
+5	лесно	лесно	ADV	Dm	Degree=Pos	8	advmod	_	_
+6	са	съм	AUX	Vxitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	8	aux	_	_
+7	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	8	expl	_	_
+8	разсейвали	разсейвам-(се)	VERB	Vpitcao-p-i	Aspect=Imp|Definite=Ind|Number=Plur|Tense=Past|VerbForm=Part|Voice=Act	3	ccomp	_	SpaceAfter=No
+9	,	,	PUNCT	punct	_	10	punct	_	_
+10	изкушавайки	изкушавам-(се)	ADV	Vpitg	_	3	advmod	_	_
+11	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	10	expl	_	_
+12	да	да	AUX	Tx	_	13	aux	_	_
+13	надзърнат	надзърна-(се)	VERB	Vpptf-r3p	Aspect=Perf|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	10	csubj	_	_
+14	в	в	ADP	R	_	15	case	_	_
+15	телефоните	телефон	NOUN	Ncmpd	Definite=Def|Gender=Masc|Number=Plur	13	iobj	_	_
+16	си	свой	PRON	Psxto	Case=Nom|Poss=Yes|PronType=Prs|Reflex=Yes	15	det	_	SpaceAfter=No
+17	.	.	PUNCT	punct	_	3	punct	_	SpacesAfter=\n
+
+# sent_id = 15
+# text = Майка на петокласник признава, че е била твърдо против новите правила, но сега се обявява в подкрепа на мерките.
+1	Майка	майка	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	4	nsubj	_	_
+2	на	на	ADP	R	_	3	case	_	_
+3	петокласник	петокласник	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	1	nmod	_	_
+4	признава	признавам-(се)	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	SpaceAfter=No
+5	,	,	PUNCT	punct	_	9	punct	_	_
+6	че	че	SCONJ	Cs	_	9	mark	_	_
+7	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	9	aux	_	_
+8	била	съм	AUX	Vxitcat-sfi	Aspect=Imp|Definite=Ind|Gender=Fem|Mood=Ind|Number=Sing|VerbForm=Part|Voice=Act	9	cop	_	_
+9	твърдо	твърдо	ADV	Dm	Degree=Pos	4	ccomp	_	_
+10	против	против	ADP	R	_	12	case	_	_
+11	новите	нов	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	12	amod	_	_
+12	правила	правило	NOUN	Ncnpi	Definite=Ind|Gender=Neut|Number=Plur	9	obl	_	SpaceAfter=No
+13	,	,	PUNCT	punct	_	14	punct	_	_
+14	но	но	CCONJ	Cc	_	17	cc	_	_
+15	сега	сега	ADV	Dt	Degree=Pos	17	advmod	_	_
+16	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	17	expl	_	_
+17	обявява	обявявам-(се)	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	4	conj	_	_
+18	в	в	ADP	R	_	19	case	_	_
+19	подкрепа	подкрепа	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	17	iobj	_	_
+20	на	на	ADP	R	_	21	case	_	_
+21	мерките	мярка	NOUN	Ncfpd	Definite=Def|Gender=Fem|Number=Plur	19	nmod	_	SpaceAfter=No
+22	.	.	PUNCT	punct	_	4	punct	_	SpacesAfter=\n
+
+# sent_id = 16
+# text = Синът ѝ е спокоен, общува повече с приятелите си и играе навън с тях.
+1	Синът	син	NOUN	Ncmsf	Definite=Def|Gender=Masc|Number=Sing	4	nsubj	_	_
+2	ѝ	вой	PRON	Psot--3--f	Person=3|Poss=Yes|PronType=Prs	1	det	_	_
+3	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	4	cop	_	_
+4	спокоен	спокоен	ADJ	Amsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	0	root	_	SpaceAfter=No
+5	,	,	PUNCT	punct	_	6	punct	_	_
+6	общува	общувам	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	4	conj	_	_
+7	повече	повече	ADV	Md--i	Definite=Ind|Degree=Pos|Number=Plur|NumType=Card	6	advmod	_	_
+8	с	с	ADP	R	_	9	case	_	_
+9	приятелите	приятел	NOUN	Ncmpd	Definite=Def|Gender=Masc|Number=Plur	6	iobj	_	_
+10	си	свой	PRON	Psxto	Case=Nom|Poss=Yes|PronType=Prs|Reflex=Yes	9	det	_	_
+11	и	и	CCONJ	Cp	_	12	cc	_	_
+12	играе	играя	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	4	conj	_	_
+13	навън	навън	ADV	Dl	Degree=Pos	12	advmod	_	_
+14	с	с	ADP	R	_	15	case	_	_
+15	тях	аз	PRON	Ppelap3	Case=Acc|Number=Plur|Person=3|PronType=Prs	12	iobj	_	SpaceAfter=No
+16	.	.	PUNCT	punct	_	4	punct	_	SpacesAfter=\n
+
+# sent_id = 17
+# text = „Преди често ми се обаждаше да ми каже, че е забравил тетрадка или учебник.
+1	„	„	PUNCT	punct	_	6	punct	_	SpaceAfter=No
+2	Преди	преди	ADP	R	_	6	case	_	_
+3	често	често	ADV	Dm	Degree=Pos	6	advmod	_	_
+4	ми	аз	PRON	Ppetds1	Case=Dat|Number=Sing|Person=1|PronType=Prs	6	iobj	_	_
+5	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	6	expl	_	_
+6	обаждаше	обаждам-(се)	VERB	Vpitf-m3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin|Voice=Act	0	root	_	_
+7	да	да	AUX	Tx	_	9	aux	_	_
+8	ми	аз	PRON	Ppetds1	Case=Dat|Number=Sing|Person=1|PronType=Prs	9	iobj	_	_
+9	каже	кажа	VERB	Vpptf-r3s	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	6	ccomp	_	SpaceAfter=No
+10	,	,	PUNCT	punct	_	13	punct	_	_
+11	че	че	SCONJ	Cs	_	13	mark	_	_
+12	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	13	aux	_	_
+13	забравил	забравя-(се)	VERB	Vpptcao-smi	Aspect=Perf|Definite=Ind|Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part|Voice=Act	9	ccomp	_	_
+14	тетрадка	тетрадка	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	13	obj	_	_
+15	или	или	CCONJ	Cp	_	16	cc	_	_
+16	учебник	учебник	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	14	conj	_	SpaceAfter=No
+17	.	.	PUNCT	punct	_	6	punct	_	SpacesAfter=\n
+
+# sent_id = 18
+# text = Мама тича да ги носи.
+1	Мама	мама	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	2	nsubj	_	_
+2	тича	тичам	VERB	Vpiif-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+3	да	да	AUX	Tx	_	5	aux	_	_
+4	ги	аз	PRON	Ppetap3	Case=Acc|Number=Plur|Person=3|PronType=Prs	5	obj	_	_
+5	носи	нося-(се)	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	2	ccomp	_	SpaceAfter=No
+6	.	.	PUNCT	punct	_	2	punct	_	SpacesAfter=\n
+
+# sent_id = 19
+# text = Сега му се налага да се справя сам, а аз не трябва постоянно да съм на линия.“
+1	Сега	сега	ADV	Dt	Degree=Pos	4	advmod	_	_
+2	му	аз	PRON	Ppetds3m	Case=Dat|Gender=Masc|Number=Sing|Person=3|PronType=Prs	4	iobj	_	_
+3	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	4	expl	_	_
+4	налага	налагам-(се)	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+5	да	да	AUX	Tx	_	7	aux	_	_
+6	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	7	expl	_	_
+7	справя	справям-се	VERB	Vpiif-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	4	csubj	_	_
+8	сам	сам	ADV	Amsi	Degree=Pos	7	obj	_	SpaceAfter=No
+9	,	,	PUNCT	punct	_	10	punct	_	_
+10	а	а	CCONJ	Cp	_	13	cc	_	_
+11	аз	аз	PRON	Ppe-os1	Case=Nom|Number=Sing|Person=1|PronType=Prs	13	nsubj	_	_
+12	не	не	PART	Tn	Polarity=Neg	13	advmod	_	_
+13	трябва	трябва	VERB	Vniif-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	4	conj	_	_
+14	постоянно	постоянно	ADV	Dm	Degree=Pos	18	advmod	_	_
+15	да	да	AUX	Tx	_	18	aux	_	_
+16	съм	съм	AUX	Vxitf-r1s	Aspect=Imp|Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin|Voice=Act	18	cop	_	_
+17	на	на	ADP	R	_	18	case	_	_
+18	линия	линия	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	13	ccomp	_	SpaceAfter=No
+19	.“	.“	PUNCT	punct	_	4	punct	_	SpacesAfter=\n
+
+# sent_id = 20
+# text = Ограничаването на употребата на мобилни телефони сред децата и младите хора е все попопулярно както у нас, така и по света.
+1	Ограничаването	ограничаване	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	14	nsubj	_	_
+2	на	на	ADP	R	_	3	case	_	_
+3	употребата	употреба	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	1	nmod	_	_
+4	на	на	ADP	R	_	6	case	_	_
+5	мобилни	мобилен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	6	amod	_	_
+6	телефони	телефон	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	3	nmod	_	_
+7	сред	сред	ADP	R	_	8	case	_	_
+8	децата	дете	NOUN	Ncnpd	Definite=Def|Gender=Neut|Number=Plur	1	nmod	_	_
+9	и	и	CCONJ	Cp	_	11	cc	_	_
+10	младите	млад	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	11	amod	_	_
+11	хора	хора	NOUN	Nc-li	Definite=Ind|Number=Ptan	8	conj	_	_
+12	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	14	cop	_	_
+13	все	все	ADV	Dq	Degree=Pos	14	advmod	_	_
+14	попопулярно	попопулярно	ADV	Dm	Degree=Pos	0	root	_	_
+15	както	както	ADV	Prm	PronType=Rel	17	cc	_	_
+16	у	у	ADP	R	_	17	case	_	_
+17	нас	аз	PRON	Ppelap1	Case=Acc|Number=Plur|Person=1|PronType=Prs	14	obl	_	SpaceAfter=No
+18	,	,	PUNCT	punct	_	19	punct	_	_
+19	така	така	ADV	Pdm	ExtPos=SCONJ|PronType=Dem	22	cc	_	_
+20	и	и	CCONJ	Cp	_	19	fixed	_	_
+21	по	по	ADP	R	_	22	case	_	_
+22	света	свят	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	17	conj	_	SpaceAfter=No
+23	.	.	PUNCT	punct	_	14	punct	_	SpacesAfter=\n
+
+# sent_id = 21
+# text = Това им дава възможност да четат повече книги, да помагат в домакинската работа и да се наспиват по-добре.
+1	Това	този	PRON	Pde-os-n	Case=Nom|Gender=Neut|Number=Sing|PronType=Dem	3	nsubj	_	_
+2	им	аз	PRON	Ppetdp3	Case=Dat|Number=Plur|Person=3|PronType=Prs	3	iobj	_	_
+3	дава	давам-(се)	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+4	възможност	възможност	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	3	obj	_	_
+5	да	да	AUX	Tx	_	6	aux	_	_
+6	четат	чета	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	4	acl	_	_
+7	повече	повече	ADV	Md-pi	Definite=Ind|Degree=Pos|Number=Plur|NumType=Card	8	advmod	_	_
+8	книги	книга	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	6	obj	_	SpaceAfter=No
+9	,	,	PUNCT	punct	_	11	punct	_	_
+10	да	да	AUX	Tx	_	11	aux	_	_
+11	помагат	помагам	VERB	Vpiif-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	6	conj	_	_
+12	в	в	ADP	R	_	14	case	_	_
+13	домакинската	домакински	ADJ	Afsd	Definite=Def|Degree=Pos|Gender=Fem|Number=Sing	14	amod	_	_
+14	работа	работа	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	11	iobj	_	_
+15	и	и	CCONJ	Cp	_	18	cc	_	_
+16	да	да	AUX	Tx	_	18	aux	_	_
+17	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	18	expl	_	_
+18	наспиват	наспивам-(се)	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	6	conj	_	_
+19	по-добре	добре	ADV	Dm	Degree=Cmp	18	obj	_	SpaceAfter=No
+20	.	.	PUNCT	punct	_	3	punct	_	SpacesAfter=\n
+
+# sent_id = 22
+# text = Все повече потребители желаят да ползват мобилните телефони за по-кратко време или само при необходимост.
+1	Все	все	ADV	Dq	Degree=Pos	2	advmod	_	_
+2	повече	повече	ADV	Md-pi	Definite=Ind|Degree=Pos|Number=Plur|NumType=Card	3	advmod	_	_
+3	потребители	потребител	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	4	nsubj	_	_
+4	желаят	желая	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+5	да	да	AUX	Tx	_	6	aux	_	_
+6	ползват	ползвам-(се)	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	4	ccomp	_	_
+7	мобилните	мобилен	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	8	amod	_	_
+8	телефони	телефон	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	6	obj	_	_
+9	за	за	ADP	R	_	11	case	_	_
+10	по-кратко	кратен	ADJ	Ansi	Definite=Ind|Degree=Cmp|Gender=Neut|Number=Sing	11	amod	_	_
+11	време	време	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	6	obl	_	_
+12	или	или	CCONJ	Cp	_	15	cc	_	_
+13	само	само	ADV	Dd	Degree=Pos	15	advmod	_	_
+14	при	при	ADP	R	_	15	case	_	_
+15	необходимост	необходимост	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	11	conj	_	SpaceAfter=No
+16	.	.	PUNCT	punct	_	4	punct	_	SpacesAfter=\n
+
+# sent_id = 23
+# text = Някои дори заменят умните устройства за такива без интернет и разсейващи приложения.
+1	Някои	някой	PRON	Pfe-op	Case=Nom|Number=Plur|PronType=Ind	3	nsubj	_	_
+2	дори	дори	PART	Te	_	3	discourse	_	_
+3	заменят	заменя	VERB	Vpptf-r3p	Aspect=Perf|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+4	умните	умен	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	5	amod	_	_
+5	устройства	устройство	NOUN	Ncnpi	Definite=Ind|Gender=Neut|Number=Plur	3	obj	_	_
+6	за	за	ADP	R	_	7	case	_	_
+7	такива	такъв	DET	Pda--p	Number=Plur|PronType=Dem	5	nmod	_	_
+8	без	без	ADP	R	_	9	case	_	_
+9	интернет	интернет	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	7	nmod	_	_
+10	и	и	CCONJ	Cp	_	12	cc	_	_
+11	разсейващи	разсейвам-(се)	ADJ	Vpitcar-p-i	Aspect=Imp|Definite=Ind|Degree=Pos|Number=Plur|Tense=Pres|VerbForm=Part|Voice=Act	12	amod	_	_
+12	приложения	приложение	NOUN	Ncnpi	Definite=Ind|Gender=Neut|Number=Plur	9	conj	_	SpaceAfter=No
+13	.	.	PUNCT	punct	_	3	punct	_	SpaceAfter=No
+

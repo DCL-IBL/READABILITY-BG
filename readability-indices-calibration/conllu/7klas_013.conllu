@@ -1,0 +1,240 @@
+# newdoc id = 7klas_013
+# grade = 7
+# level = 7
+# type = informational
+# source_set = exam
+# generator = UDPipe 2, https://lindat.mff.cuni.cz/services/udpipe
+# udpipe_model = bulgarian-btb-ud-2.17-251125
+# udpipe_model_licence = CC BY-NC-SA
+# newdoc
+# newpar
+# sent_id = 1
+# text = Според своя стил и характер българските народни хорà се класифицират по етнографската област, от която произхождат.
+1	Според	според	ADP	R	_	3	case	_	_
+2	своя	свой	DET	Psxlos-mh	Definite=Def|Gender=Masc|Number=Sing|Poss=Yes|PronType=Prs|Reflex=Yes	3	det	_	_
+3	стил	стил	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	10	obl	_	_
+4	и	и	CCONJ	Cp	_	5	cc	_	_
+5	характер	характер	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	3	conj	_	_
+6	българските	български	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	8	amod	_	_
+7	народни	народен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	8	amod	_	_
+8	хорà	хорà	NOUN	Nc-li	Definite=Ind|Number=Ptan	10	nsubj:pass	_	_
+9	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	10	expl	_	_
+10	класифицират	класифицирам	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+11	по	по	ADP	R	_	13	case	_	_
+12	етнографската	етнографски	ADJ	Afsd	Definite=Def|Degree=Pos|Gender=Fem|Number=Sing	13	amod	_	_
+13	област	област	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	10	iobj	_	SpaceAfter=No
+14	,	,	PUNCT	punct	_	17	punct	_	_
+15	от	от	ADP	R	_	16	case	_	_
+16	която	който	PRON	Pre-os-f	Case=Nom|Gender=Fem|Number=Sing|PronType=Rel	17	iobj	_	_
+17	произхождат	произхождам	VERB	Vpiif-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	13	acl:relcl	_	SpaceAfter=No
+18	.	.	PUNCT	punct	_	10	punct	_	SpacesAfter=\n
+
+# sent_id = 2
+# text = Съществуват шест такива области – северняшка, добруджанска, тракийска, родопска, шопска и пиринска.
+1	Съществуват	съществувам	VERB	Vpiif-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+2	шест	шест	NUM	Mc-pi	Definite=Ind|Number=Plur|NumType=Card	4	nummod	_	_
+3	такива	такъв	DET	Pda--p	Number=Plur|PronType=Dem	4	det	_	_
+4	области	област	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	1	nsubj	_	_
+5	–	–	PUNCT	punct	_	6	punct	_	_
+6	северняшка	северняшки	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	4	amod	_	SpaceAfter=No
+7	,	,	PUNCT	punct	_	8	punct	_	_
+8	добруджанска	добруджански	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	6	conj	_	SpaceAfter=No
+9	,	,	PUNCT	punct	_	10	punct	_	_
+10	тракийска	тракийски	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	6	conj	_	SpaceAfter=No
+11	,	,	PUNCT	punct	_	12	punct	_	_
+12	родопска	родопски	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	6	conj	_	SpaceAfter=No
+13	,	,	PUNCT	punct	_	14	punct	_	_
+14	шопска	шопски	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	6	conj	_	_
+15	и	и	CCONJ	Cp	_	16	cc	_	_
+16	пиринска	пирински	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	6	conj	_	SpaceAfter=No
+17	.	.	PUNCT	punct	_	1	punct	_	SpacesAfter=\n
+
+# sent_id = 3
+# text = Границите им обаче са съвсем условни, понеже има и хорà, които се практикуват в цялата страна, независимо че носят белега на конкретен регион.
+1	Границите	граница	NOUN	Ncfpd	Definite=Def|Gender=Fem|Number=Plur	6	nsubj	_	_
+2	им	техен	PRON	Pszt--3	Person=3|Poss=Yes|PronType=Prs	1	det	_	_
+3	обаче	обаче	ADV	Dd	Degree=Pos	6	advmod	_	_
+4	са	съм	AUX	Vxitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	6	cop	_	_
+5	съвсем	съвсем	ADV	Dq	Degree=Pos	6	advmod	_	_
+6	условни	условен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	0	root	_	SpaceAfter=No
+7	,	,	PUNCT	punct	_	9	punct	_	_
+8	понеже	понеже	SCONJ	Cs	_	9	mark	_	_
+9	има	има	VERB	Vnitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	6	advcl	_	_
+10	и	и	CCONJ	Cp	_	11	cc	_	_
+11	хорà	хорà	NOUN	Nc-li	Definite=Ind|Gender=Masc|Number=Sing	9	obj	_	SpaceAfter=No
+12	,	,	PUNCT	punct	_	15	punct	_	_
+13	които	който	PRON	Pre-op	Case=Nom|Number=Plur|PronType=Rel	15	nsubj	_	_
+14	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	15	expl	_	_
+15	практикуват	практикувам	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	11	acl:relcl	_	_
+16	в	в	ADP	R	_	18	case	_	_
+17	цялата	цял	ADJ	Afsd	Definite=Def|Degree=Pos|Gender=Fem|Number=Sing	18	amod	_	_
+18	страна	страна	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	15	obl	_	SpaceAfter=No
+19	,	,	PUNCT	punct	_	22	punct	_	_
+20	независимо	независимо	ADV	Dm	Degree=Pos|ExtPos=SCONJ	22	mark	_	_
+21	че	че	SCONJ	Cs	_	20	fixed	_	_
+22	носят	нося-(се)	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	15	advcl	_	_
+23	белега	белег	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	22	obj	_	_
+24	на	на	ADP	R	_	26	case	_	_
+25	конкретен	конкретен	ADJ	Amsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	26	amod	_	_
+26	регион	регион	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	23	nmod	_	SpaceAfter=No
+27	.	.	PUNCT	punct	_	6	punct	_	SpacesAfter=\n
+
+# sent_id = 4
+# text = Всяко хоро изисква характерна стойка на тялото и специфично движение на ръцете, което го прави различно от другите хорà.
+1	Всяко	всеки	DET	Pce-os-n	Case=Nom|Gender=Neut|Number=Sing|PronType=Tot	2	det	_	_
+2	хоро	хоро	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	3	nsubj	_	_
+3	изисква	изисквам	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+4	характерна	характерен	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	5	amod	_	_
+5	стойка	стойка	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	3	obj	_	_
+6	на	на	ADP	R	_	7	case	_	_
+7	тялото	тяло	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	5	nmod	_	_
+8	и	и	CCONJ	Cp	_	10	cc	_	_
+9	специфично	специфичен	ADJ	Ansi	Definite=Ind|Degree=Pos|Gender=Neut|Number=Sing	10	amod	_	_
+10	движение	движение	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	5	conj	_	_
+11	на	на	ADP	R	_	12	case	_	_
+12	ръцете	ръка	NOUN	Ncfpd	Definite=Def|Gender=Fem|Number=Plur	10	nmod	_	SpaceAfter=No
+13	,	,	PUNCT	punct	_	16	punct	_	_
+14	което	който	PRON	Pre-os-n	Case=Nom|Gender=Neut|Number=Sing|PronType=Rel	16	nsubj	_	_
+15	го	аз	PRON	Ppetas3n	Case=Acc|Gender=Neut|Number=Sing|Person=3|PronType=Prs	16	obj	_	_
+16	прави	правя-(се)	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	10	acl:relcl	_	_
+17	различно	различно	ADV	Dm	Degree=Pos	16	obj	_	_
+18	от	от	ADP	R	_	20	case	_	_
+19	другите	друг	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	20	amod	_	_
+20	хорà	хорà	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	17	obl	_	SpaceAfter=No
+21	.	.	PUNCT	punct	_	3	punct	_	SpacesAfter=\n
+
+# sent_id = 5
+# text = Едновременното изпълнение на движенията със заловени ръце, при което всички са подчинени на общия ритъм, спомага за емоционалното сплотяване на съответния танцов колектив.
+1	Едновременното	едновременен	ADJ	Ansd	Definite=Def|Degree=Pos|Gender=Neut|Number=Sing	2	amod	_	_
+2	изпълнение	изпълнение	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	18	nsubj	_	_
+3	на	на	ADP	R	_	4	case	_	_
+4	движенията	движение	NOUN	Ncnpd	Definite=Def|Gender=Neut|Number=Plur	2	nmod	_	_
+5	със	със	ADP	R	_	7	case	_	_
+6	заловени	заловя-(се)	ADJ	Vpptcv--p-i	Aspect=Perf|Definite=Ind|Degree=Pos|Number=Plur|VerbForm=Part|Voice=Pass	7	amod	_	_
+7	ръце	ръка	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	4	nmod	_	SpaceAfter=No
+8	,	,	PUNCT	punct	_	13	punct	_	_
+9	при	при	ADP	R	_	10	case	_	_
+10	което	който	PRON	Pre-os-n	Case=Nom|Gender=Neut|Number=Sing|PronType=Rel	13	obl	_	_
+11	всички	всеки	PRON	Pce-op	Case=Nom|Number=Plur|PronType=Tot	13	nsubj:pass	_	_
+12	са	съм	AUX	Vxitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	13	aux:pass	_	_
+13	подчинени	подчиня-(се)	VERB	Vpptcv--p-i	Aspect=Perf|Definite=Ind|Number=Plur|VerbForm=Part|Voice=Pass	2	acl:relcl	_	_
+14	на	на	ADP	R	_	16	case	_	_
+15	общия	общ	ADJ	Amsh	Definite=Def|Degree=Pos|Gender=Masc|Number=Sing	16	amod	_	_
+16	ритъм	ритъм	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	13	iobj	_	SpaceAfter=No
+17	,	,	PUNCT	punct	_	13	punct	_	_
+18	спомага	спомагам	VERB	Vpiif-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+19	за	за	ADP	R	_	21	case	_	_
+20	емоционалното	емоционален	ADJ	Ansd	Definite=Def|Degree=Pos|Gender=Neut|Number=Sing	21	amod	_	_
+21	сплотяване	сплотяване	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	18	iobj	_	_
+22	на	на	ADP	R	_	25	case	_	_
+23	съответния	съответен	ADJ	Amsh	Definite=Def|Degree=Pos|Gender=Masc|Number=Sing	25	amod	_	_
+24	танцов	танцов	ADJ	Amsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	25	amod	_	_
+25	колектив	колектив	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	21	nmod	_	SpaceAfter=No
+26	.	.	PUNCT	punct	_	18	punct	_	SpacesAfter=\n
+
+# sent_id = 6
+# text = Най-популярни са тракийските хорà, които се отличават и с голямо разнообразие.
+1	Най-популярни	популярен	ADJ	A-pi	Definite=Ind|Degree=Sup|Number=Plur	0	root	_	_
+2	са	съм	AUX	Vxitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	1	cop	_	_
+3	тракийските	тракийски	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	4	amod	_	_
+4	хорà	хорà	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	1	nsubj	_	SpaceAfter=No
+5	,	,	PUNCT	punct	_	8	punct	_	_
+6	които	който	PRON	Pre-op	Case=Nom|Number=Plur|PronType=Rel	8	nsubj	_	_
+7	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	8	expl	_	_
+8	отличават	отличавам-(се)	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	4	acl:relcl	_	_
+9	и	и	CCONJ	Cp	_	12	cc	_	_
+10	с	с	ADP	R	_	12	case	_	_
+11	голямо	голям	ADJ	Ansi	Definite=Ind|Degree=Pos|Gender=Neut|Number=Sing	12	amod	_	_
+12	разнообразие	разнообразие	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	8	obl	_	SpaceAfter=No
+13	.	.	PUNCT	punct	_	1	punct	_	SpacesAfter=\n
+
+# sent_id = 7
+# text = По сложност варират от най-простите до най-сложните, а в темпово отношение съществуват както бавни и умерени, така и много бързи – от 2/4 до 5/16 такта, та дори и в 7/16.
+1	По	по	ADP	R	_	2	case	_	_
+2	сложност	сложност	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	3	obl	_	_
+3	варират	варирам	VERB	Vpiif-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+4	от	от	ADP	R	_	5	case	_	_
+5	най-простите	прост	ADJ	A-pd	Definite=Def|Degree=Sup|Number=Plur	3	iobj	_	_
+6	до	до	ADP	R	_	7	case	_	_
+7	най-сложните	сложен	ADJ	A-pd	Definite=Def|Degree=Sup|Number=Plur	5	obl	_	SpaceAfter=No
+8	,	,	PUNCT	punct	_	9	punct	_	_
+9	а	а	CCONJ	Cp	_	13	cc	_	_
+10	в	в	ADP	R	_	12	case	_	_
+11	темпово	темпов	ADJ	Ansi	Definite=Ind|Degree=Pos|Gender=Neut|Number=Sing	12	amod	_	_
+12	отношение	отношение	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	13	obl	_	_
+13	съществуват	съществувам	VERB	Vpiif-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	3	conj	_	_
+14	както	както	ADV	Prm	PronType=Rel	15	cc	_	_
+15	бавни	бавен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	13	nsubj	_	_
+16	и	и	CCONJ	Cp	_	17	cc	_	_
+17	умерени	умерен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	15	conj	_	SpaceAfter=No
+18	,	,	PUNCT	punct	_	19	punct	_	_
+19	така	така	ADV	Pdm	ExtPos=SCONJ|PronType=Dem	23	cc	_	_
+20	и	и	CCONJ	Cp	_	19	fixed	_	_
+21	много	много	ADV	Md-pi	Definite=Ind|Degree=Pos|Number=Plur|NumType=Card	23	advmod	_	_
+22	бързи	бърз	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	23	amod	_	_
+23	–	–	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	15	conj	_	_
+24	от	от	ADP	R	_	25	case	_	_
+25	2/4	2/4	NUM	Mc-pi	Definite=Ind|Number=Plur|NumType=Card	23	nmod	_	_
+26	до	до	ADP	R	_	28	case	_	_
+27	5/16	5/16	NUM	Mc-pi	Definite=Ind|Number=Plur|NumType=Card	28	nummod	_	_
+28	такта	такт	NOUN	Ncmt	Gender=Masc|Number=Count	23	nmod	_	SpaceAfter=No
+29	,	,	PUNCT	punct	_	30	punct	_	_
+30	та	та	CCONJ	Cc	_	34	cc	_	_
+31	дори	дори	PART	Te	_	34	discourse	_	_
+32	и	и	CCONJ	Cp	_	34	cc	_	_
+33	в	в	ADP	R	_	34	case	_	_
+34	7/16	7/16	NUM	Mc-pi	Definite=Ind|Number=Plur|NumType=Card	23	conj	_	SpaceAfter=No
+35	.	.	PUNCT	punct	_	3	punct	_	SpacesAfter=\n
+
+# sent_id = 8
+# text = В мъжката игра при тракийските хорà са характерни пляскания с дланите, пляскания по бедрата и по ходилата, съчетани със сложни стъпки, с клякания и със завъртания.
+1	В	в	ADP	R	_	3	case	_	_
+2	мъжката	мъжки	ADJ	Afsd	Definite=Def|Degree=Pos|Gender=Fem|Number=Sing	3	amod	_	_
+3	игра	игра	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	9	nmod	_	_
+4	при	при	ADP	R	_	6	case	_	_
+5	тракийските	тракийски	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	6	amod	_	_
+6	хорà	хорà	NOUN	Ncmpi	Definite=Ind|Number=Ptan	9	nmod	_	_
+7	са	съм	AUX	Vxitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	9	cop	_	_
+8	характерни	характерен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	9	amod	_	_
+9	пляскания	пляскане	NOUN	Ncnpi	Definite=Ind|Gender=Neut|Number=Plur	0	root	_	_
+10	с	с	ADP	R	_	11	case	_	_
+11	дланите	длан	NOUN	Ncfpd	Definite=Def|Gender=Fem|Number=Plur	9	nmod	_	SpaceAfter=No
+12	,	,	PUNCT	punct	_	13	punct	_	_
+13	пляскания	пляскане	NOUN	Ncnpi	Definite=Ind|Gender=Neut|Number=Plur	9	conj	_	_
+14	по	по	ADP	R	_	15	case	_	_
+15	бедрата	бедра	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	13	nmod	_	_
+16	и	и	CCONJ	Cp	_	18	cc	_	_
+17	по	по	ADP	R	_	18	case	_	_
+18	ходилата	ходила	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	15	conj	_	SpaceAfter=No
+19	,	,	PUNCT	punct	_	20	punct	_	_
+20	съчетани	съчетам	ADJ	Vpptcv--p-i	Aspect=Perf|Definite=Ind|Degree=Pos|Number=Plur|VerbForm=Part|Voice=Pass	9	amod	_	_
+21	със	със	ADP	R	_	23	case	_	_
+22	сложни	сложен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	23	amod	_	_
+23	стъпки	стъпка	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	20	obl	_	SpaceAfter=No
+24	,	,	PUNCT	punct	_	26	punct	_	_
+25	с	с	ADP	R	_	26	case	_	_
+26	клякания	клякания	NOUN	Ncnpi	Definite=Ind|Gender=Neut|Number=Plur	23	conj	_	_
+27	и	и	CCONJ	Cp	_	29	cc	_	_
+28	със	със	ADP	R	_	29	case	_	_
+29	завъртания	завъртание	NOUN	Ncnpi	Definite=Ind|Gender=Neut|Number=Plur	23	conj	_	SpaceAfter=No
+30	.	.	PUNCT	punct	_	9	punct	_	SpacesAfter=\n
+
+# sent_id = 9
+# text = Женските хорà в Тракия най-често се играят при вокален съпровод от самите участнички в танца.
+1	Женските	женски	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	2	amod	_	_
+2	хорà	хорà	NOUN	Nc-li	Definite=Ind|Number=Ptan	7	nsubj	_	_
+3	в	в	ADP	R	_	4	case	_	_
+4	Тракия	тракия	PROPN	Npfsi	Definite=Ind|Gender=Fem|Number=Sing	2	nmod	_	_
+5	най-често	често	ADV	Dm	Degree=Sup	7	advmod	_	_
+6	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	7	expl	_	_
+7	играят	играя	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+8	при	при	ADP	R	_	10	case	_	_
+9	вокален	вокален	ADJ	Amsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	10	amod	_	_
+10	съпровод	съпровод	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	7	obl	_	_
+11	от	от	ADP	R	_	13	case	_	_
+12	самите	сам	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	13	amod	_	_
+13	участнички	участничка	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	10	nmod	_	_
+14	в	в	ADP	R	_	15	case	_	_
+15	танца	танца	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	13	nmod	_	SpaceAfter=No
+16	.	.	PUNCT	punct	_	7	punct	_	SpaceAfter=No
+

@@ -1,0 +1,564 @@
+# newdoc id = 10klas_016
+# grade = 10
+# level = 10
+# type = informational
+# source_set = exam
+# generator = UDPipe 2, https://lindat.mff.cuni.cz/services/udpipe
+# udpipe_model = bulgarian-btb-ud-2.17-251125
+# udpipe_model_licence = CC BY-NC-SA
+# newdoc
+# newpar
+# sent_id = 1
+# text = Знаеш ли какво означава думата „дебат“?
+1	Знаеш	знам	VERB	Vpiif-r2s	Aspect=Imp|Mood=Ind|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+2	ли	ли	PART	Ti	_	1	discourse	_	_
+3	какво	какъв	DET	Pia--s-n	Gender=Neut|Number=Sing|PronType=Int	4	obj	_	_
+4	означава	означавам	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	1	ccomp	_	_
+5	думата	дума	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	4	nsubj	_	_
+6	„	„	PUNCT	punct	_	7	punct	_	SpaceAfter=No
+7	дебат“	дебат	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	5	nmod	_	SpaceAfter=No
+8	?	?	PUNCT	punct	_	1	punct	_	SpacesAfter=\n
+
+# sent_id = 2
+# text = Това е спор, който има правила.
+1	Това	този	PRON	Pde-os-n	Case=Nom|Gender=Neut|Number=Sing|PronType=Dem	3	nsubj	_	_
+2	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	3	cop	_	_
+3	спор	спор	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	0	root	_	SpaceAfter=No
+4	,	,	PUNCT	punct	_	6	punct	_	_
+5	който	който	PRON	Pre-os-m	Case=Nom|Gender=Masc|Number=Sing|PronType=Rel	6	nsubj	_	_
+6	има	имам	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	3	acl:relcl	_	_
+7	правила	правило	NOUN	Ncnpi	Definite=Ind|Gender=Neut|Number=Plur	6	obj	_	SpaceAfter=No
+8	.	.	PUNCT	punct	_	3	punct	_	SpacesAfter=\n
+
+# sent_id = 3
+# text = Той се провежда по определена тема и освен участници обикновено има публика и модератор (някой, който да следи за спазването на правилата и да казва кой кога да говори).
+1	Той	аз	PRON	Ppe-os3m	Case=Nom|Gender=Masc|Number=Sing|Person=3|PronType=Prs	3	nsubj:pass	_	_
+2	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	3	expl	_	_
+3	провежда	провеждам	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+4	по	по	ADP	R	_	6	case	_	_
+5	определена	определя-(се)	ADJ	Vpptcv--sfi	Aspect=Perf|Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing|VerbForm=Part|Voice=Pass	6	amod	_	_
+6	тема	тема	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	3	obl	_	_
+7	и	и	CCONJ	Cp	_	11	cc	_	_
+8	освен	освен	ADP	R	_	9	case	_	_
+9	участници	участник	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	11	obl	_	_
+10	обикновено	обикновено	ADV	Dd	Degree=Pos	11	advmod	_	_
+11	има	има	VERB	Vnitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	3	conj	_	_
+12	публика	публика	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	11	obj	_	_
+13	и	и	CCONJ	Cp	_	14	cc	_	_
+14	модератор	модератор	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	12	conj	_	_
+15	(	(	PUNCT	punct	_	16	punct	_	SpaceAfter=No
+16	някой	някой	DET	Pfe-os-m	Case=Nom|Gender=Masc|Number=Sing|PronType=Ind	11	nsubj	_	SpaceAfter=No
+17	,	,	PUNCT	punct	_	20	punct	_	_
+18	който	който	PRON	Pre-os-m	Case=Nom|Gender=Masc|Number=Sing|PronType=Rel	20	nsubj	_	_
+19	да	да	AUX	Tx	_	20	aux	_	_
+20	следи	следя	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	16	acl:relcl	_	_
+21	за	за	ADP	R	_	22	case	_	_
+22	спазването	спазване	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	20	iobj	_	_
+23	на	на	ADP	R	_	24	case	_	_
+24	правилата	правило	NOUN	Ncnpd	Definite=Def|Gender=Neut|Number=Plur	22	nmod	_	_
+25	и	и	CCONJ	Cp	_	27	cc	_	_
+26	да	да	AUX	Tx	_	27	aux	_	_
+27	казва	казвам-(се)	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	20	conj	_	_
+28	кой	кой	PRON	Pie-os-m	Case=Nom|Gender=Masc|Number=Sing|PronType=Int	31	nsubj	_	_
+29	кога	кога	ADV	Pit	PronType=Int	31	advmod	_	_
+30	да	да	AUX	Tx	_	31	aux	_	_
+31	говори	говоря	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	27	ccomp	_	SpaceAfter=No
+32	)	)	PUNCT	punct	_	31	punct	_	SpaceAfter=No
+33	.	.	PUNCT	punct	_	3	punct	_	SpacesAfter=\n
+
+# sent_id = 4
+# text = Дебатите се различават от обикновения спор – страните не се обвиняват взаимно, а се опитват да достигнат до някаква истина.
+1	Дебатите	дебат	NOUN	Ncmpd	Definite=Def|Gender=Masc|Number=Plur	3	nsubj	_	_
+2	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	3	expl	_	_
+3	различават	различавам-(се)	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+4	от	от	ADP	R	_	6	case	_	_
+5	обикновения	обикновен	ADJ	Amsh	Definite=Def|Degree=Pos|Gender=Masc|Number=Sing	6	amod	_	_
+6	спор	спор	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	3	iobj	_	_
+7	–	–	CCONJ	Cc	_	11	cc	_	_
+8	страните	страна	NOUN	Ncfpd	Definite=Def|Gender=Fem|Number=Plur	11	nsubj	_	_
+9	не	не	PART	Tn	Polarity=Neg	11	advmod	_	_
+10	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	11	expl	_	_
+11	обвиняват	обвинявам	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	3	conj	_	_
+12	взаимно	взаимно	ADV	Dm	Degree=Pos	11	advmod	_	SpaceAfter=No
+13	,	,	PUNCT	punct	_	14	punct	_	_
+14	а	а	CCONJ	Cp	_	16	cc	_	_
+15	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	16	expl	_	_
+16	опитват	опитвам-(се)	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	11	conj	_	_
+17	да	да	AUX	Tx	_	18	aux	_	_
+18	достигнат	достигна	VERB	Vpptf-r3p	Aspect=Perf|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	16	xcomp	_	_
+19	до	до	ADP	R	_	21	case	_	_
+20	някаква	някакъв	DET	Pfa--s-f	Gender=Fem|Number=Sing|PronType=Ind	21	det	_	_
+21	истина	истина	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	18	iobj	_	SpaceAfter=No
+22	.	.	PUNCT	punct	_	3	punct	_	SpacesAfter=\n
+
+# sent_id = 5
+# text = Различават се и от обикновената караница, в която участниците не използват доказателства или се отклоняват от темата.
+1	Различават	различавам-(се)	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+2	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	1	expl	_	_
+3	и	и	CCONJ	Cp	_	6	cc	_	_
+4	от	от	ADP	R	_	6	case	_	_
+5	обикновената	обикновен	ADJ	Afsd	Definite=Def|Degree=Pos|Gender=Fem|Number=Sing	6	amod	_	_
+6	караница	караница	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	1	iobj	_	SpaceAfter=No
+7	,	,	PUNCT	punct	_	12	punct	_	_
+8	в	в	ADP	R	_	9	case	_	_
+9	която	който	PRON	Pre-os-f	Case=Nom|Gender=Fem|Number=Sing|PronType=Rel	12	obl	_	_
+10	участниците	участник	NOUN	Ncmpd	Definite=Def|Gender=Masc|Number=Plur	12	nsubj	_	_
+11	не	не	PART	Tn	Polarity=Neg	12	advmod	_	_
+12	използват	използвам	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	6	acl:relcl	_	_
+13	доказателства	доказателство	NOUN	Ncnpi	Definite=Ind|Gender=Neut|Number=Plur	12	obj	_	_
+14	или	или	CCONJ	Cp	_	16	cc	_	_
+15	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	16	expl	_	_
+16	отклоняват	отклонявам-(се)	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	12	conj	_	_
+17	от	от	ADP	R	_	18	case	_	_
+18	темата	тема	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	16	iobj	_	SpaceAfter=No
+19	.	.	PUNCT	punct	_	1	punct	_	SpacesAfter=\n
+
+# sent_id = 6
+# text = В дебатите не могат да се използват обиди и неуважителна реч.
+1	В	в	ADP	R	_	2	case	_	_
+2	дебатите	дебат	NOUN	Ncmpd	Definite=Def|Gender=Masc|Number=Plur	4	obl	_	_
+3	не	не	PART	Tn	Polarity=Neg	4	advmod	_	_
+4	могат	мога	VERB	Vpiif-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+5	да	да	AUX	Tx	_	7	aux	_	_
+6	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	7	expl	_	_
+7	използват	използвам	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	4	xcomp	_	_
+8	обиди	обида	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	7	nsubj:pass	_	_
+9	и	и	CCONJ	Cp	_	11	cc	_	_
+10	неуважителна	неуважителен	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	11	amod	_	_
+11	реч.	реч.	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	8	conj	_	SpacesAfter=\n
+
+# sent_id = 7
+# text = Модераторите могат да наказват дори употребата на невербални изразни средства като обидни жестове и мимики.
+1	Модераторите	модератор	NOUN	Ncmpd	Definite=Def|Gender=Masc|Number=Plur	2	nsubj	_	_
+2	могат	мога	VERB	Vpiif-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+3	да	да	AUX	Tx	_	4	aux	_	_
+4	наказват	наказвам	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	2	xcomp	_	_
+5	дори	дори	PART	Te	_	6	discourse	_	_
+6	употребата	употреба	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	4	obj	_	_
+7	на	на	ADP	R	_	10	case	_	_
+8	невербални	невербален	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	10	amod	_	_
+9	изразни	изразен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	10	amod	_	_
+10	средства	средство	NOUN	Ncnpi	Definite=Ind|Gender=Neut|Number=Plur	6	nmod	_	_
+11	като	като	ADP	R	_	13	case	_	_
+12	обидни	обиден	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	13	amod	_	_
+13	жестове	жест	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	6	nmod	_	_
+14	и	и	CCONJ	Cp	_	15	cc	_	_
+15	мимики	мимика	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	13	conj	_	SpaceAfter=No
+16	.	.	PUNCT	punct	_	2	punct	_	SpacesAfter=\n
+
+# sent_id = 8
+# text = Недопустими в дебатите са и коментари за възрастта, образованието, външния вид и здравословното състояние на участник от противниковия отбор.
+1	Недопустими	недопустим	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	0	root	_	_
+2	в	в	ADP	R	_	3	case	_	_
+3	дебатите	дебат	NOUN	Ncmpd	Definite=Def|Gender=Masc|Number=Plur	1	obl	_	_
+4	са	съм	AUX	Vxitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	1	cop	_	_
+5	и	и	CCONJ	Cp	_	6	cc	_	_
+6	коментари	коментар	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	1	nsubj	_	_
+7	за	за	ADP	R	_	8	case	_	_
+8	възрастта	възраст	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	6	nmod	_	SpaceAfter=No
+9	,	,	PUNCT	punct	_	10	punct	_	_
+10	образованието	образование	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	8	conj	_	SpaceAfter=No
+11	,	,	PUNCT	punct	_	13	punct	_	_
+12	външния	външен	ADJ	Amsh	Definite=Def|Degree=Pos|Gender=Masc|Number=Sing	13	amod	_	_
+13	вид	вид	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	8	conj	_	_
+14	и	и	CCONJ	Cp	_	16	cc	_	_
+15	здравословното	здравословен	ADJ	Ansd	Definite=Def|Degree=Pos|Gender=Neut|Number=Sing	16	amod	_	_
+16	състояние	състояние	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	8	conj	_	_
+17	на	на	ADP	R	_	18	case	_	_
+18	участник	участник	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	16	nmod	_	_
+19	от	от	ADP	R	_	21	case	_	_
+20	противниковия	противников	ADJ	Amsh	Definite=Def|Degree=Pos|Gender=Masc|Number=Sing	21	amod	_	_
+21	отбор	отбор	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	18	nmod	_	SpaceAfter=No
+22	.	.	PUNCT	punct	_	1	punct	_	SpacesAfter=\n
+
+# sent_id = 9
+# text = Нито едно от тези действия не е разрешено и може да доведе до дисквалификация на член на отбора или на самия отбор.
+1	Нито	нито	PART	Tn	Polarity=Neg	2	advmod	_	_
+2	едно	един	NUM	Mcnsi	Definite=Ind|Gender=Neut|Number=Sing|NumType=Card	8	nsubj:pass	_	_
+3	от	от	ADP	R	_	5	case	_	_
+4	тези	този	DET	Pde-op	Number=Plur|PronType=Dem	5	det	_	_
+5	действия	действие	NOUN	Ncnpi	Definite=Ind|Gender=Neut|Number=Plur	2	nmod	_	_
+6	не	не	PART	Tn	Polarity=Neg	8	advmod	_	_
+7	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	8	aux:pass	_	_
+8	разрешено	разреша	VERB	Vpptcv--sni	Aspect=Perf|Definite=Ind|Gender=Neut|Number=Sing|VerbForm=Part|Voice=Pass	0	root	_	_
+9	и	и	CCONJ	Cp	_	10	cc	_	_
+10	може	мога	VERB	Vpiif-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	8	conj	_	_
+11	да	да	AUX	Tx	_	12	aux	_	_
+12	доведе	доведа	VERB	Vpptf-r3s	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	10	xcomp	_	_
+13	до	до	ADP	R	_	14	case	_	_
+14	дисквалификация	дисквалификация	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	12	iobj	_	_
+15	на	на	ADP	R	_	16	case	_	_
+16	член	член	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	14	nmod	_	_
+17	на	на	ADP	R	_	18	case	_	_
+18	отбора	отбор	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	16	nmod	_	_
+19	или	или	CCONJ	Cp	_	22	cc	_	_
+20	на	на	ADP	R	_	22	case	_	_
+21	самия	сам	ADJ	Amsh	Definite=Def|Degree=Pos|Gender=Masc|Number=Sing	22	amod	_	_
+22	отбор	отбор	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	16	conj	_	SpaceAfter=No
+23	.	.	PUNCT	punct	_	8	punct	_	SpacesAfter=\n
+
+# sent_id = 10
+# text = Умението да водиш дебати, е много съществено.
+1	Умението	умение	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	8	nsubj	_	_
+2	да	да	AUX	Tx	_	3	aux	_	_
+3	водиш	водя	VERB	Vpitf-r2s	Aspect=Imp|Mood=Ind|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin|Voice=Act	1	acl	_	_
+4	дебати	дебат	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	3	obj	_	SpaceAfter=No
+5	,	,	PUNCT	punct	_	3	punct	_	_
+6	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	8	cop	_	_
+7	много	много	ADV	Md-pi	Definite=Ind|Degree=Pos|Number=Plur|NumType=Card	8	advmod	_	_
+8	съществено	съществен	ADJ	Ansi	Definite=Ind|Degree=Pos|Gender=Neut|Number=Sing	0	root	_	SpaceAfter=No
+9	.	.	PUNCT	punct	_	8	punct	_	SpacesAfter=\n
+
+# sent_id = 11
+# text = Затова в много училища по света съществуват клубове по дебати.
+1	Затова	затова	ADV	Pds	_	7	advmod	_	_
+2	в	в	ADP	R	_	4	case	_	_
+3	много	много	ADV	Md-pi	Definite=Ind|Degree=Pos|Number=Plur|NumType=Card	4	advmod	_	_
+4	училища	училище	NOUN	Ncnpi	Definite=Ind|Gender=Neut|Number=Plur	7	obl	_	_
+5	по	по	ADP	R	_	6	case	_	_
+6	света	свят	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	4	nmod	_	_
+7	съществуват	съществувам	VERB	Vpiif-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+8	клубове	клуб	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	7	nsubj	_	_
+9	по	по	ADP	R	_	10	case	_	_
+10	дебати	дебат	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	8	nmod	_	SpaceAfter=No
+11	.	.	PUNCT	punct	_	7	punct	_	SpacesAfter=\n
+
+# sent_id = 12
+# text = Клубовете участват в състезания, най-значимото от които е Световното първенство по дебати, което тази година се проведе в Манила, столицата на Филипините.
+1	Клубовете	клуб	NOUN	Ncmpd	Definite=Def|Gender=Masc|Number=Plur	2	nsubj	_	_
+2	участват	участвам	VERB	Vpiif-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+3	в	в	ADP	R	_	4	case	_	_
+4	състезания	състезание	NOUN	Ncnpi	Definite=Ind|Gender=Neut|Number=Plur	2	iobj	_	SpaceAfter=No
+5	,	,	PUNCT	punct	_	6	punct	_	_
+6	най-значимото	значим	ADJ	Ansd	Definite=Def|Degree=Sup|Gender=Neut|Number=Sing	4	amod	_	_
+7	от	от	ADP	R	_	8	case	_	_
+8	които	който	PRON	Pre-op	Case=Nom|Number=Plur|PronType=Rel	6	obl	_	_
+9	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	4	acl:relcl	_	_
+10	Световното	световен	ADJ	Ansd	Definite=Def|Degree=Pos|Gender=Neut|Number=Sing	11	amod	_	_
+11	първенство	първенство	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	9	nsubj	_	_
+12	по	по	ADP	R	_	13	case	_	_
+13	дебати	дебат	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	11	nmod	_	SpaceAfter=No
+14	,	,	PUNCT	punct	_	19	punct	_	_
+15	което	който	PRON	Pre-os-n	Case=Nom|Gender=Neut|Number=Sing|PronType=Rel	19	nsubj:pass	_	_
+16	тази	този	DET	Pde-os-f	Case=Nom|Gender=Fem|Number=Sing|PronType=Dem	17	det	_	_
+17	година	година	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	19	obl	_	_
+18	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	19	expl	_	_
+19	проведе	проведа	VERB	Vpptf-o3s	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	11	acl:relcl	_	_
+20	в	в	ADP	R	_	21	case	_	_
+21	Манила	манила	PROPN	Npfsi	Definite=Ind|Gender=Fem|Number=Sing	19	obl	_	SpaceAfter=No
+22	,	,	PUNCT	punct	_	23	punct	_	_
+23	столицата	столица	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	21	nmod	_	_
+24	на	на	ADP	R	_	25	case	_	_
+25	Филипините	филипина	PROPN	Ncfpd	Definite=Def|Gender=Fem|Number=Plur	23	nmod	_	SpaceAfter=No
+26	.	.	PUNCT	punct	_	2	punct	_	SpacesAfter=\n
+
+# sent_id = 13
+# text = Там участваха младежи от цял свят, включиха се и отбори на университетите в Харвард и в Принстън.
+1	Там	там	ADV	Pdl	PronType=Dem	2	advmod	_	_
+2	участваха	участвам	VERB	Vpiif-o3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	0	root	_	_
+3	младежи	младеж	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	2	nsubj	_	_
+4	от	от	ADP	R	_	6	case	_	_
+5	цял	цял	ADJ	Amsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	6	amod	_	_
+6	свят	свят	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	3	nmod	_	SpaceAfter=No
+7	,	,	PUNCT	punct	_	8	punct	_	_
+8	включиха	включа-(се)	VERB	Vpptf-o3p	Aspect=Perf|Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	2	conj	_	_
+9	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	8	expl	_	_
+10	и	и	CCONJ	Cp	_	11	cc	_	_
+11	отбори	отбор	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	8	nsubj	_	_
+12	на	на	ADP	R	_	13	case	_	_
+13	университетите	университет	NOUN	Ncmpd	Definite=Def|Gender=Masc|Number=Plur	11	nmod	_	_
+14	в	в	ADP	R	_	15	case	_	_
+15	Харвард	харвард	PROPN	Npmsi	Definite=Ind|Gender=Masc|Number=Sing	13	nmod	_	_
+16	и	и	CCONJ	Cp	_	18	cc	_	_
+17	в	в	ADP	R	_	18	case	_	_
+18	Принстън	принстън	PROPN	Npmsi	Definite=Ind|Gender=Masc|Number=Sing	15	conj	_	SpaceAfter=No
+19	.	.	PUNCT	punct	_	2	punct	_	SpacesAfter=\n
+
+# sent_id = 14
+# text = Общо 260 отбора от целия свят – наистина много, нали?
+1	Общо	общо	ADV	Dq	Degree=Pos	3	advmod	_	_
+2	260	260	NUM	Mc-pi	Definite=Ind|Number=Plur|NumType=Card	3	nummod	_	_
+3	отбора	отбор	NOUN	Ncmt	Gender=Masc|Number=Count	9	nsubj	_	_
+4	от	от	ADP	R	_	6	case	_	_
+5	целия	цял	ADJ	Amsh	Definite=Def|Degree=Pos|Gender=Masc|Number=Sing	6	amod	_	_
+6	свят	свят	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	3	nmod	_	_
+7	–	–	PRON	Cc	_	9	nsubj	_	_
+8	наистина	наистина	ADV	Dm	Degree=Pos	9	advmod	_	_
+9	много	много	ADV	Md-pi	Definite=Ind|Degree=Pos|Number=Plur|NumType=Card	0	root	_	SpaceAfter=No
+10	,	,	PUNCT	punct	_	11	punct	_	_
+11	нали	нали	PART	Ti	_	9	discourse	_	SpaceAfter=No
+12	?	?	PUNCT	punct	_	9	punct	_	SpacesAfter=\n
+
+# sent_id = 15
+# text = Участваха и две български момчета, които спечелиха второ място.
+1	Участваха	участвам	VERB	Vpiif-o3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	0	root	_	_
+2	и	и	CCONJ	Cp	_	5	cc	_	_
+3	две	два	NUM	Mcnpi	Definite=Ind|Gender=Neut|Number=Plur|NumType=Card	5	nummod	_	_
+4	български	български	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	5	amod	_	_
+5	момчета	момче	NOUN	Ncnpi	Definite=Ind|Gender=Neut|Number=Plur	1	nsubj	_	SpaceAfter=No
+6	,	,	PUNCT	punct	_	8	punct	_	_
+7	които	който	PRON	Pre-op	Case=Nom|Number=Plur|PronType=Rel	8	nsubj	_	_
+8	спечелиха	спечеля	VERB	Vpptf-o3p	Aspect=Perf|Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin|Voice=Act	5	acl:relcl	_	_
+9	второ	втори	ADJ	Monsi	Definite=Ind|Degree=Pos|Gender=Neut|Number=Sing|NumType=Ord	10	amod	_	_
+10	място	място	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	8	obj	_	SpaceAfter=No
+11	.	.	PUNCT	punct	_	1	punct	_	SpacesAfter=\n
+
+# sent_id = 16
+# text = Нека разкажем малко повече за това какво представлява едно състезание по дебати.
+1	Нека	нека	PART	Tv	_	0	root	_	_
+2	разкажем	разкажа	VERB	Vpptf-r1p	Aspect=Perf|Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin|Voice=Act	1	ccomp	_	_
+3	малко	малко	ADV	Md-pi	Definite=Ind|Degree=Pos|Number=Plur|NumType=Card	4	advmod	_	_
+4	повече	повече	ADV	Md-pi	Definite=Ind|Degree=Pos|Number=Plur|NumType=Card	2	advmod	_	_
+5	за	за	ADP	R	_	6	case	_	_
+6	това	този	DET	Pde-os-n	Case=Nom|Gender=Neut|Number=Sing|PronType=Dem	2	iobj	_	_
+7	какво	какъв	DET	Pia--s-n	Gender=Neut|Number=Sing|PronType=Int	8	obj	_	_
+8	представлява	представлявам	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	6	acl	_	_
+9	едно	един	DET	Pfe-os-ni	Case=Nom|Definite=Ind|Gender=Neut|Number=Sing|PronType=Ind	10	det	_	_
+10	състезание	състезание	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	8	nsubj	_	_
+11	по	по	ADP	R	_	12	case	_	_
+12	дебати	дебат	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	10	nmod	_	SpaceAfter=No
+13	.	.	PUNCT	punct	_	1	punct	_	SpacesAfter=\n
+
+# sent_id = 17
+# text = Петнайсет минути преди всеки рунд се обявява темата.
+1	Петнайсет	петнайсет	NUM	Mc-pi	Definite=Ind|Number=Plur|NumType=Card	2	nummod	_	_
+2	минути	минута	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	7	obl	_	_
+3	преди	преди	ADP	R	_	5	case	_	_
+4	всеки	всеки	DET	Pce-os-m	Case=Nom|Gender=Masc|Number=Sing|PronType=Tot	5	det	_	_
+5	рунд	рунд	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	7	obl	_	_
+6	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	7	expl	_	_
+7	обявява	обявявам-(се)	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+8	темата	тема	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	7	nsubj	_	SpaceAfter=No
+9	.	.	PUNCT	punct	_	7	punct	_	SpacesAfter=\n
+
+# sent_id = 18
+# text = Преди това участниците не знаят в каква област ще бъде тя.
+1	Преди	преди	ADP	R	_	2	case	_	_
+2	това	този	PRON	Pde-os-n	Case=Nom|Gender=Neut|Number=Sing|PronType=Dem	5	obl	_	_
+3	участниците	участник	NOUN	Ncmpd	Definite=Def|Gender=Masc|Number=Plur	5	nsubj	_	_
+4	не	не	PART	Tn	Polarity=Neg	5	advmod	_	_
+5	знаят	знам	VERB	Vpiif-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+6	в	в	ADP	R	_	8	case	_	_
+7	каква	какъв	DET	Pia--s-f	Gender=Fem|Number=Sing|PronType=Int	8	det	_	_
+8	област	област	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	5	iobj	_	_
+9	ще	ще	AUX	Tx	_	10	aux	_	_
+10	бъде	бъда	AUX	Vyptf-r3s	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	8	cop	_	_
+11	тя	аз	PRON	Ppe-os3f	Case=Nom|Gender=Fem|Number=Sing|Person=3|PronType=Prs	5	nsubj	_	SpaceAfter=No
+12	.	.	PUNCT	punct	_	5	punct	_	SpacesAfter=\n
+
+# sent_id = 19
+# text = Може да е всякаква – политика, история, философия и какво ли още не.
+1	Може	може	VERB	Vniif-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+2	да	да	AUX	Tx	_	6	aux	_	_
+3	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	6	cop	_	_
+4	всякаква	всякакъв	DET	Pce-os-f	Gender=Fem|Number=Sing|PronType=Tot	6	det	_	_
+5	–	–	ADJ	A	Degree=Pos	6	amod	_	_
+6	политика	политика	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	1	nsubj	_	SpaceAfter=No
+7	,	,	PUNCT	punct	_	8	punct	_	_
+8	история	история	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	6	conj	_	SpaceAfter=No
+9	,	,	PUNCT	punct	_	10	punct	_	_
+10	философия	философия	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	6	conj	_	_
+11	и	и	CCONJ	Cp	_	12	cc	_	_
+12	какво	какъв	DET	Pia--s-n	Gender=Neut|Number=Sing|PronType=Int	6	conj	_	_
+13	ли	ли	PART	Ti	_	12	discourse	_	_
+14	още	още	ADV	Dq	Degree=Pos	12	advmod	_	_
+15	не	не	PART	Tn	Polarity=Neg	12	advmod	_	SpaceAfter=No
+16	.	.	PUNCT	punct	_	1	punct	_	SpacesAfter=\n
+
+# sent_id = 20
+# text = Освен че задават темата, организаторите определят каква позиция трябва да се защитава.
+1	Освен	освен	ADP	R	_	3	case	_	_
+2	че	че	SCONJ	Cs	_	3	mark	_	_
+3	задават	задавам-(се)	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	7	advcl	_	_
+4	темата	тема	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	3	obj	_	SpaceAfter=No
+5	,	,	PUNCT	punct	_	3	punct	_	_
+6	организаторите	организатор	NOUN	Ncmpd	Definite=Def|Gender=Masc|Number=Plur	7	nsubj	_	_
+7	определят	определям-(се)	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+8	каква	какъв	DET	Pia--s-f	Gender=Fem|Number=Sing|PronType=Int	9	det	_	_
+9	позиция	позиция	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	13	nsubj:pass	_	_
+10	трябва	трябва	VERB	Vniif-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	7	ccomp	_	_
+11	да	да	AUX	Tx	_	13	aux	_	_
+12	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	13	expl	_	_
+13	защитава	защитавам	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	10	ccomp	_	SpaceAfter=No
+14	.	.	PUNCT	punct	_	7	punct	_	SpacesAfter=\n
+
+# sent_id = 21
+# text = Може да не съвпада с твоето лично мнение, но си длъжен да приемеш хвърлената ръкавица.
+1	Може	може	VERB	Vniif-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+2	да	да	AUX	Tx	_	4	aux	_	_
+3	не	не	PART	Tn	Polarity=Neg	4	advmod	_	_
+4	съвпада	съвпадам	VERB	Vpiif-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	1	ccomp	_	_
+5	с	с	ADP	R	_	8	case	_	_
+6	твоето	твой	DET	Psxlos-nd	Definite=Def|Gender=Neut|Number=Sing|Person=1|Poss=Yes|PronType=Prs	8	det	_	_
+7	лично	личен	ADJ	Ansi	Definite=Ind|Degree=Pos|Gender=Neut|Number=Sing	8	amod	_	_
+8	мнение	мнение	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	4	iobj	_	SpaceAfter=No
+9	,	,	PUNCT	punct	_	10	punct	_	_
+10	но	но	CCONJ	Cc	_	12	cc	_	_
+11	си	съм	AUX	Vxitf-r2s	Aspect=Imp|Mood=Ind|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin|Voice=Act	12	cop	_	_
+12	длъжен	длъжен	ADJ	Amsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	1	conj	_	_
+13	да	да	AUX	Tx	_	14	aux	_	_
+14	приемеш	приема	VERB	Vpptf-r2s	Aspect=Perf|Mood=Ind|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin|Voice=Act	12	csubj	_	_
+15	хвърлената	хвърля-(се)	ADJ	Vpptcv--sfd	Aspect=Perf|Definite=Def|Degree=Pos|Gender=Fem|Number=Sing|VerbForm=Part|Voice=Pass	16	amod	_	_
+16	ръкавица	ръкавица	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	14	obj	_	SpaceAfter=No
+17	.	.	PUNCT	punct	_	1	punct	_	SpacesAfter=\n
+
+# sent_id = 22
+# text = Защо се прави това?
+1	Защо	защо	PRON	Pic	PronType=Int	3	nsubj:pass	_	_
+2	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	3	expl	_	_
+3	прави	правя-(се)	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+4	това	този	PRON	Pde-os-n	Case=Nom|Gender=Neut|Number=Sing|PronType=Dem	3	nsubj:pass	_	SpaceAfter=No
+5	?	?	PUNCT	punct	_	3	punct	_	SpacesAfter=\n
+
+# sent_id = 23
+# text = Защото, ако всички са на едно и също мнение, спор няма да има.
+1	Защото	защото	ADV	Prc	_	13	advmod	_	SpaceAfter=No
+2	,	,	PUNCT	punct	_	10	punct	_	_
+3	ако	ако	SCONJ	Cs	_	10	mark	_	_
+4	всички	всеки	PRON	Pce-op	Case=Nom|Number=Plur|PronType=Tot	10	nsubj	_	_
+5	са	съм	AUX	Vxitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	10	cop	_	_
+6	на	на	ADP	R	_	10	case	_	_
+7	едно	един	DET	Pfe-os-ni	Case=Nom|Definite=Ind|Gender=Neut|Number=Sing|PronType=Ind	10	det	_	_
+8	и	и	CCONJ	Cp	_	9	cc	_	_
+9	също	същ	ADJ	Ansi	Definite=Ind|Degree=Pos|Gender=Neut|Number=Sing	7	conj	_	_
+10	мнение	мнение	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	13	advcl	_	SpaceAfter=No
+11	,	,	PUNCT	punct	_	10	punct	_	_
+12	спор	спор	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	15	obj	_	_
+13	няма	нямам	VERB	Vnitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+14	да	да	AUX	Tx	_	15	aux	_	_
+15	има	има	VERB	Vnitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	13	ccomp	_	SpaceAfter=No
+16	.	.	PUNCT	punct	_	13	punct	_	SpacesAfter=\n
+
+# sent_id = 24
+# text = Представи си да питат дали трябва да има по-големи ваканции, и всички да кажат „да“.
+1	Представи	представя	VERB	Vpptz--2s	Aspect=Perf|Mood=Imp|Number=Sing|Person=2|VerbForm=Fin	0	root	_	_
+2	си	се	PRON	Ppxtd	Case=Dat|PronType=Prs|Reflex=Yes	1	expl	_	_
+3	да	да	AUX	Tx	_	4	aux	_	_
+4	питат	питам-(се)	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	1	ccomp	_	_
+5	дали	дали	PART	Ti	_	6	discourse	_	_
+6	трябва	трябва	VERB	Vniif-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	4	ccomp	_	_
+7	да	да	AUX	Tx	_	8	aux	_	_
+8	има	има	VERB	Vnitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	6	ccomp	_	_
+9	по-големи	голям	ADJ	A-pi	Definite=Ind|Degree=Cmp|Number=Plur	10	amod	_	_
+10	ваканции	ваканция	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	8	obj	_	SpaceAfter=No
+11	,	,	PUNCT	punct	_	12	punct	_	_
+12	и	и	CCONJ	Cp	_	15	cc	_	_
+13	всички	всеки	PRON	Pce-op	Case=Nom|Number=Plur|PronType=Tot	15	nsubj	_	_
+14	да	да	AUX	Tx	_	15	aux	_	_
+15	кажат	кажа	VERB	Vpptf-r3p	Aspect=Perf|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	4	conj	_	_
+16	„	„	PUNCT	punct	_	17	punct	_	SpaceAfter=No
+17	да“	да“	PART	Ta	_	15	discourse	_	SpaceAfter=No
+18	.	.	PUNCT	punct	_	1	punct	_	SpacesAfter=\n
+
+# sent_id = 25
+# text = Не може така!
+1	Не	не	PART	Tn	Polarity=Neg	2	advmod	_	_
+2	може	може	VERB	Vniif-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+3	така	така	ADV	Pdm	PronType=Dem	2	advmod	_	SpaceAfter=No
+4	!	!	PUNCT	punct	_	2	punct	_	SpacesAfter=\n
+
+# sent_id = 26
+# text = Темата задължително изисква сблъсък на различни гледни точки.
+1	Темата	тема	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	3	nsubj	_	_
+2	задължително	задължително	ADV	Dm	Degree=Pos	3	advmod	_	_
+3	изисква	изисквам	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+4	сблъсък	сблъсък	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	3	obj	_	_
+5	на	на	ADP	R	_	8	case	_	_
+6	различни	различен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	8	amod	_	_
+7	гледни	гледен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	8	amod	_	_
+8	точки	точка	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	4	nmod	_	SpaceAfter=No
+9	.	.	PUNCT	punct	_	3	punct	_	SpacesAfter=\n
+
+# sent_id = 27
+# text = Организаторите могат да те разпределят в отбор, който да защитава идеята за съвсем кратки ваканции.
+1	Организаторите	организатор	NOUN	Ncmpd	Definite=Def|Gender=Masc|Number=Plur	2	nsubj	_	_
+2	могат	мога	VERB	Vpiif-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+3	да	да	AUX	Tx	_	5	aux	_	_
+4	те	аз	PRON	Ppetas2	Case=Acc|Number=Sing|Person=2|PronType=Prs	5	obj	_	_
+5	разпределят	разпределям	VERB	Vpptf-r3p	Aspect=Perf|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	2	xcomp	_	_
+6	в	в	ADP	R	_	7	case	_	_
+7	отбор	отбор	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	5	iobj	_	SpaceAfter=No
+8	,	,	PUNCT	punct	_	11	punct	_	_
+9	който	който	PRON	Pre-os-m	Case=Nom|Gender=Masc|Number=Sing|PronType=Rel	11	nsubj	_	_
+10	да	да	AUX	Tx	_	11	aux	_	_
+11	защитава	защитавам	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	7	acl:relcl	_	_
+12	идеята	идея	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	11	obj	_	_
+13	за	за	ADP	R	_	16	case	_	_
+14	съвсем	съвсем	ADV	Dq	Degree=Pos	15	advmod	_	_
+15	кратки	кратък	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	16	amod	_	_
+16	ваканции	ваканция	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	12	nmod	_	SpaceAfter=No
+17	.	.	PUNCT	punct	_	2	punct	_	SpacesAfter=\n
+
+# sent_id = 28
+# text = Участниците са разделени в отбори от по двама души.
+1	Участниците	участник	NOUN	Ncmpd	Definite=Def|Gender=Masc|Number=Plur	3	nsubj:pass	_	_
+2	са	съм	AUX	Vxitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	3	aux:pass	_	_
+3	разделени	разделя-(се)	VERB	Vpptcv--p-i	Aspect=Perf|Definite=Ind|Number=Plur|VerbForm=Part|Voice=Pass	0	root	_	_
+4	в	в	ADP	R	_	5	case	_	_
+5	отбори	отбор	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	3	iobj	_	_
+6	от	от	ADP	R	_	9	case	_	_
+7	по	по	ADP	R	_	9	case	_	_
+8	двама	двама	NUM	Mc-pi	Definite=Ind|Number=Plur|NumType=Card	9	nummod	_	_
+9	души	души	NOUN	Nc-li	Definite=Ind|Number=Ptan	5	nmod	_	SpaceAfter=No
+10	.	.	PUNCT	punct	_	3	punct	_	SpacesAfter=\n
+
+# sent_id = 29
+# text = Във всеки рунд участват четири отбора, по два за всяка страна – тоест за всяка от позициите, които трябва да се отстояват.
+1	Във	във	ADP	R	_	3	case	_	_
+2	всеки	всеки	DET	Pce-os-m	Case=Nom|Gender=Masc|Number=Sing|PronType=Tot	3	det	_	_
+3	рунд	рунд	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	4	iobj	_	_
+4	участват	участвам	VERB	Vpiif-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+5	четири	четири	NUM	Mc-pi	Definite=Ind|Number=Plur|NumType=Card	6	nummod	_	_
+6	отбора	отбор	NOUN	Ncmt	Gender=Masc|Number=Count	4	nsubj	_	SpaceAfter=No
+7	,	,	PUNCT	punct	_	9	punct	_	_
+8	по	по	ADP	R	_	9	case	_	_
+9	два	два	NUM	Mcmpi	Definite=Ind|Gender=Masc|Number=Plur|NumType=Card	6	nmod	_	_
+10	за	за	ADP	R	_	12	case	_	_
+11	всяка	всеки	DET	Pce-os-f	Gender=Fem|Number=Sing|PronType=Tot	12	det	_	_
+12	страна	страна	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	9	nmod	_	_
+13	–	–	CCONJ	Cc	_	14	cc	_	_
+14	тоест	тоест	CCONJ	Cc	_	16	cc	_	_
+15	за	за	ADP	R	_	16	case	_	_
+16	всяка	всеки	DET	Pce-os-f	Gender=Fem|Number=Sing|PronType=Tot	4	conj	_	_
+17	от	от	ADP	R	_	18	case	_	_
+18	позициите	позиция	NOUN	Ncfpd	Definite=Def|Gender=Fem|Number=Plur	16	nmod	_	SpaceAfter=No
+19	,	,	PUNCT	punct	_	21	punct	_	_
+20	които	който	PRON	Pre-op	Case=Nom|Number=Plur|PronType=Rel	24	nsubj:pass	_	_
+21	трябва	трябва	VERB	Vniif-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	16	acl:relcl	_	_
+22	да	да	AUX	Tx	_	24	aux	_	_
+23	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	24	expl	_	_
+24	отстояват	отстоявам	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	21	ccomp	_	SpaceAfter=No
+25	.	.	PUNCT	punct	_	4	punct	_	SpacesAfter=\n
+
+# sent_id = 30
+# text = Всеки отбор трябва да отхвърли аргументите на противника и да защити убедително своята позиция.
+1	Всеки	всеки	DET	Pce-os-m	Case=Nom|Gender=Masc|Number=Sing|PronType=Tot	2	det	_	_
+2	отбор	отбор	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	5	nsubj	_	_
+3	трябва	трябва	VERB	Vniif-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+4	да	да	AUX	Tx	_	5	aux	_	_
+5	отхвърли	отхвърля	VERB	Vpptf-r3s	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	3	ccomp	_	_
+6	аргументите	аргумент	NOUN	Ncmpd	Definite=Def|Gender=Masc|Number=Plur	5	obj	_	_
+7	на	на	ADP	R	_	8	case	_	_
+8	противника	противник	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	6	nmod	_	_
+9	и	и	CCONJ	Cp	_	11	cc	_	_
+10	да	да	AUX	Tx	_	11	aux	_	_
+11	защити	защитя	VERB	Vpptf-r3s	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	5	conj	_	_
+12	убедително	убедително	ADV	Dm	Degree=Pos	11	advmod	_	_
+13	своята	свой	DET	Psxlos-fd	Definite=Def|Gender=Fem|Number=Sing|Poss=Yes|PronType=Prs|Reflex=Yes	14	det	_	_
+14	позиция	позиция	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	11	obj	_	SpaceAfter=No
+15	.	.	PUNCT	punct	_	3	punct	_	SpacesAfter=\n
+
+# sent_id = 31
+# text = След това съдиите класират отборите от първо до четвърто място.
+1	След	след	ADP	R	_	2	case	_	_
+2	това	този	PRON	Pde-os-n	Case=Nom|Gender=Neut|Number=Sing|PronType=Dem	4	obl	_	_
+3	съдиите	съдия	NOUN	Ncmpd	Definite=Def|Gender=Masc|Number=Plur	4	nsubj	_	_
+4	класират	класирам	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+5	отборите	отбор	NOUN	Ncmpd	Definite=Def|Gender=Masc|Number=Plur	4	obj	_	_
+6	от	от	ADP	R	_	10	case	_	_
+7	първо	пръв	ADJ	Monsi	Definite=Ind|Degree=Pos|Gender=Neut|Number=Sing|NumType=Ord	4	iobj	_	_
+8	до	до	ADP	R	_	10	case	_	_
+9	четвърто	четвърти	ADJ	Monsi	Definite=Ind|Degree=Pos|Gender=Neut|Number=Sing|NumType=Ord	10	amod	_	_
+10	място	място	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	4	obl	_	SpaceAfter=No
+11	.	.	PUNCT	punct	_	4	punct	_	SpaceAfter=No
+

@@ -1,0 +1,351 @@
+# newdoc id = 7klas_019
+# grade = 7
+# level = 7
+# type = informational
+# source_set = exam
+# generator = UDPipe 2, https://lindat.mff.cuni.cz/services/udpipe
+# udpipe_model = bulgarian-btb-ud-2.17-251125
+# udpipe_model_licence = CC BY-NC-SA
+# newdoc
+# newpar
+# sent_id = 1
+# text = Експозицията „Златните и сребърните монети на Княжество България и Третото българско царство“ представя уникална сбирка от български монети, сечени и пуснати в обращение в периода 1882 – 1937 г.
+1	Експозицията	експозиция	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	14	nsubj	_	_
+2	„	„	PUNCT	punct	_	6	punct	_	SpaceAfter=No
+3	Златните	златен	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	6	amod	_	_
+4	и	и	CCONJ	Cp	_	5	cc	_	_
+5	сребърните	сребърен	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	3	conj	_	_
+6	монети	монет	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	1	nmod	_	_
+7	на	на	ADP	R	_	8	case	_	_
+8	Княжество	княжество	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	6	nmod	_	_
+9	България	българия	PROPN	Npfsi	Definite=Ind|Gender=Fem|Number=Sing	8	nmod	_	_
+10	и	и	CCONJ	Cp	_	13	cc	_	_
+11	Третото	трети	ADJ	Monsd	Definite=Def|Degree=Pos|Gender=Neut|Number=Sing|NumType=Ord	13	amod	_	_
+12	българско	български	ADJ	Ansi	Definite=Ind|Degree=Pos|Gender=Neut|Number=Sing	13	amod	_	_
+13	царство“	царство“	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	8	conj	_	_
+14	представя	представям-(се)	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+15	уникална	уникален	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	16	amod	_	_
+16	сбирка	сбирка	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	14	obj	_	_
+17	от	от	ADP	R	_	19	case	_	_
+18	български	български	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	19	amod	_	_
+19	монети	монет	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	16	nmod	_	SpaceAfter=No
+20	,	,	PUNCT	punct	_	21	punct	_	_
+21	сечени	сека	ADJ	Vpitcv--p-i	Aspect=Perf|Definite=Ind|Degree=Pos|Number=Plur|VerbForm=Part|Voice=Pass	19	amod	_	_
+22	и	и	CCONJ	Cp	_	23	cc	_	_
+23	пуснати	пусна-(се)	ADJ	Vpptcv--p-i	Aspect=Perf|Definite=Ind|Degree=Pos|Number=Plur|VerbForm=Part|Voice=Pass	21	conj	_	_
+24	в	в	ADP	R	_	25	case	_	_
+25	обращение	обращение	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	23	obl	_	_
+26	в	в	ADP	R	_	27	case	_	_
+27	периода	период	NOUN	Ncmsh	Definite=Def|Gender=Masc|Number=Sing	21	obl	_	_
+28	1882	1882	ADJ	Mofsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing|NumType=Ord	31	amod	_	_
+29	–	–	ADP	R	_	30	cc	_	_
+30	1937	1937	ADJ	Mofsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing|NumType=Ord	28	conj	_	_
+31	г.	година	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	27	nmod	_	SpacesAfter=\n
+
+# sent_id = 2
+# text = През 1880 г. в Княжество България се приема Закон за правото на сечене на монети, с който се създава националната парична единица на държавата (лев).
+1	През	през	ADP	R	_	3	case	_	_
+2	1880	1880	ADJ	Mofsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing|NumType=Ord	3	amod	_	_
+3	г.	година	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	8	obl	_	_
+4	в	в	ADP	R	_	5	case	_	_
+5	Княжество	княжество	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	8	obl	_	_
+6	България	българия	PROPN	Npfsi	Definite=Ind|Gender=Fem|Number=Sing	5	nmod	_	_
+7	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	8	expl	_	_
+8	приема	приемам	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+9	Закон	закон	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	8	nsubj:pass	_	_
+10	за	за	ADP	R	_	11	case	_	_
+11	правото	право	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	9	nmod	_	_
+12	на	на	ADP	R	_	13	case	_	_
+13	сечене	сечене	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	11	nmod	_	_
+14	на	на	ADP	R	_	15	case	_	_
+15	монети	монет	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	13	nmod	_	SpaceAfter=No
+16	,	,	PUNCT	punct	_	20	punct	_	_
+17	с	с	ADP	R	_	18	case	_	_
+18	който	който	PRON	Pre-os-m	Case=Nom|Gender=Masc|Number=Sing|PronType=Rel	20	obl	_	_
+19	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	20	expl	_	_
+20	създава	създавам	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	11	acl:relcl	_	_
+21	националната	национален	ADJ	Afsd	Definite=Def|Degree=Pos|Gender=Fem|Number=Sing	23	amod	_	_
+22	парична	паричен	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	23	amod	_	_
+23	единица	единица	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	20	nsubj:pass	_	_
+24	на	на	ADP	R	_	25	case	_	_
+25	държавата	държава	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	23	nmod	_	_
+26	(	(	PUNCT	punct	_	27	punct	_	SpaceAfter=No
+27	лев	лев	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	23	discourse	_	SpaceAfter=No
+28	)	)	PUNCT	punct	_	27	punct	_	SpaceAfter=No
+29	.	.	PUNCT	punct	_	8	punct	_	SpacesAfter=\n
+
+# sent_id = 3
+# text = Година по-късно се секат първите медни монети, през 1882 г. – сребърни, а през 1894 г. се появяват и златните.
+1	Година	година	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	4	obl	_	_
+2	по-късно	късно	ADV	Dt	Degree=Cmp	1	advmod	_	_
+3	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	4	expl	_	_
+4	секат	сека	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+5	първите	пръв	ADJ	Mo-pd	Definite=Def|Degree=Pos|Number=Plur|NumType=Ord	7	amod	_	_
+6	медни	меден	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	7	amod	_	_
+7	монети	монет	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	4	nsubj:pass	_	SpaceAfter=No
+8	,	,	PUNCT	punct	_	13	punct	_	_
+9	през	през	ADP	R	_	11	case	_	_
+10	1882	1882	ADJ	Mofsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing|NumType=Ord	11	amod	_	_
+11	г.	година	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	13	obl	_	_
+12	–	–	NUM	Mc-pi	_	13	conj	_	_
+13	сребърни	сребърен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	4	conj	_	SpaceAfter=No
+14	,	,	PUNCT	punct	_	15	punct	_	_
+15	а	а	CCONJ	Cp	_	20	cc	_	_
+16	през	през	ADP	R	_	18	case	_	_
+17	1894	1894	ADJ	Mofsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing|NumType=Ord	18	amod	_	_
+18	г.	година	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	20	obl	_	_
+19	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	20	expl	_	_
+20	появяват	появявам-се	VERB	Vpiif-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	4	conj	_	_
+21	и	и	CCONJ	Cp	_	22	cc	_	_
+22	златните	златен	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	20	nsubj	_	SpaceAfter=No
+23	.	.	PUNCT	punct	_	4	punct	_	SpacesAfter=\n
+
+# sent_id = 4
+# text = В същото време присъединяването на Княжество България към Латинския монетарен съюз и приемането на френския наполеон като общовалидна европейска валута насърчават развитието на търговията, пътуванията, образованието на българите в страните от Съюза.
+1	В	в	ADP	R	_	3	case	_	_
+2	същото	същ	ADJ	Ansd	Definite=Def|Degree=Pos|Gender=Neut|Number=Sing	3	amod	_	_
+3	време	време	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	21	obl	_	_
+4	присъединяването	присъединяване	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	21	nsubj	_	_
+5	на	на	ADP	R	_	6	case	_	_
+6	Княжество	княжество	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	4	nmod	_	_
+7	България	българия	PROPN	Npfsi	Definite=Ind|Gender=Fem|Number=Sing	6	nmod	_	_
+8	към	към	ADP	R	_	11	case	_	_
+9	Латинския	латински	ADJ	Amsh	Definite=Def|Degree=Pos|Gender=Masc|Number=Sing	11	amod	_	_
+10	монетарен	монетарен	ADJ	Amsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	11	amod	_	_
+11	съюз	съюз	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	4	nmod	_	_
+12	и	и	CCONJ	Cp	_	13	cc	_	_
+13	приемането	приемане	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	4	conj	_	_
+14	на	на	ADP	R	_	16	case	_	_
+15	френския	френски	ADJ	Amsh	Definite=Def|Degree=Pos|Gender=Masc|Number=Sing	16	amod	_	_
+16	наполеон	наполеон	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	13	nmod	_	_
+17	като	като	ADP	R	_	20	case	_	_
+18	общовалидна	общовалиден	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	20	amod	_	_
+19	европейска	европейски	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	20	amod	_	_
+20	валута	валута	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	13	nmod	_	_
+21	насърчават	насърчавам	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+22	развитието	развитие	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	21	obj	_	_
+23	на	на	ADP	R	_	24	case	_	_
+24	търговията	търговия	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	22	nmod	_	SpaceAfter=No
+25	,	,	PUNCT	punct	_	26	punct	_	_
+26	пътуванията	пътуване	NOUN	Ncnpd	Definite=Def|Gender=Neut|Number=Plur	24	conj	_	SpaceAfter=No
+27	,	,	PUNCT	punct	_	28	punct	_	_
+28	образованието	образование	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	24	conj	_	_
+29	на	на	ADP	R	_	30	case	_	_
+30	българите	българин	NOUN	Ncmpd	Definite=Def|Gender=Masc|Number=Plur	28	nmod	_	_
+31	в	в	ADP	R	_	32	case	_	_
+32	страните	страна	NOUN	Ncfpd	Definite=Def|Gender=Fem|Number=Plur	24	nmod	_	_
+33	от	от	ADP	R	_	34	case	_	_
+34	Съюза	съюз	PROPN	Npmsh	Definite=Def|Gender=Masc|Number=Sing	32	nmod	_	SpaceAfter=No
+35	.	.	PUNCT	punct	_	21	punct	_	SpacesAfter=\n
+
+# sent_id = 5
+# text = Първите български монети се секат първоначално в Англия, по-късно в Русия, а след това в Австро-Унгария.
+1	Първите	пръв	ADJ	Mo-pd	Definite=Def|Degree=Pos|Number=Plur|NumType=Ord	3	amod	_	_
+2	български	български	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	3	amod	_	_
+3	монети	монет	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	5	nsubj:pass	_	_
+4	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	5	expl	_	_
+5	секат	сека	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+6	първоначално	първоначално	ADV	Dt	Degree=Pos	5	advmod	_	_
+7	в	в	ADP	R	_	8	case	_	_
+8	Англия	англия	PROPN	Npfsi	Definite=Ind|Gender=Fem|Number=Sing	5	obl	_	SpaceAfter=No
+9	,	,	PUNCT	punct	_	10	punct	_	_
+10	по-късно	късно	ADV	Dt	Degree=Cmp	12	advmod	_	_
+11	в	в	ADP	R	_	12	case	_	_
+12	Русия	русия	PROPN	Npfsi	Definite=Ind|Gender=Fem|Number=Sing	8	conj	_	SpaceAfter=No
+13	,	,	PUNCT	punct	_	14	punct	_	_
+14	а	а	CCONJ	Cp	_	18	cc	_	_
+15	след	след	ADP	R	_	16	case	_	_
+16	това	този	PRON	Pde-os-n	Case=Nom|Gender=Neut|Number=Sing|PronType=Dem	18	nmod	_	_
+17	в	в	ADP	R	_	18	case	_	_
+18	Австро-Унгария	австро-унгария	PROPN	Npfsi	Definite=Ind|Gender=Fem|Number=Sing	5	obl	_	SpaceAfter=No
+19	.	.	PUNCT	punct	_	5	punct	_	SpacesAfter=\n
+
+# sent_id = 6
+# text = Макар гравьорите да са французи и австрийци, те умело изобразяват върху монетите символи от българската история.
+1	Макар	макар	ADP	R	_	2	case	_	_
+2	гравьорите	гравьор	NOUN	Ncmpd	Definite=Def|Gender=Masc|Number=Plur	5	nmod	_	_
+3	да	да	AUX	Tx	_	5	aux	_	_
+4	са	съм	AUX	Vxitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	5	cop	_	_
+5	французи	француг	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	11	advcl	_	_
+6	и	и	CCONJ	Cp	_	7	cc	_	_
+7	австрийци	австриец	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	5	conj	_	SpaceAfter=No
+8	,	,	PUNCT	punct	_	5	punct	_	_
+9	те	аз	PRON	Ppe-op3	Case=Nom|Number=Plur|Person=3|PronType=Prs	11	nsubj	_	_
+10	умело	умело	ADV	Dm	Degree=Pos	11	advmod	_	_
+11	изобразяват	изобразявам	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+12	върху	върху	ADP	R	_	13	case	_	_
+13	монетите	монет	NOUN	Ncmpd	Definite=Def|Gender=Masc|Number=Plur	11	obl	_	_
+14	символи	символ	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	11	obj	_	_
+15	от	от	ADP	R	_	17	case	_	_
+16	българската	български	ADJ	Afsd	Definite=Def|Degree=Pos|Gender=Fem|Number=Sing	17	amod	_	_
+17	история	история	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	14	nmod	_	SpaceAfter=No
+18	.	.	PUNCT	punct	_	11	punct	_	SpacesAfter=\n
+
+# sent_id = 7
+# text = Най-разпространените са християнският кръст в различни варианти, лъвът като символ на могъщество и сила, розата, българският трибагреник.
+1	Най-разпространените	разпространя-(се)	ADJ	Vpptcv--p-d	Definite=Def|Degree=Sup|Number=Plur	0	root	_	_
+2	са	съм	AUX	Vxitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	1	cop	_	_
+3	християнският	християнски	ADJ	Amsf	Definite=Def|Degree=Pos|Gender=Masc|Number=Sing	4	amod	_	_
+4	кръст	кръст	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	1	nsubj	_	_
+5	в	в	ADP	R	_	7	case	_	_
+6	различни	различен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	7	amod	_	_
+7	варианти	вариант	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	4	nmod	_	SpaceAfter=No
+8	,	,	PUNCT	punct	_	9	punct	_	_
+9	лъвът	лъв	NOUN	Ncmsf	Definite=Def|Gender=Masc|Number=Sing	4	conj	_	_
+10	като	като	ADP	R	_	11	case	_	_
+11	символ	символ	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	9	nmod	_	_
+12	на	на	ADP	R	_	13	case	_	_
+13	могъщество	могъщество	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	11	nmod	_	_
+14	и	и	CCONJ	Cp	_	15	cc	_	_
+15	сила	сила	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	13	conj	_	SpaceAfter=No
+16	,	,	PUNCT	punct	_	17	punct	_	_
+17	розата	роза	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	4	conj	_	SpaceAfter=No
+18	,	,	PUNCT	punct	_	20	punct	_	_
+19	българският	български	ADJ	Amsf	Definite=Def|Degree=Pos|Gender=Masc|Number=Sing	20	amod	_	_
+20	трибагреник	трибагреник	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	4	conj	_	SpaceAfter=No
+21	.	.	PUNCT	punct	_	1	punct	_	SpacesAfter=\n
+
+# sent_id = 8
+# text = Някои монети в експозицията силно привличат вниманието на посетителите.
+1	Някои	някой	DET	Pfe-op	Case=Nom|Number=Plur|PronType=Ind	2	det	_	_
+2	монети	монет	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	6	nsubj	_	_
+3	в	в	ADP	R	_	4	case	_	_
+4	експозицията	експозиция	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	2	nmod	_	_
+5	силно	силно	ADV	Dm	Degree=Pos	6	advmod	_	_
+6	привличат	привличам	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+7	вниманието	внимание	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	6	obj	_	_
+8	на	на	ADP	R	_	9	case	_	_
+9	посетителите	посетител	NOUN	Ncmpd	Definite=Def|Gender=Masc|Number=Plur	7	nmod	_	SpaceAfter=No
+10	.	.	PUNCT	punct	_	6	punct	_	SpacesAfter=\n
+
+# sent_id = 9
+# text = Един от най-интересните експонати е монетата от 50 стотинки – част от емисията монети от 1916 г.
+1	Един	един	NUM	Mcmsi	Definite=Ind|Gender=Masc|Number=Sing|NumType=Card	0	root	_	_
+2	от	от	ADP	R	_	4	case	_	_
+3	най-интересните	интересен	ADJ	A-pd	Definite=Def|Degree=Sup|Number=Plur	4	amod	_	_
+4	експонати	експонат	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	1	nmod	_	_
+5	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	1	cop	_	_
+6	монетата	монета	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	1	nsubj	_	_
+7	от	от	ADP	R	_	9	case	_	_
+8	50	петдесет	NUM	Mc-pi	Definite=Ind|Number=Plur|NumType=Card	9	nummod	_	_
+9	стотинки	стотинка	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	6	nmod	_	_
+10	–	–	ADJ	R	_	11	cc	_	_
+11	част	част	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	6	nmod	_	_
+12	от	от	ADP	R	_	13	case	_	_
+13	емисията	емисия	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	11	nmod	_	_
+14	монети	монет	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	13	nmod	_	_
+15	от	от	ADP	R	_	17	case	_	_
+16	1916	1916	ADJ	Mofsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing|NumType=Ord	17	amod	_	_
+17	г.	година	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	13	nmod	_	SpacesAfter=\n
+
+# sent_id = 10
+# text = Тази емисия е последната, в която се секат сребърни и златни монети от 1 и 2 лева.
+1	Тази	този	DET	Pde-os-f	Case=Nom|Gender=Fem|Number=Sing|PronType=Dem	2	det	_	_
+2	емисия	емисия	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	4	nsubj	_	_
+3	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	4	cop	_	_
+4	последната	последен	ADJ	Afsd	Definite=Def|Degree=Pos|Gender=Fem|Number=Sing	0	root	_	SpaceAfter=No
+5	,	,	PUNCT	punct	_	9	punct	_	_
+6	в	в	ADP	R	_	7	case	_	_
+7	която	който	PRON	Pre-os-f	Case=Nom|Gender=Fem|Number=Sing|PronType=Rel	9	obl	_	_
+8	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	9	expl	_	_
+9	секат	сека	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	4	acl:relcl	_	_
+10	сребърни	сребърен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	13	amod	_	_
+11	и	и	CCONJ	Cp	_	12	cc	_	_
+12	златни	златен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	15	conj	_	_
+13	монети	монет	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	9	nsubj:pass	_	_
+14	от	от	ADP	R	_	18	case	_	_
+15	1	един	NUM	Mcnsi	Definite=Ind|Gender=Fem|Number=Sing|NumType=Card	18	nummod	_	_
+16	и	и	CCONJ	Cp	_	17	cc	_	_
+17	2	два	NUM	Mcmpi	Definite=Ind|Gender=Masc|Number=Plur|NumType=Card	15	conj	_	_
+18	лева	лев	NOUN	Ncmt	Gender=Masc|Number=Count	13	nmod	_	SpaceAfter=No
+19	.	.	PUNCT	punct	_	4	punct	_	SpacesAfter=\n
+
+# sent_id = 11
+# text = Българската народна банка ги задържа в обращение едва до 1918 г.
+1	Българската	български	ADJ	Afsd	Definite=Def|Degree=Pos|Gender=Fem|Number=Sing	3	amod	_	_
+2	народна	народен	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	3	amod	_	_
+3	банка	банка	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	5	nsubj	_	_
+4	ги	аз	PRON	Ppetap3	Case=Acc|Number=Plur|Person=3|PronType=Prs	5	obj	_	_
+5	задържа	задържам-(се)	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+6	в	в	ADP	R	_	7	case	_	_
+7	обращение	обращение	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	5	iobj	_	_
+8	едва	едва	ADV	Dq	Degree=Pos	11	advmod	_	_
+9	до	до	ADP	R	_	11	case	_	_
+10	1918	1918	ADJ	Mofsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing|NumType=Ord	11	amod	_	_
+11	г.	година	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	5	obl	_	SpacesAfter=\n
+
+# sent_id = 12
+# text = По силата на Ньойския договор страната ни трябва да изплати репарации на съседни държави и правителството се принуждава да изтегли от обращение всички изработени сребърни монети, да ги претопи и да предаде благородния метал като обезщетение на Сърбия и Гърция.
+1	По	по	ADP	R	_	2	case	_	_
+2	силата	сила	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	8	obl	_	_
+3	на	на	ADP	R	_	5	case	_	_
+4	Ньойския	ньойски	ADJ	Amsh	Definite=Def|Degree=Pos|Gender=Masc|Number=Sing	5	amod	_	_
+5	договор	договор	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	2	nmod	_	_
+6	страната	страна	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	10	nsubj	_	_
+7	ни	наш	PRON	Pszt--1	Person=1|Poss=Yes|PronType=Prs	6	det	_	_
+8	трябва	трябва	VERB	Vniif-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+9	да	да	AUX	Tx	_	10	aux	_	_
+10	изплати	изплатя-(се)	VERB	Vpptf-r3s	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	8	ccomp	_	_
+11	репарации	репарация	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	10	obj	_	_
+12	на	на	ADP	R	_	14	case	_	_
+13	съседни	съседен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	14	amod	_	_
+14	държави	държава	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	11	nmod	_	_
+15	и	и	CCONJ	Cp	_	18	cc	_	_
+16	правителството	правителство	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	18	nsubj	_	_
+17	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	18	expl	_	_
+18	принуждава	принуждавам-(се)	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	8	conj	_	_
+19	да	да	AUX	Tx	_	20	aux	_	_
+20	изтегли	изтегля-(се)	VERB	Vpptf-r3s	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	18	xcomp	_	_
+21	от	от	ADP	R	_	22	case	_	_
+22	обращение	обращение	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	20	iobj	_	_
+23	всички	всеки	DET	Pce-op	Case=Nom|Number=Plur|PronType=Tot	26	det	_	_
+24	изработени	изработя	ADJ	Vpptcv--p-i	Aspect=Perf|Definite=Ind|Degree=Pos|Number=Plur|VerbForm=Part|Voice=Pass	26	amod	_	_
+25	сребърни	сребърен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	26	amod	_	_
+26	монети	монет	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	20	obj	_	SpaceAfter=No
+27	,	,	PUNCT	punct	_	30	punct	_	_
+28	да	да	AUX	Tx	_	30	aux	_	_
+29	ги	аз	PRON	Ppetap3	Case=Acc|Number=Plur|Person=3|PronType=Prs	30	obj	_	_
+30	претопи	претопя-(се)	VERB	Vpptf-r3s	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	20	conj	_	_
+31	и	и	CCONJ	Cp	_	33	cc	_	_
+32	да	да	AUX	Tx	_	33	aux	_	_
+33	предаде	предам-(се)	VERB	Vpptf-r3s	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	20	conj	_	_
+34	благородния	благороден	ADJ	Amsh	Definite=Def|Degree=Pos|Gender=Masc|Number=Sing	35	amod	_	_
+35	метал	метал	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	33	obj	_	_
+36	като	като	ADP	R	_	37	case	_	_
+37	обезщетение	обезщетение	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	33	obl	_	_
+38	на	на	ADP	R	_	39	case	_	_
+39	Сърбия	сърбия	PROPN	Npfsi	Definite=Ind|Gender=Fem|Number=Sing	37	nmod	_	_
+40	и	и	CCONJ	Cp	_	41	cc	_	_
+41	Гърция	гърция	PROPN	Npfsi	Definite=Ind|Gender=Fem|Number=Sing	39	conj	_	SpaceAfter=No
+42	.	.	PUNCT	punct	_	8	punct	_	SpacesAfter=\n
+
+# sent_id = 13
+# text = От емисията от 1916 г. са останали само 7 – 8 монети и това е обстоятелството, което ги прави обект на непрекъснати опити за фалшифициране.
+1	От	от	ADP	R	_	2	case	_	_
+2	емисията	емисия	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	7	obl	_	_
+3	от	от	ADP	R	_	5	case	_	_
+4	1916	1916	ADJ	Mofsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing|NumType=Ord	5	amod	_	_
+5	г.	година	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	2	nmod	_	_
+6	са	съм	AUX	Vxitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	7	aux	_	_
+7	останали	остана	VERB	Vppicao-p-i	Aspect=Perf|Definite=Ind|Number=Plur|Tense=Past|VerbForm=Part|Voice=Act	0	root	_	_
+8	само	само	ADV	Dd	Degree=Pos	9	advmod	_	_
+9	7	седем	NUM	Mc-pi	Definite=Ind|Number=Plur|NumType=Card	12	nummod	_	_
+10	–	–	NOUN	Ncmt	Gender=Masc|Number=Count	9	flat	_	_
+11	8	осем	NUM	Mc-pi	Definite=Ind|Number=Plur|NumType=Card	9	flat	_	_
+12	монети	монет	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	7	nsubj	_	_
+13	и	и	CCONJ	Cp	_	16	cc	_	_
+14	това	този	PRON	Pde-os-n	Case=Nom|Gender=Neut|Number=Sing|PronType=Dem	16	nsubj	_	_
+15	е	съм	AUX	Vxitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	16	cop	_	_
+16	обстоятелството	обстоятелство	NOUN	Ncnsd	Definite=Def|Gender=Neut|Number=Sing	7	conj	_	SpaceAfter=No
+17	,	,	PUNCT	punct	_	20	punct	_	_
+18	което	който	PRON	Pre-os-n	Case=Nom|Gender=Neut|Number=Sing|PronType=Rel	20	nsubj	_	_
+19	ги	аз	PRON	Ppetap3	Case=Acc|Number=Plur|Person=3|PronType=Prs	20	obj	_	_
+20	прави	правя-(се)	VERB	Vpitf-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	16	acl:relcl	_	_
+21	обект	обект	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	20	obj	_	_
+22	на	на	ADP	R	_	24	case	_	_
+23	непрекъснати	непрекъснат	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	24	amod	_	_
+24	опити	опит	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	21	nmod	_	_
+25	за	за	ADP	R	_	26	case	_	_
+26	фалшифициране	фалшифициране	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	24	nmod	_	SpaceAfter=No
+27	.	.	PUNCT	punct	_	7	punct	_	SpaceAfter=No
+

@@ -1,0 +1,262 @@
+# newdoc id = 4klas_016
+# grade = 4
+# level = 4
+# type = literary
+# source_set = exam
+# generator = UDPipe 2, https://lindat.mff.cuni.cz/services/udpipe
+# udpipe_model = bulgarian-btb-ud-2.17-251125
+# udpipe_model_licence = CC BY-NC-SA
+# newdoc
+# newpar
+# sent_id = 1
+# text = Овцете в едно село живеели мирно и кротко в кошарата си.
+1	Овцете	овка	NOUN	Ncmpd	Definite=Def|Gender=Masc|Number=Plur	5	nsubj	_	_
+2	в	в	ADP	R	_	4	case	_	_
+3	едно	един	DET	Pfe-os-ni	Case=Nom|Definite=Ind|Gender=Neut|Number=Sing|PronType=Ind	4	det	_	_
+4	село	село	NOUN	Ncnsi	Definite=Ind|Gender=Neut|Number=Sing	1	nmod	_	_
+5	живеели	живея	VERB	Vpitcam-p-i	Aspect=Imp|Definite=Ind|Number=Plur|Tense=Imp|VerbForm=Part|Voice=Act	0	root	_	_
+6	мирно	мирно	ADV	Dm	Degree=Pos	5	advmod	_	_
+7	и	и	CCONJ	Cp	_	8	cc	_	_
+8	кротко	кротко	ADV	Dm	Degree=Pos	6	conj	_	_
+9	в	в	ADP	R	_	10	case	_	_
+10	кошарата	кошара	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	5	obl	_	_
+11	си	свой	PRON	Psxto	Case=Nom|Poss=Yes|PronType=Prs|Reflex=Yes	10	det	_	SpaceAfter=No
+12	.	.	PUNCT	punct	_	5	punct	_	SpacesAfter=\n
+
+# sent_id = 2
+# text = Около оградата обикаляли кучета и гонели вълците надалече.
+1	Около	около	ADP	R	_	2	case	_	_
+2	оградата	ограда	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	3	obl	_	_
+3	обикаляли	обикалям	VERB	Vpitcam-p-i	Aspect=Imp|Definite=Ind|Number=Plur|Tense=Imp|VerbForm=Part|Voice=Act	0	root	_	_
+4	кучета	куче	NOUN	Ncnpi	Definite=Ind|Gender=Neut|Number=Plur	3	nsubj	_	_
+5	и	и	CCONJ	Cp	_	6	cc	_	_
+6	гонели	гонея	VERB	Vpitcam-p-i	Aspect=Imp|Definite=Ind|Number=Plur|Tense=Imp|VerbForm=Part|Voice=Act	3	conj	_	_
+7	вълците	вълец	NOUN	Ncmpd	Definite=Def|Gender=Masc|Number=Plur	6	nsubj	_	_
+8	надалече	надалече	ADV	Dl	Degree=Pos	6	advmod	_	SpaceAfter=No
+9	.	.	PUNCT	punct	_	3	punct	_	SpacesAfter=\n
+
+# sent_id = 3
+# text = Ядосвали се вълците, че не могат да стигнат до овцете, и решили да си послужат с хитрост.
+1	Ядосвали	ядосвам-(се)	VERB	Vpitcao-p-i	Aspect=Imp|Definite=Ind|Number=Plur|Tense=Past|VerbForm=Part|Voice=Act	0	root	_	_
+2	се	се	PRON	Ppxta	Case=Acc|PronType=Prs|Reflex=Yes	1	expl	_	_
+3	вълците	вълец	NOUN	Ncmpd	Definite=Def|Gender=Masc|Number=Plur	1	nsubj	_	SpaceAfter=No
+4	,	,	PUNCT	punct	_	7	punct	_	_
+5	че	че	SCONJ	Cs	_	7	mark	_	_
+6	не	не	PART	Tn	Polarity=Neg	7	advmod	_	_
+7	могат	мога	VERB	Vpiif-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	1	ccomp	_	_
+8	да	да	AUX	Tx	_	9	aux	_	_
+9	стигнат	стигна	VERB	Vpptf-r3p	Aspect=Perf|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	7	xcomp	_	_
+10	до	до	ADP	R	_	11	case	_	_
+11	овцете	овц	NOUN	Ncmpd	Definite=Def|Gender=Masc|Number=Plur	9	iobj	_	SpaceAfter=No
+12	,	,	PUNCT	punct	_	13	punct	_	_
+13	и	и	CCONJ	Cp	_	14	cc	_	_
+14	решили	реша	VERB	Vpptcao-p-i	Aspect=Perf|Definite=Ind|Number=Plur|Tense=Past|VerbForm=Part|Voice=Act	1	conj	_	_
+15	да	да	AUX	Tx	_	17	aux	_	_
+16	си	се	PRON	Ppxtd	Case=Dat|PronType=Prs|Reflex=Yes	17	expl	_	_
+17	послужат	послужа	VERB	Vpptf-r3p	Aspect=Perf|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	14	ccomp	_	_
+18	с	с	ADP	R	_	19	case	_	_
+19	хитрост	хитрост	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	17	obl	_	SpaceAfter=No
+20	.	.	PUNCT	punct	_	1	punct	_	SpacesAfter=\n
+
+# sent_id = 4
+# text = Те изпроводили пратеници при овцете уж да сключат „вечен мир“.
+1	Те	аз	PRON	Ppe-op3	Case=Nom|Number=Plur|Person=3|PronType=Prs	2	nsubj	_	_
+2	изпроводили	изпроводя	VERB	Vpptcao-p-i	Aspect=Perf|Definite=Ind|Number=Plur|Tense=Past|VerbForm=Part|Voice=Act	0	root	_	_
+3	пратеници	пратеник	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	2	obj	_	_
+4	при	при	ADP	R	_	5	case	_	_
+5	овцете	овц	NOUN	Ncmpd	Definite=Def|Gender=Masc|Number=Plur	2	obl	_	_
+6	уж	уж	PART	Tm	_	8	discourse	_	_
+7	да	да	AUX	Tx	_	8	aux	_	_
+8	сключат	сключа	VERB	Vpptf-r3p	Aspect=Perf|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	2	advcl	_	_
+9	„	„	PUNCT	punct	_	11	punct	_	SpaceAfter=No
+10	вечен	вечен	ADJ	Amsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	11	amod	_	_
+11	мир“	мир“	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	8	obj	_	SpaceAfter=No
+12	.	.	PUNCT	punct	_	2	punct	_	SpacesAfter=\n
+
+# sent_id = 5
+# text = – Ние винаги сме ви харесвали много – започнал един от вълчите пратеници, – но кучетата са причината да не ни обичате.
+1	–	–	CCONJ	Cs	_	6	mark	_	_
+2	Ние	аз	PRON	Ppe-op1	Case=Nom|Number=Plur|Person=1|PronType=Prs	6	nsubj	_	_
+3	винаги	винаги	ADV	Dt	Degree=Pos	6	advmod	_	_
+4	сме	съм	AUX	Vxitf-r1p	Aspect=Imp|Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin|Voice=Act	6	aux	_	_
+5	ви	аз	PRON	Ppetdp2	Case=Dat|Number=Plur|Person=2|PronType=Prs	6	iobj	_	_
+6	харесвали	харесвам-(се)	VERB	Vpitcao-p-i	Aspect=Imp|Definite=Ind|Number=Plur|Tense=Past|VerbForm=Part|Voice=Act	0	root	_	_
+7	много	много	ADV	Md-pi	Definite=Ind|Degree=Pos|Number=Plur|NumType=Card	6	advmod	_	_
+8	–	–	AUX	Tx	_	9	aux	_	_
+9	започнал	започна	VERB	Vpptcao-smi	Aspect=Perf|Definite=Ind|Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part|Voice=Act	6	conj	_	_
+10	един	един	DET	Pfe-os-mi	Case=Nom|Definite=Ind|Gender=Masc|Number=Sing|PronType=Ind	9	obj	_	_
+11	от	от	ADP	R	_	13	case	_	_
+12	вълчите	вълч	ADJ	A-pd	Definite=Def|Degree=Pos|Number=Plur	13	amod	_	_
+13	пратеници	пратеник	NOUN	Ncmpi	Definite=Ind|Gender=Masc|Number=Plur	10	nmod	_	SpaceAfter=No
+14	,	,	PUNCT	punct	_	15	punct	_	_
+15	–	–	CCONJ	Cc	_	19	cc	_	_
+16	но	но	CCONJ	Cc	_	19	cc	_	_
+17	кучетата	куче	NOUN	Ncnpd	Definite=Def|Gender=Neut|Number=Plur	19	nsubj	_	_
+18	са	съм	AUX	Vxitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	19	cop	_	_
+19	причината	причина	NOUN	Ncfsd	Definite=Def|Gender=Fem|Number=Sing	6	conj	_	_
+20	да	да	AUX	Tx	_	23	aux	_	_
+21	не	не	PART	Tn	Polarity=Neg	23	advmod	_	_
+22	ни	аз	PRON	Ppetap1	Case=Acc|Number=Plur|Person=1|PronType=Prs	23	obj	_	_
+23	обичате	обичам	VERB	Vpitf-r2p	Aspect=Imp|Mood=Ind|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin|Voice=Act	19	acl	_	SpaceAfter=No
+24	.	.	PUNCT	punct	_	6	punct	_	SpacesAfter=\n
+
+# sent_id = 6
+# text = – Добре ще бъде да убием всички кучета и да заживеем заедно в мир – добавил друг вълк.
+1	–	–	CCONJ	Cr	_	2	cc	_	_
+2	Добре	добре	ADV	Dm	Degree=Pos	0	root	_	_
+3	ще	ще	AUX	Tx	_	2	aux	_	_
+4	бъде	бъда	AUX	Vyptf-r3s	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	2	cop	_	_
+5	да	да	AUX	Tx	_	6	aux	_	_
+6	убием	убия	VERB	Vpptf-r1p	Aspect=Perf|Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin|Voice=Act	2	csubj	_	_
+7	всички	всеки	DET	Pce-op	Case=Nom|Number=Plur|PronType=Tot	8	det	_	_
+8	кучета	куче	NOUN	Ncnpi	Definite=Ind|Gender=Neut|Number=Plur	6	obj	_	_
+9	и	и	CCONJ	Cp	_	11	cc	_	_
+10	да	да	AUX	Tx	_	11	aux	_	_
+11	заживеем	заживея	VERB	Vpptf-r1p	Aspect=Perf|Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin|Voice=Act	6	conj	_	_
+12	заедно	заедно	ADV	Dm	Degree=Pos	11	advmod	_	_
+13	в	в	ADP	R	_	14	case	_	_
+14	мир	мир	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	11	obl	_	_
+15	–	–	CCONJ	Cp	_	16	cc	_	_
+16	добавил	добавя	VERB	Vpptcao-smi	Aspect=Perf|Definite=Ind|Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part|Voice=Act	2	conj	_	_
+17	друг	друг	ADJ	Amsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	18	amod	_	_
+18	вълк.	вълк.	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	16	obj	_	SpacesAfter=\n
+
+# sent_id = 7
+# text = – Да, съгласни сме – изблели две овце.
+1	–	–	INTJ	I	_	4	discourse	_	_
+2	Да	да	PART	Ta	_	4	discourse	_	SpaceAfter=No
+3	,	,	PUNCT	punct	_	2	punct	_	_
+4	съгласни	съгласен	ADJ	A-pi	Definite=Ind|Degree=Pos|Number=Plur	0	root	_	_
+5	сме	съм	AUX	Vxitf-r1p	Aspect=Imp|Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin|Voice=Act	4	aux	_	_
+6	–	–	PRON	Ppe-os1	_	7	nsubj	_	_
+7	изблели	избля	VERB	Vpptcao-p-i	Aspect=Perf|Definite=Ind|Number=Plur|Tense=Past|VerbForm=Part|Voice=Act	4	conj	_	_
+8	две	два	NUM	Mcfpi	Definite=Ind|Gender=Neut|Number=Plur|NumType=Card	9	nummod	_	_
+9	овце	овца	NOUN	Ncfpi	Definite=Ind|Gender=Fem|Number=Plur	7	obj	_	SpaceAfter=No
+10	.	.	PUNCT	punct	_	4	punct	_	SpacesAfter=\n
+
+# sent_id = 8
+# text = – И на нас са ни омръзнали тези все лаещи кучета!
+1	–	–	CCONJ	Cc	_	7	cc	_	_
+2	И	и	CCONJ	Cp	_	4	cc	_	_
+3	на	на	ADP	R	_	4	case	_	_
+4	нас	аз	PRON	Ppelap1	Case=Acc|Number=Plur|Person=1|PronType=Prs	7	obl	_	_
+5	са	съм	AUX	Vxitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	7	aux	_	_
+6	ни	аз	PRON	Ppetdp1	Case=Dat|Number=Plur|Person=1|PronType=Prs	7	iobj	_	_
+7	омръзнали	омръзная-(се)	VERB	Vpptcao-p-i	Aspect=Perf|Definite=Ind|Number=Plur|Tense=Past|VerbForm=Part|Voice=Act	0	root	_	_
+8	тези	този	DET	Pde-op	Number=Plur|PronType=Dem	11	det	_	_
+9	все	все	ADV	Dq	Degree=Pos	10	advmod	_	_
+10	лаещи	лая	ADJ	Vpiicar-p-i	Aspect=Imp|Definite=Ind|Degree=Pos|Number=Plur|Tense=Pres|VerbForm=Part|Voice=Act	11	amod	_	_
+11	кучета	куче	NOUN	Ncnpi	Definite=Ind|Gender=Neut|Number=Plur	7	nsubj	_	SpaceAfter=No
+12	!	!	PUNCT	punct	_	7	punct	_	SpacesAfter=\n
+
+# sent_id = 9
+# text = – Не!
+1	–	–	PART	I	_	0	root	_	_
+2	Не	не	PART	Tn	Polarity=Neg	1	advmod	_	SpaceAfter=No
+3	!	!	PUNCT	punct	_	1	punct	_	SpacesAfter=\n
+
+# sent_id = 10
+# text = Не трябва да го правим! – отсякъл обаче един стар овен.
+1	Не	не	PART	Tn	Polarity=Neg	2	advmod	_	_
+2	трябва	трябва	VERB	Vniif-r3s	Aspect=Imp|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+3	да	да	AUX	Tx	_	5	aux	_	_
+4	го	аз	PRON	Ppetas3m	Case=Acc|Gender=Masc|Number=Sing|Person=3|PronType=Prs	5	obj	_	_
+5	правим	правя-(се)	VERB	Vpitf-r1p	Aspect=Imp|Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin|Voice=Act	2	ccomp	_	SpaceAfter=No
+6	!	!	PUNCT	punct	_	2	punct	_	_
+7	–	–	CCONJ	Cc	_	8	cc	_	_
+8	отсякъл	отсека-(се)	VERB	Vppicao-smi	Aspect=Perf|Definite=Ind|Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part|Voice=Act	2	conj	_	_
+9	обаче	обаче	ADV	Dd	Degree=Pos	8	advmod	_	_
+10	един	един	DET	Pfe-os-mi	Case=Nom|Definite=Ind|Gender=Masc|Number=Sing|PronType=Ind	12	det	_	_
+11	стар	стар	ADJ	Amsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	12	amod	_	_
+12	овен	овен	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	8	nsubj	_	SpaceAfter=No
+13	.	.	PUNCT	punct	_	2	punct	_	SpacesAfter=\n
+
+# sent_id = 11
+# text = – Защо?
+1	–	–	CCONJ	Cc	_	2	discourse	_	_
+2	Защо	защо	PRON	Pic	PronType=Int	0	root	_	SpaceAfter=No
+3	?	?	PUNCT	punct	_	2	punct	_	SpacesAfter=\n
+
+# sent_id = 12
+# text = Защо?
+1	Защо	защо	PRON	Pic	PronType=Int	0	root	_	SpaceAfter=No
+2	?	?	PUNCT	punct	_	1	punct	_	SpacesAfter=\n
+
+# sent_id = 13
+# text = Нека да сключим мир с вълците и да заживеем спокойно.
+1	Нека	нека	PART	Tv	_	0	root	_	_
+2	да	да	AUX	Tx	_	3	aux	_	_
+3	сключим	сключа	VERB	Vpptf-r1p	Aspect=Perf|Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin|Voice=Act	1	ccomp	_	_
+4	мир	мир	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	3	obj	_	_
+5	с	с	ADP	R	_	6	case	_	_
+6	вълците	вълец	NOUN	Ncmpd	Definite=Def|Gender=Masc|Number=Plur	4	nmod	_	_
+7	и	и	CCONJ	Cp	_	9	cc	_	_
+8	да	да	AUX	Tx	_	9	aux	_	_
+9	заживеем	заживея	VERB	Vpptf-r1p	Aspect=Perf|Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin|Voice=Act	3	conj	_	_
+10	спокойно	спокойно	ADV	Dm	Degree=Pos	9	advmod	_	SpaceAfter=No
+11	.	.	PUNCT	punct	_	1	punct	_	SpacesAfter=\n
+
+# sent_id = 14
+# text = За какво ще са ни тогава кучетата?
+1	За	за	ADP	R	_	2	case	_	_
+2	какво	какъв	DET	Pia--s-n	Gender=Neut|Number=Sing|PronType=Int	0	root	_	_
+3	ще	ще	AUX	Tx	_	2	aux	_	_
+4	са	съм	AUX	Vxitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	2	cop	_	_
+5	ни	аз	PRON	Ppetdp1	Case=Dat|Number=Plur|Person=1|PronType=Prs	2	iobj	_	_
+6	тогава	тогава	ADV	Pdt	PronType=Dem	2	advmod	_	_
+7	кучетата	куче	NOUN	Ncnpd	Definite=Def|Gender=Neut|Number=Plur	2	nsubj	_	SpaceAfter=No
+8	?	?	PUNCT	punct	_	2	punct	_	SpacesAfter=\n
+
+# sent_id = 15
+# text = – заблели една през друга овцете.
+1	–	–	CCONJ	Cc	_	2	cc	_	_
+2	заблели	заблея	VERB	Vpptcao-p-i	Aspect=Perf|Definite=Ind|Number=Plur|Tense=Past|VerbForm=Part|Voice=Act	0	root	_	_
+3	една	един	NUM	Mcfsi	Definite=Ind|Gender=Fem|Number=Sing|NumType=Card	2	obj	_	_
+4	през	през	ADP	R	_	5	case	_	_
+5	друга	друг	ADJ	Afsi	Definite=Ind|Degree=Pos|Gender=Fem|Number=Sing	3	nmod	_	_
+6	овцете	овц	NOUN	Ncmpd	Definite=Def|Gender=Masc|Number=Plur	2	obj	_	SpaceAfter=No
+7	.	.	PUNCT	punct	_	2	punct	_	SpacesAfter=\n
+
+# sent_id = 16
+# text = – Защото – изправил глава старият овен – дори когато кучетата ме пазят, не съм спокоен, докато вълците обикалят наоколо.
+1	–	–	CCONJ	Cc	_	4	cc	_	_
+2	Защото	защото	ADV	Prc	_	4	advmod	_	_
+3	–	–	PRON	Cr	_	4	nsubj	_	_
+4	изправил	изправя-(се)	VERB	Vpptcao-smi	Aspect=Perf|Definite=Ind|Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part|Voice=Act	0	root	_	_
+5	глава	глава	NOUN	Ncfsi	Definite=Ind|Gender=Fem|Number=Sing	4	obj	_	_
+6	старият	стар	ADJ	Amsf	Definite=Def|Degree=Pos|Gender=Masc|Number=Sing	7	amod	_	_
+7	овен	овен	NOUN	Ncmsi	Definite=Ind|Gender=Masc|Number=Sing	4	nsubj	_	_
+8	–	–	CCONJ	Cc	_	17	cc	_	_
+9	дори	дори	PART	Te	_	13	discourse	_	_
+10	когато	когато	ADV	Prt	PronType=Rel	13	advmod	_	_
+11	кучетата	куче	NOUN	Ncnpd	Definite=Def|Gender=Neut|Number=Plur	13	nsubj	_	_
+12	ме	аз	PRON	Ppetas1	Case=Acc|Number=Sing|Person=1|PronType=Prs	13	obj	_	_
+13	пазят	пазя-(се)	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	17	advcl	_	SpaceAfter=No
+14	,	,	PUNCT	punct	_	13	punct	_	_
+15	не	не	PART	Tn	Polarity=Neg	17	advmod	_	_
+16	съм	съм	AUX	Vxitf-r1s	Aspect=Imp|Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin|Voice=Act	17	cop	_	_
+17	спокоен	спокоен	ADJ	Amsi	Definite=Ind|Degree=Pos|Gender=Masc|Number=Sing	4	conj	_	SpaceAfter=No
+18	,	,	PUNCT	punct	_	21	punct	_	_
+19	докато	докато	SCONJ	Cs	_	21	mark	_	_
+20	вълците	вълец	NOUN	Ncmpd	Definite=Def|Gender=Masc|Number=Plur	21	nsubj	_	_
+21	обикалят	обикалям	VERB	Vpitf-r3p	Aspect=Imp|Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	17	advcl	_	_
+22	наоколо	наоколо	ADV	Dl	Degree=Pos	21	advmod	_	SpaceAfter=No
+23	.	.	PUNCT	punct	_	4	punct	_	SpacesAfter=\n
+
+# sent_id = 17
+# text = А представяте ли си какво ще бъде, когато останем насаме със зверовете?
+1	А	а	CCONJ	Cp	_	2	cc	_	_
+2	представяте	представям-(се)	VERB	Vpitf-r2p	Aspect=Imp|Mood=Ind|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin|Voice=Act	0	root	_	_
+3	ли	ли	PART	Ti	_	2	discourse	_	_
+4	си	се	PRON	Ppxtd	Case=Dat|PronType=Prs|Reflex=Yes	2	expl	_	_
+5	какво	какъв	DET	Pia--s-n	Gender=Neut|Number=Sing|PronType=Int	7	obj	_	_
+6	ще	ще	AUX	Tx	_	7	aux	_	_
+7	бъде	бъда	AUX	Vyptf-r3s	Aspect=Perf|Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act	2	ccomp	_	SpaceAfter=No
+8	,	,	PUNCT	punct	_	10	punct	_	_
+9	когато	когато	ADV	Prt	PronType=Rel	10	advmod	_	_
+10	останем	остана	VERB	Vppif-r1p	Aspect=Perf|Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin|Voice=Act	2	advcl	_	_
+11	насаме	насаме	ADV	Dl	Degree=Pos	10	advmod	_	_
+12	със	със	ADP	R	_	13	case	_	_
+13	зверовете	звер	NOUN	Ncmpd	Definite=Def|Gender=Masc|Number=Plur	10	obl	_	SpaceAfter=No
+14	?	?	PUNCT	punct	_	2	punct	_	SpaceAfter=No
+
